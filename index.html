@@ -446,6 +446,32 @@ button.mini:hover{border-color:var(--line2)}
 .setgrid{display:grid;gap:14px}.setgrid label.dt{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;font-weight:600;padding:4px 0}
 .setgrid input[type=date]{min-height:44px;border:1.5px solid var(--line2);border-radius:12px;padding:0 10px;background:var(--surface);color:var(--ink);font:inherit}
 .setsec{border-top:1px solid var(--line);padding-top:14px}.setsec h3{font-size:15px;margin:0 0 8px}
+/* ---- plan 28-nov ---- */
+.todo .ic.rs{background:var(--okbg);color:var(--ok)}.todo .ic.fc{background:var(--pickbg);color:var(--pick)}
+.fchead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.fcard{border:1px solid var(--line);border-radius:var(--r3);padding:20px;background:var(--surface2)}.fcard h3{margin:0 0 10px;font-size:19px}
+.fcq{font-size:17px;line-height:1.6;margin:0}.cz{display:inline-block;min-width:64px;padding:0 8px;border-radius:8px;background:var(--pickbg);color:var(--pick);font-weight:800;text-align:center}
+mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;border-radius:6px}
+.whyf{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}.whyf .wl{font-weight:700;font-size:14px;color:var(--mut);margin-right:2px}
+.whyf button{min-height:36px;padding:0 13px;border-radius:999px;background:var(--surface2);font-weight:700;font-size:13.5px;color:var(--ink2);border:1.5px solid transparent}
+.whyf button:hover{background:var(--surface3)}.whyf button[aria-pressed=true]{border-color:var(--ink);background:var(--surface);color:var(--ink)}
+.whyf small{flex-basis:100%;color:var(--mut);font-size:13px}
+@media(min-width:1100px){#qfb .whyf{display:none}}
+.pairs{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px}.pairs li{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;padding:10px 12px;border-radius:var(--r2);background:var(--surface2);font-size:14px}
+.pairs .pb{color:var(--bad);font-weight:700}.pairs .pg{color:var(--ok);font-weight:700}.pairs .pv{font-weight:800;color:var(--mut)}.pairs small{grid-column:1/-1;color:var(--mut)}
+.h4s{margin:14px 0 8px;font-size:14px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.estbox{margin-top:12px;padding:14px 16px;border-radius:var(--r2);background:var(--surface2)}.estbox .k{font-size:13px;font-weight:700;color:var(--mut)}.estbox .v{font-size:30px;font-weight:800}.estbox .v small{font-size:15px;color:var(--mut)}.estbox .s{font-size:13.5px;color:var(--mut);font-weight:600}
+.gains{display:grid;gap:6px}.gainb{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-radius:var(--r2);background:var(--surface2);text-align:left;width:100%}.gainb:hover{background:var(--surface3)}
+.gainb small{display:block;color:var(--mut);font-size:12.5px}.gainb .up{font-weight:800;color:var(--ok);white-space:nowrap}
+.linkbtn.inl{display:inline;min-height:0;padding:0;text-decoration:underline;color:var(--ink);font-size:inherit}
+.calin{display:inline-flex;align-items:center;gap:6px;font-weight:600}.calin input{width:72px}
+.plrows{display:grid;gap:8px}.plrow{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:var(--r2);background:var(--surface2)}
+.plrow .cd{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}.plrow small{display:block;color:var(--mut);font-size:13px}.plrow .late{color:var(--warm);font-weight:700}
+.pldays{list-style:none;margin:0;padding:0;display:grid;gap:4px}.pldays li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 10px;border-radius:10px;font-size:14px}.pldays li.hoy{background:var(--surface2);font-weight:700}.pldays .dd{color:var(--mut);font-weight:700}
+.hojal{display:grid;gap:6px}
+.hoja h2{font-size:19px;margin:0 0 8px}.hoja h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:14px 0 6px}.hoja ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:14.5px;line-height:1.45}.hoja .hp{list-style:none;padding:0}.hoja .stars{color:var(--warm);font-size:12px;letter-spacing:-1px}.hoja+.hoja{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+#printArea{display:none}
+@media print{body.printing>*:not(#printArea){display:none!important}body.printing #printArea{display:block;color:#000;background:#fff;font-size:12px}body.printing{background:#fff}#printArea .hoja{break-inside:avoid-page}#printArea .hoja h3,#printArea .stars{color:#444}#printArea .pbrand{font-weight:800;margin:0 0 10px}}
 </style>
 </head>
 <body>
@@ -752,7 +778,10 @@ function home(){
   const ups=cs.filter(sc=>EXD[sc]).map(sc=>({sc,d:EXD[sc],days:Math.ceil((new Date(EXD[sc]+"T08:00:00")-new Date())/864e5)})).filter(x=>x.days>=0).sort((a,b)=>a.days-b.days);
   const nextC=(ups[0]&&nuevos.some(q=>q.sis===ups[0].sc))?{sc:ups[0].sc,n:nuevos.filter(q=>q.sis===ups[0].sc).length}:cs.map(sc=>({sc,n:nuevos.filter(q=>q.sis===sc).length})).sort((a,b)=>b.n-a.n)[0];
   const items=[];
-  if(errs.length)items.push(`<button class="it" id="hErr"><span class="ic e" aria-hidden="true">✕</span><span><b>Corrige ${errs.length} ${plural(errs.length,"error","errores")}</b><small>De todos tus cursos · salen cuando los aciertas</small></span><span class="ar" aria-hidden="true">→</span></button>`);
+  const dueQ=srDue(A),nFc=fcQueue().length;
+  if(dueQ.length)items.push(`<button class="it" id="hSr"><span class="ic rs" aria-hidden="true">↻</span><span><b>Repaso espaciado · ${dueQ.length} ${plural(dueQ.length,"pregunta","preguntas")}</b><small>Falladas que tocan hoy · vuelven a 1, 3, 7 y 15 días</small></span><span class="ar" aria-hidden="true">→</span></button>`);
+  if(nFc)items.push(`<button class="it" id="hFc"><span class="ic fc" aria-hidden="true">▤</span><span><b>${nFc} ${plural(nFc,"tarjeta","tarjetas")} de fichas</b><small>Completa el hueco · máx. 10 nuevas al día</small></span><span class="ar" aria-hidden="true">→</span></button>`);
+  if(errs.length>dueQ.filter(isErr).length)items.push(`<button class="it" id="hErr"><span class="ic e" aria-hidden="true">✕</span><span><b>Corrige ${errs.length} ${plural(errs.length,"error","errores")}</b><small>De todos tus cursos · salen cuando los aciertas</small></span><span class="ar" aria-hidden="true">→</span></button>`);
   if(weak)items.push(`<button class="it" id="hWeak"><span class="ic w" aria-hidden="true">↯</span><span><b>Refuerza ${esc(weak.t)}</b><small>${esc(shortOf(weak.s))} · ${weak.pct}% de aciertos</small></span><span class="ar" aria-hidden="true">→</span></button>`);
   if(nextC&&nextC.n)items.push(`<button class="it" id="hNew"><span class="ic n" aria-hidden="true">＋</span><span><b>${Math.min(10,nextC.n)} preguntas nuevas de ${esc(shortOf(nextC.sc))}</b><small>${ups[0]&&ups[0].sc===nextC.sc?"Tu próximo examen · ":""}te quedan ${nextC.n} sin ver</small></span><span class="ar" aria-hidden="true">→</span></button>`);
   if(cs.includes("tegumentario")&&trapsOf("tegumentario").length)items.push(`<button class="it" id="hIng"><span class="ic f" aria-hidden="true">🔥</span><span><b>Trampas de Ingrid</b><small>Tegumentario · ${trapsOf("tegumentario").filter(q=>!st.stats[q.id]).length} sin ver</small></span><span class="ar" aria-hidden="true">→</span></button>`);
@@ -770,7 +799,7 @@ function home(){
   <div class="homegrid">
     <div>${cont}<section class="card"><div class="sechead"><h2>Repasa hoy</h2><span class="mut" style="font-size:14px;font-weight:600">Lo que más te conviene ahora</span></div>
       ${items.length?`<div class="todo stag">${items.join("")}</div>`:`<div class="empty">${loaded?"Todo al día. Elige un curso y sigue avanzando.":"Cargando tu banco…"}</div>`}</section></div>
-    <div style="display:grid;gap:16px">${exH}<section class="card"><div class="sechead"><h2>Tu semana</h2><span class="mut num" style="font-size:14px;font-weight:600">${days.reduce((a,d)=>a+d.n,0)} preguntas</span></div>
+    <div style="display:grid;gap:16px">${planCard()}${exH}<section class="card"><div class="sechead"><h2>Tu semana</h2><span class="mut num" style="font-size:14px;font-weight:600">${days.reduce((a,d)=>a+d.n,0)} preguntas</span></div>
       <div class="week" role="img" aria-label="Preguntas respondidas en los últimos 7 días">${days.map((d,i)=>`<div class="d ${d.n||d.on?"on":""} ${i===6?"t":""}"><i style="height:${d.n?Math.max(10,d.n/mx*100):d.on?10:6}%" title="${d.n} preguntas"></i><span>${esc(d.l)}</span></div>`).join("")}</div>
       <div class="goalset" role="group" aria-label="Meta diaria"><span class="mut" style="font-size:13.5px;font-weight:700;align-self:center;margin-right:4px">Meta diaria:</span>${[10,20,40,60].map(n=>`<button class="chip" data-goal="${n}" aria-pressed="${goal===n}" style="${goal===n?"background:var(--btn);color:var(--btnInk)":""}">${n}</button>`).join("")}</div>
     </section></div>
@@ -798,6 +827,9 @@ function home(){
   v.querySelectorAll("[data-goal]").forEach(b=>b.onclick=()=>{pf.goal=+b.dataset.goal;savePf();home()});
   const on=(id,fn)=>{const b=v.querySelector("#"+id);if(b)b.onclick=fn};
   on("cont",()=>dataReady.then(resume));
+  on("hSr",()=>start(smart(dueQ),"practica","Repaso espaciado",null));
+  on("hFc",e=>fcStart(e.currentTarget));
+  bindPlan(v);
   on("hErr",()=>start(smart(A.filter(isErr)),"practica","Repaso de errores",null));
   on("hWeak",()=>start(smart(weak.qs),"practica",weak.t,weak.s));
   on("hNew",()=>start(shuffle(nuevos.filter(q=>q.sis===nextC.sc).map(q=>q.id)).slice(0,10),"practica","Preguntas nuevas",nextC.sc));
@@ -859,7 +891,7 @@ function tabTema(s){
   const weak=rend.filter(r=>r.pct<100).sort((a,b)=>a.pct-b.pct)[0];
   return `<div class="ronda"><div class="rf"><div><h2>Ronda inteligente</h2><p class="mut" style="margin:2px 0 0;font-size:14.5px">Primero salen las que aún no dominas.</p></div>${segEx()}</div>
     <div class="rf">${segF}<button class="btn acc" id="rondaGo" ${pool.length?"":"disabled"}>Empezar · ${Math.min(pool.length,20)} ${plural(Math.min(pool.length,20),"pregunta","preguntas")}</button></div><p class="msg" id="cmsg"></p></div>
-  <div class="layout"><div><div class="sechead"><h2>${SEMS[s]?"Por semana":"Por tema"}</h2><span class="mut" style="font-size:14px;font-weight:600">Toca una para practicarla</span></div><div class="tlist stag">${cards||(view.exf==="todo"?`<div class="empty">No hay preguntas en este curso.</div>`:exEmpty())}</div>${SEMS[s]&&SEMS[s].nota?`<p class="note" style="text-align:left">${esc(SEMS[s].nota)}</p>`:""}</div>
+  <div class="layout"><div><div class="sechead"><h2>${SEMS[s]?"Por semana":"Por tema"}</h2><button class="linkbtn" data-hoja="${esc(s)}">🌙 Hoja de la última noche</button></div><div class="tlist stag">${cards||(view.exf==="todo"?`<div class="empty">No hay preguntas en este curso.</div>`:exEmpty())}</div>${SEMS[s]&&SEMS[s].nota?`<p class="note" style="text-align:left">${esc(SEMS[s].nota)}</p>`:""}</div>
   <aside><div class="panel"><h3>Tu rendimiento${view.exf!=="todo"?` <span class="sub">· ${EXN[view.exf]}</span>`:""}</h3>${rendH}</div>
   <div class="minis"><div class="mini"><div class="k">ÚLTIMA SESIÓN</div><div class="v">${last?esc(last.label):"—"}</div><div class="s">${last?`${Math.round(last.ok/last.n*100)}% · ${dfmt(last.d)}`:"Aún no practicas"}</div></div>
   <button class="mini warn" id="weak" ${weak?"":"disabled"} data-t="${weak?esc(weak.t):""}"><div class="k">PUNTO DÉBIL</div><div class="v">${weak?esc(weak.t):"—"}</div><div class="s">${weak?`${weak.pct}% aciertos · Practicar →`:"Sin datos todavía"}</div></button></div></aside></div>`;
@@ -883,7 +915,7 @@ function tabSim(s){
   const histL=ex.length?`<div class="secblk"><h3 style="font-size:15px;margin:0 0 4px">Historial</h3>${ex.slice(-6).reverse().map(e=>`<div class="exrow"><span class="nt" style="color:${e.nota>=PASS?"var(--ok)":"var(--bad)"}">${e.nota}</span><span>${e.ok}/${e.n} correctas${e.nb?` · ${e.nb} en blanco`:""}${e.t?` · ⏱ ${mmss(e.t)}`:""}</span><span class="mut">${esc(dfmt(e.d))}</span></div>`).join("")}</div>`:"";
   return `<div class="row" style="margin-bottom:16px">${segEx()}</div><div class="layout"><div><h2>${hasReal?"Los temas que más caen":"Lo que más pesa en tu banco"}${view.exf!=="todo"?` · ${EXN[view.exf]}`:""}</h2><p class="lead">${hasReal?"Contado solo con preguntas que salieron en exámenes reales. Los primeros llevan ★: sí o sí entran.":"Subtemas con más preguntas en tu banco."}</p>
   ${rows.length?`<ol class="tl">${listH}</ol>`:`<div class="empty">Sin preguntas en este filtro.</div>`}</div>
-  <aside><div class="panel"><h3>${ICON.sim.replace("<svg",'<svg width="20" height="20" aria-hidden="true"')}Modo examen</h3>
+  <aside style="display:grid;gap:16px;align-content:start">${calPanel(s)}<div class="panel"><h3>${ICON.sim.replace("<svg",'<svg width="20" height="20" aria-hidden="true"')}Modo examen</h3>
   <h2 style="font-size:22px">Simula ${view.exf==="parcial"?"el parcial":view.exf==="final"?"el final":"un examen"}</h2><p class="mut" style="margin:4px 0 0">Respondes de corrido, sin ver la clave. Al final: nota sobre 20, mapa del examen, tu tiempo por pregunta y un plan de repaso.</p>
   <div class="stats3"><div><div class="k">Último</div><div class="v">${lastE?`${lastE.nota}<small>/20</small>${bdg}`:"—"}</div></div><div><div class="k">Promedio</div><div class="v">${avg}</div></div><div><div class="k">Rendidos</div><div class="v">${ex.length}</div></div></div>
   <div class="fig" id="hist"></div>
@@ -936,9 +968,9 @@ function bindTeo(s){
 /* ---------- mis errores ---------- */
 function tabErr(s){
   const errs=qsOf(s).filter(isErr);
-  if(!errs.length)return `<div class="row" style="margin-bottom:14px">${segEx()}</div><div class="empty" style="max-width:640px"><span style="font-size:30px" aria-hidden="true">✓</span><span><b>Sin errores pendientes${view.exf!=="todo"?" en "+EXN[view.exf]:""}.</b></span><span>Cuando falles una pregunta, aparecerá aquí hasta que la respondas bien.</span><button class="btn sec sm" data-ctab="tema">Ir a practicar</button></div>`;
-  return `<div class="row" style="margin-bottom:14px">${segEx()}</div><div style="max-width:880px"><p class="lead">Tus fallos se quedan aquí hasta que los respondas bien. Cuando aciertes, salen solos de la lista.</p><button class="btn acc" id="errGo">${errs.length===1?"Corregir mi error":`Corregir mis ${errs.length} errores`}</button>
-  ${groupW(errs).map(([t,qs,n])=>`<h3 class="ghd">${n?`<span class="wk">S${n}</span>`:""}${esc(n?wkName(s,n):t)} <span class="cnt">${qs.length}</span></h3><div class="mlist">${qs.map(q=>`<button class="mitem" data-id="${esc(q.id)}"><span class="fl" aria-hidden="true">✕</span><span><span class="qq">${esc(q.q)}</span><small>${q.sub?esc(q.sub)+" · ":""}${st.stats[q.id].ok} de ${st.stats[q.id].n} aciertos</small></span></button>`).join("")}</div>`).join("")}</div>`;
+  if(!errs.length)return `<div class="row" style="margin-bottom:14px">${segEx()}</div><div class="empty" style="max-width:640px"><span style="font-size:30px" aria-hidden="true">✓</span><span><b>Sin errores pendientes${view.exf!=="todo"?" en "+EXN[view.exf]:""}.</b></span><span>Cuando falles una pregunta, aparecerá aquí hasta que la respondas bien.</span><button class="btn sec sm" data-ctab="tema">Ir a practicar</button></div><div style="max-width:640px;margin-top:16px">${whyPanel(s)}</div>`;
+  return `<div class="row" style="margin-bottom:14px">${segEx()}</div><div style="max-width:880px"><p class="lead">Tus fallos se quedan aquí hasta que los respondas bien. Cuando aciertes, salen de la lista; además vuelven en tu <b>repaso espaciado</b> (1, 3, 7 y 15 días) hasta que las aciertes 2 veces seguidas.${(()=>{const d=srDue(errs.concat(qsOf(s).filter(q=>st.sr[q.id]))).length;return d?` Hoy te tocan <b>${d}</b>.`:""})()}</p><button class="btn acc" id="errGo">${errs.length===1?"Corregir mi error":`Corregir mis ${errs.length} errores`}</button>
+  ${groupW(errs).map(([t,qs,n])=>`<h3 class="ghd">${n?`<span class="wk">S${n}</span>`:""}${esc(n?wkName(s,n):t)} <span class="cnt">${qs.length}</span></h3><div class="mlist">${qs.map(q=>`<button class="mitem" data-id="${esc(q.id)}"><span class="fl" aria-hidden="true">✕</span><span><span class="qq">${esc(q.q)}</span><small>${q.sub?esc(q.sub)+" · ":""}${st.stats[q.id].ok} de ${st.stats[q.id].n} aciertos</small></span></button>`).join("")}</div>`).join("")}<div style="margin-top:20px">${whyPanel(s)}</div></div>`;
 }
 function tabIng(s){
   const T=trapsOf(s),p=perf(T),a=acc(T),nE=T.filter(isErr).length;
@@ -957,7 +989,7 @@ function bindIng(s){
 }
 function bindErr(s){
   const v=$("vCurso"),ids=()=>qsOf(s).filter(isErr).map(q=>q.id);
-  const go=v.querySelector("#errGo");if(go)go.onclick=()=>start(shuffle(ids()),"practica","Mis errores",s);
+  bindWhy(v,s);const go=v.querySelector("#errGo");if(go)go.onclick=()=>start(shuffle(ids()),"practica","Mis errores",s);
   v.querySelectorAll(".mitem").forEach(b=>b.onclick=()=>{const l=ids();start(l,"practica","Mis errores",s);S.i=Math.max(0,l.indexOf(b.dataset.id));persist();render()});
 }
 
@@ -1098,7 +1130,7 @@ function bindCurso(s){
     v.querySelector("#segT").onclick=e=>{const b=e.target.closest("button");if(b){view.simT=+b.dataset.m;curso()}};
     const sr=v.querySelector("#simReal");if(sr)sr.onchange=()=>{view.simReal=sr.checked;curso()};
     v.querySelector("#simGo").onclick=()=>{let l=qsOf(s);if(view.simReal)l=l.filter(q=>q.real===true);const ids=shuffle(l.map(q=>q.id)).slice(0,view.simN);if(!ids.length)return;const lb=view.exf==="parcial"?"Simulacro de parcial":view.exf==="final"?"Simulacro de final":"Simulacro";start(ids,"simulacro",lb,s);S.ex=view.exf;S.lim=view.simT?view.simT*60000:0;persist();tick();render()};
-    drawHist(s);
+    drawHist(s);bindCal(v,s);
   }else{
     const go=v.querySelector("#marcGo");if(go)go.onclick=()=>start(shuffle(all().filter(q=>q.sis===s&&st.flags[q.id]).map(q=>q.id)),"practica","Marcadas",s);
     v.querySelectorAll(".mitem").forEach(b=>b.onclick=()=>{const ids=all().filter(q=>q.sis===s&&st.flags[q.id]).map(q=>q.id);start(ids,"practica","Marcadas",s);S.i=Math.max(0,ids.indexOf(b.dataset.id));persist();render()});
@@ -1161,7 +1193,7 @@ function render(first){
   const s=st.stats[q.id];let fb="";
   const pv=S.prev&&S.prev[q.id]!=null?`<small>La vez anterior marcaste ${LL(S.prev[q.id])}${S.prev[q.id]===q.a?" (bien)":""}</small>`:"";
   const tt=S.rt&&S.rt[q.id]>=1000?` · ${Math.round(S.rt[q.id]/1000)} s`:"";
-  if(rv){const okk=a===q.a;fb=a==null?`<div class="verdict neu reveal"><span class="vi" aria-hidden="true">–</span><span>Sin responder · la clave es ${LL(q.a)}</span></div>`:okk?`<div class="verdict ok reveal"><span class="vi" aria-hidden="true">✓</span><span>Correcta${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>`:`<div class="verdict bad reveal"><span class="vi" aria-hidden="true">✕</span><span>Incorrecta · la clave es ${LL(q.a)}${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>`}
+  if(rv){const okk=a===q.a;fb=a==null?`<div class="verdict neu reveal"><span class="vi" aria-hidden="true">–</span><span>Sin responder · la clave es ${LL(q.a)}</span></div>`:okk?`<div class="verdict ok reveal"><span class="vi" aria-hidden="true">✓</span><span>Correcta${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>`:`<div class="verdict bad reveal"><span class="vi" aria-hidden="true">✕</span><span>Incorrecta · la clave es ${LL(q.a)}${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>${whyBox(q,a,LL)}`}
   else if(S.mode==="simulacro")fb=`<p class="note" style="text-align:left;margin-top:14px">${a!=null?"Puedes cambiar tu respuesta hasta terminar. Tócala otra vez para dejarla en blanco.":"Elige una opción. Verás la clave al terminar el simulacro."}</p>`;
   $("qfb").innerHTML=fb;$("qfb2").innerHTML=rv?fb:"";
   const note=st.notes[q.id]||"";$("notes").value=note;$("notDot").classList.toggle("hide",!note);
@@ -1187,7 +1219,7 @@ function choose(k){
   S.ans[q.id]=k;record(q,k);persist();lastAns=q.id;render();
   if(matchMedia("(max-width:1099px)").matches){const fb=$("qfb");if(fb){const r=fb.getBoundingClientRect();if(r.bottom>innerHeight-90)fb.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"center"})}}
 }
-function record(q,k){const s=st.stats[q.id]||{ok:0,n:0};s.n++;if(k===q.a)s.ok++;s.last=k===q.a;s.la=k;st.stats[q.id]=s;const d=today();if(!st.days.includes(d))st.days=st.days.concat(d).slice(-400);st.dayN[d]=(st.dayN[d]||0)+1;const ks=Object.keys(st.dayN);if(ks.length>120)for(const x of ks.sort().slice(0,ks.length-120))delete st.dayN[x];save()}
+function record(q,k){const s=st.stats[q.id]||{ok:0,n:0};s.n++;if(k===q.a)s.ok++;s.last=k===q.a;s.la=k;st.stats[q.id]=s;srAns(q,k===q.a);const d=today();if(!st.days.includes(d))st.days=st.days.concat(d).slice(-400);st.dayN[d]=(st.dayN[d]||0)+1;const ks=Object.keys(st.dayN);if(ks.length>120)for(const x of ks.sort().slice(0,ks.length-120))delete st.dayN[x];save()}
 /* en la revisión de “solo falladas” se saltan las correctas */
 const wrongIn=id=>{const x=byId(id);return x&&S.ans[id]!==x.a};
 function navTarget(d){if(!S)return null;let n=S.i+d;if(S.only==="wrong"){while(n>=0&&n<S.ids.length&&!wrongIn(S.ids[n]))n+=d}return n>=0&&n<S.ids.length?n:null}
@@ -1236,7 +1268,7 @@ function results(){
   const goal=S.lim?S.lim/n:75000;
   $("vRes").innerHTML=`<div class="rhero reveal"><div class="bigring"><svg viewBox="0 0 180 180" aria-hidden="true"><circle class="bg" cx="90" cy="90" r="80"/><circle class="fg" cx="90" cy="90" r="80" stroke="${col}" stroke-dasharray="${C}" stroke-dashoffset="${C}" id="rfg"/></svg><div class="in">${sim?`<b>${nota}</b><small>sobre 20</small>`:`<b>${Math.round(p*100)}%</b><small>${ok} de ${qs.length}</small>`}</div></div>
   <div><p class="eyebrow">${esc(S.label)}${S.sis?" · "+esc(nameOf(S.sis)):""} · ${esc(new Date().toLocaleDateString("es-PE",{day:"numeric",month:"short"}))}</p><h1 class="h1" style="font-size:clamp(30px,4.4vw,46px)">${sim?(pass?(nota>=17?"Excelente examen":"Aprobado"):"Todavía no apruebas"):p>=.8?"¡Excelente sesión!":p>=.5?"Buen avance":"Hay que repasar"}</h1>
-  <div class="row" style="margin-top:14px"><span class="pill2 ok">✓ ${ok} ${plural(ok,"correcta","correctas")}</span>${bad?`<span class="pill2 bad">✕ ${bad} ${plural(bad,"incorrecta","incorrectas")}</span>`:""}${nb?`<span class="chip">${nb} en blanco</span>`:""}${delta}</div></div></div>
+  <div class="row" style="margin-top:14px"><span class="pill2 ok">✓ ${ok} ${plural(ok,"correcta","correctas")}</span>${bad?`<span class="pill2 bad">✕ ${bad} ${plural(bad,"incorrecta","incorrectas")}</span>`:""}${nb?`<span class="chip">${nb} en blanco</span>`:""}${delta}${sim&&S.cal?(()=>{const r=calRange(ok,qs.length);return `<span class="chip">🎯 En el examen real: ${r[0]}–${r[1]}</span>`})():""}</div></div></div>
   <div class="inds stag"><div class="kpi"><div class="k">Acierto</div><div class="v">${Math.round(p*100)}%</div><div class="s">${sim?`apruebas desde ${Math.round(PASS/20*100)} %`:`${ok} de ${qs.length}`}</div></div>
   <div class="kpi"><div class="k">Tiempo total</div><div class="v">${mmss(tm)}</div><div class="s">${S.lim?`de ${mmss(S.lim)} · ${S.lim>tm?"te sobraron "+mmss(S.lim-tm):"usaste todo"}`:"sin límite"}</div></div>
   <div class="kpi"><div class="k">Por pregunta</div><div class="v">${med?mmss(med):"—"}</div><div class="s">mediana · objetivo ${mmss(goal)}</div></div>
@@ -1269,9 +1301,11 @@ function openSettings(ret){
   openSheet(`<div class="setgrid">
   <label class="switch" style="margin:0"><input type="checkbox" id="sShuf" ${pf.shuffle!==false?"checked":""}> Barajar alternativas en cada intento</label>
   <div class="setsec"><h3>Fechas de examen</h3>${cs.map(sc=>`<label class="dt">${esc(nameOf(sc))}<input type="date" data-exd="${esc(sc)}" value="${esc((pf.exams||{})[sc]||"")}"></label>`).join("")}</div>
+  <div class="setsec"><h3>Simulacro calibrado</h3><p class="mut" style="margin:0 0 8px;font-size:14px">Preguntas y minutos de tu examen real.</p>${cs.map(sc=>{const c=calOf(sc);return `<label class="dt">${esc(nameOf(sc))}<span class="calin"><input type="number" min="5" max="200" inputmode="numeric" data-caln="${esc(sc)}" value="${c.n}" aria-label="Preguntas de ${esc(nameOf(sc))}"> preg. <input type="number" min="5" max="300" inputmode="numeric" data-calm="${esc(sc)}" value="${c.min}" aria-label="Minutos de ${esc(nameOf(sc))}"> min</span></label>`}).join("")}</div>
   <div class="setsec"><h3>Respaldo de tu progreso</h3><p class="mut" style="margin:0 0 10px;font-size:14px">Descarga un archivo con tus respuestas, marcas, notas y simulacros. Las fotos de maquetas que subiste no se incluyen.</p><div class="row"><button class="btn sm" id="sExp">Descargar respaldo</button><label class="btn sec sm" for="sImpF" tabindex="0">Restaurar desde archivo</label><input type="file" id="sImpF" accept="application/json,.json" class="hide"></div><div id="sMsg" role="status" style="margin-top:10px"></div></div>
   <div class="setsec"><h3>Reiniciar</h3><button class="btn sec sm" id="sReset" style="color:var(--bad)">Borrar todo mi progreso</button></div></div>`,"Ajustes",ret);
   $("sShuf").onchange=e=>{pf.shuffle=e.target.checked;savePf();toast(pf.shuffle?"Alternativas barajadas":"Alternativas en orden original")};
+  document.querySelectorAll("[data-caln],[data-calm]").forEach(i=>i.onchange=()=>{const sc=i.dataset.caln||i.dataset.calm;pf.cal=pf.cal||{};const c=pf.cal[sc]=pf.cal[sc]||{};c[i.dataset.caln?"n":"min"]=Math.max(5,+i.value||0);savePf();if(!$("vCurso").classList.contains("hide")&&view.ctab==="sim")curso()});
   document.querySelectorAll("[data-exd]").forEach(i=>i.onchange=()=>{pf.exams=pf.exams||{};if(i.value)pf.exams[i.dataset.exd]=i.value;else delete pf.exams[i.dataset.exd];savePf();if(!$("vHome").classList.contains("hide"))home()});
   $("sExp").onclick=()=>{const blob=new Blob([JSON.stringify({app:"stellar",v:1,fecha:new Date().toISOString(),[KEY]:st,[PREF]:pf})],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=`stellar-progreso-${today()}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000);$("sMsg").innerHTML=`<p class="note" style="text-align:left;margin:0">Respaldo descargado.</p>`};
   $("sImpF").onchange=async e=>{const f=e.target.files[0];if(!f)return;let d;try{d=JSON.parse(await f.text())}catch(_){$("sMsg").innerHTML=`<p class="msg">Ese archivo no es un respaldo válido.</p>`;return}
@@ -1354,6 +1388,198 @@ document.addEventListener("keydown",e=>{
   else if(k==="N"){e.preventDefault();const d=$("pNot");d.open=true;$("notes").focus();d.scrollIntoView({block:"nearest"})}
   else if(k==="G"){e.preventDefault();openJump()}
 });
+
+/* ==========================================================================
+   Plan 28-nov: repaso espaciado, simulacro calibrado, ¿por qué fallé?,
+   plan día a día y hoja de la última noche.
+   Campos nuevos y opcionales en banco-pb-v2: sr, srf, why (el código viejo los ignora).
+   ========================================================================== */
+for(const k of["sr","srf","why"])if(!st[k]||typeof st[k]!=="object"||Array.isArray(st[k]))st[k]={};
+const addD=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
+const LAD=[1,3,7,15],FUP=[3,7,15,30];
+
+/* ---- 1. repaso espaciado de preguntas: fallas → vuelve en 1 día; aciertos en su día → 3, 7, 15; sale tras 2 aciertos seguidos ---- */
+function srAns(q,ok){
+  if(!q||!q.id)return;const r=st.sr[q.id],t=today();
+  if(!ok){const f=r?Math.min(3,(r.f||1)+(r.due<=t||r.c?1:0)):1;st.sr[q.id]={due:addD(1),c:0,f};return}
+  if(!r){return}
+  if(r.due>t)return; /* acertar antes de tiempo no adelanta el repaso */
+  r.c=(r.c||0)+1;
+  if(r.c>=2){delete st.sr[q.id];return}
+  r.due=addD(LAD[Math.min(3,r.c+(r.f||1)-1)]);
+}
+/* las falladas de antes (sin entrada sr) cuentan como vencidas hoy */
+const srIsDue=q=>{const r=st.sr[q.id];return r?r.due<=today():isErr(q)};
+const srDue=list=>list.filter(srIsDue);
+const srNext=list=>{let n=0;const t=addD(1);for(const q of list){const r=st.sr[q.id];if(r&&r.due===t)n++}return n};
+
+/* ---- 1b. fichas como tarjetas con huecos ---- */
+const FSEC=["que","ubic","func","clin","rec"];
+function clozes(f){const out=[];for(const k of FSEC){const t=String(f[k]||"");let i=0;for(const m of t.matchAll(/\*\*(.+?)\*\*/g)){if(m[1].length<=60)out.push({k,i});i++}}return out}
+const allFichas=()=>courses().flatMap(s=>fichasOf(s));
+function fcQueue(){
+  const t=today(),F=allFichas(),due=F.filter(f=>{const r=st.srf[fid(f)];return r&&r.due<=t});
+  const newToday=Object.values(st.srf).filter(r=>r.s===t).length,room=Math.max(0,10-newToday);
+  const EXD=pf.exams||{},rank=s=>{const d=EXD[s];return d&&d>=t?d:"9999"};
+  const fresh=F.filter(f=>!st.srf[fid(f)]).sort((a,b)=>(st.seen[fid(b)]?1:0)-(st.seen[fid(a)]?1:0)||rank(a.sis).localeCompare(rank(b.sis))||semOf(a)-semOf(b)).slice(0,room);
+  return due.concat(fresh);
+}
+let FC=null;
+function fcStart(ret){const l=fcQueue();if(!l.length){toast("No tienes tarjetas para hoy");return}FC={l,i:0,show:false,ok:0};openSheet(`<div id="fcBox"></div>`,"Tarjetas de fichas",ret);fcRender()}
+function clozeText(f){
+  const r=st.srf[fid(f)],cz=clozes(f);
+  if(!cz.length)return {front:`<p class="fcq">¿Qué es <b>${esc(f.titulo)}</b>?</p>`,back:`<p>${fmt(f.que||f.rec||"")}</p>`};
+  const c=cz[((r&&r.n)||0)%cz.length],t=String(f[c.k]);let i=0;
+  const front=esc(t).replace(/\*\*(.+?)\*\*/g,(m,x)=>i++===c.i?`<span class="cz" aria-label="hueco">[ … ]</span>`:`<b>${x}</b>`).replace(/\n/g,"<br>");i=0;
+  const back=esc(t).replace(/\*\*(.+?)\*\*/g,(m,x)=>i++===c.i?`<mark class="czok">${x}</mark>`:`<b>${x}</b>`).replace(/\n/g,"<br>");
+  return {front:`<p class="fcq">${front}</p>`,back:`<p class="fcq">${back}</p>${f.rec&&c.k!=="rec"?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}`};
+}
+function fcRender(){
+  const box=$("fcBox");if(!box||!FC)return;
+  if(FC.i>=FC.l.length){box.innerHTML=`<div class="empty" style="border:0"><span style="font-size:30px" aria-hidden="true">✓</span><b style="color:var(--ink)">Terminaste tus tarjetas de hoy</b><span>${FC.ok} de ${FC.l.length} las sabías. Las que no, vuelven mañana.</span><button class="btn" id="fcEnd">Listo</button></div>`;$("fcEnd").onclick=()=>{closeSheet();if(!$("vHome").classList.contains("hide"))home()};return}
+  const f=FC.l[FC.i],c=clozeText(f);
+  box.innerHTML=`<div class="fchead"><span class="chip">${esc(shortOf(f.sis))} · ${esc(gLabel(f))}</span><span class="mut num" style="font-weight:700">${FC.i+1} de ${FC.l.length}</span></div>
+  <article class="fcard"><h3>${esc(f.titulo)}</h3>${FC.show?c.back:c.front}</article>
+  <div class="row" style="margin-top:14px" aria-live="polite">${FC.show?`<button class="btn sec" id="fcNo">No lo sabía <small class="mut">· mañana</small></button><button class="btn" id="fcYes">Lo sabía <small style="opacity:.75">· en ${FUP[Math.min(3,((st.srf[fid(f)]||{}).lv??-1)+1)]} d</small></button>`:`<button class="btn" id="fcShow">Mostrar respuesta</button>`}</div>
+  <p class="note" style="text-align:left">Teclas: <kbd>Espacio</kbd> mostrar · <kbd>1</kbd> no lo sabía · <kbd>2</kbd> lo sabía</p>`;
+  const on=(id,fn)=>{const b=$(id);if(b)b.onclick=fn};
+  on("fcShow",()=>{FC.show=true;fcRender();const y=$("fcYes");if(y)y.focus()});
+  on("fcNo",()=>fcRate(false));on("fcYes",()=>fcRate(true));
+  const fb=$("fcShow")||$("fcYes");if(fb)fb.focus({preventScroll:true});
+}
+function fcRate(ok){
+  const f=FC.l[FC.i],k=fid(f),r=st.srf[k]||{s:today(),lv:-1,n:0};
+  r.n=(r.n||0)+1;if(ok){r.lv=Math.min(4,(r.lv??-1)+1);r.due=addD(FUP[Math.min(3,r.lv)]);FC.ok++}else{r.lv=-1;r.due=addD(1)}
+  st.srf[k]=r;st.seen[k]=1;
+  const d=today();if(!st.days.includes(d))st.days=st.days.concat(d).slice(-400);
+  save();FC.i++;FC.show=false;fcRender();
+}
+document.addEventListener("keydown",e=>{if(!FC||!$("fcBox")||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.key===" "&&$("fcShow")){e.preventDefault();$("fcShow").click()}else if(e.key==="1"&&$("fcNo")){e.preventDefault();$("fcNo").click()}else if(e.key==="2"&&$("fcYes")){e.preventDefault();$("fcYes").click()}},true);
+
+/* ---- 2. simulacro calibrado ---- */
+const calOf=s=>{const c=(pf.cal||{})[s]||{};return {n:Math.max(5,Math.min(200,+c.n||40)),min:Math.max(5,Math.min(300,+c.min||60))}};
+const tkey=q=>gLabel(q);
+function weightsOf(s){
+  const list=qsOf(s),real=list.filter(q=>q.real===true),base=real.length>=10?real:list,m=new Map();
+  for(const q of base){const k=tkey(q),w=1+0.5*(Math.max(1,starsOf(q))-1);m.set(k,(m.get(k)||0)+w)}
+  return m;
+}
+function calPick(s){
+  const {n}=calOf(s),W=weightsOf(s),list=qsOf(s),by=new Map();
+  for(const q of list){const k=tkey(q);if(!W.has(k))continue;if(!by.has(k))by.set(k,[]);by.get(k).push(q)}
+  const tot=[...W.values()].reduce((a,b)=>a+b,0)||1;
+  const al=[...W.entries()].map(([k,w])=>{const x=w/tot*n;return {k,c:Math.floor(x),r:x-Math.floor(x)}});
+  let left=n-al.reduce((a,b)=>a+b.c,0);al.slice().sort((a,b)=>b.r-a.r).forEach(a=>{if(left>0){a.c++;left--}});
+  const ids=[];
+  for(const a of al){const pool=shuffle((by.get(a.k)||[]).slice()).sort((x,y)=>(y.real===true)-(x.real===true));ids.push(...pool.slice(0,a.c).map(q=>q.id))}
+  if(ids.length<n){const has=new Set(ids);ids.push(...shuffle(list.filter(q=>!has.has(q.id))).slice(0,n-ids.length).map(q=>q.id))}
+  return shuffle(ids).slice(0,n);
+}
+/* nota estimada: acierto actual (última respuesta) por tema, suavizado hacia tu promedio y pesado como el examen real */
+function estOf(s){
+  const W=weightsOf(s),list=qsOf(s),tot=[...W.values()].reduce((a,b)=>a+b,0)||1,by=new Map();let ok=0,N=0;
+  for(const q of list){const x=st.stats[q.id];if(!x)continue;N++;if(x.last)ok++;const k=tkey(q),o=by.get(k)||{ok:0,n:0};o.n++;if(x.last)o.ok++;by.set(k,o)}
+  if(N<15)return {N};
+  const p0=(ok+1)/(N+2);let e=0;const gains=[];
+  for(const [k,w] of W){const o=by.get(k)||{ok:0,n:0},p=(o.ok+3*p0)/(o.n+3);e+=w/tot*p;gains.push({k,g:w/tot*(1-p)*20,p,n:o.n})}
+  const nE=calOf(s).n,sd=Math.sqrt(e*(1-e)/nE+e*(1-e)/N)*20*1.28,nota=e*20;
+  return {N,nota:Math.round(nota*10)/10,lo:Math.max(0,Math.round((nota-sd)*10)/10),hi:Math.min(20,Math.round((nota+sd)*10)/10),top:gains.sort((a,b)=>b.g-a.g).slice(0,3)};
+}
+function calPanel(s){
+  const c=calOf(s),E=estOf(s),list=qsOf(s);if(!list.length)return "";
+  const est=E.nota==null?`<p class="mut" style="margin:8px 0 0;font-size:14px">Responde al menos 15 preguntas de este curso para estimar tu nota (llevas ${E.N}).</p>`
+  :`<div class="estbox"><div><div class="k">Nota estimada hoy</div><div class="v" style="color:${E.nota>=PASS?"var(--ok)":"var(--bad)"}">${E.nota}<small>/20</small></div><div class="s">rango probable ${E.lo}–${E.hi}</div></div></div>
+  <h4 class="h4s">Los 3 temas que más suben tu nota</h4><div class="gains">${E.top.map((g,i)=>`<button class="gainb" data-cg="${i}"><span><b>${esc(g.k)}</b><small>${g.n?Math.round(g.p*100)+"% de acierto":"sin practicar"}</small></span><span class="up">+${g.g.toFixed(1)}</span></button>`).join("")}</div>`;
+  return `<div class="panel calp"><h3>🎯 Simulacro calibrado</h3><p class="mut" style="margin:0;font-size:14.5px">${c.n} preguntas · ${c.min} min, con los temas en la misma proporción que en los exámenes reales (los ★★★ pesan más). Cámbialo en <button class="linkbtn inl" id="calSet">Ajustes</button>.</p>
+  ${est}<button class="btn wide" id="calGo" style="margin-top:14px">Empezar simulacro calibrado</button></div>`;
+}
+function bindCal(v,s){
+  const g=v.querySelector("#calGo");if(g)g.onclick=()=>{const ids=calPick(s);if(!ids.length)return;const c=calOf(s);start(ids,"simulacro","Simulacro calibrado",s);S.ex=view.exf;S.lim=c.min*60000;S.cal=1;persist();tick();render()};
+  const cs=v.querySelector("#calSet");if(cs)cs.onclick=e=>openSettings(e.currentTarget);
+  const E=estOf(s);v.querySelectorAll("[data-cg]").forEach(b=>b.onclick=()=>{const k=E.top[+b.dataset.cg].k;start(smart(qsOf(s).filter(q=>tkey(q)===k)),"practica",k,s)});
+}
+/* rango de la nota real a partir de un simulacro calibrado */
+function calRange(ok,n){const p=ok/n,sd=Math.sqrt(Math.max(p*(1-p),.04)/n)*20*1.28,v=p*20;return [Math.max(0,Math.round((v-sd)*10)/10),Math.min(20,Math.round((v+sd)*10)/10)]}
+
+/* ---- 4. ¿por qué fallé? ---- */
+const WHYN={nosabia:"No lo sabía",confundi:"Lo confundí",leimal:"Leí mal"};
+function whyBox(q,a,LL){
+  const w=st.why[q.id],sel=w&&w.p===a?w.r:null;
+  return `<div class="whyf" role="group" aria-label="¿Por qué fallaste?"><span class="wl">¿Por qué fallaste?</span><button data-why="nosabia" data-wq="${esc(q.id)}" data-wp="${a}" aria-pressed="${sel==="nosabia"}">No lo sabía</button><button data-why="confundi" data-wq="${esc(q.id)}" data-wp="${a}" aria-pressed="${sel==="confundi"}">Lo confundí con la ${LL(a)}</button><button data-why="leimal" data-wq="${esc(q.id)}" data-wp="${a}" aria-pressed="${sel==="leimal"}">Leí mal</button>${sel==="leimal"?`<small>Tip: subraya NO, EXCEPTO, siempre y nunca antes de mirar las opciones.</small>`:sel==="confundi"?`<small>Guardado en tus pares trampa (Mis errores).</small>`:sel==="nosabia"?`<small>Vuelve mañana en tu repaso.</small>`:""}</div>`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-why]");if(!b)return;const id=b.dataset.wq,r=b.dataset.why,p=+b.dataset.wp;
+  if(st.why[id]&&st.why[id].r===r&&st.why[id].p===p)delete st.why[id];else st.why[id]={r,p,d:today()};save();if(S&&!$("vQuiz").classList.contains("hide"))render()});
+function whyPanel(s){
+  const W=Object.entries(st.why).map(([id,w])=>({q:byId(id),...w})).filter(x=>x.q&&x.q.sis===s&&x.q.o&&x.q.o[x.p]!=null);
+  if(!W.length)return `<div class="panel whyp"><h3>Tus pares trampa</h3><p class="mut" style="margin:0;font-size:14.5px">Cuando falles, dime por qué (No lo sabía · Lo confundí · Leí mal). Aquí se juntan las parejas que te confunden.</p></div>`;
+  const c={nosabia:0,confundi:0,leimal:0};for(const x of W)c[x.r]=(c[x.r]||0)+1;
+  const pairs=W.filter(x=>x.r==="confundi"),lm=W.filter(x=>x.r==="leimal");
+  return `<div class="panel whyp"><h3>¿Por qué fallas?</h3><div class="row" style="gap:6px;margin-bottom:10px">${Object.entries(c).filter(([,n])=>n).map(([k,n])=>`<span class="chip">${WHYN[k]} · ${n}</span>`).join("")}</div>
+  ${lm.length>=2?`<p class="mut" style="margin:0 0 10px;font-size:14px"><b style="color:var(--ink)">${lm.length} veces leíste mal.</b> Antes de mirar las opciones, subraya NO, EXCEPTO, siempre y nunca.</p>`:""}
+  ${pairs.length?`<h4 class="h4s">Tus pares trampa</h4><ul class="pairs">${pairs.slice(-12).reverse().map(x=>`<li><span class="pb">${esc(x.q.o[x.p])}</span><span class="pv" aria-label="no es">≠</span><span class="pg">${esc(x.q.o[x.q.a])}</span><small>${esc(x.q.sub||x.q.tema||"")}</small></li>`).join("")}</ul><button class="btn sec sm" id="pairGo">Practicar mis confusiones (${pairs.length})</button>`:""}</div>`;
+}
+function bindWhy(v,s){const b=v.querySelector("#pairGo");if(b)b.onclick=()=>start(shuffle(Object.entries(st.why).filter(([id,w])=>w.r==="confundi"&&byId(id)&&byId(id).sis===s).map(([id])=>id)),"practica","Mis confusiones",s)}
+
+/* ---- 5. plan día a día (se recalcula cada día con lo que te falta) ---- */
+const PLK="stellar-plan";let PL={};try{PL=JSON.parse(localStorage.getItem(PLK)||"{}")||{}}catch(e){PL={}}
+const savePl=()=>{try{localStorage.setItem(PLK,JSON.stringify(PL))}catch(e){}};
+const daysTo=d=>Math.ceil((new Date(d+"T08:00:00")-new Date())/864e5);
+function planOf(s){
+  const ed=(pf.exams||{})[s];if(!ed)return null;const days=daysTo(ed);if(days<0)return null;
+  const A=bankOf(s),rank=q=>(semOf(q)||99)*10-starsOf(q);
+  const nuevas=A.filter(q=>!st.stats[q.id]).sort((a,b)=>rank(a)-rank(b));
+  const fich=fichasOf(s).filter(f=>!st.seen[fid(f)]).sort((a,b)=>(semOf(a)||99)-(semOf(b)||99));
+  const study=Math.max(1,days-1),perQ=Math.ceil(nuevas.length/study),perF=Math.ceil(fich.length/study);
+  const rep=srDue(A).length;
+  const lbl=l=>{const ws=[...new Set(l.map(x=>SEMS[s]?semOf(x):0).filter(Boolean))].sort((a,b)=>a-b);return ws.length?(ws.length>2?`S${ws[0]}–S${ws[ws.length-1]}`:ws.map(w=>"S"+w).join(" y ")):[...new Set(l.map(x=>x.tema||"General"))].slice(0,2).join(", ")};
+  const sched=[];
+  for(let i=0;i<=days;i++){const d=addD(i);
+    if(i===days)sched.push({d,exam:true});
+    else if(i===days-1&&days>1)sched.push({d,eve:true});
+    else{const q=nuevas.slice(i*perQ,(i+1)*perQ),f=fich.slice(i*perF,(i+1)*perF);sched.push({d,nq:q.length,nf:f.length,lb:lbl(q.length?q:f),ids:q.map(x=>x.id)})}}
+  const P=PL[s]=PL[s]&&PL[s].ed===ed?PL[s]:{ed,d0:today(),q0:perQ};if(!PL[s].q0)PL[s].q0=perQ;
+  return {s,ed,days,perQ,perF,rep,nuevas:nuevas.length,fich:fich.length,sched,late:perQ>P.q0*1.15&&P.d0!==today(),q0:P.q0};
+}
+function plansAll(){const r=courses().map(planOf).filter(p=>p&&p.days<=30).sort((a,b)=>a.days-b.days);savePl();return r}
+function planCard(){
+  const P=plansAll();if(!P.length)return "";
+  const row=p=>{const t=p.sched[0];return `<div class="plrow" style="${cvars(p.s)}"><span class="cd"></span><span class="grow"><b>${esc(shortOf(p.s))}</b> <small class="mut">${p.days===0?"examen hoy":`examen en ${p.days} ${plural(p.days,"día","días")}`}</small><small>${t.exam?"Hoy es el examen: lee tu hoja de la última noche.":t.eve?"Último día: repaso general, tus errores y la hoja de la última noche.":`${t.nq?`${t.nq} nuevas${t.lb?" ("+esc(t.lb)+")":""}`:"Banco completo"}${t.nf?` · ${t.nf} fichas`:""}${p.rep?` · ${p.rep} repasos`:""}`}</small>${p.late?`<small class="late">Te atrasaste: pasó de ${p.q0} a ${p.perQ} nuevas por día</small>`:""}</span>${t.exam||t.eve?`<button class="btn sec sm" data-hoja="${esc(p.s)}">🌙 Hoja</button>`:t.nq?`<button class="btn sm" data-plgo="${esc(p.s)}">Empezar</button>`:""}</div>`};
+  return `<section class="card plan-c"><div class="sechead"><h2>Plan de hoy</h2><button class="linkbtn" id="plAll">Ver plan completo</button></div><div class="plrows">${P.map(row).join("")}</div><p class="note" style="text-align:left;margin:10px 0 0">Si un día no avanzas, lo que falta se reparte solo entre los días que quedan.</p></section>`;
+}
+function planSheet(ret){
+  const P=plansAll();
+  openSheet(P.length?P.map(p=>`<div class="setsec" style="${cvars(p.s)}"><h3>${esc(nameOf(p.s))} · ${esc(fdate(p.ed))}</h3><p class="mut" style="margin:0 0 8px;font-size:14px">${p.nuevas} preguntas sin ver y ${p.fich} fichas sin leer → ${p.perQ} preguntas${p.perF?` y ${p.perF} fichas`:""} por día.</p><ol class="pldays">${p.sched.map((x,i)=>`<li class="${i===0?"hoy":""}"><span class="dd">${i===0?"Hoy":esc(fdate(x.d))}</span><span>${x.exam?"<b>Examen</b>":x.eve?"Repaso general · errores · 🌙 hoja de la última noche":`${x.nq?`${x.nq} preguntas${x.lb?" · "+esc(x.lb):""}`:"Repaso"}${x.nf?` · ${x.nf} fichas`:""}`}</span></li>`).join("")}</ol></div>`).join(""):`<p>Pon tus fechas de examen en Ajustes para armar el plan.</p>`,"Plan día a día",ret);
+}
+function bindPlan(v){
+  const a=v.querySelector("#plAll");if(a)a.onclick=e=>planSheet(e.currentTarget);
+  v.querySelectorAll("[data-plgo]").forEach(b=>b.onclick=()=>{const p=planOf(b.dataset.plgo);if(p&&p.sched[0].ids&&p.sched[0].ids.length)start(p.sched[0].ids,"practica","Plan de hoy · "+shortOf(p.s),p.s)});
+}
+
+/* ---- 6. hoja de la última noche por semana ---- */
+const firstSent=t=>{const s=String(t||"").replace(/\n/g," ").trim();const m=s.match(/^(.{20,240}?(?<!\b[A-Za-z]|\b(?:sp|vs|ej|aprox))[.;])(?=\s|$)/);return m?m[1]:s.length>220?s.slice(0,217)+"…":s};
+function hojaHTML(s,key){
+  const fs=fichasOf(s).filter(f=>gLabel(f)===key),qs=bankOf(s).filter(q=>gLabel(q)===key);
+  let lines=fs.map(f=>`<li><b>${esc(f.titulo)}</b> — ${fmt(firstSent(f.rec||f.que||f.clin))}</li>`);
+  if(!lines.length){const by=new Map();for(const q of qs){const k=q.sub||q.tema||"General";if(!by.has(k))by.set(k,[]);by.get(k).push(q)}
+    lines=[...by.entries()].map(([k,l])=>{const q=l.slice().sort((a,b)=>starsOf(b)-starsOf(a)).find(x=>(x.pepa||[]).length);return q?`<li><b>${esc(k)}</b> — ${fmt(firstSent(q.pepa[0]))}</li>`:""}).filter(Boolean)}
+  const seen=new Set(),pep=[];
+  for(const q of qs.filter(q=>starsOf(q)>=2).sort((a,b)=>starsOf(b)-starsOf(a)))for(const p of q.pepa||[]){const k=norm(p);if(!seen.has(k)&&pep.length<14){seen.add(k);pep.push({p,n:starsOf(q)})}}
+  if(pep.length<4)for(const q of qs.filter(q=>q.real))for(const p of q.pepa||[]){const k=norm(p);if(!seen.has(k)&&pep.length<8){seen.add(k);pep.push({p,n:starsOf(q)})}}
+  return `<section class="hoja"><h2>${esc(nameOf(s))} · ${esc(key)}</h2>${lines.length?`<h3>Una línea por tema</h3><ul>${lines.join("")}</ul>`:""}${pep.length?`<h3>Pepas que más salen</h3><ul class="hp">${pep.map(x=>`<li><span class="stars">${"★".repeat(x.n)||"·"}</span> ${fmt(x.p)}</li>`).join("")}</ul>`:""}${!lines.length&&!pep.length?`<p class="mut">Aún no hay contenido para esta semana.</p>`:""}</section>`;
+}
+const hojaKeys=s=>{const ks=new Map();for(const x of fichasOf(s).concat(bankOf(s))){const k=gLabel(x);if(!ks.has(k))ks.set(k,SEMS[s]?semOf(x)||99:0)}return [...ks.entries()].sort((a,b)=>a[1]-b[1]).map(e=>e[0]).filter(k=>!/examen parcial|examen final/i.test(k))};
+function hojaPick(s,ret){
+  const ks=hojaKeys(s);
+  openSheet(`<p class="mut" style="margin:0 0 12px">Para la noche antes: una línea por tema y las pepas ★★★. Se puede imprimir.</p><div class="hojal">${ks.map((k,i)=>`<button class="wkrow" data-hk="${i}"><span class="grow"><b>${esc(k)}</b></span><span aria-hidden="true">→</span></button>`).join("")}</div><button class="btn sec" id="hojaAll" style="margin-top:14px">🖨 Imprimir todas las semanas</button>`,"🌙 Hoja de la última noche",ret);
+  document.querySelectorAll("[data-hk]").forEach(b=>b.onclick=()=>hojaOpen(s,[ks[+b.dataset.hk]]));
+  $("hojaAll").onclick=()=>hojaPrint(s,ks);
+}
+function hojaOpen(s,keys){openSheet(keys.map(k=>hojaHTML(s,k)).join("")+`<div class="row" style="margin-top:16px"><button class="btn" id="hojaPr">🖨 Imprimir</button><button class="btn sec" id="hojaBk">‹ Otras semanas</button></div>`,"🌙 Última noche",null);$("hojaPr").onclick=()=>hojaPrint(s,keys);$("hojaBk").onclick=()=>hojaPick(s)}
+function hojaPrint(s,keys){let el=$("printArea");if(!el){el=document.createElement("div");el.id="printArea";document.body.appendChild(el)}
+  el.innerHTML=`<p class="pbrand">★ Stellar · hoja de la última noche</p>`+keys.map(k=>hojaHTML(s,k)).join("");document.body.classList.add("printing");
+  const done=()=>{document.body.classList.remove("printing");el.innerHTML="";removeEventListener("afterprint",done)};addEventListener("afterprint",done);window.print();setTimeout(()=>{if(!matchMedia("print").matches)done()},1500)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-hoja]");if(!b)return;hojaPick(b.dataset.hoja,b)});
 
 /* ---------- arranque ---------- */
 applyTheme();

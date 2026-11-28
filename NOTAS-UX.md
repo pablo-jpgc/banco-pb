@@ -117,3 +117,11 @@ Vi también: inicio con tarjetas por curso, cabecera del curso en escritorio (ba
 6. Hoja de la última noche por semana (una línea por enfermedad + pepas ★★★), imprimible.
 7. Completar contenido: exámenes de Pb1, Bancos I y II de Nervioso, fichas de Nervi/PM al nivel de Tegu, modo Ingrid para otros cursos.
 Antes de empezar: el usuario subirá archivos de otros chats con preguntas con imagen y preguntas generadas por curso. Omitir las repetidas; si la versión nueva trae foto o es mejor, reemplazar/mejorar la existente.
+
+## 7. Hecho el 28-nov-2026 (plan de la sección 6)
+- **1 Repaso espaciado**: falladas vuelven a 1 día y luego 3/7/15; salen tras 2 aciertos seguidos en su día. Fichas como tarjetas con hueco (máx. 10 nuevas al día). Ambas en "Repasa hoy". Campos nuevos opcionales `sr` y `srf` en banco-pb-v2.
+- **2 Simulacro calibrado**: preguntas y minutos por curso en Ajustes (40/60 por defecto), semanas en proporción a las preguntas reales (★★★ pesan más), nota estimada con rango y los 3 temas que más la suben.
+- **4 ¿Por qué fallé?**: No lo sabía / Lo confundí / Leí mal al fallar; pares trampa en Mis errores. Campo `why`.
+- **5 Plan día a día**: tarjeta "Plan de hoy" en Inicio y "Ver plan completo"; se recalcula solo. Clave nueva `stellar-plan`.
+- **6 Hoja de la última noche**: botón 🌙 en Practicar (por semana), imprimible.
+- **Pendiente** 3 (preguntas con imagen) y 7 (contenido faltante): necesitan los escaneos y exámenes.
