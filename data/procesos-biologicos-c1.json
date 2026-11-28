@@ -1,0 +1,4371 @@
+[
+ {
+  "id": "pb1-c1001",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Replicación del ADN",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de las características de la replicación del ADN permite mantener intactas las cadenas originales de ADN durante varias generaciones formando dos dobles hélices alfa?",
+  "o": [
+   "Bidireccional",
+   "Asimétrica",
+   "Semiconservativa",
+   "Unidireccional"
+  ],
+  "a": 2,
+  "pepa": [
+   "Semiconservativa: cada ADN hijo = 1 hebra original + 1 hebra nueva."
+  ],
+  "exp": [
+   "La replicación es **semiconservativa**: cada molécula hija conserva una de las cadenas originales (que sirve de molde) y sintetiza una cadena nueva complementaria. Así las hebras originales se mantienen intactas a través de las generaciones.",
+   "Bidireccional, asimétrica y unidireccional describen otros aspectos del proceso, no la conservación de las hebras originales.",
+   "⭐ (vinieron en exámenes reales) Final 2025-02 P10 · Final 2024-01 P11"
+  ],
+  "why": [
+   "Describe que la replicación avanza en ambos sentidos desde el origen; no explica la conservación de las hebras.",
+   "Se refiere a que una hebra se sintetiza de forma continua (líder) y la otra en fragmentos (rezagada).",
+   "",
+   "En eucariotas la replicación avanza en ambos sentidos desde cada origen; además, no se relaciona con conservar las hebras."
+  ],
+  "ficha": "Replicación del ADN",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1003",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Replicación del ADN",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué enzima es la encargada de sintetizar la nueva cadena de ADN en dirección 5'a 3'durante la replicación?",
+  "o": [
+   "Topoisomerasa",
+   "ADN polimerasa",
+   "Ligasa",
+   "Helicasa"
+  ],
+  "a": 1,
+  "pepa": [
+   "ADN polimerasa: sintetiza ADN en dirección 5'→3' (lee el molde 3'→5')."
+  ],
+  "exp": [
+   "La **ADN polimerasa** añade desoxirribonucleótidos al extremo 3' de la cadena en crecimiento, por lo que sintetiza siempre en dirección **5'→3'** usando la hebra molde.",
+   "Las otras enzimas apoyan la replicación sin sintetizar la cadena: la helicasa abre la hélice, la topoisomerasa alivia el superenrollamiento y la ligasa une fragmentos.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P9"
+  ],
+  "why": [
+   "Corta y vuelve a unir el ADN para aliviar la tensión delante de la horquilla; no polimeriza.",
+   "",
+   "Sella los cortes entre fragmentos de Okazaki; no sintetiza la cadena.",
+   "Desenrolla la doble hélice rompiendo puentes de hidrógeno; no polimeriza."
+  ],
+  "ficha": "Replicación del ADN",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1004",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Replicación del ADN",
+  "ex": "final",
+  "q": "Una célula en fase S necesita abrir la doble hélice para replicar su ADN. ¿Qué enzima rompe los puentes de hidrógeno entre las bases nitrogenadas complementarias?",
+  "o": [
+   "Helicasa",
+   "ADN ligasa",
+   "Primasa",
+   "ADN polimerasa"
+  ],
+  "a": 0,
+  "pepa": [
+   "Helicasa = abre la doble hélice (rompe puentes de hidrógeno)."
+  ],
+  "exp": [
+   "La **helicasa** desenrolla la doble hélice en la horquilla de replicación al romper los **puentes de hidrógeno** entre las bases, dejando dos hebras molde.",
+   "Luego las proteínas de unión a ADN monocatenario estabilizan las hebras separadas y la topoisomerasa alivia la tensión por superenrollamiento delante de la horquilla.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Sella cortes entre fragmentos de ADN (Okazaki); no abre la hélice.",
+   "Sintetiza el cebador de ARN.",
+   "Sintetiza ADN nuevo; no separa las hebras."
+  ],
+  "ficha": "Replicación del ADN",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1005",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Replicación del ADN",
+  "ex": "final",
+  "q": "Un investigador inhibe la ADN ligasa en células que se están replicando. ¿Qué se acumulará en la hebra rezagada?",
+  "o": [
+   "Cebadores de ARN en la hebra líder",
+   "Fragmentos de Okazaki sin unir",
+   "Cadenas de ADN superenrolladas",
+   "Nucleótidos de uracilo"
+  ],
+  "a": 1,
+  "pepa": [
+   "La hebra rezagada se sintetiza en fragmentos de Okazaki; la ligasa los une."
+  ],
+  "exp": [
+   "La hebra **rezagada** se sintetiza de forma discontinua en **fragmentos de Okazaki**, cada uno iniciado por un cebador de ARN. Cuando los cebadores se reemplazan por ADN, la **ADN ligasa** sella los cortes entre fragmentos.",
+   "Si la ligasa está inhibida, los fragmentos de Okazaki quedan sin unir. La hebra líder se sintetiza de forma continua y no depende de este paso.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "La hebra líder necesita un solo cebador y se sintetiza de forma continua; la ligasa no actúa ahí.",
+   "",
+   "El superenrollamiento lo alivia la topoisomerasa, no la ligasa.",
+   "El uracilo es propio del ARN; no se acumula por inhibir la ligasa."
+  ],
+  "ficha": "Replicación del ADN",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1006",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Replicación del ADN",
+  "ex": "final",
+  "q": "Las quinolonas, como el ciprofloxacino, inhiben la ADN girasa bacteriana (una topoisomerasa) y detienen la replicación de la bacteria. ¿Qué función se bloquea?",
+  "o": [
+   "La unión de fragmentos de Okazaki",
+   "La síntesis de cebadores",
+   "El alivio del superenrollamiento delante de la horquilla",
+   "La separación de las hebras por ruptura de puentes de hidrógeno"
+  ],
+  "a": 2,
+  "pepa": [
+   "Topoisomerasa (girasa): corta y religa el ADN para aliviar el superenrollamiento."
+  ],
+  "exp": [
+   "Al abrirse la doble hélice, delante de la horquilla se acumula tensión (**superenrollamiento**). La **topoisomerasa** (en bacterias, la **ADN girasa**) corta una o ambas hebras, deja girar la hélice y las vuelve a unir.",
+   "Al inhibirla, la horquilla no puede avanzar y la replicación se detiene; por eso las quinolonas funcionan como antibióticos.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es función de la ligasa.",
+   "Es función de la primasa.",
+   "",
+   "Es función de la helicasa."
+  ],
+  "ficha": "Replicación del ADN",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1008",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Transcripción",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes elementos participa en el proceso de síntesis del ARN mensajero?",
+  "o": [
+   "Ribosoma",
+   "Gen",
+   "Codón",
+   "tRNA"
+  ],
+  "a": 1,
+  "pepa": [
+   "Gen = segmento de ADN que sirve de molde; ribosoma, codón y ARNt son de la traducción."
+  ],
+  "exp": [
+   "Para sintetizar el ARNm (**transcripción**) se necesita el **gen**, el segmento de ADN que sirve de molde para la ARN polimerasa.",
+   "Ribosoma, codón y ARNt participan en la traducción: el ribosoma lee los codones del ARNm y los ARNt aportan los aminoácidos.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P10"
+  ],
+  "why": [
+   "Sintetiza proteínas (traducción), no ARN.",
+   "",
+   "Es una secuencia de tres nucleótidos del ARNm que codifica un aminoácido; es parte del producto, no un participante en su síntesis.",
+   "Transporta aminoácidos al ribosoma durante la traducción."
+  ],
+  "ficha": "Transcripción y procesamiento del ARNm",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1009",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Transcripción",
+  "ex": "final",
+  "real": true,
+  "q": "¿En qué etapa de la transcripción se libera el transcrito de ARN y se despega la polimerasa del ADN?",
+  "o": [
+   "Iniciación",
+   "Elongación",
+   "Terminación",
+   "Transducción"
+  ],
+  "a": 2,
+  "pepa": [
+   "Terminación: se libera el ARN y la polimerasa se desprende del ADN."
+  ],
+  "exp": [
+   "La transcripción tiene tres etapas: iniciación, elongación y **terminación**. En la terminación la ARN polimerasa llega a la señal de término, libera el transcrito y se **despega del ADN**.",
+   "\"Transducción\" no es una etapa de la transcripción: es el paso de una señal extracelular al interior de la célula (señalización celular).",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P12"
+  ],
+  "why": [
+   "Es cuando la polimerasa se une al promotor y comienza a sintetizar el ARN.",
+   "La polimerasa avanza sobre el molde añadiendo ribonucleótidos; aún no libera el transcrito.",
+   "",
+   "Es un término de la señalización celular, no una etapa de la transcripción."
+  ],
+  "ficha": "Transcripción y procesamiento del ARNm",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1010",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Transcripción",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué modificación postranscripcional le ocurre al pre-ARNm en el extremo 5'?",
+  "o": [
+   "Adición de una guanina modificada",
+   "Corte de los intrones",
+   "Adición de la cola poli A",
+   "Empalme de los exones"
+  ],
+  "a": 0,
+  "pepa": [
+   "Pre-ARNm: capuchón 5' (guanina modificada), cola poli-A en 3' y corte de intrones."
+  ],
+  "exp": [
+   "En el extremo **5'** del pre-ARNm se agrega el **capuchón (cap)**: una guanina modificada (7-metilguanosina) que protege al ARN y favorece su reconocimiento por el ribosoma.",
+   "El procesamiento incluye además la **cola poli-A** en el extremo 3' y el **empalme** (se eliminan los intrones y se unen los exones), que ocurren en otras regiones del transcrito.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P13"
+  ],
+  "why": [
+   "",
+   "Los intrones se cortan en el empalme, dentro del transcrito; no es la modificación del extremo 5'.",
+   "La cola poli-A se agrega en el extremo 3', no en el 5'.",
+   "El empalme une exones tras eliminar los intrones; es una modificación interna del pre-ARNm."
+  ],
+  "ficha": "Transcripción y procesamiento del ARNm",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1011",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Transcripción",
+  "ex": "final",
+  "q": "A diferencia de la ADN polimerasa, la ARN polimerasa puede iniciar la síntesis de una cadena nueva. ¿Qué necesita la ARN polimerasa para comenzar la transcripción?",
+  "o": [
+   "Un cebador de ARN sintetizado por la primasa",
+   "Un extremo 3'-OH de ADN previo",
+   "Un codón de inicio AUG",
+   "Un promotor en el ADN"
+  ],
+  "a": 3,
+  "pepa": [
+   "La ARN polimerasa inicia sin cebador: se une al promotor."
+  ],
+  "exp": [
+   "La **ARN polimerasa** puede iniciar una cadena de novo, sin cebador. Solo necesita reconocer el **promotor** en el ADN (en eucariotas, con ayuda de los factores de transcripción).",
+   "La ADN polimerasa, en cambio, solo extiende un extremo 3'-OH ya existente; por eso la replicación necesita cebadores.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "El cebador de ARN lo necesita la ADN polimerasa en la replicación, no la ARN polimerasa.",
+   "Un extremo 3'-OH previo es lo que requiere la ADN polimerasa para extender una cadena.",
+   "El codón AUG marca el inicio de la traducción, no de la transcripción.",
+   ""
+  ],
+  "ficha": "Transcripción y procesamiento del ARNm",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1012",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Transcripción",
+  "ex": "final",
+  "q": "Durante el procesamiento del pre-ARNm en una célula eucariota, el espliceosoma elimina ciertas regiones y une las restantes. ¿Qué regiones se eliminan?",
+  "o": [
+   "Los exones",
+   "Los intrones",
+   "El promotor",
+   "La cola poli-A"
+  ],
+  "a": 1,
+  "pepa": [
+   "Empalme: se eliminan los intrones y se unen los exones."
+  ],
+  "exp": [
+   "El pre-ARNm contiene **exones** (secuencias que se conservan) e **intrones** (secuencias que se eliminan). El **espliceosoma** corta los intrones y une los exones en el ARNm maduro.",
+   "El ARNm maduro además lleva el capuchón en el extremo 5' y la cola poli-A en el extremo 3'.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Los exones se conservan y se unen entre sí en el ARNm maduro.",
+   "",
+   "El promotor es una secuencia de ADN y no forma parte del pre-ARNm.",
+   "La cola poli-A se agrega al extremo 3' del ARNm; no se elimina."
+  ],
+  "ficha": "Transcripción y procesamiento del ARNm",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1013",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Traducción",
+  "ex": "final",
+  "real": true,
+  "q": "En la síntesis de proteínas, ¿Cuál de los siguientes eventos ocurre durante la traducción?",
+  "o": [
+   "Unión de la ADN polimerasa al promotor",
+   "La ARN polimerasa se mueve en dirección 5' a 3'",
+   "Los tRNA ingresan por el sitio A y dejan los aminoácidos",
+   "El factor de liberación se une al ARNm durante la elongación"
+  ],
+  "a": 2,
+  "pepa": [
+   "Traducción: el aminoacil-ARNt entra por el sitio A; el factor de liberación actúa en la terminación."
+  ],
+  "exp": [
+   "En la elongación de la **traducción**, el ARNt cargado con su aminoácido **entra por el sitio A** del ribosoma; allí el aminoácido se une a la cadena peptídica en crecimiento y el ARNt queda sin su carga.",
+   "Los otros eventos son de otros procesos: la unión al promotor y el movimiento de la ARN polimerasa son de la transcripción, y el factor de liberación actúa al final, cuando el ribosoma llega a un codón de parada.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P14"
+  ],
+  "why": [
+   "El promotor es una secuencia de ADN reconocida por la ARN polimerasa en la transcripción; la ADN polimerasa actúa en la replicación.",
+   "La ARN polimerasa participa en la transcripción, no en la traducción.",
+   "",
+   "El factor de liberación se une cuando aparece un codón de parada (terminación), no durante la elongación."
+  ],
+  "ficha": "Traducción y código genético",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1015",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Traducción",
+  "ex": "final",
+  "real": true,
+  "q": "Un grupo de investigadores de la Universidad de Stanford ha publicado la secuencia de las vacunas ARNm del laboratorio Moderna para la Covid 19. A continuación se muestra un segmento de ADN que permitió la elaboración de este mRNA, que permitirá que las personas vacunadas formen anticuerpos y así reducir la tasa de mortalidad: 5' ... TTGGACTGGTGGGCCTGGGTCGACGGTCGC ... 3'. ¿Cuál será la secuencia de aminoácidos resultante de la traducción de los codones del ARNm transcrito a partir de esta secuencia de ADN?",
+  "o": [
+   "Leu-Asp-Trp-Trp-Ala-Trp-Val-Asp-Gly-Arg",
+   "Leu-Asp-Val-Trp-Ser-Cys-Tyr-Asp-His-Arg",
+   "Leu-Asn-Trp-Pro-Ala-Thr-Val-Ala-Gly-Arg",
+   "Leu-Asp-Trp-Arg-Lys-Trp-Gln-Pro-Val-Arg"
+  ],
+  "a": 0,
+  "pepa": [
+   "Si no dicen lo contrario, la secuencia dada se lee como ARNm (T→U) en sentido 5'→3'."
+  ],
+  "exp": [
+   "Se transcribe el segmento a ARNm (T→U) y se lee de 5'→3' en tripletes: UUG-GAC-UGG-UGG-GCC-UGG-GUC-GAC-GGU-CGC.",
+   "Según el código genético: UUG = Leu, GAC = Asp, UGG = Trp, UGG = Trp, GCC = Ala, UGG = Trp, GUC = Val, GAC = Asp, GGU = Gly, CGC = Arg. La clave toma la secuencia mostrada como hebra codificante.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P11"
+  ],
+  "why": [
+   "",
+   "El tercer aminoácido sería Val, pero UGG codifica Trp.",
+   "El segundo aminoácido sería Asn, pero GAC codifica Asp.",
+   "El cuarto aminoácido sería Arg, pero UGG codifica Trp."
+  ],
+  "ficha": "Traducción y código genético",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1016",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Traducción",
+  "ex": "final",
+  "q": "En la traducción de un ARNm eucariota, ¿qué codón marca el inicio de la síntesis de la proteína y qué aminoácido codifica?",
+  "o": [
+   "UAA, ninguno",
+   "UGA, triptófano",
+   "AUG, metionina",
+   "AAA, lisina"
+  ],
+  "a": 2,
+  "pepa": [
+   "AUG = inicio (Met); UAA, UAG y UGA = parada."
+  ],
+  "exp": [
+   "La traducción comienza en el codón de inicio **AUG**, que codifica **metionina**. El ribosoma lee los codones en dirección 5'→3'.",
+   "Los codones **UAA, UAG y UGA** son de parada: no codifican aminoácido y la cadena termina cuando el ribosoma los alcanza.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "UAA es un codón de parada, no de inicio.",
+   "UGA es un codón de parada; el triptófano lo codifica UGG.",
+   "",
+   "AAA codifica lisina y no es un codón de inicio."
+  ],
+  "ficha": "Traducción y código genético",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1017",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Traducción",
+  "ex": "final",
+  "q": "Un ARNm tiene la secuencia 5'-AUG GCU UAC GGA UAA-3'. ¿Qué péptido se sintetiza? (AUG = Met; GCU = Ala; UAC = Tyr; GGA = Gly; UAA = parada)",
+  "o": [
+   "Met – Ala – Tyr – Gly – Ile",
+   "Met – Tyr – Ala – Gly",
+   "Ala – Tyr – Gly",
+   "Met – Ala – Tyr – Gly"
+  ],
+  "a": 3,
+  "pepa": [
+   "Se traduce de 5'→3' desde AUG hasta un codón de parada."
+  ],
+  "exp": [
+   "La traducción comienza en **AUG** (Met). Se leen codones consecutivos: AUG-GCU-UAC-GGA, que dan Met-Ala-Tyr-Gly.",
+   "El codón **UAA** es de parada: no agrega aminoácido y termina la síntesis, así que el péptido tiene 4 aminoácidos.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Agrega isoleucina al final; UAA es un codón de parada y no codifica aminoácido.",
+   "Invierte el orden: el ARNm se lee en el sentido 5'→3' y el segundo codón (GCU) es Ala.",
+   "Omite la metionina inicial; el péptido empieza con el codón de inicio AUG.",
+   ""
+  ],
+  "ficha": "Traducción y código genético",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1019",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Mutaciones",
+  "ex": "final",
+  "real": true,
+  "q": "La hemofilia A es un trastorno hereditario hemorrágico causado por la mutación en el gen del factor de coagulación FVIII. En esta mutación el codón 162 que normalmente traduce para arginina es cambiado y traduce para histidina. ¿Qué tipo de mutación, a nivel de proteína observamos?",
+  "o": [
+   "Con cambio de sentido conservativa",
+   "Con cambio de sentido no conservativa",
+   "Sinónima",
+   "Sin sentido"
+  ],
+  "a": 0,
+  "pepa": [
+   "Arg y His son aminoácidos básicos: el reemplazo conserva propiedades (cambio de sentido conservativo)."
+  ],
+  "exp": [
+   "El cambio de codón sustituye **arginina por histidina**: es una mutación con **cambio de sentido**, porque cambia el aminoácido. Ambos son aminoácidos **básicos**, con cadenas laterales que contienen nitrógeno y carga positiva, por eso se considera **conservativa**.",
+   "Una no conservativa cambiaría el aminoácido por uno de propiedades distintas (por ejemplo, de básico a ácido o apolar).",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P15"
+  ],
+  "why": [
+   "",
+   "Sería no conservativa si el nuevo aminoácido tuviera propiedades químicas distintas (p. ej., apolar o ácido); His comparte la naturaleza básica de Arg.",
+   "Sinónima: el codón nuevo codificaría el mismo aminoácido; aquí cambia arginina por histidina.",
+   "Sin sentido: aparecería un codón de parada; aquí el nuevo codón sigue codificando un aminoácido."
+  ],
+  "ficha": "Tipos de mutaciones",
+  "img": "img/pb1-c1019.jpg",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1020",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Mutaciones",
+  "ex": "final",
+  "q": "En un gen se elimina un solo nucleótido dentro de la región codificante. ¿Qué efecto es más probable en la proteína?",
+  "o": [
+   "Desplazamiento del marco de lectura (mutación frameshift)",
+   "Cambio de un solo aminoácido en el sitio de la deleción",
+   "Ningún cambio en la proteína porque el código es degenerado",
+   "Un cambio conservativo, con un aminoácido de propiedades similares"
+  ],
+  "a": 0,
+  "pepa": [
+   "Deleción o inserción de 1 o 2 nucleótidos = mutación con desplazamiento del marco."
+  ],
+  "exp": [
+   "Los codones se leen de tres en tres. Si se elimina (o inserta) un número de nucleótidos que **no es múltiplo de 3**, se corre el **marco de lectura** y cambian todos los codones desde ese punto: es una mutación por **desplazamiento del marco**.",
+   "Suele producir una proteína muy alterada o truncada (aparece pronto un codón de parada), a diferencia de una sustitución puntual, que cambia como máximo un aminoácido.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Eso ocurre con una sustitución puntual de cambio de sentido; aquí se altera toda la lectura posterior.",
+   "Una mutación sinónima no cambia aminoácidos; la deleción de un nucleótido sí desplaza el marco.",
+   "Los cambios conservativos son sustituciones de un aminoácido, no deleciones que desplazan el marco."
+  ],
+  "ficha": "Tipos de mutaciones",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1021",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Mutaciones",
+  "ex": "final",
+  "q": "En la anemia falciforme, el codón GAG de la cadena β de la hemoglobina cambia a GUG, por lo que el ácido glutámico es reemplazado por valina. ¿Qué tipo de mutación puntual es?",
+  "o": [
+   "Sinónima (silenciosa, sin cambio de aminoácido)",
+   "Con cambio de sentido no conservativa",
+   "Sin sentido (aparece un codón de parada)",
+   "Con cambio de sentido conservativa"
+  ],
+  "a": 1,
+  "pepa": [
+   "Glu→Val (HbS): cambio de sentido no conservativo (ácido → apolar)."
+  ],
+  "exp": [
+   "Cambiar un nucleótido de GAG a GUG sustituye **ácido glutámico** (polar y con carga negativa) por **valina** (apolar). Es una mutación puntual con **cambio de sentido no conservativa**, porque las propiedades del aminoácido son muy distintas.",
+   "La hemoglobina S se polimeriza en baja oxigenación y deforma el eritrocito (hematíe en forma de hoz).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Una sinónima mantendría el mismo aminoácido (p. ej., GAG→GAA sigue siendo Glu).",
+   "",
+   "No aparece codón de parada: GUG codifica valina.",
+   "Sería conservativa si el aminoácido nuevo fuera químicamente similar al glutamato (p. ej., aspartato); la valina es apolar."
+  ],
+  "ficha": "Tipos de mutaciones",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1022",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Estructura de la membrana",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes tipos de lípidos es el principal componente estructural de la bicapa lipídica en las membranas celulares?",
+  "o": [
+   "Triglicéridos",
+   "Fosfoglicéridos",
+   "Esteroides",
+   "Colesterol"
+  ],
+  "a": 1,
+  "pepa": [
+   "Bicapa = fosfolípidos (fosfoglicéridos). El colesterol solo modula la fluidez."
+  ],
+  "exp": [
+   "La bicapa está formada sobre todo por fosfolípidos, y los **fosfoglicéridos** son los más abundantes. Son **anfipáticos**: tienen una cabeza polar que mira al agua y dos colas de ácidos grasos que quedan escondidas en el interior de la bicapa.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P13"
+  ],
+  "why": [
+   "Son reserva de energía y no tienen cabeza polar, por eso no forman bicapa.",
+   "",
+   "Es el grupo del colesterol y de las hormonas esteroideas, que no forman la bicapa por sí solos.",
+   "Se intercala entre los fosfolípidos y regula la fluidez, pero no forma la bicapa por sí mismo."
+  ],
+  "ficha": "Estructura de la membrana plasmática",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1023",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Estructura de la membrana",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes componentes de la membrana presenta el grupo esterano?",
+  "o": [
+   "Fosfolípidos",
+   "Esfingolípidos",
+   "Glucoproteínas",
+   "Colesterol"
+  ],
+  "a": 3,
+  "pepa": [
+   "Esterano = 3 anillos de seis y 1 de cinco. Lo comparten el colesterol y las hormonas esteroideas."
+  ],
+  "exp": [
+   "El núcleo **esterano** son cuatro anillos fusionados (tres de ciclohexano y uno de ciclopentano) y es la base de todos los esteroides. El **colesterol**, que está en la membrana de las células animales, es el esteroide de la lista.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P16"
+  ],
+  "why": [
+   "Los fosfoglicéridos llevan glicerol, dos ácidos grasos, fosfato y un alcohol, sin núcleo esterano.",
+   "Se construyen sobre la esfingosina unida a un ácido graso.",
+   "Son proteínas con carbohidratos unidos.",
+   ""
+  ],
+  "ficha": "Estructura de la membrana plasmática",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1024",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Estructura de la membrana",
+  "ex": "final",
+  "q": "¿Qué propiedad de los fosfolípidos explica que formen una bicapa en un medio acuoso?",
+  "o": [
+   "Son totalmente hidrofóbicos y repelen el agua por completo",
+   "Tienen una carga neta positiva que atrae al agua",
+   "Son polímeros de aminoácidos unidos por enlaces peptídicos",
+   "Son anfipáticos: cabeza polar y colas apolares"
+  ],
+  "a": 3,
+  "pepa": [
+   "Fosfolípido anfipático: cabeza hidrofílica hacia el agua, colas hidrofóbicas hacia el interior."
+  ],
+  "exp": [
+   "Los fosfolípidos son **anfipáticos**: la **cabeza polar** (con fosfato) es hidrofílica y las **dos colas de ácidos grasos** son hidrofóbicas. En agua se ordenan en **bicapa**: las cabezas miran al medio acuoso y las colas se esconden en el interior.",
+   "Esta organización es espontánea (efecto hidrofóbico) y se mantiene por las fuerzas de London entre las colas.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Si fueran totalmente hidrofóbicos formarían agregados (como las gotas de grasa), no una bicapa con superficies hidrofílicas.",
+   "No tienen carga neta positiva; lo que importa es la polaridad de la cabeza y de las colas.",
+   "Son lípidos, no polímeros de aminoácidos (proteínas).",
+   ""
+  ],
+  "ficha": "Estructura de la membrana plasmática",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1025",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Estructura de la membrana",
+  "ex": "final",
+  "q": "¿Qué efecto tiene el colesterol sobre la membrana plasmática de una célula animal?",
+  "o": [
+   "Regula la fluidez de la membrana",
+   "Aumenta siempre su fluidez",
+   "Forma canales para el paso de iones",
+   "Es el receptor de las hormonas peptídicas"
+  ],
+  "a": 0,
+  "pepa": [
+   "Colesterol = amortiguador de la fluidez (la reduce con calor y evita que se solidifique con frío)."
+  ],
+  "exp": [
+   "El **colesterol** se intercala entre los fosfolípidos y actúa como **amortiguador de la fluidez**: a temperaturas altas restringe el movimiento de las colas y **reduce la fluidez**, y a temperaturas bajas **impide que los fosfolípidos se empaqueten** y la membrana se solidifique.",
+   "Además disminuye la permeabilidad de la bicapa a moléculas pequeñas. Está en las membranas de células animales (las plantas tienen otros esteroles).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "No siempre la aumenta: a temperaturas altas la reduce.",
+   "Los canales son proteínas, no esteroides.",
+   "Los receptores de hormonas peptídicas son proteínas transmembrana."
+  ],
+  "ficha": "Estructura de la membrana plasmática",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1026",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Estructura de la membrana",
+  "ex": "final",
+  "q": "¿Cuál es la función principal de los carbohidratos unidos a lípidos y proteínas en la cara externa de la membrana plasmática (glucocálix)?",
+  "o": [
+   "Almacenar energía de reserva para la célula",
+   "Formar canales de agua en la bicapa",
+   "Reconocimiento y protección celular",
+   "Sintetizar ATP en la membrana plasmática"
+  ],
+  "a": 2,
+  "pepa": [
+   "Glucocálix = reconocimiento celular (p. ej., antígenos ABO) y protección; siempre en la cara externa."
+  ],
+  "exp": [
+   "Los carbohidratos de la membrana forman el **glucocálix**, una capa en la **cara extracelular** unida a lípidos (glucolípidos) y proteínas (glucoproteínas). Sirve para el **reconocimiento celular** (por ejemplo, los antígenos de los grupos sanguíneos ABO), la adhesión y la protección de la superficie.",
+   "Los carbohidratos nunca están en la cara citosólica: la asimetría de la membrana los mantiene hacia afuera.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Las reservas de energía son el glucógeno y los triglicéridos, no los carbohidratos de la membrana.",
+   "Los canales de agua son proteínas (acuaporinas).",
+   "",
+   "El ATP se sintetiza en la mitocondria (y en la glucólisis), no en la membrana plasmática."
+  ],
+  "ficha": "Estructura de la membrana plasmática",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1028",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Proteínas de membrana",
+  "ex": "final",
+  "q": "¿Qué tipo de proteínas de membrana solo pueden extraerse de la bicapa usando detergentes?",
+  "o": [
+   "Periféricas",
+   "Proteínas de la matriz extracelular",
+   "Proteínas solubles del citosol",
+   "Integrales"
+  ],
+  "a": 3,
+  "pepa": [
+   "Integrales: insertadas en la bicapa (se extraen con detergentes). Periféricas: se sueltan con pH o sales."
+  ],
+  "exp": [
+   "Las proteínas **integrales** (por ejemplo, las **transmembrana**) están insertadas en la bicapa y sus regiones hidrofóbicas interactúan con las colas de los lípidos; solo se separan con **detergentes**, que rompen la bicapa.",
+   "Las **periféricas** se unen de forma no covalente a la superficie y se pueden soltar con cambios de pH o de fuerza iónica sin alterar la bicapa.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Se sueltan con cambios de pH o sales, sin detergentes.",
+   "No forman parte de la membrana: están en la MEC.",
+   "Se encuentran en el citosol y no están unidas a la bicapa.",
+   ""
+  ],
+  "ficha": "Proteínas de membrana",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1029",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte pasivo",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de las siguientes moléculas se difunde a través de la membrana por difusión simple?",
+  "o": [
+   "Glucosa",
+   "N₂",
+   "K⁺",
+   "Ca²⁺"
+  ],
+  "a": 1,
+  "pepa": [
+   "Gas o molécula pequeña y apolar = difusión simple."
+  ],
+  "exp": [
+   "En la **difusión simple** cruzan la bicapa, sin proteína, sin ATP y a favor de su gradiente, las moléculas pequeñas y apolares, como O₂, CO₂ y N₂. La glucosa es grande y polar, y los iones tienen carga, así que no atraviesan solos la parte hidrofóbica de la bicapa.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P14"
+  ],
+  "why": [
+   "Es polar y grande, necesita un transportador (GLUT o SGLT).",
+   "",
+   "Es un ion, pasa por canales de K⁺ o por la bomba Na⁺/K⁺.",
+   "Es un ion divalente, pasa por canales o por bombas de Ca²⁺."
+  ],
+  "ficha": "Transporte pasivo y osmosis",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1030",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte pasivo",
+  "ex": "final",
+  "real": true,
+  "q": "Las acuaporinas son proteínas de las membranas celulares. ¿Qué función cumplen?",
+  "o": [
+   "De anclaje",
+   "Receptoras",
+   "Transportadoras",
+   "Tienen actividad enzimática"
+  ],
+  "a": 2,
+  "pepa": [
+   "Acuaporina = poro para agua (ósmosis más rápida)."
+  ],
+  "exp": [
+   "Las acuaporinas son **canales** de la membrana que dejan pasar agua, así que cumplen una función de transporte. Aceleran el paso del agua, que se mueve por ósmosis hacia el lado con más solutos, sin gastar ATP.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P17"
+  ],
+  "why": [
+   "Es función de proteínas como integrinas y cadherinas, que unen la célula a la matriz, a otras células o al citoesqueleto.",
+   "Reconocen señales (hormonas, neurotransmisores) y desencadenan una respuesta.",
+   "",
+   "La tienen enzimas de membrana como la adenilato ciclasa. Las acuaporinas solo forman un poro."
+  ],
+  "ficha": "Transporte pasivo y osmosis",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1031",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte pasivo",
+  "ex": "final",
+  "real": true,
+  "q": "La hematosis es el proceso de intercambio gaseoso entre la sangre y el alveolo en los pulmones, a través de la membrana alveolo - capilar. ¿Qué tipo de transporte a través de la membrana permite realizar este proceso?",
+  "o": [
+   "Vesicular",
+   "Pasivo simple",
+   "Activo por canales",
+   "Por endocitosis"
+  ],
+  "a": 1,
+  "pepa": [
+   "Intercambio de gases = difusión simple."
+  ],
+  "exp": [
+   "En la hematosis el O₂ pasa del alvéolo a la sangre y el CO₂ en sentido contrario. Son gases pequeños y apolares, así que cruzan la membrana alvéolo-capilar por **difusión simple**, a favor de su gradiente de presión parcial y sin gastar ATP.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P18"
+  ],
+  "why": [
+   "Sirve para macromoléculas y partículas, no para gases.",
+   "",
+   "Los canales solo permiten transporte pasivo. El transporte activo usa bombas o transportadores y gasta energía.",
+   "Es transporte vesicular de partículas y macromoléculas."
+  ],
+  "ficha": "Transporte pasivo y osmosis",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1032",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte pasivo",
+  "ex": "final",
+  "real": true,
+  "q": "En el túbulo proximal del riñón, la concentración de glucosa en el filtrado es mayor que en el interior de las células epiteliales. La glucosa se mueve hacía el interior de la célula. ¿Qué tipo de transporte se describe?",
+  "o": [
+   "Difusión simple",
+   "Difusión facilitada uniporte",
+   "Difusión facilitada por canales",
+   "Endocitosis"
+  ],
+  "a": 1,
+  "pepa": [
+   "Gradiente a favor, glucosa y un solo soluto = uniporte (GLUT)."
+  ],
+  "exp": [
+   "El enunciado dice que la glucosa entra a la célula porque está más concentrada en el filtrado, es decir, **a favor de su gradiente**: transporte pasivo. Como la glucosa es polar y grande, necesita un transportador tipo GLUT, que mueve un solo soluto en un solo sentido.",
+   "Eso es **difusión facilitada uniporte**.",
+   "⭐ (vinieron en exámenes reales) Final 2025-02 P16"
+  ],
+  "why": [
+   "La glucosa no cruza la bicapa sola, necesita una proteína transportadora.",
+   "",
+   "Los canales son poros para iones o agua, no para glucosa.",
+   "Es transporte vesicular de macromoléculas y partículas, no de glucosa."
+  ],
+  "ficha": "Transporte pasivo y osmosis",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1033",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte pasivo",
+  "ex": "final",
+  "q": "¿En qué se diferencia la difusión facilitada de la difusión simple?",
+  "o": [
+   "Necesita una proteína de membrana, pero no gasta ATP",
+   "Gasta ATP y mueve el soluto contra su gradiente",
+   "Ocurre directamente a través de la bicapa",
+   "Solo transporta gases como el O₂ y el CO₂"
+  ],
+  "a": 0,
+  "pepa": [
+   "Difusión facilitada: a favor del gradiente, sin ATP, pero con proteína (canal o transportador)."
+  ],
+  "exp": [
+   "Ambas son transporte **pasivo**: van a favor del gradiente y no gastan ATP. La **difusión facilitada** requiere una **proteína de membrana** (canal o transportador), que permite pasar a iones y moléculas polares que no cruzan la bicapa; además puede **saturarse**.",
+   "La difusión simple ocurre directamente a través de la bicapa y sirve para moléculas pequeñas y apolares (O₂, CO₂, N₂).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Eso describe el transporte activo.",
+   "Eso describe la difusión simple.",
+   "Los gases usan difusión simple; la facilitada transporta iones y moléculas polares como la glucosa."
+  ],
+  "ficha": "Transporte pasivo y osmosis",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1034",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte pasivo",
+  "ex": "final",
+  "q": "Un glóbulo rojo se coloca en agua destilada, un medio muy hipotónico respecto al interior de la célula. ¿Qué ocurre?",
+  "o": [
+   "Sale agua por ósmosis y la célula se arruga",
+   "Entran solutos y la célula no cambia de volumen",
+   "Entra agua por ósmosis y la célula se hincha hasta romperse",
+   "No hay movimiento de agua, porque la membrana es impermeable"
+  ],
+  "a": 2,
+  "pepa": [
+   "Medio hipotónico: el agua entra por ósmosis (hemólisis en el glóbulo rojo; turgencia en la célula vegetal)."
+  ],
+  "exp": [
+   "En un medio **hipotónico** hay menos solutos fuera que dentro, por lo que el agua entra por **ósmosis** hacia el interior de la célula, donde los solutos están más concentrados. El glóbulo rojo no tiene pared: se hincha y se rompe (**hemólisis**).",
+   "En un medio hipertónico ocurre lo contrario: el agua sale y el glóbulo rojo se arruga (**crenación**). El suero fisiológico (NaCl 0,9 %) es isotónico y no cambia el volumen celular.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es lo que ocurre en un medio hipertónico (crenación), no en uno hipotónico.",
+   "En agua destilada no hay solutos que entren, y el movimiento neto de agua sí cambia el volumen.",
+   "",
+   "El agua cruza la membrana por difusión y por acuaporinas: la membrana es permeable al agua."
+  ],
+  "ficha": "Transporte pasivo y osmosis",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1035",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte pasivo",
+  "ex": "final",
+  "q": "Una célula vegetal se coloca en una solución muy concentrada de sacarosa (medio hipertónico). ¿Qué ocurre?",
+  "o": [
+   "Gana agua y queda turgente",
+   "Pierde agua y sufre plasmólisis",
+   "Gana agua y estalla",
+   "No cambia: la pared bloquea el agua"
+  ],
+  "a": 1,
+  "pepa": [
+   "Medio hipertónico: sale agua → plasmólisis (la membrana se separa de la pared)."
+  ],
+  "exp": [
+   "En un medio **hipertónico** hay más solutos fuera que dentro: el agua sale de la célula por **ósmosis**. La célula vegetal pierde volumen y su membrana se despega de la pared celular: **plasmólisis**.",
+   "En un medio hipotónico, en cambio, el agua entra y la pared evita que la célula estalle; queda **turgente**.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Ganaría agua si el medio fuera hipotónico, no hipertónico.",
+   "",
+   "Una célula vegetal no estalla porque la pared lo impide, y aquí el medio es hipertónico.",
+   "La pared es porosa y no impide el paso del agua; la membrana plasmática es permeable al agua."
+  ],
+  "ficha": "Transporte pasivo y osmosis",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1036",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte activo",
+  "ex": "final",
+  "real": true,
+  "q": "El recubrimiento epitelial del estómago contiene una bomba de H+/K+ - ATPasa que secreta una solución de HCl (hasta 0.16N) hacia la cámara gástrica. Esta bomba es un tipo de transporte:",
+  "o": [
+   "Pasivo Simple",
+   "Pasivo facilitado",
+   "Activo primario",
+   "Activo secundario"
+  ],
+  "a": 2,
+  "pepa": [
+   "Si el nombre termina en ATPasa, es una bomba: transporte activo primario."
+  ],
+  "exp": [
+   "La **H⁺/K⁺-ATPasa** de las células parietales del estómago saca H⁺ hacia la luz gástrica, contra un gradiente enorme, e introduce K⁺. Usa directamente la energía del ATP que hidroliza, y eso es transporte **activo primario**.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P19"
+  ],
+  "why": [
+   "No usa proteína ni energía y va a favor del gradiente.",
+   "También va a favor del gradiente. Aquí el H⁺ se mueve contra uno muy grande.",
+   "",
+   "Usa la energía de un gradiente iónico (como el de Na⁺), no el ATP directamente."
+  ],
+  "ficha": "Transporte activo primario y secundario",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1038",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte activo",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué proteínas transportadoras de la membrana plasmática permiten el ingreso de glucosa desde la luz intestinal hacia el interior de los enterocitos?",
+  "o": [
+   "Uniportadores de glucosa",
+   "Canales iónicos",
+   "Acuaporinas",
+   "Simportadores Na+/Glucosa"
+  ],
+  "a": 3,
+  "pepa": [
+   "Glucosa y Na⁺ entrando juntos, en el mismo sentido = simporte (activo secundario)."
+  ],
+  "exp": [
+   "En la membrana apical del enterocito, la glucosa entra desde la luz intestinal por simportadores Na⁺/glucosa (**SGLT1**). Aprovechan el gradiente de Na⁺, que mantiene la bomba Na⁺/K⁺ de la membrana basolateral, para meter glucosa contra su gradiente: transporte **activo secundario**.",
+   "Después la glucosa sale hacia la sangre por GLUT2, un uniportador.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P15"
+  ],
+  "why": [
+   "Mueven glucosa a favor de su gradiente. En el enterocito participan en la salida hacia la sangre, no en la entrada desde la luz.",
+   "Dejan pasar iones, no glucosa.",
+   "Son canales de agua.",
+   ""
+  ],
+  "ficha": "Transporte activo primario y secundario",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1039",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte activo",
+  "ex": "final",
+  "real": true,
+  "q": "En la imagen se muestra el ingreso de glucosa y Na+ al enterocito. ¿Qué característica presenta lo señalado en la letra A?",
+  "o": [
+   "La glucosa y el Na⁺ ingresan en contra de su gradiente de su concentración",
+   "Ambas moléculas se mueven en direcciones opuestas por simportadores",
+   "El Na⁺ ingresa a favor de la gradiente y facilita el ingreso de la glucosa",
+   "La glucosa se mueve a favor de la gradiente de concentración por difusión"
+  ],
+  "a": 2,
+  "pepa": [
+   "Simporte: mismo sentido. Antiporte: sentidos opuestos."
+  ],
+  "exp": [
+   "La letra A señala el simportador Na⁺/glucosa del enterocito. El Na⁺ entra a favor de su gradiente, porque hay mucho más Na⁺ en la luz del intestino, y esa energía permite que la glucosa entre aunque vaya contra su gradiente.",
+   "Es transporte **activo secundario**.",
+   "⭐ (vinieron en exámenes reales) Final 2025-02 P18"
+  ],
+  "why": [
+   "El Na⁺ entra a favor de su gradiente. Solo la glucosa entra en contra.",
+   "Un simportador mueve las dos moléculas en el mismo sentido. En sentidos opuestos lo hace un antiportador.",
+   "",
+   "La glucosa entra acoplada al Na⁺ y contra su gradiente, no por difusión."
+  ],
+  "ficha": "Transporte activo primario y secundario",
+  "img": "img/pb1-c1039.jpg",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1040",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte activo",
+  "ex": "final",
+  "q": "En cada ciclo de la bomba Na⁺/K⁺-ATPasa, ¿cuántos iones se mueven y en qué sentido?",
+  "o": [
+   "2 Na⁺ salen y 3 K⁺ entran",
+   "3 Na⁺ entran y 2 K⁺ salen",
+   "3 Na⁺ salen y 2 K⁺ entran",
+   "1 Na⁺ sale y 1 K⁺ entra"
+  ],
+  "a": 2,
+  "pepa": [
+   "Bomba Na⁺/K⁺: 3 Na⁺ afuera, 2 K⁺ adentro, por cada ATP."
+  ],
+  "exp": [
+   "La **bomba Na⁺/K⁺-ATPasa** hidroliza **1 ATP** para sacar **3 Na⁺** de la célula e introducir **2 K⁺**, siempre **contra sus gradientes**. Es transporte activo primario.",
+   "Mantiene el Na⁺ bajo y el K⁺ alto dentro de la célula, aporta a la carga negativa del interior (potencial de reposo) y su gradiente de Na⁺ alimenta el transporte activo secundario (por ejemplo, el SGLT de la glucosa).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Invierte las proporciones: salen 3 Na⁺ y entran 2 K⁺.",
+   "Invierte el sentido: los Na⁺ salen y los K⁺ entran, contra sus gradientes.",
+   "",
+   "La estequiometría es 3:2, no 1:1."
+  ],
+  "ficha": "Transporte activo primario y secundario",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1041",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte activo",
+  "ex": "final",
+  "q": "Un paciente con insuficiencia cardíaca recibe digoxina, un fármaco que inhibe la bomba Na⁺/K⁺-ATPasa de los cardiomiocitos. ¿Qué ocurre inicialmente con el Na⁺ intracelular?",
+  "o": [
+   "Disminuye, porque entra más K⁺",
+   "Aumenta, porque deja de ser expulsado",
+   "No cambia, porque sale por difusión simple",
+   "Disminuye, porque la bomba trabaja más"
+  ],
+  "a": 1,
+  "pepa": [
+   "Inhibir la Na⁺/K⁺-ATPasa → ↑ Na⁺ intracelular → sale menos Ca²⁺ por el intercambiador Na⁺/Ca²⁺ → más contractilidad."
+  ],
+  "exp": [
+   "La **bomba Na⁺/K⁺-ATPasa** expulsa Na⁺ de la célula. Si un fármaco como la **digoxina** la inhibe, el **Na⁺ se acumula** dentro del cardiomiocito.",
+   "Al disminuir el gradiente de Na⁺, el **intercambiador Na⁺/Ca²⁺** (transporte activo secundario) expulsa menos Ca²⁺: sube el Ca²⁺ intracelular y aumenta la fuerza de contracción del corazón.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Al inhibir la bomba entra menos K⁺, no más, y el Na⁺ no disminuye.",
+   "",
+   "El Na⁺ es un ion y no cruza la bicapa por difusión simple; además, su gradiente favorece la entrada, no la salida.",
+   "La bomba está inhibida por el fármaco; no puede trabajar más."
+  ],
+  "ficha": "Transporte activo primario y secundario",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1042",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "sub": "Sem 10 · Transporte activo",
+  "ex": "final",
+  "q": "¿Qué distingue al transporte activo secundario del primario?",
+  "o": [
+   "Usa el gradiente de un ion para mover otro soluto",
+   "Hidroliza ATP en el propio transportador",
+   "Mueve los solutos a favor de su gradiente",
+   "Ocurre mediante vesículas que se fusionan con la membrana"
+  ],
+  "a": 0,
+  "pepa": [
+   "Activo secundario: un ion baja por su gradiente (creado por una bomba) y arrastra a otro soluto contra el suyo."
+  ],
+  "exp": [
+   "En el **transporte activo secundario** (cotransporte) un transportador acopla el movimiento de un soluto **contra su gradiente** con el movimiento de un ion (casi siempre **Na⁺**) **a favor de su gradiente**. La energía proviene del gradiente iónico que creó una **bomba** (transporte activo primario), por eso es *indirecta*.",
+   "Si los dos solutos se mueven en el mismo sentido es **simporte** (SGLT); si se mueven en sentidos opuestos es **antiporte** (intercambiador Na⁺/Ca²⁺).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Eso describe el transporte activo primario (bombas ATPasa).",
+   "Eso es transporte pasivo.",
+   "El transporte vesicular mueve macromoléculas y no se llama activo secundario."
+  ],
+  "ficha": "Transporte activo primario y secundario",
+  "sem": 9
+ },
+ {
+  "id": "pb1-c1043",
+  "sis": "pb1",
+  "tema": "Organelas",
+  "sub": "Sem 11 · Transporte vesicular",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál es el proceso que permite a la célula ingerir una bacteria para luego ser degradada en el lisosoma?",
+  "o": [
+   "Exocitosis",
+   "Fagocitosis",
+   "Pinocitosis",
+   "Endocitosis mediada por receptores"
+  ],
+  "a": 1,
+  "pepa": [
+   "Partícula grande = fagocitosis. Líquido = pinocitosis. Ligando específico = mediada por receptores."
+  ],
+  "exp": [
+   "Ingerir una partícula grande, como una bacteria, rodeándola con extensiones de la membrana (seudópodos) es **fagocitosis**. La partícula queda en un **fagosoma** que se fusiona con un lisosoma para degradarse.",
+   "Es típica de macrófagos y neutrófilos.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P16"
+  ],
+  "why": [
+   "Es salida de material, no ingreso.",
+   "",
+   "Capta líquido y solutos disueltos en vesículas pequeñas, no partículas grandes.",
+   "Capta macromoléculas específicas (LDL, transferrina) en vesículas con clatrina, no bacterias enteras."
+  ],
+  "ficha": "Endocitosis y exocitosis",
+  "sem": 10
+ },
+ {
+  "id": "pb1-c1045",
+  "sis": "pb1",
+  "tema": "Organelas",
+  "sub": "Sem 11 · Transporte vesicular",
+  "ex": "final",
+  "real": true,
+  "q": "Las células secretoras especializadas producen grandes cantidades de hormonas, mocos, neurotransmisores o enzimas digestivas que se almacenan en vesículas secretoras para su liberación. ¿Cuál de los siguientes procesos debe ocurrir para que estas células liberen su contenido al exterior?",
+  "o": [
+   "Transporte de glucosa hacia el interior de la célula",
+   "Recepción de una señal extracelular",
+   "Formación de un endosoma",
+   "Fusión con un lisosoma"
+  ],
+  "a": 1,
+  "pepa": [
+   "Vía regulada: espera una señal. Vía constitutiva: funciona siempre."
+  ],
+  "exp": [
+   "Las células secretoras especializadas guardan sus productos en vesículas y los liberan por **exocitosis regulada**, que solo se activa cuando llega una señal extracelular (una hormona o un neurotransmisor, por ejemplo), la cual suele elevar el Ca²⁺ intracelular. Sin señal, las vesículas quedan almacenadas.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P17"
+  ],
+  "why": [
+   "Es una entrada de nutrientes y no tiene relación con liberar vesículas secretoras.",
+   "",
+   "Es parte de la vía endocítica (entrada), no de la liberación.",
+   "Llevaría el contenido a degradación en vez de liberarlo al exterior."
+  ],
+  "ficha": "Endocitosis y exocitosis",
+  "sem": 10
+ },
+ {
+  "id": "pb1-c1046",
+  "sis": "pb1",
+  "tema": "Organelas",
+  "sub": "Sem 11 · Transporte vesicular",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de las siguientes vías opera de manera continua aportando lípidos y proteínas a la membrana plasmática?",
+  "o": [
+   "Exocitosis regulada",
+   "Endocitosis mediada por receptores",
+   "Exocitosis constitutiva",
+   "Endocítica"
+  ],
+  "a": 2,
+  "pepa": [
+   "Constitutiva = continua, sin señal, renueva la membrana plasmática."
+  ],
+  "exp": [
+   "La **exocitosis constitutiva** funciona de manera continua en todas las células y no necesita señal. Lleva vesículas desde la red trans del Golgi hasta la membrana plasmática, por lo que le aporta lípidos y proteínas nuevos y la renueva.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P20"
+  ],
+  "why": [
+   "Solo libera su contenido cuando llega una señal, y ocurre en células secretoras especializadas.",
+   "Introduce material a la célula, no aporta membrana nueva.",
+   "",
+   "Internaliza membrana y moléculas desde la superficie, el sentido contrario al que pide la pregunta."
+  ],
+  "ficha": "Endocitosis y exocitosis",
+  "sem": 10
+ },
+ {
+  "id": "pb1-c1047",
+  "sis": "pb1",
+  "tema": "Organelas",
+  "sub": "Sem 11 · Transporte vesicular",
+  "ex": "final",
+  "q": "¿Cuál es el recorrido correcto de una proteína de secreción desde su síntesis hasta su liberación al exterior de la célula?",
+  "o": [
+   "Retículo endoplasmático liso → lisosoma → aparato de Golgi → exocitosis",
+   "Aparato de Golgi → retículo endoplasmático rugoso → núcleo → exocitosis",
+   "Ribosomas libres → mitocondria → vesícula → exocitosis",
+   "Retículo endoplasmático rugoso → aparato de Golgi → vesícula secretora → exocitosis"
+  ],
+  "a": 3,
+  "pepa": [
+   "Vía secretora: RER → Golgi → vesículas → membrana plasmática (exocitosis)."
+  ],
+  "exp": [
+   "Las proteínas de secreción se sintetizan en ribosomas unidos al **RER**, viajan en vesículas al **aparato de Golgi** (donde se modifican y clasifican) y salen de la red trans-Golgi en **vesículas secretoras** que se fusionan con la membrana plasmática por **exocitosis**.",
+   "La exocitosis puede ser constitutiva (continua) o regulada (espera una señal, como un aumento de Ca²⁺).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "El REL no sintetiza proteínas de secreción y los lisosomas son destino de degradación, no de secreción.",
+   "El orden está invertido: la proteína se sintetiza primero en el RER, no en el Golgi, y el núcleo no participa en la vía.",
+   "Las proteínas de secreción no se sintetizan en ribosomas libres ni pasan por la mitocondria.",
+   ""
+  ],
+  "ficha": "Endocitosis y exocitosis",
+  "sem": 10
+ },
+ {
+  "id": "pb1-c1048",
+  "sis": "pb1",
+  "tema": "Organelas",
+  "sub": "Sem 11 · Transporte vesicular",
+  "ex": "final",
+  "q": "En un macrófago, un fagosoma que contiene una bacteria debe degradarla. ¿Con qué organelo se fusiona para lograrlo?",
+  "o": [
+   "Peroxisoma",
+   "Lisosoma",
+   "Retículo endoplasmático liso",
+   "Vesícula secretora"
+  ],
+  "a": 1,
+  "pepa": [
+   "Fagosoma + lisosoma = fagolisosoma (digestión intracelular)."
+  ],
+  "exp": [
+   "El fagosoma se fusiona con un **lisosoma** y forma un **fagolisosoma**, donde las **hidrolasas ácidas** (pH ≈ 5) degradan a la bacteria.",
+   "Por eso los macrófagos y neutrófilos, fagocitos profesionales, tienen abundantes lisosomas.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Los peroxisomas degradan ácidos grasos de cadena larga y peróxido de hidrógeno; no reciben el contenido de los fagosomas.",
+   "",
+   "El REL sintetiza lípidos y detoxifica; no digiere material fagocitado.",
+   "Las vesículas secretoras llevan productos hacia el exterior, no digieren material."
+  ],
+  "ficha": "Endocitosis y exocitosis",
+  "sem": 10
+ },
+ {
+  "id": "pb1-c1049",
+  "sis": "pb1",
+  "tema": "Organelas",
+  "sub": "Sem 11 · Transporte vesicular",
+  "ex": "final",
+  "q": "En la endocitosis mediada por receptores, las vesículas que se forman en la membrana plasmática están rodeadas por una cubierta proteica. ¿Cuál es?",
+  "o": [
+   "Actina",
+   "Colágeno",
+   "Tubulina",
+   "Clatrina"
+  ],
+  "a": 3,
+  "pepa": [
+   "Vesículas de endocitosis mediada por receptores = recubiertas de clatrina."
+  ],
+  "exp": [
+   "Los receptores con su ligando (por ejemplo, el LDL) se agrupan en **fositas recubiertas** y la **clatrina** moldea la vesícula que se desprende de la membrana (con ayuda de la dinamina).",
+   "Luego la vesícula pierde la cubierta y se fusiona con el endosoma temprano, donde se separan receptor y ligando.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "La actina forma el citoesqueleto cortical y participa en la fagocitosis, pero no es la cubierta de estas vesículas.",
+   "El colágeno es una proteína de la matriz extracelular.",
+   "La tubulina forma microtúbulos, por los que se mueven las vesículas, pero no las recubre.",
+   ""
+  ],
+  "ficha": "Endocitosis y exocitosis",
+  "sem": 10
+ },
+ {
+  "id": "pb1-c1050",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Señalización celular",
+  "ex": "final",
+  "real": true,
+  "q": "En la señalización sináptica, ¿A qué componente de la señalización celular corresponden los neurotransmisores?",
+  "o": [
+   "Célula diana",
+   "Célula señalizadora",
+   "Receptor",
+   "Molécula señal"
+  ],
+  "a": 3,
+  "pepa": [
+   "Neurotransmisor = molécula señal (ligando) liberada por la neurona presináptica."
+  ],
+  "exp": [
+   "En la señalización celular hay cuatro componentes: la **célula señalizadora** (emite), la **molécula señal** (el mensajero), el **receptor** y la **célula diana** (responde). En la sinapsis, la neurona presináptica es la célula señalizadora y los **neurotransmisores** son la **molécula señal** (ligando).",
+   "Los neurotransmisores cruzan la hendidura sináptica y se unen a receptores de la neurona postsináptica, que es la célula diana.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P18"
+  ],
+  "why": [
+   "Es la que recibe y responde a la señal (la neurona postsináptica), no el mensajero.",
+   "Es la que produce y libera la señal (la neurona presináptica), no la molécula liberada.",
+   "Es la proteína de la célula diana que reconoce a la molécula señal, no la molécula en sí.",
+   ""
+  ],
+  "ficha": "Señalización celular",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1051",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Señalización celular",
+  "ex": "final",
+  "real": true,
+  "q": "Los animales presentan células especializadas que liberan hormonas a los vasos sanguíneos y estas viajan hasta las células receptoras en otras partes del cuerpo. El tipo de señalización descrito corresponde a:",
+  "o": [
+   "Paracrina",
+   "Sináptica",
+   "Corta distancia",
+   "Endocrina"
+  ],
+  "a": 3,
+  "pepa": [
+   "Endocrina = hormonas por la sangre hacia células lejanas."
+  ],
+  "exp": [
+   "En la señalización **endocrina** las células endocrinas liberan **hormonas** a la sangre, que las transporta hasta células diana ubicadas lejos del sitio de secreción.",
+   "En la paracrina la señal actúa sobre células vecinas por difusión local; en la sináptica el neurotransmisor cruza una hendidura muy estrecha; en la autocrina actúa sobre la misma célula que la secreta.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P21"
+  ],
+  "why": [
+   "La señal difunde a células vecinas, sin viajar por la sangre.",
+   "Un neurotransmisor cruza la hendidura entre una neurona y su célula diana, sin pasar por la sangre.",
+   "Agrupa a la señalización local (paracrina, autocrina, sináptica); las hormonas que viajan por la sangre actúan a larga distancia.",
+   ""
+  ],
+  "ficha": "Señalización celular",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1052",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Señalización celular",
+  "ex": "final",
+  "q": "Una célula tumoral secreta un factor de crecimiento que se une a receptores de su propia membrana y estimula su división. ¿Qué tipo de señalización es?",
+  "o": [
+   "Autocrina",
+   "Endocrina",
+   "Paracrina",
+   "Sináptica"
+  ],
+  "a": 0,
+  "pepa": [
+   "Autocrina = la célula responde a la señal que ella misma secreta."
+  ],
+  "exp": [
+   "En la señalización **autocrina**, la célula que produce la señal también tiene receptores para ella, así que se estimula a sí misma. Es un mecanismo frecuente en células tumorales, que se estimulan con sus propios factores de crecimiento.",
+   "En la paracrina la señal actúa sobre células vecinas, y en la endocrina viaja por la sangre.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Las hormonas viajan por la sangre hasta células lejanas; aquí la señal actúa sobre la propia célula.",
+   "La señal actúa sobre células vecinas distintas de la que la secreta.",
+   "Se da entre una neurona y su célula diana a través de la hendidura sináptica."
+  ],
+  "ficha": "Señalización celular",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1053",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Receptores de membrana",
+  "ex": "final",
+  "real": true,
+  "q": "Los receptores de membrana acoplados a proteína G, según su estructura, se caracterizan por ser:",
+  "o": [
+   "Proteínas unidas a carbohidratos",
+   "Proteínas periféricas",
+   "Proteínas transsmembrana multipaso",
+   "Proteínas ancladas a lípidos"
+  ],
+  "a": 2,
+  "pepa": [
+   "Receptor acoplado a proteína G = 7 hélices transmembrana (transmembrana multipaso)."
+  ],
+  "exp": [
+   "Los receptores acoplados a **proteína G (GPCR)** son proteínas **transmembrana multipaso**: atraviesan la bicapa 7 veces con 7 hélices α. El dominio extracelular une al ligando y el dominio citosólico interactúa con la proteína G trimérica (α, β, γ).",
+   "Al unirse el ligando, el receptor activa la proteína G (la subunidad α cambia GDP por GTP) y esta regula una enzima o un canal que genera un segundo mensajero (por ejemplo, AMPc o IP₃).",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P19"
+  ],
+  "why": [
+   "Son las glucoproteínas: describen una modificación (glucosilación), no la estructura del receptor.",
+   "Las periféricas están fuera de la bicapa, unidas de forma no covalente; el receptor acoplado a proteína G la atraviesa.",
+   "",
+   "Las ancladas a lípidos están fuera de la bicapa, unidas covalentemente a un lípido; el receptor acoplado a proteína G es integral."
+  ],
+  "ficha": "Receptores de membrana",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1054",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Receptores de membrana",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes eventos desencadena la apertura de los receptores de membrana asociados a canales iónicos?",
+  "o": [
+   "La fosforilación del canal",
+   "La llegada de la molécula señal",
+   "La unión de la proteína G al receptor",
+   "La hidratación del receptor"
+  ],
+  "a": 1,
+  "pepa": [
+   "Canal iónico dependiente de ligando: se abre cuando llega la molécula señal."
+  ],
+  "exp": [
+   "Los receptores **asociados a canales iónicos** (dependientes de ligando) son canales cerrados que se **abren cuando se une la molécula señal** (por ejemplo, la acetilcolina en la unión neuromuscular). Al abrirse, pasan iones y cambia el potencial de membrana de la célula diana.",
+   "No necesitan proteína G ni segundos mensajeros: es la respuesta más rápida (milisegundos) de los tres tipos de receptores de membrana.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P20"
+  ],
+  "why": [
+   "Es la forma de regular otras proteínas (como los receptores con actividad cinasa), pero no es lo que abre un canal dependiente de ligando.",
+   "",
+   "Corresponde a los receptores acoplados a proteína G, que no son canales.",
+   "No es un mecanismo de señalización."
+  ],
+  "ficha": "Receptores de membrana",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1056",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Receptores de membrana",
+  "ex": "final",
+  "real": true,
+  "q": "En el receptor de membrana asociado a proteína G, ¿Cuál de las siguientes moléculas debe unirse a esta proteína para activarla?",
+  "o": [
+   "GTP",
+   "GDP",
+   "ATP",
+   "ADP"
+  ],
+  "a": 0,
+  "pepa": [
+   "Proteína G inactiva = GDP; activa = GTP."
+  ],
+  "exp": [
+   "La proteína G en reposo tiene unido **GDP**. Cuando el ligando activa al receptor, este promueve el intercambio de GDP por **GTP** en la subunidad α: así la proteína G se activa y se separa en α-GTP y βγ.",
+   "La activación dura poco: la subunidad α tiene actividad GTPasa, hidroliza el GTP a GDP y la proteína G vuelve a su estado inactivo.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P22"
+  ],
+  "why": [
+   "",
+   "Es la molécula unida a la proteína G inactiva; al intercambiarse por GTP, se activa.",
+   "Es el donador de fosfato de las cinasas, no el nucleótido que activa a las proteínas G.",
+   "No se une a las proteínas G; su nucleótido es GDP o GTP."
+  ],
+  "ficha": "Receptores de membrana",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1057",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Receptores de membrana",
+  "ex": "final",
+  "real": true,
+  "q": "Durante la comunicación entre las neuronas, los neurotransmisores son liberados de la neurona presináptica hacia la hendidura sináptica y se unen a los receptores de la neurona postsináptica. ¿Cuál es el tipo de receptores descritos?",
+  "o": [
+   "Dependientes de voltaje",
+   "Intracelulares",
+   "Dependientes de ligando",
+   "Con actividad enzimática"
+  ],
+  "a": 2,
+  "pepa": [
+   "Receptor postsináptico de neurotransmisor = canal dependiente de ligando."
+  ],
+  "exp": [
+   "Los receptores postsinápticos de neurotransmisores son, en general, **canales iónicos dependientes de ligando**: se abren cuando el **neurotransmisor (ligando)** se une a ellos y permiten el paso de iones que cambian el potencial de la neurona postsináptica.",
+   "Los canales dependientes de voltaje, en cambio, responden a cambios del potencial de membrana y propagan el potencial de acción a lo largo del axón.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P24"
+  ],
+  "why": [
+   "Se abren por un cambio del potencial de membrana, no por la unión de un neurotransmisor.",
+   "Reconocen señales que atraviesan la membrana (esteroides, NO); los neurotransmisores son hidrosolubles y se unen a la superficie celular.",
+   "",
+   "Es el caso de los receptores tirosincinasa (insulina, factores de crecimiento), no el receptor clásico de la sinapsis rápida."
+  ],
+  "ficha": "Receptores de membrana",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1058",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Receptores de membrana",
+  "ex": "final",
+  "q": "Tras la activación de un receptor acoplado a proteína G, la proteína G activa a la adenilato ciclasa. ¿Qué segundo mensajero aumenta en el citosol?",
+  "o": [
+   "ATP (adenosín trifosfato)",
+   "GDP (guanosín difosfato)",
+   "AMPc (adenosín monofosfato cíclico)",
+   "NADH (nicotinamida adenina dinucleótido reducido)"
+  ],
+  "a": 2,
+  "pepa": [
+   "GPCR → proteína G → adenilato ciclasa → AMPc → proteína cinasa A."
+  ],
+  "exp": [
+   "La **adenilato ciclasa** convierte ATP en **AMP cíclico (AMPc)**, un **segundo mensajero** que activa a la proteína cinasa A y amplifica la señal dentro de la célula.",
+   "Otros segundos mensajeros frecuentes son el Ca²⁺, el IP₃, el DAG y el GMPc.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es el sustrato de la adenilato ciclasa: se consume, no aumenta.",
+   "Es el nucleótido unido a la proteína G inactiva y no actúa como segundo mensajero.",
+   "",
+   "Es un transportador de electrones de las vías metabólicas; no es un segundo mensajero."
+  ],
+  "ficha": "Receptores de membrana",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1059",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Receptores de membrana",
+  "ex": "final",
+  "q": "La insulina se une a su receptor en la membrana de las células musculares y este se autofosforila en residuos de tirosina. ¿A qué tipo de receptor corresponde?",
+  "o": [
+   "Receptor acoplado a proteína G",
+   "Canal iónico dependiente de ligando",
+   "Receptor intracelular (nuclear o citosólico)",
+   "Receptor con actividad tirosincinasa"
+  ],
+  "a": 3,
+  "pepa": [
+   "Insulina y factores de crecimiento → receptores tirosincinasa."
+  ],
+  "exp": [
+   "El receptor de la **insulina** es un **receptor tirosincinasa**: al unirse el ligando, el dominio citosólico se autofosforila en tirosinas y activa cascadas de señalización (como la vía de la PI3K y la de Ras/MAPK).",
+   "Los receptores tirosincinasa también reconocen factores de crecimiento, y por eso se asocian con el control del ciclo celular y el cáncer.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Estos receptores activan a una proteína G trimérica y no se autofosforilan en tirosinas.",
+   "Es un canal que se abre al unirse el ligando; no tiene actividad de cinasa.",
+   "La insulina es una hormona peptídica hidrosoluble: no cruza la membrana, así que no usa receptor intracelular.",
+   ""
+  ],
+  "ficha": "Receptores de membrana",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1060",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Receptores de membrana",
+  "ex": "final",
+  "q": "El cortisol es una hormona esteroidea liposoluble. ¿Dónde se une a su receptor?",
+  "o": [
+   "Dentro de la célula, en el citosol o el núcleo",
+   "En la superficie externa de la membrana plasmática",
+   "En la matriz extracelular",
+   "En la hendidura sináptica"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hormonas liposolubles (esteroides, tiroideas) → receptores intracelulares."
+  ],
+  "exp": [
+   "Las hormonas **esteroideas** son hidrofóbicas, **atraviesan la membrana** y se unen a receptores **intracelulares** (citosol o núcleo). El complejo hormona-receptor actúa como factor de transcripción y regula la expresión de genes.",
+   "La respuesta es más lenta que la de los receptores de membrana, porque requiere transcripción y traducción.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Allí se unen las señales hidrosolubles (péptidos, neurotransmisores), que no cruzan la bicapa.",
+   "La matriz extracelular es la red de proteínas y polisacáridos que rodea a las células, no es un sitio de unión de hormonas esteroideas.",
+   "La hendidura sináptica es el espacio entre neuronas y no es el lugar de unión del cortisol."
+  ],
+  "ficha": "Receptores de membrana",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1063",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Potencial de acción",
+  "ex": "final",
+  "real": true,
+  "q": "En el potencial de acción, ¿Cuál es el estado en el que se encuentran los canales de Na+ durante la despolarización de la membrana?",
+  "o": [
+   "Activado",
+   "Inactivo",
+   "Abierto",
+   "Cerrado"
+  ],
+  "a": 2,
+  "pepa": [
+   "Canales de Na⁺: cerrado (reposo) → abierto (despolarización) → inactivo (repolarización)."
+  ],
+  "exp": [
+   "Los canales de Na⁺ dependientes de voltaje pasan por tres estados: **cerrados** en reposo, **abiertos** durante la despolarización (entra Na⁺ y el potencial sube hacia +30 mV) e **inactivos** poco después, en el pico y la repolarización, hasta que la membrana se repolariza y vuelven al estado cerrado.",
+   "Por eso, en la fase ascendente del potencial de acción, el Na⁺ entra a favor de su gradiente por canales abiertos.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P21"
+  ],
+  "why": [
+   "Se usa casi como sinónimo de abierto (la compuerta de activación se abre); la clave oficial toma «abierto», el estado que nombra el curso.",
+   "Es el estado posterior (pico y repolarización): el canal queda bloqueado y no deja pasar Na⁺ aunque la membrana siga despolarizada.",
+   "",
+   "Es el estado de reposo, antes de que el estímulo alcance el umbral (-55 mV)."
+  ],
+  "ficha": "Potencial de acción y sinapsis",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1064",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Potencial de acción",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de las siguientes características se observa cuando la membrana de la neurona se encuentra despolarizada?",
+  "o": [
+   "El sodio ingresa a la célula",
+   "El potasio se mueve en contra de la gradiente",
+   "El calcio sale de la célula",
+   "Los neurotransmisores se liberan"
+  ],
+  "a": 0,
+  "pepa": [
+   "Despolarización = entrada de Na⁺ por canales abiertos."
+  ],
+  "exp": [
+   "La **despolarización** ocurre cuando, al llegar al umbral, se abren los canales de Na⁺ dependientes de voltaje y el **Na⁺ ingresa** a favor de su gradiente electroquímico, haciendo el interior menos negativo (hacia +30 mV).",
+   "La liberación de neurotransmisores ocurre después, en el terminal axónico, cuando el potencial de acción llega allí y abre canales de Ca²⁺.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P22"
+  ],
+  "why": [
+   "",
+   "El K⁺ sale a favor de su gradiente en la repolarización; solo la bomba Na⁺/K⁺ lo mueve en contra de su gradiente (hacia adentro).",
+   "El Ca²⁺ entra al terminal presináptico por canales dependientes de voltaje; no sale de la célula.",
+   "La liberación de neurotransmisores es una consecuencia en el terminal axónico (entrada de Ca²⁺), no una característica de la membrana despolarizada."
+  ],
+  "ficha": "Potencial de acción y sinapsis",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1065",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Potencial de acción",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué es lo que sucede en la fase del potencial de acción en la neurona señalada en la imagen?",
+  "o": [
+   "Se liberan los neurotransmisores a la hendidura sináptica.",
+   "Existe una difusión de K+ hacía afuera de la célula.",
+   "Ingresa Na+ a la neurona a favor de la gradiente de concentración.",
+   "Se abren los canales de Ca++ permitiendo su ingreso a la célula."
+  ],
+  "a": 2,
+  "pepa": [
+   "Fase ascendente (de -55 a +30 mV) = despolarización: entra Na⁺."
+  ],
+  "exp": [
+   "La flecha señala la **fase ascendente** del potencial de acción: el potencial sube desde el umbral (**-55 mV**) hacia **+30 mV**. Es la **despolarización**, causada por la apertura de canales de Na⁺ dependientes de voltaje: el **Na⁺ ingresa** a la neurona a favor de su gradiente de concentración.",
+   "La salida de K⁺ corresponde a la fase descendente (repolarización) y la liberación de neurotransmisores ocurre en el terminal axónico, después de que el potencial de acción llega allí.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P23"
+  ],
+  "why": [
+   "La liberación de neurotransmisores ocurre en el terminal presináptico, tras la entrada de Ca²⁺; no explica la fase ascendente en el axón.",
+   "La salida de K⁺ produce la fase descendente (repolarización), no la ascendente.",
+   "",
+   "Los canales de Ca²⁺ dependientes de voltaje se abren en el terminal axónico; no son los responsables de la fase ascendente."
+  ],
+  "ficha": "Potencial de acción y sinapsis",
+  "img": "img/pb1-c1065.jpg",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1066",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Potencial de acción",
+  "ex": "final",
+  "q": "¿Cuál es el valor aproximado del potencial de reposo de una neurona?",
+  "o": [
+   "+30 mV",
+   "-70 mV",
+   "0 mV",
+   "-55 mV"
+  ],
+  "a": 1,
+  "pepa": [
+   "Potencial de reposo ≈ -70 mV; umbral ≈ -55 mV; pico ≈ +30 mV."
+  ],
+  "exp": [
+   "El potencial de reposo de una neurona es de unos **-70 mV**: el interior es más negativo que el exterior, por la bomba Na⁺/K⁺ y la mayor permeabilidad al K⁺ (canales de fuga).",
+   "El umbral (≈ -55 mV) es el valor de despolarización a partir del cual se abren suficientes canales de Na⁺ para disparar el potencial de acción, que llega a unos +30 mV.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es el valor aproximado del pico del potencial de acción.",
+   "",
+   "No es el valor de reposo: el interior de la célula en reposo es negativo.",
+   "Es el valor del umbral de disparo, no del reposo."
+  ],
+  "ficha": "Potencial de acción y sinapsis",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1067",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Potencial de acción",
+  "ex": "final",
+  "q": "Una neurona en reposo (-70 mV) recibe un estímulo débil que la lleva solo hasta -60 mV y no dispara un potencial de acción. ¿Cuál es la explicación?",
+  "o": [
+   "Los canales de K⁺ dependientes de voltaje se cerraron por completo",
+   "La bomba Na⁺/K⁺ dejó de funcionar y se perdieron los gradientes iónicos",
+   "No se alcanzó el umbral y no se abrieron suficientes canales de Na⁺",
+   "Los canales de Ca²⁺ dependientes de voltaje no se abrieron en el axón"
+  ],
+  "a": 2,
+  "pepa": [
+   "Potencial de acción = todo o nada: solo se dispara si se alcanza el umbral (≈ -55 mV)."
+  ],
+  "exp": [
+   "El potencial de acción es una respuesta de **todo o nada**: solo se dispara si la despolarización llega al **umbral (≈ -55 mV)**, porque entonces se abren suficientes **canales de Na⁺ dependientes de voltaje** y se genera un ciclo de retroalimentación positiva.",
+   "Un estímulo subumbral produce solo una despolarización local que se disipa.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "El cierre de los canales de K⁺ no explica que no se alcance el umbral: la causa es que no se abrieron suficientes canales de Na⁺.",
+   "La bomba Na⁺/K⁺ restablece los gradientes a largo plazo; no determina si un estímulo aislado dispara el potencial de acción.",
+   "",
+   "Los canales de Ca²⁺ participan en la liberación de neurotransmisores en el terminal axónico, no en el disparo del potencial de acción en el axón."
+  ],
+  "ficha": "Potencial de acción y sinapsis",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1068",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Potencial de acción",
+  "ex": "final",
+  "q": "La tetrodotoxina, presente en el pez globo, bloquea los canales de Na⁺ dependientes de voltaje. ¿Qué fase del potencial de acción se afectaría primero?",
+  "o": [
+   "Despolarización",
+   "Repolarización",
+   "Hiperpolarización",
+   "Potencial de reposo"
+  ],
+  "a": 0,
+  "pepa": [
+   "Bloquear canales de Na⁺ = no hay fase ascendente (no hay despolarización)."
+  ],
+  "exp": [
+   "La fase ascendente (**despolarización**) depende de la entrada de Na⁺ por canales dependientes de voltaje. Al bloquearlos, el estímulo no logra despolarizar la membrana lo suficiente y **no se genera el potencial de acción**.",
+   "Por eso la tetrodotoxina produce parálisis: las neuronas y las fibras musculares no pueden propagar potenciales de acción.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Depende de los canales de K⁺, que no son el blanco de la tetrodotoxina.",
+   "Es un descenso del potencial por debajo del reposo por salida prolongada de K⁺; depende de los canales de K⁺.",
+   "Lo mantienen la bomba Na⁺/K⁺ y los canales de fuga, no los canales de Na⁺ dependientes de voltaje."
+  ],
+  "ficha": "Potencial de acción y sinapsis",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1069",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "sub": "Sem 11 · Potencial de acción",
+  "ex": "final",
+  "q": "Cuando el potencial de acción llega al botón sináptico de la neurona presináptica, se abren canales dependientes de voltaje que permiten la entrada de un ion que desencadena la exocitosis de los neurotransmisores. ¿Cuál es?",
+  "o": [
+   "Na⁺",
+   "K⁺",
+   "Ca²⁺",
+   "Cl⁻"
+  ],
+  "a": 2,
+  "pepa": [
+   "Terminal presináptico: entra Ca²⁺ → exocitosis del neurotransmisor."
+  ],
+  "exp": [
+   "En el terminal presináptico, la despolarización abre **canales de Ca²⁺ dependientes de voltaje**. La entrada de **Ca²⁺** hace que las vesículas sinápticas se fusionen con la membrana y liberen el neurotransmisor por **exocitosis** hacia la hendidura sináptica.",
+   "Así se convierte la señal eléctrica en una señal química.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "El Na⁺ participa en la despolarización del axón, no en la fusión de las vesículas.",
+   "El K⁺ sale en la repolarización; no desencadena la exocitosis.",
+   "",
+   "El Cl⁻ participa en sinapsis inhibitorias postsinápticas, no en la liberación presináptica."
+  ],
+  "ficha": "Potencial de acción y sinapsis",
+  "sem": 11
+ },
+ {
+  "id": "pb1-c1072",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Citoesqueleto",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál componente del citoesqueleto está formado por polímeros estables de proteinas fibrosas, proporciona resistencia mecánica a la célula y forma parte de la lámina nuclear?",
+  "o": [
+   "Filamentos intermedios",
+   "Microfilamentos",
+   "Microtúbulos",
+   "Filamentos de actina"
+  ],
+  "a": 0,
+  "pepa": [
+   "Filamentos intermedios: estables, fibrosos, resistencia mecánica; incluyen las láminas nucleares."
+  ],
+  "exp": [
+   "Los **filamentos intermedios** están formados por **proteínas fibrosas** (queratinas, vimentina, neurofilamentos y **láminas nucleares**). Son los más **estables** del citoesqueleto y dan **resistencia mecánica** a la célula.",
+   "Las láminas nucleares forman la lámina que sostiene la envoltura nuclear por su cara interna.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P23"
+  ],
+  "why": [
+   "",
+   "Son de actina, delgados y dinámicos (se ensamblan y desensamblan rápido) y participan en el movimiento celular.",
+   "Son tubos de tubulina globular, muy dinámicos; no forman la lámina nuclear.",
+   "Es otro nombre de los microfilamentos; son dinámicos y no forman la lámina nuclear."
+  ],
+  "ficha": "Citoesqueleto",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1073",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Citoesqueleto",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué proteína del citoesqueleto están presentes en los flagelos de los espermatozoides?",
+  "o": [
+   "Queratina",
+   "Tubulina",
+   "Actina",
+   "Miosina"
+  ],
+  "a": 1,
+  "pepa": [
+   "Flagelos y cilios = microtúbulos de tubulina (axonema 9+2)."
+  ],
+  "exp": [
+   "Los **flagelos** (como el del espermatozoide) y los cilios tienen un eje central, el **axonema**, formado por **microtúbulos de tubulina** en disposición 9 pares periféricos + 2 centrales (9+2). La **dineína** del axonema genera el deslizamiento que produce el batido.",
+   "Si falla la dineína del axonema (síndrome de Kartagener), los espermatozoides son inmóviles.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P24"
+  ],
+  "why": [
+   "Es un filamento intermedio de las células epiteliales; no forma el flagelo.",
+   "",
+   "Forma microfilamentos y participa en el movimiento por seudópodos, no en el axonema del flagelo.",
+   "Es una proteína motora asociada a la actina, propia de la contracción muscular; no forma el axonema."
+  ],
+  "ficha": "Citoesqueleto",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1074",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Citoesqueleto",
+  "ex": "final",
+  "real": true,
+  "q": "La Giardia lamblia es un protozoario que se moviliza a través de flagelos, los cuales se desplazan habitualmente con movimientos ondulantes. ¿Qué proteína del citoesqueleto constituye estas estructuras?",
+  "o": [
+   "Dineína",
+   "Actina",
+   "Tubulina",
+   "Queratina"
+  ],
+  "a": 2,
+  "pepa": [
+   "Flagelo = microtúbulos de tubulina; la dineína es solo el motor."
+  ],
+  "exp": [
+   "Los flagelos eucariotas están formados por **microtúbulos de tubulina** organizados en el axonema (9+2). Giardia es un protozoario eucariota, así que su flagelo tiene esta misma estructura.",
+   "La **dineína** es la proteína motora que permite el batido, pero no es la proteína que constituye la estructura.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P25"
+  ],
+  "why": [
+   "Es una proteína motora asociada a los microtúbulos que genera el deslizamiento; no es la proteína estructural del flagelo.",
+   "Forma microfilamentos, que no constituyen el flagelo.",
+   "",
+   "Es un filamento intermedio propio de células epiteliales."
+  ],
+  "ficha": "Citoesqueleto",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1075",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Citoesqueleto",
+  "ex": "final",
+  "q": "En el transporte axonal anterógrado, las vesículas con neurotransmisores se desplazan desde el soma hacia el terminal del axón. ¿Qué proteína motora las transporta sobre los microtúbulos?",
+  "o": [
+   "Dineína",
+   "Miosina II",
+   "Queratina",
+   "Cinesina"
+  ],
+  "a": 3,
+  "pepa": [
+   "Cinesina: hacia el extremo (+) (periferia). Dineína: hacia el extremo (−) (centro)."
+  ],
+  "exp": [
+   "La **cinesina** se desplaza sobre los **microtúbulos** hacia su extremo **positivo (+)**, que en el axón está en el terminal: es el transporte **anterógrado**. Usa ATP para dar sus «pasos».",
+   "La **dineína** va en sentido contrario, hacia el extremo negativo (−), cerca del centrosoma: es el transporte **retrógrado**.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Transporta en sentido retrógrado, del terminal hacia el soma.",
+   "Es el motor de los filamentos de actina (contracción muscular), no de los microtúbulos.",
+   "Es un filamento intermedio estructural, no una proteína motora.",
+   ""
+  ],
+  "ficha": "Citoesqueleto",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1076",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Citoesqueleto",
+  "ex": "final",
+  "q": "Un varón de 30 años consulta por infertilidad. Tiene antecedente de sinusitis crónica y bronquiectasias, y una radiografía de tórax muestra el corazón en el lado derecho (situs inversus). El espermatograma revela espermatozoides inmóviles. ¿Qué estructura celular está alterada?",
+  "o": [
+   "Los filamentos intermedios de queratina del citoesqueleto",
+   "El axonema de cilios y flagelos (microtúbulos y dineína)",
+   "Los microfilamentos de actina del citoesqueleto cortical",
+   "Los sarcómeros de actina y miosina del músculo esquelético"
+  ],
+  "a": 1,
+  "pepa": [
+   "Kartagener = discinesia ciliar primaria: defecto de la dineína del axonema (cilios y flagelos inmóviles)."
+  ],
+  "exp": [
+   "La combinación de **sinusitis + bronquiectasias + situs inversus**, con infertilidad por espermatozoides inmóviles, corresponde al **síndrome de Kartagener**, una **discinesia ciliar primaria**: falla la **dineína** del **axonema** (microtúbulos 9+2) y los cilios y flagelos no se mueven.",
+   "Sin movimiento ciliar no se depura el moco (infecciones respiratorias), el embrión no rota de forma correcta (situs inversus) y el espermatozoide no se desplaza.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Dan resistencia mecánica; sus defectos producen enfermedades como la epidermólisis ampollosa simple, no inmovilidad de cilios.",
+   "",
+   "Participan en el movimiento por seudópodos y en la contracción, no en el batido de cilios y flagelos.",
+   "Los sarcómeros son la unidad contráctil del músculo; no explican la inmovilidad de cilios y flagelos."
+  ],
+  "ficha": "Citoesqueleto",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1077",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Citoesqueleto",
+  "ex": "final",
+  "q": "En la citocinesis de una célula animal se forma un surco de segmentación que estrangula la célula. ¿Qué estructura es responsable?",
+  "o": [
+   "Un anillo contráctil de actina y miosina II",
+   "Una placa celular formada por vesículas del Golgi",
+   "Un huso de microtúbulos no cinetocóricos",
+   "Una red de filamentos intermedios de queratina"
+  ],
+  "a": 0,
+  "pepa": [
+   "Célula animal: anillo contráctil de actina + miosina II. Célula vegetal: placa celular."
+  ],
+  "exp": [
+   "Bajo la membrana, en el plano ecuatorial, se ensambla un **anillo contráctil de actina y miosina II**. Al contraerse (como un cordón de bolsa) forma el **surco de segmentación** y divide el citoplasma en dos células hijas.",
+   "En las células vegetales no hay surco: vesículas del Golgi construyen una placa celular que da origen a la nueva pared.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "La placa celular se forma en células vegetales, que tienen pared.",
+   "Los microtúbulos no cinetocóricos alargan la célula en la anafase, pero no estrangulan el citoplasma.",
+   "Los filamentos intermedios dan resistencia mecánica; no forman el anillo contráctil."
+  ],
+  "ficha": "Citoesqueleto",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1080",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Contracción muscular",
+  "ex": "final",
+  "real": true,
+  "q": "Durante la contracción muscular, ¿A cuál de las siguientes proteínas se une el calcio liberado del retículo sarcoplásmico?",
+  "o": [
+   "Troponina",
+   "Tropomiosina",
+   "Actina",
+   "Miosina"
+  ],
+  "a": 0,
+  "pepa": [
+   "Ca²⁺ se une a la troponina (subunidad C)."
+  ],
+  "exp": [
+   "Cuando llega el potencial de acción, el retículo sarcoplasmático libera Ca²⁺ al citosol. El Ca²⁺ se une a la **troponina** (subunidad TnC), que está en el filamento delgado junto con la tropomiosina.",
+   "Ese cambio de forma de la troponina mueve a la **tropomiosina** y deja al descubierto los sitios de unión de la actina.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P25"
+  ],
+  "why": [
+   "",
+   "Es la proteína que tapa los sitios de unión; se desplaza como consecuencia, pero no une el Ca²⁺.",
+   "Forma el filamento delgado y tiene los sitios de unión a la miosina, pero no une el Ca²⁺ regulador.",
+   "Forma el filamento grueso; su cabeza une actina y ATP, no el Ca²⁺ liberado del retículo."
+  ],
+  "ficha": "Contracción muscular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1081",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Contracción muscular",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál es la unidad funcional básica de contracción en la fibra muscular esquelética?",
+  "o": [
+   "Miofibrilla",
+   "Filamento de actina",
+   "Sarcómero",
+   "Retículo sarcoplasmático"
+  ],
+  "a": 2,
+  "pepa": [
+   "Sarcómero: de línea Z a línea Z; es la unidad contráctil."
+  ],
+  "exp": [
+   "El **sarcómero** es la unidad funcional de contracción: va de una **línea Z** a la siguiente y contiene los filamentos delgados (actina) y gruesos (miosina). Al contraerse, los filamentos se deslizan y el sarcómero se acorta.",
+   "Una miofibrilla es una cadena de sarcómeros en serie, y la fibra muscular contiene muchas miofibrillas.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P26"
+  ],
+  "why": [
+   "Es una cadena de sarcómeros; la unidad básica es el sarcómero.",
+   "Es solo un componente del sarcómero.",
+   "",
+   "Almacena y libera Ca²⁺; no es la unidad contráctil."
+  ],
+  "ficha": "Contracción muscular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1082",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Contracción muscular",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes eventos observamos en la relajación del músculo?",
+  "o": [
+   "Los sitios activos de la actina quedan expuestos",
+   "El ADP y Pi se liberan de las cabezas de miosina",
+   "Se lleva a cabo el golpe de potencia",
+   "El Ca++ retorna al retículo sarcoplasmático"
+  ],
+  "a": 3,
+  "pepa": [
+   "Relajación: el Ca²⁺ vuelve al retículo sarcoplasmático (bomba SERCA)."
+  ],
+  "exp": [
+   "Cuando cesa el estímulo nervioso, el **Ca²⁺ es devuelto al retículo sarcoplasmático** por bombas **SERCA** (transporte activo primario). Al bajar el Ca²⁺ del citosol, la troponina lo suelta, la tropomiosina vuelve a tapar los sitios de la actina y el músculo se relaja.",
+   "Los otros tres eventos ocurren durante la contracción.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P26"
+  ],
+  "why": [
+   "Quedan expuestos cuando el Ca²⁺ se une a la troponina, es decir, en la contracción.",
+   "La liberación de ADP y Pi acompaña al golpe de potencia, que es parte de la contracción.",
+   "El golpe de potencia es el paso de la contracción en que la cabeza de miosina desliza la actina.",
+   ""
+  ],
+  "ficha": "Contracción muscular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1083",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Contracción muscular",
+  "ex": "final",
+  "q": "Durante la contracción de un sarcómero del músculo esquelético, ¿qué ocurre con los filamentos y con las bandas?",
+  "o": [
+   "Los filamentos de actina y de miosina se acortan y la banda A se reduce",
+   "Los filamentos gruesos se pliegan hacia las líneas Z y se acorta la banda A",
+   "Los filamentos delgados se deslizan sobre los gruesos y las líneas Z se acercan",
+   "El retículo sarcoplasmático se contrae y acorta el sarcómero en toda su longitud"
+  ],
+  "a": 2,
+  "pepa": [
+   "Modelo de deslizamiento: los filamentos no se acortan; la banda I y la zona H se reducen; la banda A no cambia."
+  ],
+  "exp": [
+   "Según el **modelo de deslizamiento de filamentos**, los filamentos delgados (actina) se **deslizan** sobre los gruesos (miosina) gracias a los ciclos de puentes cruzados y las **líneas Z se acercan**. Los filamentos **no cambian de longitud**.",
+   "Por eso la **banda I** y la **zona H** se acortan, mientras que la **banda A** (longitud de los filamentos gruesos) se mantiene constante.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Los filamentos no se acortan, solo se deslizan.",
+   "Los filamentos gruesos no se pliegan: son los delgados los que se deslizan hacia el centro del sarcómero.",
+   "",
+   "El retículo sarcoplasmático almacena Ca²⁺; no se contrae ni acorta el sarcómero."
+  ],
+  "ficha": "Contracción muscular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1084",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Contracción muscular",
+  "ex": "final",
+  "q": "En un músculo esquelético relajado, ¿qué impide que las cabezas de miosina se unan a la actina?",
+  "o": [
+   "La ausencia de ATP en la cabeza de miosina, que la deja sin energía",
+   "La tropomiosina, que cubre los sitios de unión de la actina",
+   "La troponina, que se une a la miosina y la mantiene separada",
+   "El Ca²⁺ del sarcoplasma, que bloquea los sitios de unión"
+  ],
+  "a": 1,
+  "pepa": [
+   "Reposo: la tropomiosina tapa los sitios de unión de la actina; el Ca²⁺ la desplaza (vía troponina)."
+  ],
+  "exp": [
+   "En reposo (con poco Ca²⁺ en el citosol), la **tropomiosina** cubre los **sitios de unión a la miosina** de la actina, de modo que no se forman puentes cruzados.",
+   "Al liberarse Ca²⁺ del retículo sarcoplasmático, este se une a la troponina, que desplaza a la tropomiosina y descubre los sitios.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "En un músculo relajado hay ATP unido o hidrolizado en la miosina; lo que regula la unión es el nivel de Ca²⁺.",
+   "",
+   "La troponina está en el filamento delgado y une Ca²⁺, no miosina.",
+   "El Ca²⁺ no bloquea: permite la unión, al desplazar a la tropomiosina."
+  ],
+  "ficha": "Contracción muscular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1087",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Matriz extracelular y pared celular",
+  "ex": "final",
+  "real": true,
+  "q": "Los lipopéptidos son antifúngicos que inhiben la sintesis de la pared celular de los hongos. ¿Cuál de las siguientes moléculas se verá afectada por la acción de este fármaco?",
+  "o": [
+   "Peptidoglicano",
+   "Celulosa",
+   "Quitina",
+   "Proteoglicano"
+  ],
+  "a": 2,
+  "pepa": [
+   "Pared del hongo: quitina y β-glucanos (el peptidoglicano es bacteriano; la celulosa, vegetal)."
+  ],
+  "exp": [
+   "La pared celular de los **hongos** está formada sobre todo por **quitina** y **β-glucanos**, junto con manoproteínas. Entre las alternativas, la **quitina** es el único componente propio de la pared fúngica, y es la clave oficial de este examen.",
+   "Matiz: los lipopéptidos antifúngicos reales (**equinocandinas**, como la caspofungina y la micafungina) bloquean la síntesis de **β-1,3-glucano**, no la de quitina. Aun así, la única alternativa que corresponde a la pared del hongo es la quitina.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P28"
+  ],
+  "why": [
+   "Forma la pared de las bacterias, no la de los hongos.",
+   "Forma la pared de las células vegetales.",
+   "",
+   "Los proteoglicanos son componentes de la matriz extracelular animal."
+  ],
+  "ficha": "Matriz extracelular y pared celular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1088",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Matriz extracelular y pared celular",
+  "ex": "final",
+  "real": true,
+  "q": "El sindrome de Ehlers-Danlos se caracteriza por una hiperelasticidad dérmica y una fragilidad tisular generalizada. Esta enfermedad es causada por una mutación en el gen COL3A1 que genera una falla en la sintesis de la proteina encargada de dar estructura, firmeza y elasticidad a la piel. ¿Qué componente de la MEC se verá afectado en esta enfermedad?",
+  "o": [
+   "Fibronectina",
+   "Glucosaminoglucanos",
+   "Colágeno",
+   "Proteoglucanos"
+  ],
+  "a": 2,
+  "pepa": [
+   "COL3A1 = gen del colágeno tipo III → síndrome de Ehlers-Danlos."
+  ],
+  "exp": [
+   "**COL3A1** es el gen del **colágeno tipo III**. El colágeno es la proteína fibrosa más abundante de la MEC y da **resistencia y firmeza** a la piel, los vasos y los órganos; si falla, hay hiperelasticidad y fragilidad de los tejidos.",
+   "El gen lo dice todo: la sigla COL indica colágeno.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P27"
+  ],
+  "why": [
+   "Une las células con la MEC; su gen es FN1, no COL3A1.",
+   "Son cadenas de polisacáridos que retienen agua y dan hidratación, no la firmeza de la piel.",
+   "",
+   "Son proteína más glucosaminoglucanos que hidratan y amortiguan la MEC; su gen no es COL3A1."
+  ],
+  "ficha": "Matriz extracelular y pared celular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1089",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Matriz extracelular y pared celular",
+  "ex": "final",
+  "q": "Un marinero que lleva meses sin consumir frutas ni verduras consulta por encías que sangran, equimosis y mala cicatrización de heridas. ¿Qué componente de la matriz extracelular está alterado?",
+  "o": [
+   "La elastina, por falta de síntesis del aminoácido glicina",
+   "Los proteoglucanos, por falta de sulfatación de sus cadenas",
+   "La fibronectina, por falta de unión a las integrinas celulares",
+   "El colágeno, por falta de hidroxilación de prolina y lisina"
+  ],
+  "a": 3,
+  "pepa": [
+   "Vitamina C = cofactor de la hidroxilación de prolina y lisina → colágeno estable (escorbuto)."
+  ],
+  "exp": [
+   "El cuadro corresponde a **escorbuto** (déficit de **vitamina C**). La vitamina C es cofactor de las enzimas que **hidroxilan prolina y lisina** del procolágeno; sin esa modificación, la triple hélice del **colágeno** es inestable.",
+   "El colágeno defectuoso debilita los vasos y la encía (sangrado) y retrasa la cicatrización.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "La elastina no depende de la vitamina C para su síntesis, y el problema del escorbuto no es la glicina.",
+   "La sulfatación de los glucosaminoglucanos no es la vía alterada por la falta de vitamina C.",
+   "La fibronectina une la célula a la MEC; su unión a integrinas no depende de la vitamina C.",
+   ""
+  ],
+  "ficha": "Matriz extracelular y pared celular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1090",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Matriz extracelular y pared celular",
+  "ex": "final",
+  "q": "¿Cuál es el principal componente estructural de la pared celular de las células vegetales?",
+  "o": [
+   "Celulosa",
+   "Quitina",
+   "Peptidoglicano",
+   "Colágeno"
+  ],
+  "a": 0,
+  "pepa": [
+   "Pared vegetal = celulosa; hongos = quitina; bacterias = peptidoglicano."
+  ],
+  "exp": [
+   "La pared celular vegetal está formada sobre todo por **celulosa**, un polímero de glucosa con enlaces β-1,4 organizado en microfibrillas, junto con hemicelulosa y pectinas. Da rigidez y protege contra la lisis osmótica.",
+   "Quitina: hongos y artrópodos. Peptidoglicano: bacterias. Colágeno: MEC animal.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Forma la pared de los hongos y el exoesqueleto de los artrópodos.",
+   "Forma la pared de las bacterias.",
+   "Es una proteína de la matriz extracelular animal."
+  ],
+  "ficha": "Matriz extracelular y pared celular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1091",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Matriz extracelular y pared celular",
+  "ex": "final",
+  "q": "La penicilina mata a las bacterias en crecimiento porque inhibe la formación de los enlaces cruzados de un polímero de su pared celular. ¿Cuál es?",
+  "o": [
+   "Celulosa",
+   "Quitina",
+   "Ácido hialurónico",
+   "Peptidoglicano"
+  ],
+  "a": 3,
+  "pepa": [
+   "β-lactámicos (penicilina) bloquean los enlaces cruzados del peptidoglicano bacteriano."
+  ],
+  "exp": [
+   "Los antibióticos **β-lactámicos** (penicilinas, cefalosporinas) inhiben las transpeptidasas que forman los **enlaces cruzados del peptidoglicano**. La pared queda débil y la bacteria se lisa por presión osmótica.",
+   "Como las células humanas no tienen pared ni peptidoglicano, estos fármacos son selectivos para las bacterias.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es el polímero de la pared de las plantas.",
+   "Es el polímero de la pared de los hongos.",
+   "Es un glucosaminoglucano de la matriz extracelular animal.",
+   ""
+  ],
+  "ficha": "Matriz extracelular y pared celular",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1093",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Uniones intercelulares",
+  "ex": "final",
+  "real": true,
+  "q": "Los hemidesmosomas son uniones intercelulares que unen las células epiteliales a la lámina basal. ¿A qué tipo de componente del citoesqueleto está asociada esta unión?",
+  "o": [
+   "Microfilamentos",
+   "Microtúbulos",
+   "Filamentos intermedios",
+   "Filamentos de actina"
+  ],
+  "a": 2,
+  "pepa": [
+   "Desmosomas y hemidesmosomas → filamentos intermedios (queratina)."
+  ],
+  "exp": [
+   "Los **hemidesmosomas** anclan la célula epitelial a la **lámina basal** mediante **integrinas** y se asocian a **filamentos intermedios** (queratina). Dan resistencia mecánica al epitelio.",
+   "Los desmosomas, que unen célula con célula, también se asocian a filamentos intermedios; las uniones adherentes y las adhesiones focales se asocian a filamentos de actina.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P30"
+  ],
+  "why": [
+   "Los microfilamentos (actina) se asocian a las uniones adherentes y a las adhesiones focales.",
+   "Los microtúbulos no se asocian a las uniones de anclaje.",
+   "",
+   "Son los microfilamentos; se asocian a las uniones adherentes."
+  ],
+  "ficha": "Uniones intercelulares",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1094",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Uniones intercelulares",
+  "ex": "final",
+  "real": true,
+  "q": "En el aparato reproductor femenino existen proteínas que forman canales entre células en contacto. Estos canales juegan un papel relevante en el desarrollo de las células permitiendo la comunicación entre el ovocito y otras células para la detención meiótica. El paso de ciertas moléculas entre las células promueve la coordinación de respuestas metabólicas. ¿Qué unión intercelular está implicada según lo descrito?",
+  "o": [
+   "Hendidura",
+   "Estrechas",
+   "Desmosomas",
+   "Adherentes"
+  ],
+  "a": 0,
+  "pepa": [
+   "Uniones de hendidura (gap) = conexinas; canales que comunican el citoplasma de células vecinas."
+  ],
+  "exp": [
+   "Las **uniones de hendidura** (comunicantes o *gap*) están formadas por **conexinas**: seis conexinas forman un **conexón**, y dos conexones alineados forman un canal que conecta los citoplasmas de células vecinas. Permiten el paso de iones y moléculas pequeñas (AMPc, Ca²⁺).",
+   "En el folículo, estos canales conectan el ovocito con las células de la granulosa y ayudan a mantener la detención meiótica del ovocito.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P28"
+  ],
+  "why": [
+   "",
+   "Sellan el espacio entre células; no forman canales de comunicación.",
+   "Son uniones de anclaje que dan resistencia mecánica.",
+   "Anclan células vecinas mediante cadherinas y actina."
+  ],
+  "ficha": "Uniones intercelulares",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1095",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Uniones intercelulares",
+  "ex": "final",
+  "q": "Las células del miocardio propagan el impulso eléctrico de una célula a otra casi de forma instantánea. ¿Qué tipo de unión intercelular lo permite?",
+  "o": [
+   "Uniones estrechas (ocluyentes)",
+   "Uniones de hendidura (comunicantes)",
+   "Desmosomas (máculas adherentes)",
+   "Hemidesmosomas (anclaje a la lámina basal)"
+  ],
+  "a": 1,
+  "pepa": [
+   "Uniones de hendidura (conexinas) = paso de iones entre células; en el miocardio, discos intercalares."
+  ],
+  "exp": [
+   "En los **discos intercalares** del miocardio, las **uniones de hendidura** (conexones de **conexinas**) dejan pasar iones de una célula a otra, de modo que el potencial de acción se propaga y el corazón se contrae como una unidad.",
+   "Los desmosomas, también presentes en los discos intercalares, aportan la resistencia mecánica, pero no permiten el paso de iones.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Sellan el espacio entre células; no permiten el paso de iones entre ellas.",
+   "",
+   "Unen mecánicamente a las células; no forman canales.",
+   "Unen la célula a la lámina basal, no a otra célula."
+  ],
+  "ficha": "Uniones intercelulares",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1096",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Sem 12 · Uniones intercelulares",
+  "ex": "final",
+  "q": "Una mujer de 45 años presenta ampollas flácidas en la piel y en la mucosa oral. La biopsia muestra pérdida de la adhesión entre queratinocitos, con autoanticuerpos contra desmogleínas, que son un tipo de cadherina. ¿Qué unión intercelular está afectada?",
+  "o": [
+   "Uniones estrechas",
+   "Uniones de hendidura",
+   "Desmosomas",
+   "Hemidesmosomas"
+  ],
+  "a": 2,
+  "pepa": [
+   "Pénfigo vulgar: anticuerpos contra desmogleínas (cadherinas de los desmosomas) → acantólisis."
+  ],
+  "exp": [
+   "El cuadro corresponde a un **pénfigo vulgar**: autoanticuerpos contra las **desmogleínas**, **cadherinas** de los **desmosomas**, que unen entre sí a los queratinocitos. Al perderse esa adhesión (**acantólisis**) se forman ampollas intraepidérmicas.",
+   "Los desmosomas se anclan a los filamentos intermedios de queratina y dan resistencia mecánica al epitelio.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Están formadas por ocludinas y claudinas y sellan el espacio entre células; no son el blanco de los anticuerpos descritos.",
+   "Están formadas por conexinas y permiten el paso de iones; no contienen desmogleínas.",
+   "",
+   "Unen la célula a la lámina basal mediante integrinas; se afectan en el penfigoide ampolloso, no en el pénfigo."
+  ],
+  "ficha": "Uniones intercelulares",
+  "sem": 12
+ },
+ {
+  "id": "pb1-c1099",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Glucólisis y fermentación",
+  "ex": "final",
+  "real": true,
+  "q": "Para que el piruvato se convierta en lactato en la fermentación láctica, ¿de dónde proviene el NADH necesario para esta reacción?",
+  "o": [
+   "De la glucólisis",
+   "Del ciclo de Krebs",
+   "De las lanzaderas",
+   "De la oxidación del piruvato"
+  ],
+  "a": 0,
+  "pepa": [
+   "El NADH que reduce el piruvato a lactato viene de la glucólisis."
+  ],
+  "exp": [
+   "En la fermentación láctica, la **lactato deshidrogenasa** reduce el piruvato a lactato usando el **NADH producido en la glucólisis** (en el paso de la gliceraldehído-3-fosfato deshidrogenasa). Así se regenera NAD⁺ y la glucólisis puede continuar.",
+   "Todo ocurre en el citosol: no participan la mitocondria, el ciclo de Krebs ni la oxidación del piruvato.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P31"
+  ],
+  "why": [
+   "",
+   "Ocurre en la matriz mitocondrial y depende de que la cadena respiratoria reoxide el NADH; no participa en la fermentación.",
+   "Llevan electrones del NADH citosólico a la mitocondria para la respiración, no a la fermentación.",
+   "La oxidación del piruvato ocurre en la mitocondria y consume el piruvato; en la fermentación el piruvato se reduce."
+  ],
+  "ficha": "Glucólisis y fermentación",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1100",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Glucólisis y fermentación",
+  "ex": "final",
+  "real": true,
+  "q": "¿En cuál de las siguientes etapas de la glucólisis la célula produce ATP?",
+  "o": [
+   "En la isomerización de la glucosa-6-fosfato a fructosa-6-fosfato",
+   "En la transferencia de un grupo fosfato del fosfoenolpiruvato al ADP",
+   "En la fosforilación de la glucosa a glucosa-6-fosfato",
+   "En la transferencia de un grupo fosfato del ATP a la fructosa-6-fosfato"
+  ],
+  "a": 1,
+  "pepa": [
+   "Fase de inversión: gasta 2 ATP. Fase de beneficio: produce 4 ATP (1,3-BPG → 3-PG y PEP → piruvato)."
+  ],
+  "exp": [
+   "En la glucólisis hay una **fase de inversión**, donde se **gastan 2 ATP** (hexocinasa: glucosa → G6P; fosfofructocinasa-1: F6P → F1,6BP), y una **fase de beneficio**, donde se **producen 4 ATP** por fosforilación a nivel de sustrato. Uno de esos pasos es la transferencia del fosfato del **fosfoenolpiruvato** al **ADP** (piruvato cinasa).",
+   "Rendimiento neto: 4 − 2 = **2 ATP** por glucosa.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P32"
+  ],
+  "why": [
+   "La isomerización es un reordenamiento de la molécula; no gasta ni produce ATP.",
+   "",
+   "Es la primera fosforilación (hexocinasa) y consume un ATP.",
+   "Es la reacción de la fosfofructocinasa-1: transfiere un fosfato desde el ATP, o sea, consume ATP."
+  ],
+  "ficha": "Glucólisis y fermentación",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1101",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Glucólisis y fermentación",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de las siguientes afirmaciones es una diferencia entre la fermentación y la respiración celular?",
+  "o": [
+   "Solo la respiración celular oxida glucosa",
+   "El FAD+ se reduce en la respiración celular pero no en la fermentación.",
+   "La fermentación, pero no la respiración celular, es un ejemplo de catabolismo",
+   "El NAD+ funciona como un agente oxidante solo en la respiración celular"
+  ],
+  "a": 1,
+  "pepa": [
+   "FAD⁺ se reduce a FADH₂ en el ciclo de Krebs; la fermentación solo usa NAD⁺."
+  ],
+  "exp": [
+   "En la **respiración celular** el FAD⁺ se reduce a **FADH₂** (por ejemplo, en el paso succinato → fumarato del ciclo de Krebs). En la **fermentación** solo participan la glucólisis y la reducción del piruvato con NADH: no hay ciclo de Krebs ni se forma FADH₂.",
+   "Ambas son catabolismo, ambas parten de la glucosa que se oxida en la glucólisis y en ambas el NAD⁺ actúa como agente oxidante.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P29"
+  ],
+  "why": [
+   "La glucosa se oxida en la glucólisis, que es el inicio común de la fermentación y la respiración.",
+   "",
+   "Ambos procesos son catabolismo (degradan moléculas para obtener energía).",
+   "El NAD⁺ es agente oxidante también en la glucólisis, y por eso en la fermentación."
+  ],
+  "ficha": "Glucólisis y fermentación",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1102",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Glucólisis y fermentación",
+  "ex": "final",
+  "q": "¿Cuál es el rendimiento neto de ATP de la glucólisis por cada molécula de glucosa?",
+  "o": [
+   "4 ATP",
+   "30 ATP",
+   "0 ATP",
+   "2 ATP"
+  ],
+  "a": 3,
+  "pepa": [
+   "Glucólisis: gasta 2 ATP, produce 4 → neto 2 ATP (+ 2 NADH + 2 piruvato)."
+  ],
+  "exp": [
+   "La glucólisis **gasta 2 ATP** en la fase de inversión y **produce 4 ATP** en la fase de beneficio, por lo que el rendimiento **neto es de 2 ATP** por glucosa, además de 2 NADH y 2 piruvato.",
+   "La mayor parte del ATP de la célula se obtiene después, en la fosforilación oxidativa mitocondrial.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es el ATP producido en total (rendimiento bruto), sin restar los 2 ATP que se consumen.",
+   "Es un valor cercano al rendimiento de toda la respiración aeróbica, no al de la glucólisis.",
+   "Sí hay ganancia neta: 2 ATP.",
+   ""
+  ],
+  "ficha": "Glucólisis y fermentación",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1103",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Glucólisis y fermentación",
+  "ex": "final",
+  "q": "Un velocista de 100 metros acumula lactato en sus músculos. ¿Qué enzima convierte el piruvato en lactato y regenera NAD⁺?",
+  "o": [
+   "Lactato deshidrogenasa",
+   "Piruvato deshidrogenasa",
+   "Piruvato cinasa",
+   "Hexocinasa"
+  ],
+  "a": 0,
+  "pepa": [
+   "Piruvato + NADH → lactato + NAD⁺ (lactato deshidrogenasa), en el citosol."
+  ],
+  "exp": [
+   "La **lactato deshidrogenasa (LDH)** reduce el piruvato a **lactato** usando NADH, y así regenera el **NAD⁺** que necesita la glucólisis cuando el aporte de oxígeno es insuficiente.",
+   "Es la vía de obtención rápida de ATP en esfuerzos cortos e intensos.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Oxida el piruvato a acetil-CoA en la mitocondria; no produce lactato.",
+   "Forma piruvato a partir de fosfoenolpiruvato y genera ATP; es una enzima de la glucólisis.",
+   "Fosforila la glucosa a glucosa-6-fosfato, el primer paso de la glucólisis."
+  ],
+  "ficha": "Glucólisis y fermentación",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1104",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Glucólisis y fermentación",
+  "ex": "final",
+  "q": "En ausencia de oxígeno, las levaduras realizan fermentación alcohólica. ¿Cuáles son los productos finales que se obtienen a partir del piruvato?",
+  "o": [
+   "Lactato y CO₂",
+   "Acetil-CoA y NADH",
+   "Etanol y CO₂",
+   "Etanol y lactato"
+  ],
+  "a": 2,
+  "pepa": [
+   "Fermentación alcohólica: piruvato → acetaldehído (+ CO₂) → etanol (regenera NAD⁺)."
+  ],
+  "exp": [
+   "En la **fermentación alcohólica** el piruvato se descarboxila a acetaldehído (liberando **CO₂**) y este se reduce a **etanol** con el NADH, que se reoxida a NAD⁺. Así la glucólisis puede continuar sin oxígeno.",
+   "Es la base de la fabricación de cerveza, vino y pan (el CO₂ hace subir la masa).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "El lactato es el producto de la fermentación láctica, que no ocurre en levaduras.",
+   "Es el resultado de la oxidación del piruvato en presencia de oxígeno, no de la fermentación.",
+   "",
+   "No se forman a la vez: cada tipo de fermentación genera un solo producto de reducción final."
+  ],
+  "ficha": "Glucólisis y fermentación",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1106",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Piruvato y ciclo de Krebs",
+  "ex": "final",
+  "q": "Por cada vuelta del ciclo de Krebs (una molécula de acetil-CoA), ¿cuáles son los productos principales?",
+  "o": [
+   "1 NADH, 3 FADH₂, 2 ATP (o GTP) y 3 CO₂",
+   "3 NADH, 1 FADH₂, 1 ATP (o GTP) y 2 CO₂",
+   "2 NADH, 2 FADH₂, 4 ATP y 1 CO₂",
+   "4 NADH, 0 FADH₂, 1 ATP (o GTP) y 2 CO₂"
+  ],
+  "a": 1,
+  "pepa": [
+   "Una vuelta del ciclo de Krebs: 3 NADH + 1 FADH₂ + 1 ATP/GTP + 2 CO₂."
+  ],
+  "exp": [
+   "Por cada acetil-CoA, el ciclo de Krebs produce **3 NADH**, **1 FADH₂**, **1 ATP (o GTP)** por fosforilación a nivel de sustrato y **2 CO₂**.",
+   "Como cada glucosa genera 2 acetil-CoA, se necesitan 2 vueltas del ciclo y se duplican estas cantidades.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Invierte las proporciones de NADH y FADH₂: se producen 3 NADH y 1 FADH₂.",
+   "",
+   "No coincide con ninguna vuelta del ciclo: se producen 2 CO₂ y 1 ATP (o GTP).",
+   "Se produce 1 FADH₂ por vuelta y solo 3 NADH."
+  ],
+  "ficha": "Oxidación del piruvato y ciclo de Krebs",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1107",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Piruvato y ciclo de Krebs",
+  "ex": "final",
+  "q": "Un lactante con retraso del desarrollo y acidosis láctica presenta un déficit hereditario del complejo piruvato deshidrogenasa. ¿Por qué se acumula lactato?",
+  "o": [
+   "El piruvato que no puede entrar al ciclo de Krebs se reduce a lactato",
+   "La glucólisis se detiene y el lactato se acumula",
+   "El ciclo de Krebs produce lactato en exceso",
+   "La cadena transportadora de electrones genera lactato como producto"
+  ],
+  "a": 0,
+  "pepa": [
+   "PDH deficiente → el piruvato se acumula → la lactato deshidrogenasa lo convierte en lactato (acidosis láctica)."
+  ],
+  "exp": [
+   "El complejo **piruvato deshidrogenasa** convierte el piruvato en **acetil-CoA**, que entra al ciclo de Krebs. Si falla, el piruvato se **acumula** y la **lactato deshidrogenasa** lo reduce a **lactato**, lo que causa **acidosis láctica**.",
+   "Además, se produce menos ATP aeróbico, y los tejidos con más demanda (como el cerebro) son los más afectados.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "La glucólisis continúa, incluso aumenta; el problema está en el paso posterior.",
+   "El ciclo de Krebs no produce lactato: recibe menos acetil-CoA.",
+   "La cadena transportadora de electrones no produce lactato; este se forma por reducción del piruvato en el citosol."
+  ],
+  "ficha": "Oxidación del piruvato y ciclo de Krebs",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1108",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Cadena transportadora de electrones",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes cambios ocurre cuando los electrones fluyen a lo largo de la cadena transportadora de electrones en las mitocondrias?",
+  "o": [
+   "El ATP se desfosforila",
+   "Se reduce el FAD+ a FADH2",
+   "Los NADH se oxida a NAD+",
+   "El complejo II bombea protones"
+  ],
+  "a": 2,
+  "pepa": [
+   "En la CTE el NADH se oxida a NAD⁺ y el FADH₂ a FAD. Bombean H⁺ los complejos I, III y IV (no el II)."
+  ],
+  "exp": [
+   "En la **cadena transportadora de electrones (CTE)** los transportadores se **oxidan**: el **NADH** cede sus electrones al complejo I y se **oxida a NAD⁺**, y el FADH₂ los cede al complejo II y se oxida a FAD. Los electrones llegan finalmente al O₂, que se reduce a agua.",
+   "Solo los complejos **I, III y IV bombean protones** hacia el espacio intermembrana; el complejo II **no bombea**.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P34"
+  ],
+  "why": [
+   "El ATP no se desfosforila en la CTE: la ATP sintasa lo sintetiza con la energía del gradiente de protones.",
+   "El FAD se reduce en el ciclo de Krebs; en la CTE el FADH₂ se oxida a FAD.",
+   "",
+   "El complejo II (succinato deshidrogenasa) no bombea protones; lo hacen los complejos I, III y IV."
+  ],
+  "ficha": "Cadena transportadora y fosforilación oxidativa",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1109",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Cadena transportadora de electrones",
+  "ex": "final",
+  "real": true,
+  "q": "Cuando los electrones fluyen a lo largo de la CTE de la respiración celular en la mitocondria, ¿Cuál de los siguientes cambios ocurre?",
+  "o": [
+   "La ATP sintasa bombea H+ del espacio intermembrana hacia la matriz mitocondrial.",
+   "El FADH2 se reduce al ceder sus electrones en el complejo II.",
+   "El pH de la matriz mitocondrial se incrementa.",
+   "Se oxida el NAD+ cuando cede sus electrones al complejo I."
+  ],
+  "a": 2,
+  "pepa": [
+   "La CTE bombea H⁺ de la matriz al espacio intermembrana: el pH de la matriz sube y el del espacio intermembrana baja."
+  ],
+  "exp": [
+   "Al fluir los electrones, los complejos **I, III y IV** bombean **H⁺** desde la **matriz** hacia el **espacio intermembrana**. Como la matriz pierde protones, su **pH aumenta** (se hace más alcalina) y el espacio intermembrana se acidifica: se forma un gradiente electroquímico.",
+   "La **ATP sintasa** usa el regreso de esos protones a la matriz para fosforilar ADP a ATP (**quimiósmosis**).",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P30"
+  ],
+  "why": [
+   "La ATP sintasa no bombea: deja pasar H⁺ a favor de su gradiente, del espacio intermembrana a la matriz, y con ello sintetiza ATP.",
+   "El FADH₂ se oxida (no se reduce) al ceder sus electrones al complejo II.",
+   "",
+   "El que cede electrones al complejo I es el NADH, que se oxida; el NAD⁺ ya es la forma oxidada."
+  ],
+  "ficha": "Cadena transportadora y fosforilación oxidativa",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1110",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Cadena transportadora de electrones",
+  "ex": "final",
+  "q": "El cianuro inhibe el complejo IV (citocromo c oxidasa) de la cadena transportadora de electrones. ¿Qué ocurre en la mitocondria?",
+  "o": [
+   "Aumenta la síntesis de ATP porque la matriz mitocondrial se acidifica",
+   "Se acumulan los electrones, cesa el bombeo de H⁺ y cae la síntesis de ATP",
+   "Solo se detiene la glucólisis citosólica, sin afectar a la mitocondria",
+   "El ciclo de Krebs se acelera por el exceso de NAD⁺ en la matriz"
+  ],
+  "a": 1,
+  "pepa": [
+   "Bloquear el complejo IV: los electrones no llegan al O₂ → se frena el bombeo de H⁺ y la síntesis de ATP."
+  ],
+  "exp": [
+   "El **complejo IV** transfiere los electrones al **O₂** (aceptor final). Si el cianuro lo bloquea, los electrones se acumulan, los complejos dejan de bombear **H⁺**, desaparece el gradiente y la **ATP sintasa** deja de producir ATP.",
+   "El NADH no se reoxida, por lo que falta NAD⁺ y se frena también el ciclo de Krebs.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "La matriz no se acidifica; al detenerse el bombeo, el gradiente se disipa y cae el ATP.",
+   "",
+   "La glucólisis cae después, por falta de NAD⁺, pero no es el único proceso afectado.",
+   "Falta NAD⁺ (se acumula NADH), por lo que el ciclo de Krebs se frena, no se acelera."
+  ],
+  "ficha": "Cadena transportadora y fosforilación oxidativa",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1111",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Cadena transportadora de electrones",
+  "ex": "final",
+  "q": "¿Qué fuente de energía utiliza la ATP sintasa para fosforilar el ADP en la fosforilación oxidativa?",
+  "o": [
+   "La hidrólisis de GTP",
+   "El paso directo de electrones por la enzima",
+   "El gradiente electroquímico de protones",
+   "La oxidación del NADH dentro de la ATP sintasa"
+  ],
+  "a": 2,
+  "pepa": [
+   "Quimiósmosis: el flujo de H⁺ a favor de su gradiente mueve la ATP sintasa y sintetiza ATP."
+  ],
+  "exp": [
+   "La CTE crea un **gradiente electroquímico de protones** (más H⁺ en el espacio intermembrana). La **ATP sintasa** deja pasar los H⁺ de vuelta a la matriz, y esa energía se usa para fosforilar ADP a ATP: es la **quimiósmosis**.",
+   "Los electrones no pasan por la ATP sintasa: terminan en el complejo IV, donde reducen el O₂ a agua.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "El GTP no es la fuente de energía de la ATP sintasa.",
+   "Los electrones fluyen por los complejos de la CTE, no por la ATP sintasa.",
+   "",
+   "El NADH se oxida en el complejo I, no en la ATP sintasa."
+  ],
+  "ficha": "Cadena transportadora y fosforilación oxidativa",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1112",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Cadena transportadora de electrones",
+  "ex": "final",
+  "q": "El 2,4-dinitrofenol es un desacoplante que vuelve permeable la membrana mitocondrial interna a los protones. ¿Qué efecto tiene en la célula?",
+  "o": [
+   "Disminuye el consumo de O₂, aumenta la síntesis de ATP y baja la temperatura",
+   "Bloquea el complejo IV de la cadena y acumula NADH en la matriz",
+   "Aumenta el gradiente de protones y activa la ATP sintasa al máximo",
+   "Aumenta el consumo de O₂, disminuye la síntesis de ATP y libera calor"
+  ],
+  "a": 3,
+  "pepa": [
+   "Desacoplante: la CTE sigue (más O₂), el gradiente se disipa, cae el ATP y la energía se libera como calor."
+  ],
+  "exp": [
+   "Un **desacoplante** permite que los H⁺ vuelvan a la matriz sin pasar por la ATP sintasa. Se **disipa el gradiente**, la CTE trabaja más rápido para compensarlo (**aumenta el consumo de O₂**), **cae la síntesis de ATP** y la energía se libera como **calor** (fiebre, hipertermia).",
+   "Es el mismo principio de la termogénesis del tejido adiposo pardo, donde la proteína desacoplante UCP1 genera calor.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Ocurre lo contrario: se consume más O₂ y se produce menos ATP.",
+   "Esa es la acción de un inhibidor del complejo IV como el cianuro; el desacoplante no bloquea la cadena.",
+   "El gradiente de protones se disipa, no aumenta.",
+   ""
+  ],
+  "ficha": "Cadena transportadora y fosforilación oxidativa",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1113",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Cadena transportadora de electrones",
+  "ex": "final",
+  "q": "¿En qué etapa de la respiración celular aeróbica se produce la mayor parte del ATP?",
+  "o": [
+   "Glucólisis",
+   "Oxidación del piruvato",
+   "Fosforilación oxidativa",
+   "Ciclo de Krebs"
+  ],
+  "a": 2,
+  "pepa": [
+   "La mayor parte del ATP se produce en la fosforilación oxidativa (CTE + ATP sintasa)."
+  ],
+  "exp": [
+   "La mayoría del ATP de la respiración aeróbica se forma en la **fosforilación oxidativa** (CTE + ATP sintasa), a partir del NADH y el FADH₂ producidos en las etapas anteriores.",
+   "La glucólisis y el ciclo de Krebs producen pocos ATP directamente (por fosforilación a nivel de sustrato).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Produce solo 2 ATP netos por glucosa.",
+   "No produce ATP: genera NADH, CO₂ y acetil-CoA.",
+   "",
+   "Produce solo 1 ATP (o GTP) por vuelta; sus coenzimas reducidas aportan la mayor parte del ATP al ser oxidadas en la CTE."
+  ],
+  "ficha": "Balance de ATP de la respiración celular",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1115",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Regulación de la respiración",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de las siguientes moléculas debe unirse a la enzima alostérica en la respiración celular para inhibirla?",
+  "o": [
+   "AMP",
+   "Citrato",
+   "Lactato",
+   "Acetil CoA"
+  ],
+  "a": 1,
+  "pepa": [
+   "PFK-1: inhibida por ATP y citrato; activada por AMP."
+  ],
+  "exp": [
+   "La enzima alostérica clave es la **fosfofructocinasa-1 (PFK-1)**. Se **inhibe** cuando hay mucho **ATP** y mucho **citrato** (señal de que el ciclo de Krebs está saturado) y se **activa** con **AMP**.",
+   "Así, cuando la célula tiene energía de sobra, se frena la glucólisis y se evita seguir degradando glucosa.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P31"
+  ],
+  "why": [
+   "Es un activador de la PFK-1, no un inhibidor.",
+   "",
+   "Es el producto de la fermentación; no es el regulador alostérico clásico de la PFK-1.",
+   "Es el sustrato que entra al ciclo de Krebs; no es el inhibidor alostérico clásico de la PFK-1."
+  ],
+  "ficha": "Regulación de la respiración celular",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1116",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Regulación de la respiración",
+  "ex": "final",
+  "q": "Una célula tiene concentraciones altas de ATP y de citrato. ¿Qué ocurre con la fosfofructocinasa-1 y con la glucólisis?",
+  "o": [
+   "Se activa la fosfofructocinasa-1 y aumenta la glucólisis",
+   "Se detiene el ciclo de Krebs pero continúa la glucólisis",
+   "Se estimula la fermentación láctica",
+   "Se inhibe la fosfofructocinasa-1 y disminuye la glucólisis"
+  ],
+  "a": 3,
+  "pepa": [
+   "ATP y citrato inhiben la PFK-1 (retroalimentación negativa)."
+  ],
+  "exp": [
+   "El **ATP** y el **citrato** son inhibidores alostéricos de la **fosfofructocinasa-1**. Cuando son abundantes, la célula tiene energía suficiente: se **frena la glucólisis** y se ahorra glucosa.",
+   "El AMP, que señala baja energía, produce el efecto contrario.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es lo que ocurre con AMP alto (poca energía), no con ATP y citrato altos.",
+   "El citrato alto indica que el ciclo de Krebs está saturado; la regulación se dirige a frenar la glucólisis.",
+   "La fermentación láctica se estimula cuando falta oxígeno, no cuando hay energía en exceso.",
+   ""
+  ],
+  "ficha": "Regulación de la respiración celular",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1118",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Ciclo celular y mitosis",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes eventos ocurre durante la interfase del ciclo celular?",
+  "o": [
+   "La envoltura nuclear se fragmenta.",
+   "Los cromosomas duplicados se ubican en la placa metafásica.",
+   "La formación de dos centrosomas por duplicación del centrosoma original.",
+   "La célula se alarga por la acción de los microtúbulos no cinetocóricos."
+  ],
+  "a": 2,
+  "pepa": [
+   "Interfase es G1, S y G2. En ella se replica el ADN y se duplica el centrosoma, antes de la mitosis."
+  ],
+  "exp": [
+   "El único centrosoma de la célula se duplica durante la **interfase** (la duplicación empieza al inicio de S) y los dos centrosomas quedan juntos cerca del núcleo. Recién se separan en la profase y la prometafase, así que al entrar en mitosis ya hay dos centrosomas listos para formar los polos del huso.",
+   "Los otros tres eventos son propios de la fase M.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P32"
+  ],
+  "why": [
+   "Ocurre en la prometafase, ya dentro de la mitosis.",
+   "Es la metafase, parte de la mitosis.",
+   "",
+   "Es la anafase tardía, también dentro de la mitosis."
+  ],
+  "ficha": "Ciclo celular y mitosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1119",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Ciclo celular y mitosis",
+  "ex": "final",
+  "real": true,
+  "q": "Los linfocitos, como otras células quiescentes, solo se reactivan y proliferan cuando reciben señales externas, como en una infección. En condiciones normales, ¿en qué fase se encuentran estas células en una persona sana?",
+  "o": [
+   "G0",
+   "G1",
+   "S",
+   "M"
+  ],
+  "a": 0,
+  "pepa": [
+   "Quiescente es G0. Vuelve al ciclo por G1 cuando llega la señal."
+  ],
+  "exp": [
+   "G0 es un reposo fuera del ciclo: la célula está viva y activa, pero no se divide mientras no reciba una señal externa, como el antígeno o un factor de crecimiento. Los linfocitos sanos en reposo están en G0.",
+   "Al recibir la señal vuelven al ciclo por G1.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P35"
+  ],
+  "why": [
+   "",
+   "Es la fase de crecimiento de una célula que ya está dentro del ciclo y se prepara para dividirse.",
+   "Es la fase de síntesis de ADN de una célula que ya se está dividiendo.",
+   "Es la mitosis. Un linfocito sano en reposo no se está dividiendo."
+  ],
+  "ficha": "Ciclo celular y mitosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1121",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Ciclo celular y mitosis",
+  "ex": "final",
+  "real": true,
+  "q": "En el microscopio, usted puede ver una placa celular que comienza a desarrollarse en la mitad de la célula y el núcleo que se forma a ambos lados de la placa celular. ¿Qué tipo de célula es?",
+  "o": [
+   "Animal en fase S del ciclo celular.",
+   "Bacteriana en división.",
+   "Vegetal en proceso de citocinesis.",
+   "Animal en proceso de división del citoplasma."
+  ],
+  "a": 2,
+  "pepa": [
+   "Placa celular es vegetal. Surco de segmentación es animal."
+  ],
+  "exp": [
+   "La **placa celular** es la estructura que levanta la nueva pared entre las dos células hijas de una célula vegetal. Vesículas del Golgi con material de pared se fusionan en el plano medio y la placa crece hacia los bordes.",
+   "Los núcleos ya reconstruidos a cada lado indican telofase y citocinesis.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P33"
+  ],
+  "why": [
+   "En S se replica el ADN y no hay división del citoplasma ni placa celular.",
+   "Las bacterias se dividen por fisión binaria, sin mitosis ni placa celular.",
+   "",
+   "La célula animal se estrangula con un surco de segmentación (anillo de actina y miosina), no con una placa."
+  ],
+  "ficha": "Ciclo celular y mitosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1122",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Ciclo celular y mitosis",
+  "ex": "final",
+  "q": "Una célula humana tiene 46 cromosomas en la fase G1. ¿Cuántos cromosomas y cuántas cromátidas tiene al final de la fase G2?",
+  "o": [
+   "46 cromosomas y 92 cromátidas",
+   "92 cromosomas y 92 cromátidas",
+   "46 cromosomas y 46 cromátidas",
+   "23 cromosomas y 46 cromátidas"
+  ],
+  "a": 0,
+  "pepa": [
+   "La fase S duplica el ADN: sigue habiendo 46 cromosomas, pero cada uno tiene 2 cromátidas (92)."
+  ],
+  "exp": [
+   "En la fase **S** se replica el ADN: cada cromosoma pasa a tener **dos cromátidas hermanas** unidas por el centrómero. El número de **cromosomas** sigue siendo **46**, pero hay **92 cromátidas**.",
+   "Solo en la anafase se separan las cromátidas hermanas y cada una pasa a considerarse un cromosoma.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Duplicar el ADN no duplica el número de cromosomas (se cuentan por centrómeros).",
+   "Eso corresponde a G1, antes de replicar el ADN.",
+   "Es la dotación de una célula haploide en metafase II de la meiosis, no la de una célula diploide en G2."
+  ],
+  "ficha": "Ciclo celular y mitosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1123",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Ciclo celular y mitosis",
+  "ex": "final",
+  "q": "¿Qué evento marca el inicio de la anafase en la mitosis?",
+  "o": [
+   "La alineación de los cromosomas en el ecuador",
+   "La separación de las cromátidas hermanas",
+   "La ruptura de la envoltura nuclear",
+   "La formación del surco de segmentación"
+  ],
+  "a": 1,
+  "pepa": [
+   "Anafase = se separan las cromátidas hermanas (la separasa corta las cohesinas)."
+  ],
+  "exp": [
+   "La anafase comienza cuando se rompe la cohesión entre las **cromátidas hermanas** (la **separasa** corta las cohesinas) y cada cromátida, ya convertida en cromosoma, es jalada hacia un polo por los **microtúbulos cinetocóricos** que se acortan.",
+   "Después, en la anafase B, los microtúbulos no cinetocóricos alargan la célula.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es la metafase, la fase anterior.",
+   "",
+   "Ocurre en la prometafase, antes de la metafase.",
+   "El surco de segmentación se forma en la citocinesis, al final de la mitosis."
+  ],
+  "ficha": "Ciclo celular y mitosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1125",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Control del ciclo celular",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué causa la disminución de la actividad del MPF al final de la mitosis?",
+  "o": [
+   "La destrucción de la cdk",
+   "La degradación de la ciclina",
+   "La síntesis del ADN",
+   "La condensación del ADN"
+  ],
+  "a": 1,
+  "pepa": [
+   "La Cdk es constante y la ciclina oscila. El MPF se apaga cuando se destruye la ciclina."
+  ],
+  "exp": [
+   "El MPF es un complejo de **ciclina** y Cdk. La Cdk casi no cambia durante el ciclo: lo que sube y baja es la ciclina.",
+   "Al final de la mitosis se marca la ciclina con ubiquitina y el proteasoma la degrada, el MPF se apaga y la Cdk queda libre para reciclarse en el siguiente ciclo.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P36 · Final 2024-01 P34"
+  ],
+  "why": [
+   "La Cdk persiste. Solo se destruye la ciclina.",
+   "",
+   "Es propia de la fase S y no apaga el MPF.",
+   "La induce el propio MPF al entrar en mitosis, no es la causa de su caída."
+  ],
+  "ficha": "Control del ciclo celular (MPF, ciclinas y Cdk)",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1126",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Control del ciclo celular",
+  "ex": "final",
+  "real": true,
+  "q": "En la vía estimuladora del ciclo celular normal, ¿Qué evento desencadena el proceso?",
+  "o": [
+   "La activación de la proteína G",
+   "La llegada del factor de crecimiento a su receptor",
+   "La transcripción de genes estimuladores del ciclo",
+   "La síntesis de una proteína inhibidora del ciclo celular"
+  ],
+  "a": 1,
+  "pepa": [
+   "Estimuladora: factor de crecimiento, receptor, Ras, cinasas, genes del ciclo. Siempre empieza desde afuera."
+  ],
+  "exp": [
+   "La vía estimuladora empieza fuera de la célula: el **factor de crecimiento** se une a su receptor en la membrana. La señal pasa a la proteína G Ras, luego a una serie de proteincinasas y al final a un activador de la transcripción, que enciende los genes que estimulan el ciclo.",
+   "Es el esquema de la figura 19-12 de tu lectura de cáncer.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P38"
+  ],
+  "why": [
+   "Es un paso intermedio. Primero tiene que llegar el factor de crecimiento al receptor.",
+   "",
+   "Es el último paso de la vía, en el núcleo.",
+   "Corresponde a la vía inhibidora (daño del ADN, p53), que frena el ciclo en vez de estimularlo."
+  ],
+  "ficha": "Cáncer: oncogenes y genes supresores",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1127",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Control del ciclo celular",
+  "ex": "final",
+  "q": "¿Qué proteínas forman el factor promotor de la maduración (MPF)?",
+  "o": [
+   "Ciclina D y Cdk4",
+   "Ciclina E y Cdk2",
+   "Ciclina B y Cdk1",
+   "Ciclina A y p53"
+  ],
+  "a": 2,
+  "pepa": [
+   "MPF = ciclina B + Cdk1; se activa al final de G2 y se inactiva al degradarse la ciclina."
+  ],
+  "exp": [
+   "El **MPF** (M-Cdk) es el complejo de **ciclina B con Cdk1**. Se activa al final de G2 y fosforila proteínas que provocan la **condensación de los cromosomas**, la **ruptura de la envoltura nuclear** y el ensamblaje del huso: la célula entra en mitosis.",
+   "Al final de la mitosis la ciclina B se degrada, el MPF se inactiva y la célula sale de la mitosis.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es un complejo de G1 que fosforila a Rb.",
+   "Es un complejo del paso de G1 a S, que inicia la replicación del ADN.",
+   "",
+   "p53 no es una Cdk: es un supresor tumoral que detiene el ciclo ante el daño del ADN."
+  ],
+  "ficha": "Control del ciclo celular (MPF, ciclinas y Cdk)",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1128",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Control del ciclo celular",
+  "ex": "final",
+  "q": "En la fase G1, el complejo ciclina D-Cdk4/6 fosforila a la proteína Rb. ¿Qué consecuencia tiene?",
+  "o": [
+   "Rb se activa y bloquea el paso de la fase G1 a la fase S del ciclo",
+   "Rb libera al factor E2F, que activa genes para entrar en la fase S",
+   "Se activa el MPF (ciclina B-Cdk1) y la célula entra directamente a mitosis",
+   "Se activa la apoptosis mediada por caspasas y p53 en la célula"
+  ],
+  "a": 1,
+  "pepa": [
+   "Rb fosforilada libera a E2F → se activan los genes de la fase S."
+  ],
+  "exp": [
+   "**Rb** (retinoblastoma) es un **supresor tumoral** que, sin fosforilar, mantiene unido al factor de transcripción **E2F** y frena el ciclo. Cuando la ciclina D-Cdk4/6 **fosforila a Rb**, este **libera a E2F**, que activa los genes necesarios para la **fase S**.",
+   "Así la célula pasa el punto de restricción de G1 y se compromete a dividirse.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Fosforilada, Rb se inactiva: es sin fosforilar cuando bloquea el ciclo.",
+   "",
+   "El MPF (ciclina B-Cdk1) actúa al final de G2, no en G1.",
+   "La fosforilación de Rb promueve la proliferación, no la apoptosis."
+  ],
+  "ficha": "Control del ciclo celular (MPF, ciclinas y Cdk)",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1129",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Control del ciclo celular",
+  "ex": "final",
+  "q": "En una célula con ADN dañado, la proteína p53 aumenta la síntesis de p21 y la célula se detiene en G1. ¿Qué inhibe p21?",
+  "o": [
+   "La ADN polimerasa",
+   "Las caspasas ejecutoras",
+   "El receptor del factor de crecimiento",
+   "Los complejos ciclina-Cdk"
+  ],
+  "a": 3,
+  "pepa": [
+   "Daño del ADN → p53 → p21 → inhibe ciclina-Cdk → detención en G1."
+  ],
+  "exp": [
+   "Ante el **daño del ADN**, la proteína **p53** (supresor tumoral, «guardián del genoma») se estabiliza y activa la transcripción de **p21**, que se une a los **complejos ciclina-Cdk** y los **inhibe**. La célula se **detiene en G1** y gana tiempo para reparar el ADN.",
+   "Si el daño es irreparable, p53 induce apoptosis (activa a Bax y Bak).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "p21 inhibe a las Cdk; la ADN polimerasa actúa en la fase S y no es su blanco.",
+   "Las caspasas participan en la apoptosis, que p53 puede activar por otra vía; no son el blanco de p21.",
+   "p21 actúa dentro de la célula sobre los complejos ciclina-Cdk, no sobre el receptor.",
+   ""
+  ],
+  "ficha": "Control del ciclo celular (MPF, ciclinas y Cdk)",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1131",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Apoptosis",
+  "ex": "final",
+  "real": true,
+  "q": "La apoptosis es una vía de destrucción de la célula. ¿Cuál de los eventos desencadena el proceso?",
+  "o": [
+   "La desactivación de las caspasas",
+   "La llegada del estímulo apoptótico",
+   "La unión del citocromo C con el apoptosoma",
+   "La amplificación de la cascada proteolítica"
+  ],
+  "a": 1,
+  "pepa": [
+   "Como un dominó: primero el estímulo y al final la cascada de caspasas."
+  ],
+  "exp": [
+   "El orden en la vía mitocondrial es: llega el **estímulo apoptótico**, se activan Bax y Bak, sale el citocromo c de la mitocondria, se arma el apoptosoma con la proteína adaptadora y la procaspasa-9, y se amplifica la cascada de caspasas. Lo que desencadena todo es el primer paso, el estímulo.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P35"
+  ],
+  "why": [
+   "Sería frenar la apoptosis. Las caspasas se activan, no se desactivan.",
+   "",
+   "Es un paso intermedio, posterior al estímulo y a la salida del citocromo c.",
+   "Es un paso tardío, cuando unas caspasas activan a otras."
+  ],
+  "ficha": "Apoptosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1132",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Apoptosis",
+  "ex": "final",
+  "q": "¿Cuál de las siguientes características corresponde a la apoptosis y no a la necrosis?",
+  "o": [
+   "Se forman cuerpos apoptóticos fagocitados sin inflamación",
+   "La célula se hincha, se rompe y libera su contenido al medio",
+   "Se produce una reacción inflamatoria en el tejido vecino",
+   "Siempre se debe a una lesión celular de origen externo"
+  ],
+  "a": 0,
+  "pepa": [
+   "Apoptosis = muerte programada, ordenada y sin inflamación; necrosis = lesión, ruptura e inflamación."
+  ],
+  "exp": [
+   "La **apoptosis** es una muerte celular **programada y ordenada**: la célula se contrae, el ADN se fragmenta y se forman **cuerpos apoptóticos** que los fagocitos eliminan **sin causar inflamación**.",
+   "En la **necrosis** (por lesión o falta de oxígeno) la célula se hincha, se rompe y libera su contenido, lo que desencadena una **respuesta inflamatoria**. La apoptosis también ocurre en condiciones normales, como en la formación de los dedos durante el desarrollo.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Es la necrosis: la célula se hincha y se rompe.",
+   "La inflamación es propia de la necrosis; la apoptosis no la produce.",
+   "La apoptosis ocurre también en condiciones normales (desarrollo, renovación de tejidos), no solo por lesión."
+  ],
+  "ficha": "Apoptosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1133",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Apoptosis",
+  "ex": "final",
+  "q": "Una célula tumoral sobreexpresa Bcl-2, una proteína antiapoptótica. ¿Cómo favorece esto la supervivencia de la célula?",
+  "o": [
+   "Activa directamente a la caspasa 3",
+   "Impide la liberación de citocromo c de la mitocondria",
+   "Forma poros en la membrana mitocondrial externa",
+   "Activa a la proteína p53"
+  ],
+  "a": 1,
+  "pepa": [
+   "Bcl-2 bloquea a Bax y Bak → no sale el citocromo c → no hay apoptosoma → la célula sobrevive."
+  ],
+  "exp": [
+   "**Bcl-2** pertenece a la familia Bcl-2 y **bloquea** a **Bax y Bak**, impidiendo que formen poros en la membrana mitocondrial externa. Sin poros **no sale el citocromo c**, no se forma el apoptosoma y no se activan las caspasas: la célula **evita la apoptosis**.",
+   "Por eso su sobreexpresión (por ejemplo, en los linfomas foliculares) contribuye al cáncer, al permitir que células dañadas sobrevivan.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "La caspasa 3 es ejecutora y se activa por la cascada tras el apoptosoma; Bcl-2 no la activa.",
+   "",
+   "Los poros los forman las proteínas proapoptóticas Bax y Bak, no Bcl-2.",
+   "p53 es un supresor tumoral que promueve la apoptosis; Bcl-2 la bloquea."
+  ],
+  "ficha": "Apoptosis",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1135",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Cáncer y antimitóticos",
+  "ex": "final",
+  "real": true,
+  "q": "La vinblastina es un fármaco quimioterapéutico que se utiliza para tratar el cáncer, debido a que interfiere con el ensamblaje de microtúbulos, su efectividad debe relacionarse con:",
+  "o": [
+   "La interrupción en la formación del huso mitótico.",
+   "Desactivación de enzimas de la replicación del ADN.",
+   "Inhibición de la fosforilación de proteínas reguladoras.",
+   "Detención de la formación del surco de segmentación."
+  ],
+  "a": 0,
+  "pepa": [
+   "Si el fármaco bloquea microtúbulos, no hay huso y la célula se detiene en mitosis."
+  ],
+  "exp": [
+   "La **vinblastina** es un alcaloide de la vinca: se une a la tubulina e impide que se polimerice en microtúbulos. Sin microtúbulos no se arma el **huso mitótico**, los cromosomas no se pueden alinear ni separar y la célula queda detenida en mitosis.",
+   "Por eso afecta más a las células que se dividen rápido, como las tumorales.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P36"
+  ],
+  "why": [
+   "",
+   "Las bloquean otros quimioterápicos (antimetabolitos, inhibidores de topoisomerasas), no los que actúan sobre microtúbulos.",
+   "Es lo que hacen los inhibidores de cinasas, como los de Cdk, y no un fármaco que altera microtúbulos.",
+   "Lo forma un anillo de actina y miosina, no de microtúbulos. Además la vinblastina actúa antes, al impedir el huso."
+  ],
+  "ficha": "Antimitóticos: fármacos sobre microtúbulos",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1136",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Cáncer y antimitóticos",
+  "ex": "final",
+  "q": "Una paciente con síndrome de Li-Fraumeni heredó una copia mutada del gen TP53 y desarrolla varios tumores a lo largo de su vida. ¿Por qué la pérdida de la función de p53 favorece el cáncer?",
+  "o": [
+   "La p53 mutada activa a Ras de forma permanente",
+   "La p53 mutada acelera la degradación de ciclinas",
+   "Las células con ADN dañado siguen dividiéndose",
+   "La p53 mutada impide la replicación del ADN"
+  ],
+  "a": 2,
+  "pepa": [
+   "p53 = gen supresor: sin él, las células con ADN dañado no se detienen ni mueren y siguen dividiéndose."
+  ],
+  "exp": [
+   "**p53** es un **gen supresor de tumores**: frena el ciclo en G1 o induce **apoptosis** cuando hay daño del ADN. Si pierde su función, las células con **mutaciones** no se detienen ni se eliminan, las acumulan y progresan a cáncer.",
+   "Los supresores necesitan perder las dos copias para que se pierda su función (hipótesis de los dos golpes). En Li-Fraumeni la persona nace con un golpe (una copia mutada) y por eso desarrolla tumores a edad temprana.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Ras es un proto-oncogén que se activa por mutaciones propias; p53 no lo activa.",
+   "Sin p53 no hay una mayor degradación de ciclinas: la falla es la falta de detención y de apoptosis.",
+   "",
+   "La replicación sí ocurre, pero sin control; el problema no es que se impida."
+  ],
+  "ficha": "Cáncer: oncogenes y genes supresores",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1137",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Cáncer y antimitóticos",
+  "ex": "final",
+  "q": "Una mutación deja a la proteína Ras unida de forma permanente a GTP, de modo que envía señales de proliferación aunque no llegue ningún factor de crecimiento. ¿Cómo se clasifica el gen ras mutado?",
+  "o": [
+   "Oncogén (ganancia de función)",
+   "Gen supresor de tumores (pérdida de función)",
+   "Gen de reparación del ADN",
+   "Gen de la apoptosis"
+  ],
+  "a": 0,
+  "pepa": [
+   "Proto-oncogén + mutación activadora = oncogén (ganancia de función, dominante)."
+  ],
+  "exp": [
+   "El gen normal **ras** es un **proto-oncogén**. La mutación que deja a Ras siempre activa (con GTP) produce una **ganancia de función** y lo convierte en un **oncogén**: la célula recibe señales de proliferación aunque no haya factor de crecimiento.",
+   "Los oncogenes actúan de forma **dominante** (basta una copia mutada); los supresores de tumores, como p53 y Rb, necesitan perder ambas copias.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Los supresores se inactivan por pérdida de función; aquí la proteína se activa de manera constitutiva.",
+   "Los genes de reparación corrigen errores del ADN; Ras es una proteína de señalización.",
+   "Ras participa en la vía estimuladora del crecimiento, no en la apoptosis."
+  ],
+  "ficha": "Cáncer: oncogenes y genes supresores",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1138",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Sem 14 · Cáncer y antimitóticos",
+  "ex": "final",
+  "q": "El paclitaxel estabiliza los microtúbulos e impide su despolimerización. ¿Dónde se detienen las células tumorales tratadas?",
+  "o": [
+   "En G1, porque no se sintetizan las ciclinas necesarias",
+   "En S, porque no se completa la replicación del ADN",
+   "En G2, porque no se activa el MPF de entrada a mitosis",
+   "En la mitosis, porque el huso no puede funcionar"
+  ],
+  "a": 3,
+  "pepa": [
+   "Paclitaxel (estabiliza microtúbulos) y vinca (impiden su polimerización): ambos detienen la mitosis."
+  ],
+  "exp": [
+   "El huso mitótico necesita microtúbulos **dinámicos**, que se polimericen y despolimericen para capturar y separar los cromosomas. El **paclitaxel** (un taxano) **estabiliza** los microtúbulos y los bloquea, por lo que la célula se **detiene en mitosis** (punto de control del huso) y suele morir por apoptosis.",
+   "Los alcaloides de la vinca (vinblastina, vincristina) también detienen la mitosis, pero lo hacen al **impedir la polimerización** de los microtúbulos.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Los microtúbulos no regulan la síntesis de ciclinas ni el paso por G1.",
+   "La replicación del ADN no depende de los microtúbulos.",
+   "El MPF se activa al final de G2 sin necesidad del huso; el bloqueo ocurre después, en la mitosis.",
+   ""
+  ],
+  "ficha": "Antimitóticos: fármacos sobre microtúbulos",
+  "sem": 14
+ },
+ {
+  "id": "pb1-c1140",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "real": true,
+  "q": "¿Durante cuál de las siguientes fases de la meiosis ocurre el intercambio de material genético entre cromátidas no hermanas de cromosomas homólogas?",
+  "o": [
+   "Profase I",
+   "Anafase I",
+   "Metafase II",
+   "Telofase II"
+  ],
+  "a": 0,
+  "pepa": [
+   "Entrecruzamiento es profase I."
+  ],
+  "exp": [
+   "El intercambio entre cromátidas no hermanas de homólogos es el **entrecruzamiento**. Ocurre en la **profase I**, cuando los homólogos están apareados formando bivalentes (tétradas), y se completa en el paquiteno.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P39"
+  ],
+  "why": [
+   "",
+   "Los homólogos, ya recombinados, se separan hacia polos opuestos. No hay intercambio.",
+   "Se alinean cromosomas de dos cromátidas, como en una mitosis. No hay homólogos apareados.",
+   "Terminan las cuatro células haploides. Ya no hay intercambio."
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1141",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "real": true,
+  "q": "El entrecruzamiento durante la meiosis contribuye a la variación genética al intercambiar segmentos cromosómicos entre:",
+  "o": [
+   "Las cromátidas hermanas de un cromosoma.",
+   "Las cromátidas no hermanas de cromosomas homólogos.",
+   "Los autosomas y los cromosomas sexuales.",
+   "Las cromátidas de cromosomas no homólogos."
+  ],
+  "a": 1,
+  "pepa": [
+   "Entrecruzamiento es entre cromátidas no hermanas de homólogos, en la profase I."
+  ],
+  "exp": [
+   "En la profase I los cromosomas homólogos se aparean y se intercambian segmentos entre cromátidas no hermanas, una del cromosoma paterno y otra del materno. Ese **entrecruzamiento** recombina los alelos y es una de las fuentes de variación genética.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P37"
+  ],
+  "why": [
+   "Son copias idénticas del mismo cromosoma, así que intercambiar entre ellas no genera variación.",
+   "",
+   "No son homólogos entre sí y no se aparean para entrecruzarse.",
+   "Solo se entrecruzan los homólogos apareados."
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1142",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "real": true,
+  "q": "¿Durante que fase de la meiosis se observa la formación de los quiasmas?",
+  "o": [
+   "Profase I",
+   "Metafase I",
+   "Anafase I",
+   "Profase II"
+  ],
+  "a": 0,
+  "pepa": [
+   "Quiasmas y entrecruzamiento son de la profase I."
+  ],
+  "exp": [
+   "Los **quiasmas** son los puntos donde los homólogos siguen unidos después del entrecruzamiento. Se forman y se ven en la **profase I**, y mantienen unidos a los homólogos hasta que se separan en la anafase I.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P38"
+  ],
+  "why": [
+   "",
+   "Las tétradas se alinean en la placa y los quiasmas ya existen, pero se formaron antes, en la profase I.",
+   "Los homólogos se separan y los quiasmas se resuelven.",
+   "En la meiosis II no hay apareamiento de homólogos ni entrecruzamiento."
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1143",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "real": true,
+  "q": "Durante la ovogénesis se producen dos arrestos o paradas ¿En qué fase de la meiosis ocurre el segundo arresto?",
+  "o": [
+   "Profase I",
+   "Anafase I",
+   "Telofase II",
+   "Metafase II"
+  ],
+  "a": 3,
+  "pepa": [
+   "Ovocito: primer arresto en profase I y segundo en metafase II. La fecundación reanuda la meiosis II."
+  ],
+  "exp": [
+   "El ovocito se detiene dos veces. El primer arresto es en **profase I**, desde la vida fetal hasta la pubertad.",
+   "El segundo es en **metafase II**, en el ovocito secundario ovulado, y la meiosis II solo se completa si el espermatozoide lo fecunda.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P39"
+  ],
+  "why": [
+   "Es el primer arresto, que dura desde la vida fetal hasta la pubertad.",
+   "No hay detención en esta fase. Tras el pico de LH el ovocito completa la meiosis I y pasa a la metafase II.",
+   "Se alcanza solo tras la fecundación, cuando termina la meiosis II.",
+   ""
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1144",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "q": "¿Cuál es el resultado final de la meiosis en una célula diploide (2n)?",
+  "o": [
+   "Dos células diploides genéticamente idénticas entre sí",
+   "Cuatro células haploides genéticamente distintas",
+   "Dos células haploides genéticamente idénticas entre sí",
+   "Cuatro células diploides genéticamente distintas entre sí"
+  ],
+  "a": 1,
+  "pepa": [
+   "Meiosis: 1 replicación + 2 divisiones → 4 células haploides (n) genéticamente distintas."
+  ],
+  "exp": [
+   "La meiosis consta de **una replicación del ADN** seguida de **dos divisiones** (meiosis I y II) y produce **4 células haploides (n)**, **genéticamente distintas** entre sí por el entrecruzamiento y la segregación independiente de los cromosomas.",
+   "La mitosis, en cambio, produce 2 células diploides idénticas.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Es el resultado de la mitosis.",
+   "",
+   "Dos células haploides saldrían de una sola división, y no serían idénticas por la recombinación.",
+   "Las células resultantes son haploides, no diploides."
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1145",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "q": "¿En qué fase de la meiosis se separan los cromosomas homólogos hacia polos opuestos?",
+  "o": [
+   "Anafase II",
+   "Profase I",
+   "Metafase II",
+   "Anafase I"
+  ],
+  "a": 3,
+  "pepa": [
+   "Anafase I: se separan los homólogos (reduccional). Anafase II: se separan las cromátidas hermanas."
+  ],
+  "exp": [
+   "En la **anafase I** se separan los **cromosomas homólogos** (cada uno con sus dos cromátidas) y migran a polos opuestos; por eso la meiosis I es **reduccional** (2n → n).",
+   "En la **anafase II** se separan las **cromátidas hermanas**, como en una mitosis.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "En la anafase II se separan las cromátidas hermanas, no los homólogos.",
+   "En la profase I los homólogos se aparean y se entrecruzan; todavía no se separan.",
+   "En la metafase II los cromosomas (de dos cromátidas) se alinean en la placa; aún no hay separación.",
+   ""
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1146",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "q": "Una mujer de 41 años tiene un hijo con trisomía 21 (síndrome de Down). El estudio muestra que el ovocito aportó los dos cromosomas 21 distintos de la madre (uno de cada homólogo). ¿En qué evento falló la meiosis?",
+  "o": [
+   "Las cromátidas hermanas no se separaron en la anafase II",
+   "Hubo una deleción en la profase I",
+   "Los homólogos no se separaron en la anafase I",
+   "No se replicó el ADN en la fase S"
+  ],
+  "a": 2,
+  "pepa": [
+   "Gameto con los dos homólogos distintos = no disyunción en la meiosis I."
+  ],
+  "exp": [
+   "Si el gameto lleva **ambos homólogos** (los dos cromosomas 21 distintos), los **homólogos no se separaron** en la **anafase I**: es una **no disyunción en la meiosis I**. El gameto resultante es n+1 y, al fecundarse, origina una trisomía 21.",
+   "Si hubiera fallado la anafase II, el gameto llevaría dos copias **idénticas** (las dos cromátidas hermanas) del mismo cromosoma 21. El riesgo de no disyunción aumenta con la edad materna.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Daría un gameto con dos copias idénticas del mismo cromosoma 21, no con los dos homólogos distintos.",
+   "Una deleción pierde material; no explica un cromosoma 21 extra.",
+   "",
+   "Sin replicación no habría cromátidas, y el problema no sería un cromosoma extra."
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1147",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "q": "¿Cuántos gametos funcionales se obtienen de un ovocito primario y de un espermatocito primario, respectivamente?",
+  "o": [
+   "Uno y cuatro",
+   "Cuatro y uno",
+   "Uno y uno",
+   "Cuatro y cuatro"
+  ],
+  "a": 0,
+  "pepa": [
+   "Ovocito primario → 1 óvulo (+ cuerpos polares). Espermatocito primario → 4 espermatozoides."
+  ],
+  "exp": [
+   "Un **espermatocito primario** origina **4 espermatozoides** funcionales. Un **ovocito primario** origina **un solo óvulo** funcional y **cuerpos polares** (hasta 3) que degeneran, porque las divisiones del citoplasma son desiguales y el óvulo se queda con casi todo el citoplasma y las reservas.",
+   "En la mujer hay dos arrestos: en la profase I (desde la vida fetal hasta la pubertad) y en la metafase II (hasta la fecundación).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Invierte el orden: el ovocito da 1 y el espermatocito da 4.",
+   "El espermatocito primario sí produce 4 gametos funcionales.",
+   "El ovocito primario produce un solo gameto funcional, por la división desigual del citoplasma."
+  ],
+  "ficha": "Ovogénesis y espermatogénesis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1148",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "q": "¿Qué dos mecanismos de la meiosis generan variabilidad genética en los gametos?",
+  "o": [
+   "La replicación semiconservativa del ADN y la transcripción del ARN",
+   "La citocinesis y la formación del huso mitótico en cada división",
+   "El entrecruzamiento y la segregación independiente de homólogos",
+   "La reparación del ADN y la traducción de los ARN mensajeros"
+  ],
+  "a": 2,
+  "pepa": [
+   "Variabilidad: entrecruzamiento (profase I) + segregación independiente (anafase I)."
+  ],
+  "exp": [
+   "El **entrecruzamiento** (profase I) intercambia segmentos entre cromátidas no hermanas de homólogos y crea **cromosomas recombinantes**. La **segregación independiente** (metafase I/anafase I) reparte al azar los cromosomas maternos y paternos: con n = 23 hay 2²³ combinaciones posibles.",
+   "A esto se suma el azar de la fecundación (qué espermatozoide fecunda a qué óvulo).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "La replicación es fiel y la transcripción no altera el ADN; ninguna genera variabilidad en la meiosis.",
+   "La citocinesis y el huso son parte de la mecánica de la división, no fuentes de variabilidad.",
+   "",
+   "La reparación y la traducción no recombinan material genético."
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1149",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Meiosis",
+  "ex": "final",
+  "q": "Una célula humana está en metafase II de la meiosis. ¿Cuántos cromosomas y cuántas cromátidas tiene?",
+  "o": [
+   "46 cromosomas y 46 cromátidas",
+   "23 cromosomas y 46 cromátidas",
+   "46 cromosomas y 92 cromátidas",
+   "23 cromosomas y 23 cromátidas"
+  ],
+  "a": 1,
+  "pepa": [
+   "Metafase II: célula haploide (23 cromosomas) con cromosomas de 2 cromátidas (46)."
+  ],
+  "exp": [
+   "Tras la meiosis I (reduccional) la célula es **haploide**: tiene **23 cromosomas**, pero cada uno aún está formado por **2 cromátidas hermanas**, es decir, 46 cromátidas. En la anafase II se separan las cromátidas y cada célula hija recibe 23 cromosomas de una cromátida.",
+   "Es una situación parecida a la de una mitosis, pero con la mitad de los cromosomas.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Eso corresponde a una célula diploide en G1 (46 cromosomas de una cromátida), no a la metafase II.",
+   "",
+   "Eso corresponde a una célula diploide en G2 o en la metafase de la mitosis.",
+   "Un cromosoma de una sola cromátida, en una célula haploide, corresponde a un gameto que ya terminó la meiosis II."
+  ],
+  "ficha": "Meiosis",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1151",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Herencia mendeliana",
+  "ex": "final",
+  "real": true,
+  "q": "La galactosemia es una enfermedad que se debe a la falta de una enzima necesaria para metabolizar el azúcar de la leche en los humanos. Esta enfermedad es de carácter recesivo autosómico. ¿Cuál es la probabilidad que una pareja, ambos sanos portadores, tengan un hijo con la enfermedad?",
+  "o": [
+   "100%",
+   "75%",
+   "50%",
+   "25%"
+  ],
+  "a": 3,
+  "pepa": [
+   "Portador por portador: 25 % enfermo, 50 % portador y 25 % sano no portador."
+  ],
+  "exp": [
+   "Si los dos padres son portadores sanos (**Aa por Aa**), el cuadro de Punnett da 1/4 AA, 1/2 Aa y 1/4 aa. Solo el genotipo aa, homocigoto recesivo, tiene la enfermedad. Por eso la probabilidad es 25 % en cada embarazo.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P40"
+  ],
+  "why": [
+   "Ocurriría solo si los dos padres fueran enfermos (aa por aa).",
+   "Es la probabilidad de un hijo sin la enfermedad (AA o Aa), no de uno enfermo.",
+   "Es la probabilidad de que el hijo sea portador sano (Aa), no de que tenga la enfermedad.",
+   ""
+  ],
+  "ficha": "Herencia mendeliana",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1152",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Herencia mendeliana",
+  "ex": "final",
+  "q": "Un hombre con albinismo (enfermedad autosómica recesiva, aa) y una mujer portadora (Aa) planean tener hijos. ¿Qué probabilidad tienen de tener un hijo con albinismo?",
+  "o": [
+   "0 %",
+   "25 %",
+   "50 %",
+   "100 %"
+  ],
+  "a": 2,
+  "pepa": [
+   "aa × Aa → 1/2 Aa (portador) y 1/2 aa (afectado): 50 %."
+  ],
+  "exp": [
+   "El cruce **aa × Aa** da 1/2 **Aa** (portadores sanos) y 1/2 **aa** (albinos). La probabilidad de un hijo con albinismo es **50 %** en cada embarazo.",
+   "Se calcula con un cuadro de Punnett: el padre aporta siempre a; la madre aporta A o a con igual probabilidad.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Solo ocurriría si la madre fuera AA (no portadora).",
+   "Es la probabilidad si ambos padres fueran portadores (Aa × Aa).",
+   "",
+   "Solo ocurriría si ambos padres fueran aa."
+  ],
+  "ficha": "Herencia mendeliana",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1153",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Herencia mendeliana",
+  "ex": "final",
+  "q": "Dos genes independientes (A/a y B/b) están en cromosomas distintos. Del cruce AaBb × AaBb, ¿qué proporción de la descendencia será aabb?",
+  "o": [
+   "1/16",
+   "1/4",
+   "3/16",
+   "9/16"
+  ],
+  "a": 0,
+  "pepa": [
+   "Segunda ley de Mendel: se multiplican las probabilidades de cada gen (1/4 × 1/4 = 1/16)."
+  ],
+  "exp": [
+   "Por la **segunda ley de Mendel** (segregación independiente), la probabilidad se calcula multiplicando: P(aa) = 1/4 y P(bb) = 1/4, así que P(aabb) = 1/4 × 1/4 = **1/16**.",
+   "En el cruce dihíbrido AaBb × AaBb los fenotipos aparecen en proporción 9:3:3:1; el doble recesivo es el «1» de 1/16.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "",
+   "Es la probabilidad de un solo genotipo recesivo (aa o bb), no de ambos a la vez.",
+   "Es la proporción de cada uno de los fenotipos mixtos (dominante para un gen y recesivo para el otro).",
+   "Es la proporción del fenotipo con ambos caracteres dominantes."
+  ],
+  "ficha": "Herencia mendeliana",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1154",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Herencia mendeliana",
+  "ex": "final",
+  "q": "La hemofilia A es una enfermedad recesiva ligada al cromosoma X. Una mujer portadora (XHXh) y un varón sano (XHY) tienen hijos. ¿Qué proporción de sus hijos varones tendrá hemofilia?",
+  "o": [
+   "0 %",
+   "25 %",
+   "50 %",
+   "100 %"
+  ],
+  "a": 2,
+  "pepa": [
+   "Madre portadora × padre sano: el 50 % de los hijos varones tiene hemofilia; las hijas no, pero la mitad son portadoras."
+  ],
+  "exp": [
+   "El varón recibe el **cromosoma Y del padre** y **uno de los dos X de la madre**. Si la madre es portadora (XHXh), la mitad de los hijos varones recibe el X con el alelo **h** y tiene hemofilia: **50 %** de los varones.",
+   "Las hijas mujeres no tendrán la enfermedad (reciben el XH del padre), pero la mitad serán portadoras.",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Solo ocurriría si la madre no fuera portadora (XHXH).",
+   "Es la proporción de hijos afectados sobre el total de hijos (varones y mujeres); aquí se pregunta solo por los varones.",
+   "",
+   "Ocurriría si la madre estuviera afectada (XhXh)."
+  ],
+  "ficha": "Herencia mendeliana",
+  "sem": 15
+ },
+ {
+  "id": "pb1-c1155",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "sub": "Sem 15 · Herencia mendeliana",
+  "ex": "final",
+  "q": "Un hombre de grupo sanguíneo AB y una mujer de grupo O desean tener hijos. ¿Qué grupos sanguíneos pueden tener sus hijos?",
+  "o": [
+   "A, B, AB y O",
+   "Solo AB",
+   "Solo O",
+   "A o B"
+  ],
+  "a": 3,
+  "pepa": [
+   "AB × O: los hijos son A (IAi) o B (IBi), 50 % cada uno. Alelos múltiples y codominancia."
+  ],
+  "exp": [
+   "El hombre AB (IA IB) aporta IA o IB; la mujer O (ii) solo aporta i. Los hijos serán **IAi (grupo A)** o **IBi (grupo B)**, cada uno con 50 % de probabilidad.",
+   "Es un ejemplo de **herencia no mendeliana simple**: alelos múltiples (A, B, O) y **codominancia** (en el grupo AB se expresan ambos alelos).",
+   "(las generé yo)"
+  ],
+  "why": [
+   "Sería posible si ambos padres fueran heterocigotos (por ejemplo, AO × BO).",
+   "Un hijo AB necesitaría recibir IB de la madre, que es O y solo aporta i.",
+   "Un hijo O (ii) necesitaría recibir i del padre AB, que no tiene alelo i.",
+   ""
+  ],
+  "ficha": "Herencia mendeliana",
+  "sem": 15
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f01",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "titulo": "Replicación del ADN",
+  "alt": [
+   "Duplicación del ADN"
+  ],
+  "que": "Proceso por el que la célula copia su ADN antes de dividirse. Es **semiconservativa** (cada ADN hijo = 1 hebra original + 1 nueva), **bidireccional** y **semidiscontinua** (hebra líder continua; hebra rezagada en fragmentos de Okazaki).",
+  "ubic": "Núcleo, en la fase S del ciclo celular. En eucariotas empieza en muchos orígenes de replicación a la vez.",
+  "func": "Enzimas:\n**Helicasa**: abre la doble hélice (rompe puentes de hidrógeno)\n**Topoisomerasa**: alivia el superenrollamiento\n**Primasa**: sintetiza el cebador de ARN\n**ADN polimerasa**: sintetiza ADN en dirección 5'→3' (necesita cebador)\n**Ligasa**: une los fragmentos de Okazaki",
+  "clin": "Las quinolonas (ciprofloxacino) inhiben la topoisomerasa bacteriana (ADN girasa). Los análogos de nucleótidos (antivirales y quimioterápicos) bloquean la ADN polimerasa.",
+  "rec": "Helicasa abre, primasa inicia, polimerasa copia (5'→3'), ligasa pega. Semiconservativa = 1 hebra vieja + 1 nueva."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f02",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "titulo": "Transcripción y procesamiento del ARNm",
+  "alt": [
+   "Síntesis de ARN",
+   "Maduración del ARNm"
+  ],
+  "que": "Síntesis de ARN a partir de un gen de ADN por la **ARN polimerasa**, que no necesita cebador. Tiene tres etapas: **iniciación** (se une al promotor con ayuda de los factores de transcripción), **elongación** (agrega ribonucleótidos en dirección 5'→3') y **terminación** (se libera el transcrito y se despega la polimerasa).",
+  "ubic": "Núcleo (eucariotas). El pre-ARNm se procesa en el núcleo y el ARNm maduro sale al citoplasma.",
+  "func": "Procesamiento del pre-ARNm:\n**Capuchón 5'** (guanina modificada): protege y favorece la traducción\n**Cola poli-A** en el extremo 3': estabilidad\n**Empalme**: se eliminan los intrones y se unen los exones (espliceosoma)",
+  "clin": "Los errores del empalme causan enfermedades (por ejemplo, algunas formas de β-talasemia). La α-amanitina del hongo *Amanita phalloides* inhibe la ARN polimerasa II.",
+  "rec": "Cap (5') – exones – cola (3'). Los exones se expresan; los intrones se eliminan."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f03",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "titulo": "Traducción y código genético",
+  "alt": [
+   "Síntesis de proteínas"
+  ],
+  "que": "Síntesis de una proteína en el **ribosoma**, leyendo el ARNm en tripletes (**codones**) en dirección 5'→3'. El código es universal, degenerado (varios codones por aminoácido) y no solapado. **AUG** = inicio (Met); **UAA, UAG y UGA** = parada.",
+  "ubic": "Citoplasma: ribosomas libres o unidos al retículo endoplasmático rugoso.",
+  "func": "Etapas:\n**Iniciación**: el ribosoma se ensambla sobre el AUG\n**Elongación**: el aminoacil-ARNt entra por el sitio **A**, se forma el enlace peptídico en el **P** y el ARNt sale por el **E**\n**Terminación**: el factor de liberación actúa ante un codón de parada\nEl ARNt une un aminoácido y reconoce el codón con su anticodón.",
+  "clin": "La tetraciclina y los aminoglucósidos inhiben la traducción bacteriana (ribosoma 70S).",
+  "rec": "Sitios del ribosoma: A (entra), P (peptidil), E (sale). El ARNm siempre se lee en 5'→3'."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f04",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "titulo": "Tipos de mutaciones",
+  "alt": [
+   "Mutaciones puntuales"
+  ],
+  "que": "Cambios en la secuencia del ADN.\n**Sinónima**: mismo aminoácido (silenciosa)\n**Cambio de sentido**: otro aminoácido; **conservativa** si tiene propiedades parecidas, **no conservativa** si no\n**Sin sentido**: aparece un codón de parada prematuro (proteína truncada)\n**Inserción o deleción** de 1 o 2 bases: desplaza el marco de lectura.",
+  "ubic": "Pueden ocurrir en cualquier gen; las que afectan a células germinales se heredan.",
+  "func": "Efecto en la proteína: sinónima = ninguno; cambio de sentido = cambia un aminoácido; sin sentido = proteína truncada; desplazamiento del marco = cambia todos los aminoácidos siguientes.",
+  "clin": "Anemia falciforme: Glu→Val en la β-globina (cambio de sentido no conservativa). Ejemplo de examen: Arg→His en el factor VIII de la hemofilia A (conservativa).",
+  "rec": "Sinónima = silenciosa; sin sentido = Stop; cambio de sentido = otro aminoácido; marco = indel que no es múltiplo de 3."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f05",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "titulo": "Estructura de la membrana plasmática",
+  "alt": [
+   "Modelo del mosaico fluido",
+   "Bicapa lipídica"
+  ],
+  "que": "Bicapa de **fosfolípidos anfipáticos** (cabezas polares hacia afuera, colas apolares hacia adentro) con **colesterol** (regula la fluidez), **proteínas** y **carbohidratos** (glucocálix, solo en la cara externa). Es fluida y asimétrica.",
+  "ubic": "Rodea a todas las células y forma los organelos membranosos.",
+  "func": "Barrera selectiva: deja pasar gases y moléculas pequeñas apolares; bloquea iones y moléculas polares (necesitan proteínas). Comunicación, reconocimiento y adhesión.",
+  "clin": "El colesterol reduce la fluidez con calor y evita la solidificación con frío. Las diferencias del glucocálix definen los grupos sanguíneos ABO.",
+  "rec": "Fosfolípido: cabeza hidro**fílica**, colas hidro**fóbicas**. Colesterol = amortiguador de la fluidez."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f06",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "titulo": "Proteínas de membrana",
+  "que": "**Integrales** (incluyen las **transmembrana**, de un paso o multipaso; solo se extraen con detergentes), **periféricas** (fuera de la bicapa, unión no covalente; se sueltan con pH o sales) y **ancladas a lípidos** (fuera de la bicapa, unión covalente a un lípido).",
+  "ubic": "En la cara citosólica, en la extracelular o atravesando la bicapa.",
+  "func": "Transporte (canales, transportadores, bombas), receptores, enzimas, anclaje (integrinas, cadherinas) y reconocimiento.",
+  "clin": "Los receptores acoplados a proteína G son transmembrana multipaso (7 hélices) y son el blanco de muchos fármacos.",
+  "rec": "Fuera de la bicapa y sin enlace covalente = periférica. Atraviesa = transmembrana. Lípido unido covalentemente = anclada a lípidos."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f07",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "titulo": "Transporte pasivo y osmosis",
+  "que": "Movimiento a favor del gradiente **sin gasto de ATP**.\n**Difusión simple**: a través de la bicapa (gases y moléculas pequeñas apolares)\n**Difusión facilitada**: con canales o transportadores uniporte (iones, glucosa por GLUT)\n**Ósmosis**: agua que se mueve (por acuaporinas o la bicapa) hacia el medio con más solutos.",
+  "ubic": "Membrana plasmática y membranas de los organelos.",
+  "func": "Entrada de glucosa a las células (GLUT), intercambio de gases en el alvéolo (difusión simple) y movimiento de agua (acuaporinas).",
+  "clin": "Un glóbulo rojo en medio hipotónico se hincha y se lisa; en medio hipertónico se arruga (crenación). El suero fisiológico (NaCl 0,9 %) es isotónico.",
+  "rec": "Pasivo = a favor del gradiente, sin ATP. Facilitado = necesita proteína, pero no ATP. Los canales solo hacen transporte pasivo."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f08",
+  "sis": "pb1",
+  "tema": "Membrana y transporte",
+  "titulo": "Transporte activo primario y secundario",
+  "que": "Transporte **contra el gradiente**.\n**Primario**: usa ATP directamente (bombas: Na⁺/K⁺-ATPasa, Ca²⁺-ATPasa, H⁺/K⁺-ATPasa)\n**Secundario**: usa el gradiente de un ion (casi siempre Na⁺) creado por una bomba; **simporte** (mismo sentido, como el SGLT Na⁺/glucosa) o **antiporte** (sentidos opuestos, como el Na⁺/Ca²⁺).",
+  "ubic": "Membrana plasmática (Na⁺/K⁺ en todas las células; SGLT en la membrana apical del enterocito), retículo sarcoplasmático y endoplasmático (SERCA) y células parietales del estómago (H⁺/K⁺).",
+  "func": "Na⁺/K⁺-ATPasa: saca 3 Na⁺ y mete 2 K⁺ por cada ATP; mantiene el potencial de reposo y alimenta el transporte secundario. SERCA devuelve el Ca²⁺ al retículo (relajación muscular).",
+  "clin": "La digoxina inhibe la Na⁺/K⁺-ATPasa (sube el Ca²⁺ intracelular y aumenta la contractilidad). El omeprazol bloquea la H⁺/K⁺-ATPasa gástrica.",
+  "rec": "Nombre terminado en «ATPasa» = bomba = activo primario. Glucosa que entra con Na⁺ = simporte = activo secundario."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f09",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "titulo": "Endocitosis y exocitosis",
+  "alt": [
+   "Transporte vesicular",
+   "Vía secretora"
+  ],
+  "que": "Movimiento de macromoléculas en vesículas.\n**Vía secretora**: RER → Golgi → vesículas → membrana plasmática. **Exocitosis constitutiva** (continua, renueva la membrana) o **regulada** (espera una señal; aumento de Ca²⁺).\n**Vía endocítica**: **fagocitosis** (partículas grandes), **pinocitosis** (líquido y solutos) y **endocitosis mediada por receptores** (ligandos específicos, con clatrina).",
+  "ubic": "Retículo endoplasmático, aparato de Golgi, endosomas, lisosomas y membrana plasmática.",
+  "func": "Secreción de hormonas y enzimas, renovación de la membrana, captación de nutrientes (LDL, transferrina) y defensa (macrófagos).",
+  "clin": "En la hipercolesterolemia familiar fallan los receptores de LDL: el LDL no entra a las células y se acumula en la sangre. Los fagocitos degradan bacterias en el fagolisosoma.",
+  "rec": "Partícula grande = fagocitosis. Líquido = pinocitosis. Ligando específico = mediada por receptores. Sin señal = constitutiva; con señal = regulada."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f10",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "titulo": "Señalización celular",
+  "que": "Comunicación entre células: una **célula señalizadora** libera una **molécula señal** que se une al **receptor** de una **célula diana**.\nTipos: **endocrina** (hormonas por la sangre), **paracrina** (células vecinas), **autocrina** (la misma célula), **sináptica** (neurotransmisores en la hendidura) y por contacto directo.",
+  "ubic": "Todas las células; los receptores están en la membrana o dentro de la célula.",
+  "func": "Etapas: recepción → transducción (cascada de segundos mensajeros) → respuesta. Segundos mensajeros frecuentes: AMPc, Ca²⁺, IP₃, DAG y GMPc.",
+  "clin": "Las células tumorales pueden estimularse a sí mismas por señalización autocrina (factores de crecimiento).",
+  "rec": "La señalizadora emite, la señal viaja, el receptor reconoce y la diana responde."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f11",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "titulo": "Receptores de membrana",
+  "alt": [
+   "Tipos de receptores"
+  ],
+  "que": "**Intracelulares**: reconocen señales liposolubles o gases que cruzan la membrana (esteroides, hormonas tiroideas, NO).\n**De membrana**:\n**Asociados a canales iónicos** (dependientes de ligando): se abren al llegar la señal\n**Acoplados a proteína G (GPCR)**: transmembrana multipaso (7 hélices); la proteína G cambia GDP por GTP\n**Con actividad enzimática** (tirosincinasa): insulina y factores de crecimiento.",
+  "ubic": "Superficie de la membrana plasmática (señales hidrosolubles) o citosol y núcleo (señales liposolubles).",
+  "func": "GPCR → proteína G → adenilato ciclasa → AMPc → proteína cinasa A.\nTirosincinasa → autofosforilación → cascadas (Ras/MAPK, PI3K).\nCanal iónico → entrada de iones → cambio de potencial.",
+  "clin": "El NO activa la guanilato ciclasa soluble (GMPc) y produce vasodilatación. Los receptores tirosincinasa mutados o sobreactivados participan en el cáncer.",
+  "rec": "Hidrosoluble = receptor de membrana. Liposoluble = receptor intracelular. Proteína G activa = unida a GTP."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f12",
+  "sis": "pb1",
+  "tema": "Señalización y excitabilidad",
+  "titulo": "Potencial de acción y sinapsis",
+  "que": "Cambio rápido y transitorio del potencial de membrana de la neurona.\n**Reposo**: ≈ -70 mV\n**Umbral**: ≈ -55 mV\n**Despolarización**: entra Na⁺ por canales abiertos (hasta ≈ +30 mV)\n**Repolarización**: sale K⁺ (los canales de Na⁺ se inactivan)\n**Hiperpolarización** posterior. Es una respuesta de todo o nada.",
+  "ubic": "Axón y soma de la neurona; en la sinapsis, botón terminal presináptico y membrana postsináptica.",
+  "func": "Sinapsis química: el potencial de acción abre canales de Ca²⁺ en el terminal, el Ca²⁺ provoca la exocitosis del neurotransmisor, que cruza la hendidura y se une a receptores (canales dependientes de ligando) en la membrana postsináptica.",
+  "clin": "La tetrodotoxina (pez globo) bloquea los canales de Na⁺ dependientes de voltaje y produce parálisis. Los anestésicos locales (lidocaína) también bloquean canales de Na⁺.",
+  "rec": "Sube con Na⁺ (entra) y baja con K⁺ (sale). Canales de Na⁺: cerrado → abierto → inactivo."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f13",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "titulo": "Citoesqueleto",
+  "que": "Red de filamentos del citoplasma.\n**Microfilamentos** (actina; delgados y dinámicos): movimiento, seudópodos, anillo contráctil\n**Filamentos intermedios** (proteínas fibrosas estables: queratinas, vimentina, láminas nucleares): resistencia mecánica\n**Microtúbulos** (tubulina α y β): cilios, flagelos, huso mitótico y transporte con cinesina y dineína.",
+  "ubic": "Citoplasma. Los microtúbulos nacen del centrosoma, la actina forma la corteza bajo la membrana y las láminas nucleares forman la lámina del núcleo.",
+  "func": "Forma celular, movimiento, transporte intracelular de vesículas, división celular y anclaje de organelos y del núcleo.",
+  "clin": "Síndrome de Kartagener: defecto de la dineína ciliar. Fármacos sobre microtúbulos: vinca (impiden la polimerización), paclitaxel (estabiliza) y colchicina.",
+  "rec": "Actina = movimiento. Filamentos intermedios = resistencia. Microtúbulos = tráfico, cilios y huso. Cinesina va al extremo (+) (periferia); dineína, al extremo (−)."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f14",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "titulo": "Contracción muscular",
+  "alt": [
+   "Ciclo de los puentes cruzados",
+   "Modelo de deslizamiento de filamentos"
+  ],
+  "que": "El **sarcómero** (de línea Z a línea Z) es la unidad contráctil. Tiene filamentos delgados (actina, troponina, tropomiosina) y gruesos (miosina). Los filamentos se **deslizan** sin acortarse: se acortan la banda I y la zona H; la banda A no cambia.",
+  "ubic": "Fibra muscular esquelética: las miofibrillas son cadenas de sarcómeros y el retículo sarcoplasmático almacena el Ca²⁺.",
+  "func": "Ciclo de puentes cruzados:\n1) el Ca²⁺ se une a la troponina y la tropomiosina descubre los sitios de la actina\n2) la miosina (con ADP + Pi) se une a la actina\n3) golpe de potencia (salen Pi y ADP)\n4) un ATP se une a la miosina y la separa de la actina\n5) la hidrólisis del ATP rearma la cabeza\nRelajación: el Ca²⁺ vuelve al retículo por SERCA.",
+  "clin": "Rigor mortis: sin ATP, las cabezas de miosina quedan unidas a la actina. La falta de ATP produce rigidez y fatiga muscular.",
+  "rec": "El ATP separa, el Ca²⁺ habilita y el golpe de potencia desliza."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f15",
+  "sis": "pb1",
+  "tema": "Citoesqueleto, músculo y matriz",
+  "titulo": "Matriz extracelular y pared celular",
+  "que": "**MEC animal**: colágeno (resistencia; COL3A1 = colágeno III), elastina (elasticidad), proteoglucanos y glucosaminoglucanos (hidratación) y glucoproteínas de adhesión (fibronectina, laminina) que se unen a **integrinas**.\n**Pared celular**: plantas = celulosa; hongos = quitina y β-glucanos; bacterias = peptidoglicano. Gram + = capa gruesa con ácidos teicoicos y lipoteicoicos; Gram − = capa fina + membrana externa con lipopolisacárido.",
+  "ubic": "MEC: espacio extracelular de los tejidos animales. Pared: por fuera de la membrana plasmática de plantas, hongos y bacterias.",
+  "func": "MEC: soporte, adhesión y señalización. Pared: forma, rigidez y protección contra la lisis osmótica.",
+  "clin": "Ehlers-Danlos: mutación del colágeno (por ejemplo, COL3A1). Escorbuto: sin vitamina C, el colágeno es defectuoso. La penicilina inhibe el peptidoglicano; las equinocandinas inhiben el β-glucano de los hongos.",
+  "rec": "Integrinas = puente entre la MEC y el citoesqueleto. Celulosa (planta), quitina (hongo), peptidoglicano (bacteria)."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f17",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "titulo": "Glucólisis y fermentación",
+  "que": "Vía citosólica que convierte 1 glucosa en 2 piruvato. La fase de inversión gasta 2 ATP y la de beneficio produce 4: **2 ATP netos** por fosforilación a nivel de sustrato, más **2 NADH**. No necesita O₂.\nSin O₂, la **fermentación** reduce el piruvato (a lactato en animales; a etanol + CO₂ en levaduras) y regenera **NAD⁺**.",
+  "ubic": "Citosol.",
+  "func": "Obtener ATP rápido y NADH. La fermentación permite que la glucólisis continúe cuando falta oxígeno, al regenerar NAD⁺.",
+  "clin": "El músculo en ejercicio intenso produce lactato (lactato deshidrogenasa). Las levaduras fermentan para obtener cerveza, vino y pan.",
+  "rec": "Glucólisis: gasta 2, produce 4, neto 2 ATP; consume 2 NAD⁺ y produce 2 NADH. La fermentación no produce ATP: regenera NAD⁺."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f18",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "titulo": "Oxidación del piruvato y ciclo de Krebs",
+  "que": "En la matriz mitocondrial, el **complejo piruvato deshidrogenasa** oxida el piruvato a **acetil-CoA** (+ CO₂ + NADH). El **ciclo de Krebs** oxida el acetil-CoA: por vuelta produce **3 NADH, 1 FADH₂, 1 ATP (GTP) y 2 CO₂**.",
+  "ubic": "Matriz mitocondrial.",
+  "func": "Producir coenzimas reducidas (NADH y FADH₂) que llevan electrones a la cadena transportadora. Son 2 vueltas por glucosa.",
+  "clin": "El déficit de piruvato deshidrogenasa produce acidosis láctica (el piruvato se convierte en lactato).",
+  "rec": "Por vuelta: 3-1-1-2 (3 NADH, 1 FADH₂, 1 ATP y 2 CO₂). El FAD⁺ se reduce en el ciclo de Krebs, no en la glucólisis."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f19",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "titulo": "Cadena transportadora y fosforilación oxidativa",
+  "alt": [
+   "CTE",
+   "Quimiósmosis"
+  ],
+  "que": "Complejos I–IV y ATP sintasa de la membrana mitocondrial interna. El **NADH** (complejo I) y el **FADH₂** (complejo II) ceden electrones que fluyen hasta el **O₂** (complejo IV), que forma H₂O. Los complejos **I, III y IV bombean H⁺** al espacio intermembrana; el gradiente impulsa a la **ATP sintasa** (quimiósmosis).",
+  "ubic": "Membrana mitocondrial interna (crestas).",
+  "func": "Produce la mayor parte del ATP de la respiración aeróbica. El NADH se oxida a NAD⁺ y el FADH₂ a FAD; el pH de la matriz sube y el del espacio intermembrana baja.",
+  "clin": "El cianuro y el CO bloquean el complejo IV. Los desacoplantes (2,4-dinitrofenol, UCP1) disipan el gradiente: más consumo de O₂, menos ATP y calor.",
+  "rec": "El complejo II no bombea. La ATP sintasa no bombea: usa el flujo de H⁺ a favor de su gradiente."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f20",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "titulo": "Regulación de la respiración celular",
+  "que": "Control por **retroalimentación** sobre enzimas alostéricas, sobre todo la **fosfofructocinasa-1 (PFK-1)** de la glucólisis: la inhiben el **ATP** y el **citrato**; la activa el **AMP**.",
+  "ubic": "Citosol (PFK-1) y mitocondria.",
+  "func": "Ajustar la velocidad de la glucólisis y de la respiración a la demanda de ATP de la célula.",
+  "clin": "En el ejercicio intenso baja el ATP y sube el AMP: se activa la PFK-1 y se acelera la glucólisis.",
+  "rec": "AMP = acelera. ATP y citrato = frenan."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f21",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "titulo": "Balance de ATP de la respiración celular",
+  "que": "Resumen por glucosa:\n**Glucólisis**: 2 ATP netos + 2 NADH\n**Oxidación del piruvato**: 2 NADH + 2 CO₂ + 2 acetil-CoA\n**Krebs** (2 vueltas): 6 NADH + 2 FADH₂ + 2 ATP (GTP) + 4 CO₂\n**Fosforilación oxidativa**: produce la mayor parte del ATP. El rendimiento total aproximado es de 30–32 ATP (algunos textos indican 36–38).",
+  "ubic": "Glucólisis en el citosol; oxidación del piruvato, Krebs y cadena transportadora en la mitocondria.",
+  "func": "En la fermentación solo se obtienen los 2 ATP de la glucólisis.",
+  "rec": "La respiración aeróbica rinde mucho más ATP que la fermentación."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f22",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "titulo": "Ciclo celular y mitosis",
+  "alt": [
+   "Fase M",
+   "Interfase"
+  ],
+  "que": "**Interfase**: G1 (crecimiento), S (replicación del ADN y duplicación del centrosoma) y G2 (preparación).\n**Fase M**: mitosis (profase, prometafase, metafase, anafase, telofase) + citocinesis.\n**G0**: reposo fuera del ciclo (linfocitos, neuronas).",
+  "ubic": "Células somáticas que se dividen.",
+  "func": "La mitosis reparte copias idénticas de los cromosomas. Los microtúbulos cinetocóricos separan las cromátidas; los no cinetocóricos alargan la célula en la anafase. Citocinesis animal: anillo contráctil de actina y miosina (surco). Vegetal: placa celular.",
+  "clin": "Las células cancerosas se dividen sin control. Los antimitóticos (vinca, taxanos) detienen la mitosis.",
+  "rec": "G1 crece, S copia, G2 prepara y M reparte. Fases: P-P-M-A-T."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f23",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "titulo": "Control del ciclo celular (MPF, ciclinas y Cdk)",
+  "que": "El ciclo se regula con complejos **ciclina–Cdk**: la Cdk es constante y la ciclina oscila. El **MPF** = ciclina B + Cdk1 se activa al final de G2 y desencadena la mitosis; se apaga cuando se **degrada la ciclina**.\nPuntos de control: **G1** (restricción; Rb/E2F; p53–p21), **G2** (ADN completo y sin daño; MPF) y **M** (todos los cromosomas unidos al huso).",
+  "ubic": "Núcleo y citoplasma.",
+  "func": "Asegurar que el ADN esté completo y sin daño, y que los cromosomas estén bien unidos al huso, antes de seguir.",
+  "clin": "Las mutaciones de p53 o Rb permiten pasar los puntos de control con ADN dañado (cáncer).",
+  "rec": "La Cdk es constante; la ciclina oscila. El MPF abre la puerta de G2 a M."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f24",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "titulo": "Apoptosis",
+  "que": "Muerte celular programada. **Vía intrínseca (mitocondrial)**: estímulo apoptótico → **Bax y Bak** forman poros en la membrana mitocondrial externa → sale el **citocromo c** → se une a **Apaf-1** y a la **procaspasa-9** (apoptosoma) → caspasa-9 → **caspasas ejecutoras** (3, 6 y 7). **Bcl-2** bloquea a Bax y Bak.",
+  "ubic": "Mitocondria y citosol.",
+  "func": "Elimina células dañadas o innecesarias sin inflamación (cuerpos apoptóticos fagocitados). Participa en el desarrollo (por ejemplo, la separación de los dedos).",
+  "clin": "La sobreexpresión de Bcl-2 (linfoma folicular) evita la apoptosis. p53 induce apoptosis ante un daño irreparable. La necrosis, en cambio, es lesiva e inflamatoria.",
+  "rec": "Dominó: estímulo → Bax/Bak → citocromo c → apoptosoma → cascada de caspasas."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f25",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "titulo": "Cáncer: oncogenes y genes supresores",
+  "que": "El cáncer es la pérdida del control del ciclo celular.\n**Proto-oncogenes** (ras, factores de crecimiento, receptores) → **oncogenes** por ganancia de función (dominantes)\n**Supresores de tumores** (p53, Rb): frenan el ciclo o inducen apoptosis; su pérdida de función es recesiva (dos golpes).",
+  "ubic": "Genes de las vías de crecimiento y de los puntos de control.",
+  "func": "Vía estimuladora: factor de crecimiento → receptor → Ras (proteína G) → cinasas → factor de transcripción → genes del ciclo.\nVía inhibidora: daño del ADN → p53 → p21 → detención del ciclo o apoptosis.",
+  "clin": "Síndrome de Li-Fraumeni (TP53 mutado), retinoblastoma (RB1) y Ras mutado en muchos tumores.",
+  "rec": "Oncogén = acelerador atascado. Supresor = freno roto."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f26",
+  "sis": "pb1",
+  "tema": "Ciclo celular y cáncer",
+  "titulo": "Antimitóticos: fármacos sobre microtúbulos",
+  "que": "Fármacos que alteran la dinámica de los microtúbulos y detienen la mitosis: los **alcaloides de la vinca** (vinblastina, vincristina) impiden la polimerización; los **taxanos** (paclitaxel) estabilizan los microtúbulos; el **nocodazol** y la **colchicina** impiden la polimerización.",
+  "ubic": "Huso mitótico de las células en división.",
+  "func": "Sin huso funcional las células se detienen en mitosis (prometafase) y suelen morir por apoptosis; afectan más a las células que se dividen rápido.",
+  "clin": "Quimioterapia de tumores: vinblastina en el linfoma de Hodgkin y paclitaxel en el cáncer de mama y de ovario. Efectos adversos en tejidos de división rápida.",
+  "rec": "Vinca = impide armar. Taxol = impide desarmar. Ambos paran la mitosis."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f27",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "titulo": "Meiosis",
+  "que": "División de las células germinales: **1 replicación + 2 divisiones** → **4 células haploides** distintas.\n**Meiosis I** (reduccional): profase I con apareamiento de homólogos (tétradas), **entrecruzamiento** y **quiasmas**; la anafase I separa los homólogos.\n**Meiosis II** (ecuacional): separa las cromátidas hermanas, como una mitosis.",
+  "ubic": "Gónadas (testículo y ovario).",
+  "func": "Produce gametos haploides y genera variabilidad genética: entrecruzamiento y segregación independiente.",
+  "clin": "**No disyunción**: falla en la separación de los homólogos (meiosis I) o de las cromátidas (meiosis II) → aneuploidías como la trisomía 21. El riesgo aumenta con la edad materna.",
+  "rec": "La meiosis I reduce (separa homólogos); la II separa cromátidas. Quiasmas y entrecruzamiento = profase I."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f28",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "titulo": "Mitosis vs meiosis",
+  "que": "**Mitosis**: 1 división, 2 células diploides idénticas, sin entrecruzamiento, en células somáticas.\n**Meiosis**: 2 divisiones, 4 células haploides distintas, con entrecruzamiento y segregación independiente, en células germinales.",
+  "ubic": "Mitosis: tejidos somáticos. Meiosis: gónadas.",
+  "func": "Mitosis: crecimiento y reparación. Meiosis: formación de gametos y variabilidad.",
+  "rec": "La meiosis II se parece a una mitosis: los cromosomas se alinean en la placa metafásica y se separan las cromátidas."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f29",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "titulo": "Ovogénesis y espermatogénesis",
+  "alt": [
+   "Gametogénesis"
+  ],
+  "que": "**Espermatogénesis**: cada espermatocito primario da 4 espermatozoides.\n**Ovogénesis**: cada ovocito primario da 1 óvulo y cuerpos polares (división desigual del citoplasma).\nEl ovocito tiene **dos arrestos**: **profase I** (desde la vida fetal hasta la pubertad) y **metafase II** (desde la ovulación hasta la fecundación).",
+  "ubic": "Testículo (túbulos seminíferos) y ovario (folículos).",
+  "func": "Formar gametos haploides; el óvulo conserva el citoplasma y las reservas.",
+  "clin": "Con la edad aumenta el riesgo de no disyunción en los ovocitos (síndrome de Down).",
+  "rec": "Primer arresto = profase I. Segundo arresto = metafase II (la fecundación lo reanuda)."
+ },
+ {
+  "ficha": true,
+  "id": "pb1-c1f30",
+  "sis": "pb1",
+  "tema": "Meiosis y herencia",
+  "titulo": "Herencia mendeliana",
+  "que": "**Primera ley**: los alelos se separan (segregación) al formarse los gametos.\n**Segunda ley**: los genes de cromosomas distintos se heredan de forma independiente (dihíbrido 9:3:3:1).\n**Autosómica recesiva**: afectado = aa; dos portadores (Aa × Aa) → 25 % afectados, 50 % portadores, 25 % sanos.\n**Autosómica dominante**: basta un alelo.\n**Recesiva ligada al X**: afecta más a los varones.",
+  "ubic": "Genes en los cromosomas; el cuadro de Punnett predice las proporciones.",
+  "func": "Calcular las probabilidades de genotipos y fenotipos en la descendencia.",
+  "clin": "Fibrosis quística y galactosemia (autosómicas recesivas): portador × portador = 25 % afectados. Hemofilia A: recesiva ligada al X. Grupos sanguíneos ABO: alelos múltiples y codominancia.",
+  "rec": "Portador × portador: 1/4 enfermo en cada embarazo, sin importar el orden de los hijos."
+ }
+]

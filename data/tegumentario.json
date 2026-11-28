@@ -1,0 +1,1129 @@
+[
+ {
+  "id": "tg-f01",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Sífilis",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "q": "En un control ocupacional, un paciente sin síntomas sale con serología positiva para sífilis y el médico concluye que está en fase latente. ¿Qué describe mejor esa etapa?",
+  "o": [
+   "Solo hay compromiso cardiovascular, sin lesiones mucocutáneas",
+   "El treponema queda confinado a los ganglios linfáticos regionales",
+   "Hay infección demostrada por serología, pero sin manifestaciones clínicas",
+   "Hay intensa replicación cutánea con úlceras genitales recurrentes"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Latente = serología + y paciente sin nada** (ni chancro, ni roséola, ni gomas)",
+   "Primaria = chancro · Secundaria = piel y mucosas (incluye palmas y plantas) · Terciaria = gomas, aorta, SNC"
+  ],
+  "exp": [
+   "La sífilis avanza por etapas. Después de la secundaria, las lesiones desaparecen solas, pero el *Treponema pallidum* sigue en el cuerpo. A esa fase sin síntomas, que solo se detecta por **serología** (VDRL/RPR y pruebas treponémicas), se le llama **latente**.",
+   "Se divide en latente temprana (menos de un año, todavía puede recaer y contagiar) y latente tardía. De ahí, una parte de los pacientes pasa a la sífilis terciaria."
+  ],
+  "why": [
+   "El compromiso cardiovascular (aortitis) es de la sífilis terciaria, no de la latente.",
+   "El treponema se disemina por la sangre desde la fase secundaria; no queda confinado a los ganglios.",
+   "",
+   "Las lesiones activas son de las fases primaria y secundaria; en la latente no hay lesiones."
+  ]
+ },
+ {
+  "id": "tg-f02",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Varicela y herpes zóster",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "q": "Un paciente inmunosuprimido hace un herpes zóster con vesículas extensas que se salen del dermatoma inicial. ¿Qué alteración inmunológica explica esta presentación atípica?",
+  "o": [
+   "Exceso de interferón tipo I",
+   "Activación exagerada de mastocitos",
+   "Falla de la inmunidad celular mediada por linfocitos T",
+   "Hiperactivación de la inmunidad innata cutánea"
+  ],
+  "a": 2,
+  "pepa": [
+   "**El VVZ lo mantienen dormido los linfocitos T**: si caen, se reactiva y se disemina",
+   "Zóster en más de un dermatoma o diseminado → piensa en VIH, cáncer, trasplante o corticoides"
+  ],
+  "exp": [
+   "El virus varicela-zóster queda latente en los ganglios sensitivos. Lo que lo mantiene controlado es la **inmunidad celular** (linfocitos T CD4 y CD8). Con la edad o la inmunosupresión esa vigilancia cae, el virus se reactiva y aparece el zóster en el dermatoma del ganglio afectado.",
+   "Si la inmunidad celular está muy comprometida, el virus no se limita al dermatoma: aparecen vesículas a distancia (**zóster diseminado**) y hasta compromiso visceral."
+  ],
+  "why": [
+   "El interferón tipo I es antiviral: si sobrara, controlaría mejor el virus, no peor.",
+   "Los mastocitos median alergia (urticaria); no controlan al VVZ.",
+   "",
+   "La inmunidad innata no es la que mantiene latente al virus; además, hiperactivarla no explicaría la diseminación."
+  ]
+ },
+ {
+  "id": "tg-f03",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Escabiosis",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "q": "Mujer de 24 años con pápulas muy pruriginosas y excoriaciones en los pliegues interdigitales desde hace 2 semanas; hace 5 días aparecieron lesiones iguales en las axilas. Trabaja en un restaurante con guantes de látex y es voluntaria en un refugio para personas sin hogar. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Dermatitis alérgica de contacto",
+   "Verrugas vulgares",
+   "Psoriasis vulgar",
+   "Escabiosis"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Sarna = prurito nocturno + pliegues** (interdigitales, muñecas, axilas, cintura, genitales) **+ contacto cercano**",
+   "El túnel (surco acarino) es la lesión típica"
+  ],
+  "exp": [
+   "La **escabiosis** la produce el ácaro *Sarcoptes scabiei*, que cava túneles en la capa córnea. Da un prurito intenso, peor de noche, con pápulas y excoriaciones en los pliegues: interdigitales, muñecas, axilas, cintura y genitales.",
+   "La pista epidemiológica es el contacto estrecho con personas en hacinamiento (el refugio). La distribución que avanza a las axilas no encaja con una dermatitis por guantes, que se quedaría en las manos."
+  ],
+  "why": [
+   "Por los guantes daría lesiones en las manos (dorso), no en las axilas.",
+   "Las verrugas no son tan pruriginosas ni se distribuyen por los pliegues.",
+   "La psoriasis da placas eritematoescamosas en superficies de extensión (codos, rodillas), no pápulas en pliegues interdigitales.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-f04",
+  "sis": "tegumentario",
+  "tema": "Anexos y acné",
+  "sub": "Glándulas sudoríparas",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "ficha": "Glándula sudorípara apocrina",
+  "q": "Una mujer de 25 años tiene un nódulo axilar de crecimiento lento. La histología muestra una neoplasia de glándulas sudoríparas de la dermis profunda cuyos conductos desembocan en el folículo piloso. ¿Qué característica tiene la glándula de origen?",
+  "o": [
+   "Produce una secreción holocrina rica en lípidos para lubricar la piel",
+   "Madura funcionalmente en la pubertad por influencia de las hormonas sexuales",
+   "Disipa el calor con una secreción acuosa hipotónica",
+   "Su secreción depende sobre todo de fibras simpáticas colinérgicas"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Apocrina = Axila, Areola, Ano, se abre al pelo y despierta en la pubertad**",
+   "Ecrina = todo el cuerpo, directo a la piel, termorregula (simpático colinérgico)"
+  ],
+  "exp": [
+   "Glándula sudorípara en la dermis profunda, en la axila y que desemboca en el **folículo piloso** = **apocrina**. Estas glándulas están inactivas en la niñez y **maduran en la pubertad** por las hormonas sexuales.",
+   "Su secreción es más espesa y, al degradarla las bacterias, produce el olor corporal (bromhidrosis)."
+  ],
+  "why": [
+   "La secreción holocrina rica en lípidos es la de la glándula sebácea.",
+   "",
+   "La secreción acuosa para disipar calor es la de las glándulas ecrinas.",
+   "La inervación simpática colinérgica es característica de las ecrinas; las apocrinas responden más a estímulos adrenérgicos (estrés)."
+  ]
+ },
+ {
+  "id": "tg-f05",
+  "sis": "tegumentario",
+  "tema": "Dermatosis inflamatorias",
+  "sub": "Psoriasis",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "ficha": "Psoriasis",
+  "q": "Un hombre de 24 años desarrolla múltiples placas eritematoescamosas en tronco y extremidades cuatro semanas después de una faringoamigdalitis. ¿Qué evento es el más importante para mantener la hiperproliferación epidérmica de esta enfermedad?",
+  "o": [
+   "Diferenciación de linfocitos T hacia Th17, que estimulan la proliferación de queratinocitos con citocinas",
+   "Activación de eosinófilos dérmicos con liberación de proteína básica mayor",
+   "Depósito de inmunocomplejos circulantes en la unión dermoepidérmica",
+   "Activación de mastocitos por IgE con liberación masiva de histamina"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Psoriasis = eje IL-23 → Th17 → IL-17** → queratinocitos se dividen sin parar",
+   "Gotas después de una faringitis estreptocócica = **psoriasis en gotas (guttata)**"
+  ],
+  "exp": [
+   "Las placas después de una faringitis estreptocócica son la **psoriasis en gotas**. En la psoriasis, las células dendríticas producen **IL-23**, que lleva a los linfocitos T a diferenciarse en **Th17**. La IL-17 y la IL-22 hacen que los queratinocitos proliferen rápidamente (la epidermis se renueva en días en vez de semanas) y liberen más señales inflamatorias, cerrando un círculo vicioso.",
+   "Por eso los biológicos anti-IL-17 y anti-IL-23 funcionan tan bien en psoriasis."
+  ],
+  "why": [
+   "",
+   "Los eosinófilos son protagonistas en alergias y parasitosis, no en la psoriasis.",
+   "El depósito de inmunocomplejos es el mecanismo del lupus o de las vasculitis.",
+   "La vía IgE-mastocitos es la de la urticaria (hipersensibilidad tipo I)."
+  ],
+  "img": "img/tegu-c2001.jpg"
+ },
+ {
+  "id": "tg-f06",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Vitíligo",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "ficha": "Vitíligo",
+  "q": "¿Cuál es el marcador clínico de actividad del vitíligo que se caracteriza por la aparición de múltiples máculas acrómicas pequeñas?",
+  "o": [
+   "Vitíligo tricrómico",
+   "Vitíligo inflamatorio",
+   "Fenómeno de Koebner",
+   "Despigmentación en confeti"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Confeti = muchas manchitas blancas pequeñas** → vitíligo activo, que avanza rápido",
+   "Otros signos de actividad: Koebner, tricrómico, borde inflamatorio"
+  ],
+  "exp": [
+   "En el vitíligo hay signos que indican que la enfermedad está **activa** y avanzando. El que se describe con **múltiples máculas acrómicas pequeñas**, como papel picado, es la **despigmentación en confeti**, que se asocia a progresión rápida.",
+   "Los otros también son signos de actividad, pero se ven distinto: el tricrómico tiene una zona intermedia de color, el inflamatorio tiene un borde rojo elevado y el Koebner aparece sobre zonas de trauma."
+  ],
+  "why": [
+   "El tricrómico muestra tres tonos (piel normal, zona hipopigmentada y zona acrómica), no múltiples máculas pequeñas.",
+   "El vitíligo inflamatorio tiene un borde eritematoso elevado.",
+   "El Koebner es la aparición de lesiones sobre zonas traumatizadas (rascado, roce), no máculas en confeti.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-f07",
+  "sis": "tegumentario",
+  "tema": "Dermatosis inflamatorias",
+  "sub": "Liquen plano",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "q": "Un paciente con cáncer hepático de diagnóstico reciente desarrolla liquen plano oral, y el estudio inmunológico muestra expansión de clones de linfocitos T autorreactivos. ¿Cuál es la explicación más probable?",
+  "o": [
+   "Antígenos tumorales parecidos a proteínas del epitelio oral inducen reactividad cruzada de los linfocitos T",
+   "El tumor produce inmunocomplejos que se depositan en la mucosa oral y atraen neutrófilos",
+   "Las citocinas del tumor estimulan una respuesta humoral con autoanticuerpos patógenos",
+   "La inmunosupresión por el cáncer favorece microorganismos oportunistas que inducen lesiones liquenoides"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Liquen plano = linfocitos T CD8 atacando queratinocitos basales** (interfase)",
+   "Las 6 P: pápulas planas, poligonales, púrpuras, pruriginosas, en placas; en boca, estrías de Wickham"
+  ],
+  "exp": [
+   "El liquen plano es una dermatosis mediada por **linfocitos T citotóxicos** que atacan a los queratinocitos basales. Si el paciente tiene un tumor que expresa antígenos parecidos a proteínas del epitelio oral, los linfocitos T que se activan contra el tumor pueden **reaccionar en cruzado** contra la mucosa (mimetismo molecular).",
+   "Por eso se habla de lesiones liquenoides asociadas a neoplasias y a infecciones como la hepatitis C."
+  ],
+  "why": [
+   "",
+   "El liquen plano no es una enfermedad por inmunocomplejos ni por neutrófilos.",
+   "El mecanismo es celular (linfocitos T), no humoral con autoanticuerpos.",
+   "No es una infección oportunista: es una reacción inmunitaria del propio huésped."
+  ]
+ },
+ {
+  "id": "tg-f08",
+  "sis": "tegumentario",
+  "tema": "Anexos y acné",
+  "sub": "Acné",
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "ficha": "Acné",
+  "q": "En un modelo experimental se logra mantener permeable el infundíbulo folicular a pesar de un gran aumento en la producción de sebo. ¿Qué fenómeno se reducirá con mayor probabilidad?",
+  "o": [
+   "La formación de un ambiente anaerobio que favorece la proliferación bacteriana",
+   "La expresión de 5-alfa reductasa en los sebocitos",
+   "La respuesta inflamatoria a los triglicéridos del sebo",
+   "La conversión de testosterona en dihidrotestosterona"
+  ],
+  "a": 0,
+  "pepa": [
+   "Acné = **4 pasos**: más sebo, tapón (hiperqueratinización del infundíbulo), *C. acnes*, inflamación",
+   "Sin tapón no hay espacio cerrado y sin oxígeno → *C. acnes* (anaerobio) no prolifera"
+  ],
+  "exp": [
+   "En el acné, el infundíbulo del folículo se **tapona** por hiperqueratinización y se forma el comedón. Dentro queda un espacio cerrado, lleno de sebo y **sin oxígeno**, ideal para *Cutibacterium acnes*, que es anaerobio. La bacteria degrada el sebo y desencadena la inflamación.",
+   "Si el folículo sigue permeable, el sebo sale libremente y no se crea ese ambiente anaerobio, aunque haya mucho sebo."
+  ],
+  "why": [
+   "",
+   "La 5-alfa reductasa depende de las hormonas, no de que el folículo esté abierto.",
+   "La inflamación la causan sobre todo los ácidos grasos libres que libera la bacteria; sin proliferación bacteriana, esto baja como consecuencia, pero lo primero que se evita es el ambiente anaerobio.",
+   "La conversión hormonal en el sebocito no cambia por la permeabilidad del folículo."
+  ]
+ },
+ {
+  "id": "tg-f09",
+  "sis": "tegumentario",
+  "tema": "Ampollares y reacciones a fármacos",
+  "sub": "Unión dermoepidérmica",
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "q": "Unos investigadores bloquean la unión entre los filamentos de queratina y los hemidesmosomas de los queratinocitos basales. ¿Cuál será la consecuencia más probable?",
+  "o": [
+   "Acantólisis suprabasal mediada por IgG",
+   "Fragilidad mecánica con ampollas que aparecen con la fricción",
+   "Vesículas agrupadas sobre una base eritematosa",
+   "Lesiones solo en mucosas, sin afectar la piel"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Queratina 5/14 o hemidesmosoma defectuoso = piel frágil**: se ampolla con el roce (epidermólisis ampollosa)",
+   "Acantólisis = se sueltan los desmosomas (pénfigo)"
+  ],
+  "exp": [
+   "Los hemidesmosomas anclan los queratinocitos basales a la membrana basal, y por dentro se conectan con los **filamentos de queratina**. Si esa conexión falla, la célula queda mal anclada: cualquier fricción la separa y se forma una **ampolla mecánica**.",
+   "Es lo que pasa en la **epidermólisis ampollosa** simple (mutación de queratinas 5 y 14): niños que se ampollan con el roce de la ropa o al gatear."
+  ],
+  "why": [
+   "La acantólisis suprabasal por IgG es el pénfigo vulgar: anticuerpos contra desmogleína, es decir, contra los desmosomas entre células.",
+   "",
+   "Las vesículas agrupadas sobre base eritematosa son típicas del herpes.",
+   "El problema es estructural de toda la piel: no se limita a las mucosas."
+  ]
+ },
+ {
+  "id": "tg-f10",
+  "sis": "tegumentario",
+  "tema": "Dermatosis inflamatorias",
+  "sub": "Dermatitis atópica",
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "q": "Un paciente con dermatitis atópica tiene exacerbaciones con sobrecrecimiento de *Staphylococcus aureus*. ¿Cómo amplifica esta colonización la inflamación cutánea?",
+  "o": [
+   "Forma granulomas epidérmicos con células gigantes multinucleadas",
+   "Produce superantígenos que activan linfocitos T de forma masiva",
+   "Genera autoanticuerpos contra la filagrina",
+   "Activa exclusivamente neutrófilos"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Superantígeno = activa muchos linfocitos T sin procesar el antígeno** (une MHC II con el TCR por fuera)",
+   "Atopia: barrera rota (filagrina) + Th2 + *S. aureus*"
+  ],
+  "exp": [
+   "En la dermatitis atópica la barrera cutánea está alterada y la piel se coloniza fácilmente por *S. aureus*. Esta bacteria produce **superantígenos** (como las enterotoxinas) que se unen al MHC II y al receptor del linfocito T por fuera del sitio normal, activando una gran cantidad de linfocitos T a la vez.",
+   "Eso dispara citocinas inflamatorias y empeora el brote. Por eso en los brotes con sobreinfección se usan antisépticos o antibióticos tópicos."
+  ],
+  "why": [
+   "Los granulomas con células gigantes son de la tuberculosis o de reacciones a cuerpo extraño, no de esta colonización.",
+   "",
+   "La falla de filagrina en la atopia es genética, no por autoanticuerpos.",
+   "La respuesta no es exclusiva de neutrófilos: el punto clave son los linfocitos T activados por superantígenos."
+  ]
+ },
+ {
+  "id": "tg-f11",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Herpes simple",
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "q": "Se crea una cepa mutante de virus herpes simple que no puede disminuir la expresión de CD1a ni inducir apoptosis de las células de Langerhans. ¿Qué efecto tendrá sobre la interacción virus-huésped?",
+  "o": [
+   "Más expresión de Fas-FasL y apoptosis de linfocitos T y NK",
+   "Menos reconocimiento antigénico local con más citocinas inflamatorias",
+   "Más presentación antigénica y una respuesta inmunitaria más eficiente",
+   "Ausencia de infección primaria por neutralización inmediata con anticuerpos"
+  ],
+  "a": 2,
+  "pepa": [
+   "El VHS **se esconde saboteando a las células de Langerhans** (presentadoras)",
+   "Si no puede sabotearlas → presentan bien el antígeno → mejor respuesta T"
+  ],
+  "exp": [
+   "Las **células de Langerhans** son las presentadoras de antígeno de la epidermis, y CD1a es una de sus moléculas de presentación. El virus herpes simple normalmente las ataca: reduce CD1a y las lleva a la apoptosis, para que no avisen al sistema inmune.",
+   "Si la cepa mutante ya no puede hacer eso, las células de Langerhans sobreviven y **presentan el antígeno con normalidad**, así que la respuesta de linfocitos T es más rápida y eficaz."
+  ],
+  "why": [
+   "El mutante pierde mecanismos de evasión; no gana uno nuevo para matar linfocitos.",
+   "Pasa lo contrario: el reconocimiento antigénico aumenta.",
+   "",
+   "Los anticuerpos no impiden la infección primaria; además, el cambio afecta a las presentadoras, no a los anticuerpos."
+  ]
+ },
+ {
+  "id": "tg-f12",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Nevus melanocíticos",
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "ficha": "Nevus melanocítico",
+  "q": "Un dermatopatólogo compara un melanocito epidérmico normal con una célula névica. Ambas producen melanina, pero una diferencia estructural permite reconocer el nevo. ¿Cuál es?",
+  "o": [
+   "Las células névicas forman nidos compactos en la epidermis y/o la dermis",
+   "Se distribuyen uniformemente entre los queratinocitos basales",
+   "Conservan prolongaciones dendríticas para transferir melanina",
+   "Permanecen siempre confinadas a la unión dermoepidérmica"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Melanocito normal = solito y con dendritas** entre las células basales",
+   "**Célula névica = en nidos, redondeada, sin dendritas**"
+  ],
+  "exp": [
+   "El melanocito normal está **aislado** entre los queratinocitos basales y tiene **prolongaciones dendríticas** para repartir melanina. La **célula névica** es un melanocito modificado: pierde las dendritas, se vuelve ovalada y se agrupa en **nidos** (tecas).",
+   "Según dónde estén los nidos, el nevo es de unión (en la unión dermoepidérmica), compuesto (unión y dermis) o intradérmico (solo dermis)."
+  ],
+  "why": [
+   "",
+   "La distribución uniforme entre las basales es la del melanocito normal.",
+   "Las dendritas son del melanocito normal; la célula névica las pierde.",
+   "Los nevos van 'bajando' con el tiempo: de unión, a compuesto, a intradérmico; no se quedan siempre en la unión."
+  ]
+ },
+ {
+  "id": "tg-f13",
+  "sis": "tegumentario",
+  "tema": "Ampollares y reacciones a fármacos",
+  "sub": "Stevens-Johnson y NET",
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "ficha": "Síndrome de Stevens-Johnson y NET",
+  "q": "Un hombre de 46 años desarrolla síndrome de Stevens-Johnson tras iniciar carbamazepina. Si se inhibe la granulisina en la fase inicial, ¿qué es lo más probable?",
+  "o": [
+   "Desaparece toda la respuesta inmune, porque la granulisina es el único activador de los linfocitos T CD8",
+   "Disminuye mucho la muerte de queratinocitos, aunque persiste algo de apoptosis por otras vías citotóxicas",
+   "Aumenta la necrosis por activación compensatoria de toxinas exfoliativas",
+   "El daño sigue igual, porque la granulisina solo actúa en la curación"
+  ],
+  "a": 1,
+  "pepa": [
+   "**SSJ/NET = linfocitos T CD8 y NK matan queratinocitos**: la granulisina es el mediador principal",
+   "Otras vías: Fas-FasL y perforina/granzima"
+  ],
+  "exp": [
+   "En el síndrome de Stevens-Johnson y la necrólisis epidérmica tóxica, un fármaco (carbamazepina, alopurinol, sulfas, anticonvulsivantes) activa **linfocitos T CD8 y células NK** que destruyen queratinocitos. La **granulisina** es la principal molécula que causa esa muerte celular masiva.",
+   "Pero no es la única: también actúan Fas-FasL y perforina-granzima. Por eso, si se bloquea la granulisina, el daño **disminuye mucho**, pero no desaparece por completo."
+  ],
+  "why": [
+   "La granulisina es un mediador citotóxico, no el único activador de los linfocitos T.",
+   "",
+   "Las toxinas exfoliativas son del estafilococo (síndrome de piel escaldada), no aparecen por bloquear la granulisina.",
+   "La granulisina actúa justamente en la fase aguda de destrucción de queratinocitos, no en la curación."
+  ]
+ },
+ {
+  "id": "tg-f14",
+  "sis": "tegumentario",
+  "tema": "Piel y enfermedades sistémicas",
+  "sub": "Acantosis nigricans",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "q": "Cinco pacientes tienen manifestaciones cutáneas de enfermedades sistémicas. ¿En cuál la lesión depende principalmente de un efecto mitogénico sobre queratinocitos y fibroblastos?",
+  "o": [
+   "Eritema facial fotoinducido por depósito de inmunocomplejos y complemento",
+   "Piel endurecida por fibrosis dérmica por activación persistente de fibroblastos",
+   "Placas aterciopeladas hiperpigmentadas en el cuello con resistencia a la insulina",
+   "Placas pretibiales induradas por depósito de glicosaminoglicanos"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Acantosis nigricans = mucha insulina → actúa como factor de crecimiento** (receptor de IGF-1) en queratinocitos y fibroblastos",
+   "Cuello y axilas aterciopelados y oscuros → busca resistencia a la insulina (o, si es brusca en adultos, cáncer gástrico)"
+  ],
+  "exp": [
+   "La **acantosis nigricans** se ve como placas oscuras y aterciopeladas en cuello, axilas e ingles. En la resistencia a la insulina hay mucha insulina circulante, que en exceso se une a los receptores de **IGF-1** de queratinocitos y fibroblastos y actúa como **mitógeno**: los hace proliferar.",
+   "Eso engrosa la epidermis (papilomatosis, hiperqueratosis) y da el aspecto aterciopelado."
+  ],
+  "why": [
+   "El eritema malar del lupus se debe a inmunocomplejos y complemento, no a un efecto mitogénico.",
+   "La esclerodermia es fibrosis por activación de fibroblastos con depósito de colágeno, sin el componente mitogénico sobre queratinocitos.",
+   "",
+   "El mixedema pretibial (Graves) se debe al depósito de glicosaminoglicanos."
+  ]
+ },
+ {
+  "id": "tg-f15",
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "sub": "Carcinomas",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "q": "Un hombre de 26 años tiene múltiples carcinomas en cara y tronco, sin exposición solar ocupacional ni inmunosupresión. Por la edad, el dermatólogo sospecha una alteración constitucional. ¿Cuál es la más probable?",
+  "o": [
+   "Albinismo oculocutáneo tipo 1",
+   "Xeroderma pigmentoso",
+   "Enfermedad de Bowen",
+   "Queratosis actínica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Xeroderma pigmentoso = no repara el ADN dañado por UV** (falla la reparación por escisión de nucleótidos) → cánceres de piel desde joven",
+   "Joven + muchos carcinomas = defecto genético de base"
+  ],
+  "exp": [
+   "El **xeroderma pigmentoso** es una enfermedad hereditaria en la que falla la **reparación por escisión de nucleótidos**, el sistema que corrige el daño que la radiación UV produce en el ADN (dímeros de timina). Esas mutaciones se acumulan y aparecen múltiples carcinomas y melanomas desde edades muy tempranas, incluso con poca exposición solar.",
+   "Por eso un paciente joven con muchos carcinomas sin factores de riesgo hace pensar en una alteración constitucional como esta."
+  ],
+  "why": [
+   "El albinismo también aumenta el riesgo por falta de melanina, pero el defecto de reparación del ADN del xeroderma explica mejor los múltiples carcinomas tempranos sin gran exposición solar.",
+   "",
+   "La enfermedad de Bowen es un carcinoma escamoso in situ: es una lesión, no una condición constitucional.",
+   "La queratosis actínica es una lesión premaligna por daño solar acumulado, propia de personas mayores."
+  ],
+  "img": "img/tegu-c2084.jpg"
+ },
+ {
+  "id": "tg-f16",
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "sub": "Melanoma",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "ficha": "Melanoma",
+  "q": "Dos varones con melanoma tienen un Breslow de 2,8 mm y no tienen metástasis, pero uno de los tumores está ulcerado y el otro no. ¿Qué explica mejor la diferencia pronóstica?",
+  "o": [
+   "La pérdida del epitelio refleja un tumor más agresivo, con mayor capacidad proliferativa e invasiva",
+   "La destrucción epidérmica provoca inflamación que elimina las células más metastásicas",
+   "La ulceración solo cambia el aspecto clínico, sin informar sobre el comportamiento",
+   "La ulceración reduce el contacto con los linfáticos y limita las metástasis"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Pronóstico del melanoma: Breslow + ulceración** (y ganglios)",
+   "Ulcerado = peor pronóstico, a igual grosor sube de estadio"
+  ],
+  "exp": [
+   "El principal factor pronóstico del melanoma es el **índice de Breslow** (grosor en milímetros). El segundo es la **ulceración**: indica que el tumor crece tan rápido e invade tanto que destruye la epidermis que lo cubre.",
+   "Por eso, a igual grosor, un melanoma **ulcerado** tiene peor pronóstico y se clasifica en un estadio más alto."
+  ],
+  "why": [
+   "",
+   "La inflamación no elimina selectivamente las células metastásicas; la ulceración empeora el pronóstico.",
+   "La ulceración sí cambia el pronóstico: es un criterio de estadificación.",
+   "La ulceración no protege de las metástasis; indica más agresividad."
+  ]
+ },
+ {
+  "id": "tg-f17",
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "sub": "Carcinoma espinocelular",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "q": "Un surfista de 30 años tiene en el dorso de la mano una lesión elevada e hiperqueratósica que crece lentamente. La biopsia muestra nidos infiltrativos de células escamosas atípicas con perlas córneas. ¿Qué hallazgo la diferencia con mayor seguridad de una queratosis actínica?",
+  "o": [
+   "La atipia de los queratinocitos",
+   "La invasión de la dermis tras atravesar la membrana basal",
+   "La hiperqueratosis de crecimiento lento",
+   "Su localización en zonas fotoexpuestas"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Queratosis actínica = atipia solo en la epidermis** · **Carcinoma espinocelular = atipia que rompe la membrana basal**",
+   "Perlas córneas = queratinización concéntrica, típica del espinocelular"
+  ],
+  "exp": [
+   "La **queratosis actínica** es una lesión premaligna: hay queratinocitos atípicos, pero se quedan en la epidermis. Cuando esas células atípicas **atraviesan la membrana basal e invaden la dermis**, ya es un **carcinoma espinocelular** invasor.",
+   "La atipia, la hiperqueratosis y la localización en zonas expuestas al sol las comparten ambas lesiones, así que no sirven para diferenciarlas."
+  ],
+  "why": [
+   "Ambas tienen queratinocitos atípicos.",
+   "",
+   "Ambas pueden ser hiperqueratósicas y de crecimiento lento.",
+   "Ambas aparecen en zonas fotoexpuestas."
+  ]
+ },
+ {
+  "id": "tg-f18",
+  "sis": "tegumentario",
+  "tema": "Dermatosis inflamatorias",
+  "sub": "Dermatitis de contacto",
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "ficha": "Dermatitis alérgica de contacto",
+  "q": "Una estudiante de odontología empieza a usar guantes con aceleradores químicos. Las primeras semanas no tiene síntomas; dos meses después aparecen placas eritematovesiculosas muy pruriginosas en el dorso de las manos unas 36 horas después de cada exposición. ¿Qué evento fue más determinante para que aparecieran lesiones al reexponerse?",
+  "o": [
+   "Activación inmediata de mastocitos sensibilizados por IgE",
+   "Activación de queratinocitos por falta genética de filagrina",
+   "Expansión clonal previa de linfocitos T con antígeno linfocítico cutáneo (CLA)",
+   "Activación de eosinófilos por inmunocomplejos"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Dermatitis alérgica de contacto = hipersensibilidad tipo IV**: primero te sensibilizas (fase silenciosa), luego reaccionas a las 24–72 h",
+   "CLA = el 'GPS' que lleva a los linfocitos T de memoria a la piel"
+  ],
+  "exp": [
+   "Es una **dermatitis alérgica de contacto** (hipersensibilidad tipo IV, retardada). En la **fase de sensibilización**, que no da síntomas, las células de Langerhans llevan el hapteno al ganglio y se forman **linfocitos T de memoria** específicos, que expresan **CLA** para volver a la piel.",
+   "En la reexposición, esos linfocitos llegan a la piel y liberan citocinas: aparecen lesiones a las 24–72 horas. Por eso la expansión clonal previa es lo determinante."
+  ],
+  "why": [
+   "La vía IgE-mastocitos es inmediata (minutos), como la urticaria por látex; aquí las lesiones aparecen a las 36 horas.",
+   "La falta de filagrina es propia de la dermatitis atópica, no explica una reacción a un químico específico.",
+   "",
+   "Los inmunocomplejos corresponden a la hipersensibilidad tipo III."
+  ],
+  "img": "img/tegu-c2021.jpg"
+ },
+ {
+  "id": "tg-f19",
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "sub": "Carcinoma basocelular",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "ficha": "Carcinoma basocelular",
+  "q": "La biopsia de una lesión de lento crecimiento en el brazo muestra islotes de células basaloides con empalizada periférica y retracción del estroma. ¿Qué dato clínico haría MENOS probable ese diagnóstico?",
+  "o": [
+   "Borde translúcido con telangiectasias",
+   "Sangrado repetido con traumatismos mínimos",
+   "Localización exclusiva en una mucosa genital",
+   "Crecimiento local muy lento durante años"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Basocelular = nace del folículo piloso** → no aparece en mucosas",
+   "Clínica: pápula perlada con telangiectasias, úlcera que sangra (ulcus rodens), casi nunca metastatiza"
+  ],
+  "exp": [
+   "Islotes basaloides con **empalizada periférica** y retracción del estroma son el **carcinoma basocelular**. Se origina en células relacionadas con el **folículo piloso**, por eso aparece en piel con pelo y prácticamente **nunca en mucosas**.",
+   "Lo típico es una pápula de borde perlado o translúcido con telangiectasias, que crece muy lento, puede ulcerarse y sangrar con roces, y casi nunca da metástasis."
+  ],
+  "why": [
+   "El borde perlado con telangiectasias es típico del basocelular.",
+   "El sangrado con traumatismos mínimos también es típico (úlcera friable).",
+   "",
+   "El crecimiento muy lento es característico del basocelular."
+  ]
+ },
+ {
+  "id": "tg-f20",
+  "sis": "tegumentario",
+  "tema": "Ampollares y reacciones a fármacos",
+  "sub": "Pénfigos",
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "ficha": "Pénfigo vulgar",
+  "q": "Mujer de 52 años con dolor oral de seis semanas: ampollas frágiles que se rompen y dejan erosiones en mucosa yugal, paladar y labios. La inmunofluorescencia directa muestra un depósito de IgG intercelular en todo el espesor del epitelio. ¿Qué patrón y qué diagnóstico corresponden?",
+  "o": [
+   "Patrón lineal en la membrana basal; penfigoide ampolloso",
+   "Patrón en red (intercelular); pénfigo vulgar de predominio mucoso",
+   "Patrón granular en las papilas dérmicas; dermatitis herpetiforme",
+   "Patrón en red; pénfigo foliáceo"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Pénfigo = IF en red** (alrededor de cada célula) · **Penfigoide = IF lineal** en la membrana basal",
+   "**Mucosas = desmogleína 3 = pénfigo vulgar** · Foliáceo = desmogleína 1, sin mucosas"
+  ],
+  "exp": [
+   "Ampollas frágiles y erosiones dolorosas en la boca son el cuadro típico del **pénfigo vulgar**, que muchas veces empieza por las mucosas. Los autoanticuerpos IgG atacan la **desmogleína 3**, una proteína de los desmosomas que une a los queratinocitos.",
+   "Como el anticuerpo se pega alrededor de cada célula, la inmunofluorescencia directa muestra un **patrón en red** (intercelular). Y como la desmogleína 3 está en todos los estratos de la mucosa, marca todo el espesor del epitelio."
+  ],
+  "why": [
+   "El patrón lineal en la membrana basal es del penfigoide ampolloso, que da ampollas tensas y rara vez afecta la boca.",
+   "",
+   "El patrón granular en las papilas (IgA) es de la dermatitis herpetiforme, asociada a enfermedad celíaca.",
+   "El pénfigo foliáceo ataca la desmogleína 1, que predomina en la piel superficial; no afecta las mucosas."
+  ]
+ },
+ {
+  "id": "tg-p01",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Virus del papiloma humano",
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Qué hallazgo histológico es característico de una verruga vulgar por virus del papiloma humano?",
+  "o": [
+   "Acantólisis suprabasal con células redondeadas",
+   "Coilocitos: queratinocitos con halo claro perinuclear y núcleo arrugado",
+   "Granulomas con necrosis caseosa",
+   "Infiltrado liquenoide en banda en la unión dermoepidérmica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**VPH = coilocito** (halo alrededor de un núcleo 'pasa')",
+   "Verruga vulgar: VPH 2 y 4 · Condiloma: VPH 6 y 11 · Cáncer de cuello uterino: VPH 16 y 18"
+  ],
+  "exp": [
+   "El VPH infecta los queratinocitos basales a través de pequeñas heridas y se replica a medida que la célula madura hacia la superficie. El efecto citopático típico es el **coilocito**: un queratinocito con un **halo claro alrededor del núcleo** y núcleo hipercromático y arrugado.",
+   "Además hay papilomatosis, hiperqueratosis y acantosis, que dan la superficie áspera de la verruga."
+  ],
+  "why": [
+   "La acantólisis suprabasal es del pénfigo vulgar.",
+   "",
+   "Los granulomas caseificantes son de la tuberculosis.",
+   "El infiltrado en banda es del liquen plano."
+  ]
+ },
+ {
+  "id": "tg-p02",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Dermatofitos y tiñas",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "Un niño tiene una placa anular con borde eritematoso, descamativo y activo, y centro más claro, en el antebrazo; tiene un gato en casa. ¿Qué examen confirma el diagnóstico más rápido?",
+  "o": [
+   "Cultivo de bacterias en agar sangre",
+   "Examen directo con KOH de las escamas del borde",
+   "Prueba de Tzanck",
+   "Inmunofluorescencia directa"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Tiña = borde activo, centro que aclara** → raspar el borde y ver hifas con **KOH**",
+   "Dermatofitos: *Trichophyton*, *Microsporum*, *Epidermophyton*; viven de la queratina"
+  ],
+  "exp": [
+   "La placa anular con **borde activo** y centro que se aclara es la **tiña corporis**, por dermatofitos que viven de la queratina de la capa córnea. El contagio por mascotas apunta a *Microsporum canis*.",
+   "El examen rápido es el **KOH**: se raspa el borde, el KOH disuelve la queratina y se ven las **hifas** al microscopio. El cultivo confirma la especie, pero tarda semanas."
+  ],
+  "why": [
+   "La tiña es por hongos, no por bacterias.",
+   "",
+   "El Tzanck busca células multinucleadas de los herpesvirus.",
+   "La inmunofluorescencia directa se usa en enfermedades ampollares autoinmunes."
+  ]
+ },
+ {
+  "id": "tg-p03",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Impétigo",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "Un niño de 5 años tiene erosiones alrededor de la nariz y la boca cubiertas por costras amarillentas 'color miel'. ¿Cuál es el diagnóstico?",
+  "o": [
+   "Impétigo no ampolloso",
+   "Herpes simple labial",
+   "Dermatitis seborreica",
+   "Síndrome de piel escaldada estafilocócica"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Costras color miel = impétigo** (*S. aureus* y/o *S. pyogenes*)",
+   "Ampolloso = toxina exfoliativa del *S. aureus* contra la desmogleína 1, pero solo local"
+  ],
+  "exp": [
+   "El **impétigo** es una infección superficial de la epidermis, muy contagiosa, típica de niños. La forma no ampollosa empieza como vesícula o pústula que se rompe y deja **costras amarillentas color miel**, sobre todo alrededor de la nariz y la boca.",
+   "Lo causan *Staphylococcus aureus* y/o *Streptococcus pyogenes*. Una complicación a tener en cuenta del estreptococo es la glomerulonefritis postestreptocócica."
+  ],
+  "why": [
+   "",
+   "El herpes da vesículas agrupadas sobre base eritematosa, con ardor previo, y costras más serosas.",
+   "La dermatitis seborreica da escamas grasosas amarillentas en surcos nasogenianos, cejas y cuero cabelludo, sin erosiones contagiosas.",
+   "La piel escaldada es una enfermedad generalizada por toxinas, con fiebre y desprendimiento extenso; no es una lesión localizada."
+  ]
+ },
+ {
+  "id": "tg-p04",
+  "sis": "tegumentario",
+  "tema": "Dermatosis inflamatorias",
+  "sub": "Dermatitis seborreica y pitiriasis rosada",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "Una adolescente presenta primero una placa ovalada rosada descamativa en el tronco y, días después, muchas placas más pequeñas que siguen las líneas de la piel en patrón de 'árbol de Navidad'. ¿Cuál es el diagnóstico?",
+  "o": [
+   "Psoriasis en gotas",
+   "Pitiriasis rosada",
+   "Tiña corporis",
+   "Sífilis secundaria"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Pitiriasis rosada = placa heraldo + árbol de Navidad** en la espalda, se va sola en semanas",
+   "Ojo: si hay lesiones en **palmas y plantas**, descarta sífilis secundaria"
+  ],
+  "exp": [
+   "La **pitiriasis rosada** empieza con una **placa heraldo** (madre) ovalada, con un collarete de escama, y días después aparecen placas más pequeñas que siguen las líneas de tensión de la piel en la espalda, con un patrón en **árbol de Navidad**.",
+   "Se asocia a la reactivación de herpesvirus 6 y 7 y se resuelve sola en 6 a 8 semanas."
+  ],
+  "why": [
+   "La psoriasis en gotas no tiene placa heraldo y sus placas tienen escama más gruesa, nacarada.",
+   "",
+   "La tiña suele ser una o pocas placas con borde activo, sin distribución en árbol de Navidad.",
+   "La sífilis secundaria puede parecerse, pero afecta palmas y plantas y no tiene placa heraldo."
+  ]
+ },
+ {
+  "id": "tg-p05",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Melasma",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "Una mujer de 30 años que usa anticonceptivos orales tiene manchas marrones simétricas en mejillas, frente y labio superior que empeoran en verano. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Vitíligo",
+   "Melasma",
+   "Efélides",
+   "Nevus de Ota"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Melasma = hormonas + sol** (embarazo, anticonceptivos) → manchas simétricas en la cara",
+   "Tratamiento base: fotoprotección estricta"
+  ],
+  "exp": [
+   "El **melasma** es una hiperpigmentación adquirida de la cara, simétrica, en mejillas, frente, nariz y labio superior. Aparece sobre todo en mujeres en edad fértil y lo desencadenan las **hormonas** (embarazo, anticonceptivos) y la **radiación solar**, que aumentan la actividad de los melanocitos.",
+   "Por eso empeora en verano, y su tratamiento más importante es la fotoprotección."
+  ],
+  "why": [
+   "El vitíligo da manchas blancas (acrómicas), no marrones.",
+   "",
+   "Las efélides (pecas) son pequeñas, múltiples, aparecen desde la niñez en personas de piel clara y no dependen de las hormonas.",
+   "El nevus de Ota es una mancha azul grisácea unilateral en el territorio del trigémino, presente desde la infancia."
+  ]
+ },
+ {
+  "id": "tg-p06",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Vitíligo y albinismo",
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Qué diferencia celular hay entre el vitíligo y el albinismo oculocutáneo tipo 1?",
+  "o": [
+   "En ambos se destruyen los melanocitos",
+   "En el vitíligo no hay melanocitos; en el albinismo hay melanocitos que no producen melanina por falta de tirosinasa",
+   "En el albinismo no hay melanocitos; en el vitíligo no hay melanosomas",
+   "En ambos los melanocitos funcionan, pero no transfieren la melanina"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Albino tiene melanocitos; vitíligo no**",
+   "Albinismo OCA1 = falla la **tirosinasa** (primer paso de la melanogénesis)"
+  ],
+  "exp": [
+   "En el **vitíligo** hay una destrucción autoinmune de los melanocitos (linfocitos T CD8), por eso las manchas acrómicas **no tienen melanocitos**.",
+   "En el **albinismo oculocutáneo tipo 1** los melanocitos están presentes en número normal, pero no pueden fabricar melanina porque falta o falla la **tirosinasa**, la enzima que convierte la tirosina en DOPA."
+  ],
+  "why": [
+   "En el albinismo los melanocitos no se destruyen.",
+   "",
+   "En el albinismo sí hay melanocitos.",
+   "El problema no es la transferencia, sino la ausencia de melanocitos (vitíligo) o de síntesis (albinismo)."
+  ],
+  "ficha": "Melanocito"
+ },
+ {
+  "id": "tg-p07",
+  "sis": "tegumentario",
+  "tema": "Piel y enfermedades sistémicas",
+  "sub": "Urticaria y angioedema",
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "Un paciente presenta habones eritematosos, edematosos y pruriginosos que cambian de lugar y desaparecen en menos de 24 horas sin dejar marca, tras comer mariscos. ¿Qué mecanismo explica las lesiones?",
+  "o": [
+   "Hipersensibilidad tipo I: IgE en mastocitos que liberan histamina y aumentan la permeabilidad vascular",
+   "Hipersensibilidad tipo II con anticuerpos contra desmogleínas",
+   "Hipersensibilidad tipo III con vasculitis por inmunocomplejos",
+   "Hipersensibilidad tipo IV mediada por linfocitos T"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Habón que dura menos de 24 h y no deja marca = urticaria** (histamina)",
+   "Si dura más de 24 h, deja púrpura o duele → piensa en urticaria vasculitis"
+  ],
+  "exp": [
+   "La **urticaria** aguda alérgica es una **hipersensibilidad tipo I**: el alérgeno se une a la IgE fijada en los **mastocitos**, que se degranulan y liberan **histamina**. La histamina dilata los vasos y aumenta su permeabilidad, y se forma el habón: edema de la dermis superficial, rojo y con mucho prurito.",
+   "Si el edema afecta la dermis profunda y el tejido subcutáneo (labios, párpados, glotis) se llama **angioedema**."
+  ],
+  "why": [
+   "",
+   "El tipo II contra desmogleínas es el pénfigo.",
+   "Los inmunocomplejos con vasculitis darían lesiones de más de 24 horas que dejan marca (urticaria vasculitis).",
+   "El tipo IV tarda 24 a 72 horas (dermatitis de contacto); la urticaria es inmediata."
+  ]
+ },
+ {
+  "id": "tg-p08",
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "sub": "Hemangioma infantil",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "¿Cuál es la evolución natural típica de un hemangioma infantil?",
+  "o": [
+   "Está presente y completo al nacer, y crece en proporción al niño sin involucionar",
+   "Aparece en las primeras semanas, crece rápido durante meses y luego involuciona lentamente en años",
+   "Aparece en la adolescencia y se vuelve maligno",
+   "Es una malformación venosa que solo crece con traumatismos"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Hemangioma = nace pequeño, crece rápido (proliferativa) y luego se encoge (involutiva)**",
+   "**Malformación vascular = está desde el nacimiento y crece con el niño, nunca involuciona**"
+  ],
+  "exp": [
+   "El **hemangioma infantil** es un tumor benigno de células endoteliales. Suele notarse en las primeras semanas como una mancha roja, **crece rápido** durante los primeros meses (fase proliferativa) y después **involuciona** lentamente a lo largo de varios años. Es GLUT1 positivo.",
+   "Si es superficial se ve rojo brillante (en fresa), si es profundo, azulado, y si es mixto, tiene ambos componentes."
+  ],
+  "why": [
+   "Eso describe una malformación vascular, que crece proporcionalmente con el niño y no involuciona.",
+   "",
+   "Los hemangiomas infantiles no aparecen en la adolescencia ni se malignizan.",
+   "No es una malformación venosa."
+  ]
+ },
+ {
+  "id": "tg-p09",
+  "sis": "tegumentario",
+  "tema": "Cicatrización y úlceras",
+  "sub": "Cicatrización y sus alteraciones",
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Qué diferencia una cicatriz queloide de una cicatriz hipertrófica?",
+  "o": [
+   "El queloide se queda dentro de los límites de la herida original y suele mejorar solo",
+   "El queloide sobrepasa los bordes de la herida original y rara vez regresa espontáneamente",
+   "La cicatriz hipertrófica tiene menos colágeno que una cicatriz normal",
+   "No hay diferencias: son nombres distintos para la misma lesión"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Queloide = se sale de la herida** y no se va · **Hipertrófica = se queda dentro** y mejora con el tiempo",
+   "Ambas = exceso de colágeno; el queloide tiene colágeno tipo I y III en haces gruesos hialinizados"
+  ],
+  "exp": [
+   "En ambas hay **exceso de colágeno** por un desbalance entre síntesis y degradación durante la remodelación. La **cicatriz hipertrófica** se mantiene dentro de los límites de la herida y tiende a mejorar en meses.",
+   "El **queloide** invade la piel sana **más allá de los bordes** de la herida, no regresa solo y recidiva con frecuencia tras la extirpación. Es más común en pieles oscuras y en zonas como lóbulos de la oreja, hombros y esternón."
+  ],
+  "why": [
+   "Eso describe a la cicatriz hipertrófica.",
+   "",
+   "Las dos tienen más colágeno que una cicatriz normal.",
+   "Son entidades distintas, con evolución y tratamiento diferentes."
+  ]
+ },
+ {
+  "id": "tg-p10",
+  "sis": "tegumentario",
+  "tema": "Cicatrización y úlceras",
+  "sub": "Úlceras crónicas",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "Un paciente con várices tiene una úlcera superficial, de bordes irregulares y poco dolorosa sobre el maléolo interno, con piel hiperpigmentada y edema alrededor. ¿Qué tipo de úlcera es más probable?",
+  "o": [
+   "Úlcera arterial",
+   "Úlcera venosa",
+   "Úlcera neuropática (pie diabético)",
+   "Úlcera por presión"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Venosa = maléolo interno, superficial, poco dolorosa, piel oscura y edema** (hipertensión venosa)",
+   "**Arterial = dedos o maléolo externo, profunda, muy dolorosa, pie frío y sin pulsos**"
+  ],
+  "exp": [
+   "La **úlcera venosa** es la úlcera crónica de pierna más frecuente. La insuficiencia venosa eleva la presión en las venas, se extravasa líquido y eritrocitos (de ahí la hiperpigmentación por hemosiderina) y se daña la piel. Suele estar en el **maléolo interno**, es superficial, exudativa y poco dolorosa.",
+   "Mejora con compresión y elevación de las piernas."
+  ],
+  "why": [
+   "La arterial es profunda, en sacabocado, muy dolorosa (peor al elevar la pierna) y se acompaña de pulsos disminuidos.",
+   "",
+   "La neuropática aparece en zonas de apoyo de la planta, en pacientes con pérdida de sensibilidad.",
+   "La úlcera por presión aparece sobre prominencias óseas en pacientes postrados (sacro, talones)."
+  ]
+ },
+ {
+  "id": "tg-p11",
+  "sis": "tegumentario",
+  "tema": "Ampollares y reacciones a fármacos",
+  "sub": "Penfigoide ampolloso",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "Un hombre de 78 años tiene ampollas tensas, grandes, sobre placas urticariformes en muslos y abdomen, sin lesiones en la boca; el Nikolsky es negativo. ¿Contra qué están dirigidos los autoanticuerpos?",
+  "o": [
+   "Desmogleína 3 de los desmosomas",
+   "Antígenos del hemidesmosoma (BP180 y BP230)",
+   "Transglutaminasa epidérmica",
+   "Colágeno tipo VII de las fibrillas de anclaje"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Penfigoide = Persona mayor + ampolla tensa + Piso (hemidesmosoma)**",
+   "Nikolsky negativo, IF lineal en la membrana basal, rara vez en boca"
+  ],
+  "exp": [
+   "El **penfigoide ampolloso** es la enfermedad ampollar autoinmune más frecuente en adultos mayores. Los autoanticuerpos atacan **BP180 y BP230**, proteínas del **hemidesmosoma**, que ancla la epidermis a la membrana basal.",
+   "La separación ocurre **debajo de toda la epidermis**, así que la ampolla tiene un techo grueso y es **tensa**. Por eso el Nikolsky es negativo y casi no afecta mucosas."
+  ],
+  "why": [
+   "La desmogleína 3 es el blanco del pénfigo vulgar, que da ampollas flácidas y lesiones orales.",
+   "",
+   "La transglutaminasa epidérmica es el antígeno de la dermatitis herpetiforme.",
+   "El colágeno VII es el blanco de la epidermólisis ampollosa adquirida."
+  ],
+  "ficha": "Pénfigo vulgar"
+ },
+ {
+  "id": "tg-p12",
+  "sis": "tegumentario",
+  "tema": "Piel y enfermedades sistémicas",
+  "sub": "Lupus cutáneo",
+  "tipo": "Clínica",
+  "ex": "final",
+  "q": "Una mujer joven presenta eritema en 'alas de mariposa' en mejillas y dorso nasal, que respeta los surcos nasogenianos y empeora con el sol. ¿Qué mecanismo explica la lesión?",
+  "o": [
+   "Depósito de inmunocomplejos y activación del complemento en la unión dermoepidérmica",
+   "Activación de mastocitos por IgE",
+   "Proliferación de queratinocitos por insulina",
+   "Infección por *Malassezia*"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Eritema malar que respeta el surco nasogeniano + fotosensibilidad = lupus**",
+   "La UV hace que los queratinocitos expongan autoantígenos → inmunocomplejos (tipo III)"
+  ],
+  "exp": [
+   "El **eritema malar** es típico del **lupus eritematoso sistémico**. La radiación UV daña a los queratinocitos, que exponen autoantígenos nucleares; los anticuerpos se unen a ellos y forman **inmunocomplejos** que se depositan en la unión dermoepidérmica y activan el complemento (hipersensibilidad tipo III).",
+   "En la inmunofluorescencia se ve la 'banda lúpica': depósitos granulares en la unión dermoepidérmica."
+  ],
+  "why": [
+   "",
+   "La IgE y los mastocitos dan urticaria, no un eritema fotosensible persistente.",
+   "La proliferación por insulina explica la acantosis nigricans.",
+   "*Malassezia* se asocia a la dermatitis seborreica, que sí afecta los surcos nasogenianos."
+  ]
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Anexos y acné",
+  "titulo": "Glándula sudorípara apocrina",
+  "que": "Glándula sudorípara grande, de secreción espesa, cuyo conducto desemboca en el **folículo piloso**.",
+  "ubic": "Dermis profunda e hipodermis de **axilas, areolas, región anogenital**; variantes modificadas en el conducto auditivo (ceruminosas) y en los párpados (de Moll).",
+  "func": "Se activa en la **pubertad** por las hormonas sexuales. Su secreción no huele por sí sola; el olor aparece cuando la degradan las bacterias de la piel. Responde a estímulos adrenérgicos (estrés, emociones).",
+  "clin": "**Bromhidrosis** (olor corporal intenso) e hidradenitis supurativa; también puede originar neoplasias anexiales en la axila.",
+  "rec": "Apocrina = Axila, Areola, Ano; se abre al pelo y despierta en la pubertad."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Anexos y acné",
+  "titulo": "Acné",
+  "que": "Enfermedad inflamatoria crónica de la **unidad pilosebácea**.",
+  "ubic": "Zonas con muchas glándulas sebáceas: cara, cuello, pecho y espalda.",
+  "func": "Cuatro pasos: **1)** más sebo por andrógenos; **2)** hiperqueratinización del infundíbulo que forma el comedón (abierto = punto negro, cerrado = punto blanco); **3)** proliferación de *Cutibacterium acnes* en el ambiente cerrado y sin oxígeno; **4)** inflamación (pápulas, pústulas, nódulos).",
+  "clin": "Los retinoides actúan sobre la queratinización y el sebo; los antibióticos y el peróxido de benzoílo sobre la bacteria. La isotretinoína es teratogénica.",
+  "rec": "Sebo + tapón + bacteria + inflamación."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Dermatosis inflamatorias",
+  "titulo": "Psoriasis",
+  "que": "Dermatosis inflamatoria crónica con **placas eritematosas bien delimitadas y escama nacarada**.",
+  "ubic": "Superficies de extensión (codos, rodillas), cuero cabelludo, región sacra y uñas (piqueteado, mancha de aceite).",
+  "func": "Eje **IL-23 → Th17 → IL-17/IL-22**: los queratinocitos proliferan muy rápido. Histología: acantosis regular, paraqueratosis, microabscesos de Munro, adelgazamiento suprapapilar.",
+  "clin": "Signo de Auspitz (sangrado puntiforme al retirar la escama) y fenómeno de Koebner. La forma en gotas sigue a una faringitis estreptocócica. Se asocia a artritis psoriásica y síndrome metabólico.",
+  "rec": "Psoriasis = Th17 acelerando la epidermis: escama de plata, sangrado en puntos."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Dermatosis inflamatorias",
+  "titulo": "Dermatitis alérgica de contacto",
+  "que": "Dermatitis por **hipersensibilidad tipo IV** (retardada) a un hapteno que toca la piel.",
+  "ubic": "Exactamente donde estuvo el contacto (manos por guantes, lóbulos por aretes con níquel), con posible extensión.",
+  "func": "Fase de sensibilización silenciosa (las células de Langerhans presentan el hapteno y se forman linfocitos T de memoria con CLA); en la reexposición aparecen lesiones a las **24–72 horas**.",
+  "clin": "Placas eritematovesiculosas muy pruriginosas; el diagnóstico se confirma con la **prueba de parche**. Alérgenos típicos: níquel, cromo, aceleradores del caucho, fragancias.",
+  "rec": "Primero te sensibilizas, después reaccionas en 2–3 días."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "titulo": "Vitíligo",
+  "que": "Despigmentación adquirida por **destrucción autoinmune de los melanocitos**.",
+  "ubic": "Máculas acrómicas, a menudo simétricas, alrededor de orificios (boca, ojos), dorso de manos, codos, rodillas y genitales.",
+  "func": "Linfocitos T CD8 destruyen melanocitos (vía IFN-γ/CXCL10). La lámpara de Wood resalta las manchas en blanco brillante.",
+  "clin": "Signos de actividad: **confeti**, Koebner, tricrómico, borde inflamatorio. Se asocia a tiroiditis autoinmune y otras enfermedades autoinmunes.",
+  "rec": "Vitíligo = sin melanocitos; albino = con melanocitos que no fabrican."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "titulo": "Nevus melanocítico",
+  "que": "Proliferación benigna de **células névicas** (melanocitos modificados).",
+  "ubic": "Según la ubicación de los nidos: **de unión** (unión dermoepidérmica), **compuesto** (unión y dermis) o **intradérmico** (solo dermis).",
+  "func": "Las células névicas pierden las dendritas, se vuelven ovaladas y se agrupan en **nidos**. Con los años 'bajan': de unión → compuesto → intradérmico (este último, elevado y menos pigmentado).",
+  "clin": "Criterios de alarma de melanoma **ABCDE**: Asimetría, Bordes irregulares, varios Colores, Diámetro > 6 mm, Evolución.",
+  "rec": "Nevo = nidos; melanocito normal = solito con dendritas."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "titulo": "Melanoma",
+  "que": "Tumor maligno de los **melanocitos**.",
+  "ubic": "Piel (en el tronco en varones y en las piernas en mujeres), además de mucosas, ojo y uñas. El **lentiginoso acral** (palmas, plantas, uñas) es el más frecuente en pieles oscuras.",
+  "func": "Primero crece en sentido radial (horizontal, en la epidermis) y luego vertical (invade la dermis), que es cuando puede dar metástasis.",
+  "clin": "Pronóstico: **índice de Breslow** (grosor) y **ulceración**, además de ganglios y metástasis. Factores de riesgo: quemaduras solares intermitentes, muchos nevos, antecedentes familiares (CDKN2A).",
+  "rec": "Breslow manda; si está ulcerado, peor."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "titulo": "Carcinoma basocelular",
+  "que": "Tumor maligno más frecuente de la piel; nace de células relacionadas con el **folículo piloso**.",
+  "ubic": "Piel con pelo expuesta al sol, sobre todo en el tercio medio de la cara; **no aparece en mucosas**.",
+  "func": "Mutaciones en la vía Hedgehog (PTCH1). Histología: islotes basaloides con **empalizada periférica** y retracción del estroma.",
+  "clin": "Pápula perlada con telangiectasias, crecimiento muy lento, puede ulcerarse (ulcus rodens). Invade localmente, pero casi **nunca da metástasis**. Múltiples en jóvenes: síndrome de Gorlin.",
+  "rec": "Basocelular = perla con telangiectasias que no viaja."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Ampollares y reacciones a fármacos",
+  "titulo": "Pénfigo vulgar",
+  "que": "Enfermedad ampollar autoinmune por IgG contra la **desmogleína 3** (y a veces la 1).",
+  "ubic": "Empieza a menudo en la **mucosa oral**; después tronco, cuero cabelludo y pliegues.",
+  "func": "Los anticuerpos separan los queratinocitos (**acantólisis suprabasal**): ampolla intraepidérmica con techo delgado → **flácida**. IF directa: patrón **en red** (intercelular).",
+  "clin": "Erosiones dolorosas, **Nikolsky positivo**. Diferencial: penfigoide ampolloso (ampolla tensa, subepidérmica, IF lineal, adultos mayores). El foliáceo ataca la desmogleína 1 y no afecta mucosas.",
+  "rec": "Pénfigo = entre células, en red, flácida. Penfigoide = piso, lineal, tensa."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Ampollares y reacciones a fármacos",
+  "titulo": "Síndrome de Stevens-Johnson y NET",
+  "que": "Reacción grave a fármacos con **necrosis de la epidermis** y compromiso de mucosas.",
+  "ubic": "Piel y al menos dos mucosas (oral, ocular, genital).",
+  "func": "Linfocitos T CD8 y NK matan queratinocitos con **granulisina** (principal), Fas-FasL y perforina/granzima. Fármacos típicos: carbamazepina, alopurinol, sulfas, lamotrigina, fenitoína.",
+  "clin": "Se clasifica por la superficie desprendida: **SSJ < 10 %**, superposición **10–30 %**, **NET > 30 %**. Nikolsky positivo; se suspende el fármaco y se maneja como un gran quemado.",
+  "rec": "Menos de 10 = Stevens-Johnson; más de 30 = NET."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "titulo": "Sífilis",
+  "que": "Infección de transmisión sexual por *Treponema pallidum*.",
+  "ubic": "Primaria en el sitio de inoculación; luego se disemina por la sangre.",
+  "func": "**Primaria**: chancro indoloro de base limpia + adenopatía. **Secundaria**: roséola, lesiones en **palmas y plantas**, condiloma plano, alopecia en claros. **Latente**: solo serología positiva. **Terciaria**: gomas, aortitis, neurosífilis.",
+  "clin": "Diagnóstico: pruebas no treponémicas (VDRL/RPR, para seguimiento) y treponémicas (FTA-ABS, quedan positivas de por vida). Tratamiento: penicilina benzatínica.",
+  "rec": "Chancro → palmas y plantas → nada → gomas."
+ },
+ {
+  "ficha": true,
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "titulo": "Escabiosis",
+  "que": "Infestación por el ácaro *Sarcoptes scabiei*.",
+  "ubic": "La hembra cava **túneles** en la capa córnea de pliegues interdigitales, muñecas, axilas, cintura, areolas y genitales; en lactantes también palmas, plantas y cabeza.",
+  "func": "Las lesiones y el **prurito nocturno** se deben a una reacción de hipersensibilidad al ácaro, sus huevos y heces.",
+  "clin": "Contagio por contacto directo prolongado (convivientes, hacinamiento). La **sarna costrosa (noruega)** aparece en inmunosuprimidos, con miles de ácaros. Se trata al paciente y a todos los contactos (permetrina o ivermectina).",
+  "rec": "Prurito de noche + pliegues + toda la familia rascándose."
+ }
+]

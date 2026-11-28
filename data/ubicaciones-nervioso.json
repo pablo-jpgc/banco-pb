@@ -1,0 +1,179 @@
+[
+ {
+  "ficha": true,
+  "id": "ub01",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Base del cráneo · fosas y forámenes",
+  "alt": [
+   "base del craneo"
+  ],
+  "que": "Estructuras de la base del cráneo vista desde arriba, de adelante hacia atrás.",
+  "ubic": "**Crista galli**: centro de la fosa craneal anterior\n**Lámina cribosa**: a ambos lados de la crista galli\n**Porción orbitaria del frontal**: suelo de la fosa craneal anterior\n**Ala menor del esfenoides**: límite entre las fosas anterior y media\n**Conducto óptico**: parte anteromedial de la fosa media\n**Surco prequiasmático**: delante de la silla turca\n**Silla turca (fosa hipofisaria)**: centro de la fosa media\n**Fisura orbitaria superior**: entre las alas mayor y menor del esfenoides\n**Foramen redondo**: posterolateral a la fisura orbitaria superior\n**Foramen oval**: posteroinferior al foramen redondo\n**Foramen espinoso**: posterolateral al foramen oval\n**Porción petrosa del temporal**: entre las fosas media y posterior\n**Conducto auditivo interno**: cara posterior del peñasco\n**Clivus**: delante del foramen magno\n**Foramen yugular**: lateral al clivus\n**Foramen magno**: centro de la fosa posterior",
+  "rec": "Redondo → oval → espinoso: van de adelante hacia atrás y hacia afuera (V2, V3, a. meníngea media).",
+  "func": "Sostiene el encéfalo y deja pasar nervios y vasos por sus agujeros: **lámina cribosa** (I), **conducto óptico** (II y arteria oftálmica), **fisura orbitaria superior** (III, IV, V1, VI), **redondo** (V2), **oval** (V3), **espinoso** (arteria meníngea media), **conducto auditivo interno** (VII y VIII), **yugular** (IX, X, XI y vena yugular), **hipogloso** (XII) y **foramen magno** (bulbo y arterias vertebrales).",
+  "clin": "Fractura de la **fosa anterior**: ojos de mapache, rinorraquia y anosmia. Fractura de la **fosa media** (peñasco): signo de Battle, otorraquia y lesión del VII y VIII. La fractura del **escamoso** con lesión de la meníngea media da hematoma **epidural**."
+ },
+ {
+  "ficha": true,
+  "id": "ub02",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Retina y vía visual",
+  "alt": [
+   "fondo de ojo"
+  ],
+  "que": "Lo que se ve en el fondo de ojo y la salida del nervio óptico.",
+  "ubic": "**Retina**: capa interna del globo ocular\n**Disco óptico (papila)**: lado nasal del fondo de ojo\n**Mácula lútea**: centro, hacia el lado temporal del disco\n**Fóvea central**: centro de la mácula\n**Vasos retinales superiores**: cuadrante superior\n**Vasos retinales inferiores**: cuadrante inferior\n**Nervio óptico (II)**: sale por el disco óptico\n**Arteria central de la retina**: en el centro del nervio óptico",
+  "rec": "Disco = nasal y sin conos ni bastones (punto ciego). Mácula = temporal, con la fóvea en el medio.",
+  "func": "La retina transforma la luz en señales eléctricas (conos en la fóvea para la visión fina y el color; bastones en la periferia para la luz tenue). Los axones de las células ganglionares forman el **nervio óptico**, que sale por el disco.",
+  "clin": "El **disco óptico** no tiene fotorreceptores: es la **mancha ciega**. El **papiledema** (disco hinchado y borroso) indica hipertensión endocraneana. La oclusión de la **arteria central de la retina** da pérdida súbita de la visión con retina pálida y **mancha rojo cereza** en la mácula."
+ },
+ {
+  "ficha": true,
+  "id": "ub03",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Encéfalo · cara inferior",
+  "alt": [
+   "cara basal del encefalo"
+  ],
+  "que": "Estructuras de la base del encéfalo, de adelante hacia atrás.",
+  "ubic": "**Bulbo olfatorio**: cara inferior del lóbulo frontal\n**Tracto olfatorio**: en el surco olfatorio\n**Quiasma óptico**: base del diencéfalo\n**Tracto óptico**: detrás del quiasma\n**Hipotálamo**: debajo del tálamo\n**Infundíbulo**: entre el hipotálamo y la hipófisis\n**Cuerpos mamilares**: detrás del infundíbulo\n**Pedúnculos cerebrales**: cara anterior del mesencéfalo\n**Fosa interpeduncular**: entre los dos pedúnculos",
+  "rec": "Orden en la línea media: quiasma → infundíbulo → cuerpos mamilares → fosa interpeduncular.",
+  "func": "Reúne las estructuras de la base: la vía olfatoria, el **quiasma** (donde cruzan las fibras nasales), el hipotálamo con la hipófisis (control endocrino y autónomo) y los cuerpos mamilares (circuito de la memoria).",
+  "clin": "Un **adenoma hipofisario** comprime el quiasma desde abajo y da **hemianopsia bitemporal**. La lesión de los **cuerpos mamilares** por déficit de tiamina se asocia al síndrome de **Wernicke-Korsakoff**. El III par en la fosa interpeduncular se comprime en la herniación del uncus."
+ },
+ {
+  "ficha": true,
+  "id": "ub04",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Tronco encefálico · cara anterior",
+  "alt": [
+   "tronco encefalico"
+  ],
+  "que": "Partes del tronco y los surcos del bulbo.",
+  "ubic": "**Mesencéfalo**: encima del puente\n**Puente (protuberancia)**: centro del tronco\n**Bulbo raquídeo**: debajo del puente\n**Surco bulbopontino**: entre el puente y el bulbo\n**Pirámides bulbares**: cara anterior del bulbo\n**Fisura mediana anterior**: línea media del bulbo\n**Olivas bulbares**: cara anterolateral del bulbo\n**Surco preolivar**: medial a la oliva\n**Surco retroolivar**: lateral (detrás) de la oliva\n**Decusación de las pirámides**: extremo inferior del bulbo",
+  "rec": "Desde la línea media hacia afuera: fisura mediana → pirámide → surco preolivar → oliva → surco retroolivar.",
+  "func": "El tronco conecta el cerebro con la médula: por él pasan las vías motoras y sensitivas, y aloja los núcleos de los pares III a XII y los centros vitales (respiratorio y cardiovascular en el bulbo).",
+  "clin": "Las **pirámides** llevan el tracto corticoespinal, que cruza en la decusación piramidal: una lesión ahí da hemiparesia del lado opuesto. Los **síndromes alternos** (par craneal del mismo lado + vía larga del lado contrario) localizan la lesión: Weber (mesencéfalo), Millard-Gubler (puente) y Wallenberg (bulbo lateral)."
+ },
+ {
+  "ficha": true,
+  "id": "ub05",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Cerebelo",
+  "alt": [],
+  "que": "Partes del cerebelo que se reconocen en la maqueta.",
+  "ubic": "**Vermis**: línea media\n**Hemisferios cerebelosos**: a cada lado del vermis\n**Pedúnculo cerebeloso medio**: une el cerebelo con el puente",
+  "rec": "El pedúnculo medio es el más grueso y sale del puente.",
+  "func": "El cerebelo coordina el movimiento, el equilibrio y el tono. El **vermis** controla el tronco y la marcha; los **hemisferios**, las extremidades **del mismo lado**. Los pedúnculos llevan las conexiones: el medio trae la información de la corteza a través del puente.",
+  "clin": "Lesión del **vermis**: ataxia de la marcha y del tronco (típica del alcohol). Lesión de un **hemisferio**: dismetría, disdiadococinesia y temblor de intención **ipsilaterales**. El Romberg es **negativo** en la ataxia cerebelosa pura (el paciente es inestable con los ojos abiertos y cerrados)."
+ },
+ {
+  "ficha": true,
+  "id": "ub06",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Pares craneales · origen aparente",
+  "alt": [
+   "pares craneales origen aparente",
+   "origen aparente"
+  ],
+  "que": "Dónde sale cada par craneal en la superficie del encéfalo.",
+  "ubic": "**I – Olfatorio**: bulbo olfatorio\n**II – Óptico**: quiasma óptico\n**III – Oculomotor**: fosa interpeduncular\n**IV – Troclear**: cara dorsal del mesencéfalo (único que sale por detrás)\n**V – Trigémino**: cara lateral del puente\n**VI – Abducens**: surco bulbopontino\n**VII – Facial**: ángulo pontocerebeloso\n**VIII – Vestibulococlear**: ángulo pontocerebeloso\n**IX – Glosofaríngeo**: surco retroolivar\n**X – Vago**: surco retroolivar\n**XI – Accesorio**: surco retroolivar\n**XII – Hipogloso**: surco preolivar",
+  "rec": "IX, X y XI salen detrás de la oliva; el XII sale delante. El IV es el único dorsal.",
+  "func": "Cada par sale de un punto fijo de la superficie: conocerlo ubica la lesión. Los pares III y IV salen del mesencéfalo, V a VIII del puente y del ángulo pontocerebeloso, y IX a XII del bulbo (IX, X y XI por el surco retroolivar; XII por el preolivar).",
+  "clin": "Un **tumor del ángulo pontocerebeloso** (schwannoma vestibular) afecta primero al VIII (hipoacusia y acúfeno) y luego al VII y al V. El **IV** es el único que sale por detrás y cruza: su lesión da diplopía vertical al mirar hacia abajo (al bajar escaleras)."
+ },
+ {
+  "ficha": true,
+  "id": "ub07",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Corteza cerebral · lóbulos, giros y surcos",
+  "alt": [
+   "corteza cerebral",
+   "lobulos"
+  ],
+  "que": "Referencias de la superficie del hemisferio.",
+  "ubic": "**Lóbulo frontal**: región anterior\n**Lóbulo parietal**: región superior\n**Lóbulo temporal**: región inferolateral\n**Lóbulo occipital**: región posterior\n**Giro precentral**: delante del surco central\n**Giro postcentral**: detrás del surco central\n**Surco central (Rolando)**: entre el frontal y el parietal\n**Surco lateral (Silvio)**: encima del lóbulo temporal\n**Giro parahipocampal**: cara medial del temporal\n**Uncus**: extremo anterior del giro parahipocampal",
+  "rec": "Pre = motor (delante de Rolando); post = sensitivo (detrás).",
+  "func": "Cada región tiene funciones propias: el **giro precentral** es la corteza motora primaria; el **postcentral**, la somatosensorial; el lóbulo **occipital**, la visual; el **temporal**, la auditiva y la memoria; el **frontal**, la planificación y la conducta. En el hemisferio dominante están las áreas de Broca (frontal) y Wernicke (temporal).",
+  "clin": "Por el **homúnculo**, un infarto de la cerebral **anterior** afecta sobre todo la **pierna**, y uno de la **media**, la **cara y el brazo**. Lesión de **Broca**: afasia motora (no fluida, comprende). Lesión de **Wernicke**: afasia sensitiva (fluida, no comprende)."
+ },
+ {
+  "ficha": true,
+  "id": "ub08",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Sistema límbico",
+  "alt": [],
+  "que": "Estructuras límbicas de las maquetas.",
+  "ubic": "**Hipocampo**: profundo en el lóbulo temporal\n**Amígdala**: delante del hipocampo\n**Fórnix**: debajo del cuerpo calloso\n**Cuerpo calloso**: entre los dos hemisferios",
+  "rec": "El fórnix sale del hipocampo, se arquea bajo el cuerpo calloso y termina en los cuerpos mamilares.",
+  "func": "El sistema límbico regula la emoción, la memoria y la conducta. El **hipocampo** consolida la memoria nueva; la **amígdala** procesa el miedo y la respuesta emocional; el **fórnix** conecta el hipocampo con los cuerpos mamilares dentro del **circuito de Papez**.",
+  "clin": "La lesión bilateral del **hipocampo** da amnesia anterógrada (no se forman recuerdos nuevos); el hipocampo es de lo primero que se atrofia en el **Alzheimer**. La lesión de las **amígdalas** da el síndrome de Klüver-Bucy (docilidad, hiperoralidad, hipersexualidad)."
+ },
+ {
+  "ficha": true,
+  "id": "ub09",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Ventrículos",
+  "alt": [
+   "sistema ventricular"
+  ],
+  "que": "Dónde está cada cavidad del sistema ventricular.",
+  "ubic": "**III ventrículo**: diencéfalo\n**Acueducto cerebral**: mesencéfalo\n**IV ventrículo**: entre el puente (y bulbo) y el cerebelo",
+  "rec": "Laterales → agujero interventricular → III → acueducto → IV.",
+  "func": "Los ventrículos producen y conducen el **LCR**: lo forman los plexos coroideos, circula de los laterales al III, por el acueducto al IV y sale al espacio subaracnoideo por los agujeros de Luschka (laterales) y Magendie (medio), para reabsorberse en las granulaciones aracnoideas.",
+  "clin": "El **acueducto** es el punto más estrecho: su obstrucción (por ejemplo, estenosis congénita) da **hidrocefalia no comunicante** con dilatación de los laterales y del III, pero no del IV. Si falla la reabsorción (después de una meningitis o una hemorragia subaracnoidea), la hidrocefalia es **comunicante**."
+ },
+ {
+  "ficha": true,
+  "id": "ub10",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Médula espinal · raíces",
+  "alt": [],
+  "que": "Partes de un segmento medular.",
+  "ubic": "**Raíz dorsal**: región posterior (sensitiva)\n**Ganglio espinal**: sobre la raíz dorsal\n**Raíz ventral**: región anterior (motora)\n**Nervio espinal**: unión de las dos raíces",
+  "rec": "El ganglio está en la raíz dorsal porque ahí están los cuerpos de las neuronas sensitivas.",
+  "func": "La **raíz dorsal** lleva la información sensitiva que entra a la médula; sus neuronas tienen el cuerpo en el **ganglio espinal**. La **raíz ventral** saca los axones motores del asta anterior. Las dos se unen y forman el nervio espinal, que es mixto.",
+  "clin": "En el **herpes zóster** el virus queda latente en el **ganglio de la raíz dorsal** y al reactivarse da lesiones en el dermatoma de esa raíz. Una hernia discal que comprime una raíz da dolor y pérdida de sensibilidad en su dermatoma (raíz dorsal) o debilidad e hiporreflexia (raíz ventral)."
+ },
+ {
+  "ficha": true,
+  "id": "ub11",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Meninges y repliegues de la duramadre",
+  "alt": [
+   "meninges"
+  ],
+  "que": "Capas que cubren el encéfalo y sus repliegues.",
+  "ubic": "**Duramadre**: meninge externa\n**Aracnoides**: meninge intermedia\n**Piamadre**: meninge interna, pegada al encéfalo\n**Hoz del cerebro**: entre los dos hemisferios\n**Tienda del cerebelo**: entre el cerebro y el cerebelo",
+  "rec": "De afuera hacia adentro: Dura, Aracnoides, Pía (DAP).",
+  "func": "Las meninges protegen el encéfalo. El LCR circula en el **espacio subaracnoideo** (entre aracnoides y piamadre). La **hoz del cerebro** separa los hemisferios y la **tienda del cerebelo** separa el compartimento supratentorial del infratentorial; en sus bordes corren los senos venosos.",
+  "clin": "**Hematoma epidural**: arterial (meníngea media), forma de lente biconvexa, con intervalo lúcido. **Subdural**: venas puente, forma de media luna, típico del anciano o del alcohólico. **Hemorragia subaracnoidea**: rotura de un aneurisma, \"el peor dolor de cabeza de mi vida\". Por el borde de la tienda se hernia el uncus y comprime el III par."
+ },
+ {
+  "ficha": true,
+  "id": "ub12",
+  "sis": "nervioso",
+  "tema": "Ubicaciones para maquetas",
+  "titulo": "Polígono de Willis",
+  "alt": [
+   "circulo arterial cerebral",
+   "willis"
+  ],
+  "que": "Arterias de la base del encéfalo.",
+  "ubic": "**Arteria cerebral anterior**: cara medial del hemisferio\n**Arteria cerebral media**: en el surco lateral\n**Arteria cerebral posterior**: cara inferior del occipital\n**Arteria comunicante anterior**: une las dos cerebrales anteriores\n**Arteria comunicante posterior**: une la carótida interna con la cerebral posterior\n**Carótida interna**: base del encéfalo, a los lados del quiasma\n**Arteria basilar**: cara anterior del puente\n**Arterias vertebrales**: cara anterior del bulbo",
+  "rec": "Dos vertebrales se juntan en el surco bulbopontino y forman la basilar; la basilar se divide en las dos cerebrales posteriores.",
+  "func": "Es un anillo de anastomosis en la base del encéfalo que une la circulación **anterior** (carótidas internas) con la **posterior** (vertebrales y basilar). Si se tapa una arteria, el polígono puede compensar en parte el flujo.",
+  "clin": "La mayoría de los **aneurismas saculares** están en el polígono, sobre todo en la **comunicante anterior**; su rotura da hemorragia subaracnoidea. Un aneurisma de la **comunicante posterior** puede comprimir el III par y dar ptosis con midriasis."
+ }
+]

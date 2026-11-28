@@ -1,0 +1,1291 @@
+[
+ {
+  "id": "pm-g01",
+  "sis": "pm",
+  "tema": "Cefaleas y dolor facial",
+  "sub": "Neuralgia del trigémino",
+  "sem": 2,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una paciente de 39 años tiene desde hace 15 meses episodios de dolor intenso, breve e intermitente en los dientes inferiores izquierdos, la mandíbula y la región temporal. Al tocar suavemente la piel de la mandíbula izquierda siente una descarga eléctrica. El resto del examen es normal. ¿Qué es lo más adecuado?",
+  "o": [
+   "Referirla a odontología para una revisión completa",
+   "Pedir una tomografía para orientar mejor el diagnóstico",
+   "Sospechar neuralgia del trigémino, rama mandibular",
+   "Descartar neuralgia del trigémino porque afecta la región temporal",
+   "Afirmar que el dolor somático es característico de la neuralgia del trigémino"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Neuralgia del trigémino = descargas eléctricas de segundos + zona gatillo** (tocar, masticar, hablar), en V2 o V3",
+   "V3 incluye **mandíbula, dientes inferiores y región temporal** (nervio auriculotemporal)"
+  ],
+  "exp": [
+   "Dolor **paroxístico, en descarga eléctrica**, de **segundos**, que se dispara al **tocar una zona gatillo**, con examen normal: es una **neuralgia del trigémino**. El territorio (dientes inferiores, mandíbula y región temporal) corresponde a la **rama mandibular (V3)**; la zona temporal la inerva el nervio auriculotemporal, rama de V3.",
+   "El diagnóstico es clínico. La imagen (de preferencia resonancia) se pide después, sobre todo en jóvenes, para buscar una compresión vascular o una esclerosis múltiple."
+  ],
+  "why": [
+   "Muchas pacientes pasan por el dentista primero, pero el cuadro ya es típico de neuralgia.",
+   "El diagnóstico es clínico; la imagen viene después y suele ser resonancia, no tomografía.",
+   "",
+   "El nervio auriculotemporal (V3) inerva la región temporal: no la descarta.",
+   "El dolor de la neuralgia es neuropático (descarga), no somático."
+  ]
+ },
+ {
+  "id": "pm-g03",
+  "sis": "pm",
+  "tema": "Demencias y funciones superiores",
+  "sub": "Minimental",
+  "sem": 13,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un hombre de 70 años \"está olvidando algunas cosas\" según su hija; tiene alteración de la memoria a corto plazo y un Minimental de 17 puntos. ¿Qué decides?",
+  "o": [
+   "Diagnosticar demencia senil porque el Minimental indica deterioro grave",
+   "El Minimental indica deterioro cognitivo moderado y se necesitan estudios adicionales",
+   "Iniciar vitamina B12 porque es lo más probable",
+   "Pedir resonancia porque el Minimental indica deterioro grave",
+   "Derivar a psiquiatría e internarlo en una casa de reposo"
+  ],
+  "a": 1,
+  "pepa": [
+   "Minimental: **24–30 normal · 18–23 leve · 10–17 moderado · < 10 grave** (ajusta por escolaridad)",
+   "El Minimental es de **tamizaje**: no diagnostica por sí solo"
+  ],
+  "exp": [
+   "Con 17 puntos, el Minimental sugiere un **deterioro cognitivo moderado**. Pero es una prueba de **tamizaje**: hay que completar el estudio (historia, funcionalidad, laboratorio con B12, tiroides, VDRL y neuroimagen) para buscar causas reversibles y precisar el tipo de demencia.",
+   "\"Demencia senil\" no es un diagnóstico, y no se interna a nadie sin evaluar."
+  ],
+  "why": [
+   "17 no es grave, y un solo puntaje no basta para diagnosticar.",
+   "",
+   "La B12 se mide; no se asume como causa.",
+   "17 no indica deterioro grave (eso es menos de 10).",
+   "Es apresurado y no corresponde sin estudio."
+  ]
+ },
+ {
+  "id": "pm-g04",
+  "sis": "pm",
+  "tema": "Demencias y funciones superiores",
+  "sub": "Parkinson",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Entre los síntomas no motores de la enfermedad de Parkinson es posible encontrar:",
+  "o": [
+   "Somnolencia diurna, cansancio y aumento de peso",
+   "Cefalea, vértigo y diarrea",
+   "Boca seca, pirosis y síndrome emético",
+   "Sueños vívidos, alteración del olfato y rostro inexpresivo",
+   "Aislamiento social, palpitaciones y espasticidad"
+  ],
+  "a": 3,
+  "pepa": [
+   "No motores que **preceden** al Parkinson por años: **hiposmia, trastorno de conducta del sueño REM (sueños vívidos, \"pelea\" dormido), estreñimiento y depresión**"
+  ],
+  "exp": [
+   "El Parkinson tiene síntomas no motores que a veces aparecen **años antes** del temblor: **hiposmia**, **trastorno de conducta del sueño REM** (sueños muy vívidos que el paciente actúa), **estreñimiento**, depresión y ansiedad.",
+   "De las opciones, la única que agrupa síntomas típicos es la de sueños vívidos y alteración del olfato. La hipomimia (rostro inexpresivo) es en realidad un signo motor, pero va dentro de la mejor opción."
+  ],
+  "why": [
+   "El Parkinson se asocia más bien a pérdida de peso, no a aumento.",
+   "Cefalea, vértigo y diarrea no son típicos (lo típico es estreñimiento).",
+   "La boca seca no es típica; suele haber sialorrea.",
+   "",
+   "La espasticidad es de la vía piramidal; en el Parkinson hay rigidez."
+  ]
+ },
+ {
+  "id": "pm-g06",
+  "sis": "pm",
+  "tema": "ACV, HSA y trauma",
+  "sub": "Hemorragia subaracnoidea",
+  "sem": 7,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una paciente de 60 años tiene cefalea intensa y súbita, fotofobia, vómitos y rigidez de nuca marcada. Se plantea una hemorragia subaracnoidea. ¿Qué hallazgos apoyarían el diagnóstico?",
+  "o": [
+   "Tomografía con edema difuso y fondo de ojo con exudados blancos",
+   "Tomografía con hematoma intraparenquimatoso y fondo de ojo normal",
+   "Tomografía con hiperdensidad en la cisura interhemisférica y fondo de ojo con papiledema",
+   "Tomografía normal y fondo de ojo con neuritis óptica",
+   "Tomografía con hipodensidad focal y fondo de ojo con hemorragias en llama"
+  ],
+  "a": 2,
+  "pepa": [
+   "**HSA en TC sin contraste: sangre HIPERDENSA en cisternas basales, cisura de Silvio e interhemisférica**",
+   "Si la TC es normal y la sospecha es alta → **punción lumbar** (xantocromía)"
+  ],
+  "exp": [
+   "En la HSA la sangre llena el **espacio subaracnoideo**: en la tomografía sin contraste se ve **blanca (hiperdensa)** en las cisternas y cisuras. El aumento de presión intracraneal puede producir **papiledema** (también hemorragias subhialinas en el fondo de ojo).",
+   "Un hematoma dentro del parénquima es otra entidad; una hipodensidad focal sugiere un infarto."
+  ],
+  "why": [
+   "El edema difuso y los exudados no son lo típico de la HSA.",
+   "Un hematoma intraparenquimatoso es una hemorragia cerebral, no subaracnoidea.",
+   "",
+   "La neuritis óptica no se relaciona con la HSA.",
+   "La hipodensidad focal sugiere un infarto isquémico."
+  ]
+ },
+ {
+  "id": "pm-g07",
+  "sis": "pm",
+  "tema": "ACV, HSA y trauma",
+  "sub": "Alteración de la conciencia",
+  "sem": 14,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un diabético de 48 años llega con glucosa de 630 mg/dl. Tiene depresión completa de la vigilia y solo se despierta con estímulos dolorosos. ¿Qué nivel de conciencia tiene?",
+  "o": [
+   "Letargia",
+   "Obnubilación",
+   "Delirium",
+   "Coma",
+   "Estupor"
+  ],
+  "a": 4,
+  "pepa": [
+   "**Somnolencia/letargia**: despierta con la voz · **Obnubilación**: lento, confuso · **ESTUPOR: solo despierta con DOLOR** · **Coma: no despierta con nada**"
+  ],
+  "exp": [
+   "El paciente **solo se despierta con estímulos dolorosos** intensos y vuelve a dormirse: eso es el **estupor**.",
+   "Si no despertara ni con el dolor, sería coma. Si despertara con la voz, sería somnolencia o letargia."
+  ],
+  "why": [
+   "En la letargia despierta con la voz.",
+   "En la obnubilación está despierto, pero lento y con poca atención.",
+   "El delirium es una alteración aguda y fluctuante de la atención; no se define por cómo despierta.",
+   "En el coma no despierta ni con el dolor.",
+   ""
+  ]
+ },
+ {
+  "id": "pm-g08",
+  "sis": "pm",
+  "tema": "Cefaleas y dolor facial",
+  "sub": "Migraña",
+  "sem": 3,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una paciente de 28 años tiene cefalea unilateral, pulsátil, moderada a severa, con fotofobia y náuseas. Minutos antes del dolor ve luces que duran unos minutos y desaparecen cuando empieza el dolor. ¿Cuál es el diagnóstico?",
+  "o": [
+   "Cefalea tensional crónica",
+   "Migraña con aura",
+   "Migraña sin aura",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Aura = síntoma neurológico reversible que dura 5–60 minutos, ANTES del dolor** (visual lo más común: luces, zigzag, escotomas)"
+  ],
+  "exp": [
+   "Cefalea **unilateral, pulsátil**, con náuseas y fotofobia es una **migraña**. Las **luces** que aparecen **antes** del dolor y duran minutos son un **aura visual**: es una **migraña con aura**.",
+   "El aura dura entre 5 y 60 minutos y es completamente reversible."
+  ],
+  "why": [
+   "La tensional es opresiva, bilateral y sin aura.",
+   "",
+   "Tiene aura (las luces previas).",
+   "El racimo es periorbitario, con lagrimeo y rinorrea, y dura de 15 a 180 minutos.",
+   "La neuralgia es una descarga de segundos, sin luces."
+  ]
+ },
+ {
+  "id": "pm-g09",
+  "sis": "pm",
+  "tema": "ACV, HSA y trauma",
+  "sub": "Radiografía de cráneo",
+  "sem": 2,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente de 35 años sufre una caída con golpe en la cabeza y sospechas fractura de la base del cráneo. ¿Qué proyección de radiografía pedirías?",
+  "o": [
+   "Proyección de Hirtz",
+   "Proyección de Cavum",
+   "Proyección postero-anterior de Caldwell",
+   "Proyección de Towne",
+   "Proyección de Waters"
+  ],
+  "a": 4,
+  "pepa": [
+   "Clave oficial del examen: **Waters**. (Ojo: en la bibliografía estándar la proyección de base de cráneo es **Hirtz**.)"
+  ],
+  "exp": [
+   "⚠ **Discrepancia con la bibliografía.** La clave del examen marca Waters. En radiología clásica, Waters (occipitomentoniana) estudia macizo facial y senos paranasales, y la proyección **submentovértex (Hirtz)** es la de base de cráneo. Si en tu examen aparece, sigue la clave del curso; en la práctica, ante sospecha de fractura de base de cráneo se pide TC con cortes óseos.",
+   "Resumen: Caldwell → senos frontales/etmoidales; Towne → occipital y peñascos; Cavum → nasofaringe (adenoides).",
+   "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 9"
+  ],
+  "why": [
+   "Es la proyección de base de cráneo según la bibliografía estándar, pero NO la que marca la clave de este examen.",
+   "Cavum: perfil de nasofaringe (adenoides).",
+   "Caldwell (PA): senos frontales y etmoidales, órbitas.",
+   "Towne: occipital, agujero magno y peñascos.",
+   ""
+  ]
+ },
+ {
+  "id": "pm-g10",
+  "sis": "pm",
+  "tema": "Semiología de la piel",
+  "sub": "Lesiones ampollares",
+  "sem": 6,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un niño de dos años tiene ampollas flácidas generalizadas, fiebre y signo de Nikolsky positivo. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Impétigo ampolloso",
+   "Síndrome de piel escaldada estafilocócica",
+   "Dermatitis herpetiforme",
+   "Penfigoide ampolloso",
+   "Enfermedad mano-pie-boca"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Niño pequeño + fiebre + ampollas flácidas GENERALIZADAS + Nikolsky + = piel escaldada** (toxina estafilocócica → Dsg1), sin mucosas"
+  ],
+  "exp": [
+   "En un niño pequeño, **ampollas flácidas generalizadas** con **fiebre** y **Nikolsky positivo** son el **síndrome de piel escaldada estafilocócica**: la toxina exfoliativa viaja por la sangre y corta la desmogleína 1 en toda la piel.",
+   "El impétigo ampolloso es localizado (la toxina actúa solo donde está la infección)."
+  ],
+  "why": [
+   "El impétigo ampolloso es localizado, sin compromiso generalizado ni Nikolsky.",
+   "",
+   "La dermatitis herpetiforme da vesículas muy pruriginosas en codos y rodillas, sin fiebre.",
+   "El penfigoide es de ancianos, con ampollas tensas y Nikolsky negativo.",
+   "La enfermedad mano-pie-boca da vesículas en manos, pies y boca, no ampollas generalizadas."
+  ]
+ },
+ {
+  "id": "pm-g11",
+  "sis": "pm",
+  "tema": "Semiología de la piel",
+  "sub": "Úlceras por presión",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente postrado por secuela de ACV tiene una escara necrótica en la región sacra. ¿Qué complicación inmediata debe buscarse?",
+  "o": [
+   "Sobreinfección bacteriana",
+   "Hiperpigmentación postinflamatoria",
+   "Liquenificación",
+   "Ectropión",
+   "Úlcera por decúbito"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Escara = tejido necrótico** → caldo de cultivo → **infección** (celulitis, osteomielitis del sacro, sepsis)",
+   "La escara ya **es** parte de una úlcera por presión: no es su complicación"
+  ],
+  "exp": [
+   "La **escara** es tejido necrótico negro y adherido. Ese tejido muerto es un medio ideal para las bacterias: la complicación que hay que buscar de inmediato es la **sobreinfección** (celulitis, absceso, osteomielitis del sacro y sepsis).",
+   "La úlcera por presión (decúbito) es justamente la lesión que ya tiene; no es la complicación."
+  ],
+  "why": [
+   "",
+   "La hiperpigmentación es una secuela tardía y poco importante.",
+   "La liquenificación se debe al rascado crónico.",
+   "El ectropión es la eversión del párpado.",
+   "La escara ya es parte de la úlcera por presión."
+  ]
+ },
+ {
+  "id": "pm-g12",
+  "sis": "pm",
+  "tema": "Semiología de la piel",
+  "sub": "Pelo y alopecias",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una mujer de 68 años tiene desde hace más de un año adelgazamiento y pérdida del cabello en la parte frontal superior, con la línea de implantación frontal intacta, algo de picazón y ardor, y sin descamación. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Tiña capitis",
+   "Alopecia areata",
+   "Tricotilomanía",
+   "Alopecia androgenética",
+   "Alopecia cicatricial"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Androgenética femenina: adelgazamiento difuso de la coronilla con la línea frontal CONSERVADA** (patrón de Ludwig)",
+   "En el varón retrocede la línea frontal y el vértex"
+  ],
+  "exp": [
+   "En la mujer, la **alopecia androgenética** se ve como un **adelgazamiento difuso** de la parte central y frontal superior, con la **línea de implantación frontal intacta** (patrón de Ludwig, \"árbol de Navidad\"). Es crónica y progresiva.",
+   "No hay descamación (que apuntaría a tiña), ni placas redondas (areata), ni piel brillante sin orificios foliculares (cicatricial)."
+  ],
+  "why": [
+   "La tiña capitis es de niños y da placas descamativas.",
+   "La areata da placas redondas lisas con pelos en signo de exclamación.",
+   "La tricotilomanía da pelos rotos a distintas alturas, en zonas irregulares.",
+   "",
+   "La cicatricial deja piel brillante sin orificios foliculares."
+  ],
+  "img": "img/pmf1-012.jpg"
+ },
+ {
+  "id": "pm-g13",
+  "sis": "pm",
+  "tema": "Demencias y funciones superiores",
+  "sub": "Demencia frontotemporal",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "¿Cuál es el síntoma cardinal de la variante conductual de la demencia frontotemporal?",
+  "o": [
+   "Amnesia episódica temprana",
+   "Cambios marcados de personalidad y desinhibición",
+   "Déficit visoespacial",
+   "Apraxia constructiva",
+   "Fluctuación del nivel de conciencia"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Frontotemporal = personalidad y conducta primero** (desinhibición, apatía, hiperoralidad), en < 65 años",
+   "**Alzheimer = memoria primero** · **Lewy = fluctuaciones + alucinaciones visuales + parkinsonismo**"
+  ],
+  "exp": [
+   "La variante **conductual** de la demencia frontotemporal empieza con **cambios de personalidad**: **desinhibición**, apatía, pérdida de empatía, conductas compulsivas y cambios en la alimentación. La memoria se conserva al inicio.",
+   "Es la demencia más frecuente antes de los 65 años, después del Alzheimer."
+  ],
+  "why": [
+   "La amnesia temprana es típica del Alzheimer.",
+   "",
+   "El déficit visoespacial es más típico del Alzheimer y de la demencia por cuerpos de Lewy.",
+   "La apraxia constructiva aparece en demencias parietales.",
+   "Las fluctuaciones de la conciencia son típicas de la demencia por cuerpos de Lewy."
+  ]
+ },
+ {
+  "id": "pm-g14",
+  "sis": "pm",
+  "tema": "Demencias y funciones superiores",
+  "sub": "Delirium",
+  "sem": 14,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un hombre de 80 años, antes independiente, está hospitalizado por neumonía. En las últimas 24 horas cambia bruscamente de conducta: está desorientado, agitado por momentos y no logra mantener la atención; tiene el ciclo sueño-vigilia invertido y pensamiento incoherente. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Depresión moderada",
+   "Demencia frontotemporal",
+   "Delirium",
+   "Pseudodemencia por depresión",
+   "Enfermedad de Alzheimer"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Delirium = AGUDO (horas o días) + FLUCTUANTE + falla la ATENCIÓN**, con una causa médica (infección, fármacos, hipoxia)",
+   "Demencia = crónica, progresiva, con la atención inicialmente conservada"
+  ],
+  "exp": [
+   "Un cambio **brusco** (en 24 horas), **fluctuante**, con **inatención**, desorientación e inversión del sueño, en un anciano con una **infección**, es un **delirium**. Es una urgencia médica: hay que buscar y tratar la causa.",
+   "Las demencias son de evolución lenta, en meses o años."
+  ],
+  "why": [
+   "La depresión no aparece en 24 horas con inatención fluctuante.",
+   "La demencia frontotemporal es progresiva, en años.",
+   "",
+   "La pseudodemencia depresiva es subaguda y el paciente se queja de sus olvidos.",
+   "El Alzheimer es progresivo, en años."
+  ]
+ },
+ {
+  "id": "pm-g15",
+  "sis": "pm",
+  "tema": "ACV, HSA y trauma",
+  "sub": "Escala de Glasgow",
+  "sem": 14,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente de 38 años que sufrió un accidente de tránsito abre los ojos cuando le hablas, está desorientado en tiempo y lugar pero mantiene la conversación, y obedece órdenes. ¿Cuál es su Glasgow?",
+  "o": [
+   "15",
+   "14",
+   "13",
+   "12",
+   "11"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Ojos: espontáneo 4 · a la voz 3 · al dolor 2 · nada 1**",
+   "**Verbal: orientado 5 · confuso 4 · palabras inapropiadas 3 · sonidos 2 · nada 1** · **Motor: obedece 6**"
+  ],
+  "exp": [
+   "Ojos: abre **a la voz** = **3**. Verbal: conversa pero está **desorientado (confuso)** = **4**. Motor: **obedece** órdenes = **6**.",
+   "3 + 4 + 6 = **13**: un TEC leve (13–15)."
+  ],
+  "why": [
+   "15 sería con los ojos abiertos espontáneamente y orientado.",
+   "14 sería orientado (V5), o con los ojos abiertos de forma espontánea.",
+   "",
+   "12 o menos requeriría peor respuesta motora o verbal.",
+   "11 o menos requeriría peor respuesta motora o verbal."
+  ]
+ },
+ {
+  "id": "pm-g16",
+  "sis": "pm",
+  "tema": "Semiología de la piel",
+  "sub": "Uñas",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un varón de 70 años con cirrosis, insuficiencia cardíaca y diabetes tiene las uñas de las manos blancas, con aspecto de vidrio esmerilado y una banda rojiza en el borde distal. ¿Cómo se llama esta alteración?",
+  "o": [
+   "Leuconiquia",
+   "Coiloniquia",
+   "Onicosquizia",
+   "Onicomadesis",
+   "Uñas de Terry"
+  ],
+  "a": 4,
+  "pepa": [
+   "**Terry = uña blanca casi entera + franja distal rosada o roja** → cirrosis, insuficiencia cardíaca, diabetes, insuficiencia renal",
+   "**Lindsay (mitad y mitad) = mitad proximal blanca, distal rojiza** → insuficiencia renal crónica"
+  ],
+  "exp": [
+   "Uña **blanca opaca** (vidrio esmerilado), sin lúnula visible, con una **banda distal rojiza o rosada**: son las **uñas de Terry**. Se asocian a **cirrosis**, insuficiencia cardíaca, diabetes e insuficiencia renal, por cambios en la vascularización del lecho.",
+   "La leuconiquia es un término general para la uña blanca; Terry es el patrón específico que se pregunta."
+  ],
+  "why": [
+   "Leuconiquia es un término general; el patrón con banda distal tiene nombre propio.",
+   "La coiloniquia es la uña en cuchara (ferropenia).",
+   "La onicosquizia es la uña que se separa en capas.",
+   "La onicomadesis es el desprendimiento proximal de la uña.",
+   ""
+  ],
+  "img": "img/pmf1-016.jpg"
+ },
+ {
+  "id": "pm-g18",
+  "sis": "pm",
+  "tema": "Ojo y oído",
+  "sub": "Vértigo",
+  "sem": 12,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente de 42 años tiene episodios súbitos de vértigo rotatorio intenso de unas 2 horas, con náuseas, plenitud del oído izquierdo y tinnitus fluctuante. La audiometría muestra hipoacusia neurosensorial de bajas frecuencias en ese oído. No hay signos neurológicos. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Neuritis vestibular",
+   "Enfermedad de Ménière",
+   "Vértigo posicional paroxístico benigno",
+   "Schwannoma vestibular",
+   "Migraña vestibular"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Ménière = vértigo de 20 min a 12 h + hipoacusia de frecuencias BAJAS fluctuante + tinnitus + plenitud ótica** (hidrops endolinfático)"
+  ],
+  "exp": [
+   "La tétrada de **vértigo en episodios de horas**, **hipoacusia neurosensorial fluctuante de bajas frecuencias**, **tinnitus** y **plenitud ótica** es la **enfermedad de Ménière**. Se debe a un exceso de endolinfa (hidrops).",
+   "Con los años, la hipoacusia se hace permanente."
+  ],
+  "why": [
+   "La neuritis vestibular da un vértigo continuo de días, sin hipoacusia.",
+   "",
+   "El VPPB dura segundos y lo desencadena el cambio de posición.",
+   "El schwannoma da hipoacusia progresiva unilateral, más inestabilidad que crisis de vértigo.",
+   "La migraña vestibular no da hipoacusia objetiva."
+  ]
+ },
+ {
+  "id": "pm-g19",
+  "sis": "pm",
+  "tema": "Semiología de la piel",
+  "sub": "Uñas",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un maestro de construcción de 36 años se golpeó el dedo índice izquierdo con un martillo hace tres días; hoy no tiene dolor y bajo la uña se ve una mancha oscura. ¿Qué alteración presenta?",
+  "o": [
+   "Melanoniquia",
+   "Nevo melanocítico",
+   "Onicomicosis",
+   "Hemorragia subungueal",
+   "Melanoma acrolentiginoso"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Trauma reciente + mancha rojo-violácea o negra bajo la uña que AVANZA con el crecimiento = hematoma subungueal**",
+   "Banda pigmentada que **no** se mueve, se ensancha o tiñe el pliegue (**signo de Hutchinson**) → descartar melanoma"
+  ],
+  "exp": [
+   "Con un **golpe directo** hace tres días, la mancha oscura bajo la uña es una **hemorragia subungueal**. Con el tiempo se desplaza hacia distal al crecer la uña y desaparece.",
+   "Si la mancha no tuviera antecedente de trauma, no avanzara o comprometiera el pliegue periungueal, habría que descartar un melanoma."
+  ],
+  "why": [
+   "Melanoniquia es la banda de pigmento melánico; aquí hay un trauma claro.",
+   "Un nevo no aparece tras un golpe de hace tres días.",
+   "La onicomicosis da una uña engrosada, amarillenta y friable.",
+   "",
+   "El melanoma no aparece de golpe tras un traumatismo."
+  ],
+  "img": "img/pmf1-019.jpg"
+ },
+ {
+  "id": "pm-g20",
+  "sis": "pm",
+  "tema": "Pares craneales",
+  "sub": "Ramsay Hunt",
+  "sem": 11,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "¿Cuál es una característica del síndrome de Ramsay Hunt?",
+  "o": [
+   "Lo origina el herpes genital con lesiones en ganglios femorales",
+   "Lo origina la reactivación del virus varicela-zóster: vesículas dolorosas en el conducto auditivo externo, hipoacusia y parálisis facial del mismo lado",
+   "Lo causa el herpesvirus 8, con lesiones genitales y en el conducto auditivo",
+   "Se origina en los ganglios inguinales",
+   "Se produce cuando el varicela-zóster se reactiva en el ganglio geniculado del nervio óptico"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Ramsay Hunt = zóster del ganglio GENICULADO (VII)** → parálisis facial periférica + vesículas en la oreja o el conducto + a veces VIII (hipoacusia, vértigo)",
+   "Peor pronóstico que el Bell"
+  ],
+  "exp": [
+   "El **síndrome de Ramsay Hunt** es la reactivación del **virus varicela-zóster** en el **ganglio geniculado** del **nervio facial**. Da **vesículas dolorosas** en el pabellón y el conducto auditivo externo, **parálisis facial periférica** y, si se afecta el VIII, **hipoacusia** y vértigo.",
+   "Ojo con la última opción: el ganglio geniculado es del facial, no del óptico."
+  ],
+  "why": [
+   "No es el herpes genital ni afecta ganglios femorales.",
+   "",
+   "El herpesvirus 8 causa el sarcoma de Kaposi.",
+   "No se origina en ganglios inguinales.",
+   "El ganglio geniculado pertenece al facial, no al óptico: esa es la trampa."
+  ]
+ },
+ {
+  "id": "pm-g21",
+  "sis": "pm",
+  "tema": "Demencias y funciones superiores",
+  "sub": "Afasias",
+  "sem": 13,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente de 70 años tiene de forma súbita dificultad para comprender el lenguaje oral y escrito. Habla con fluidez pero con parafasias y contenido incoherente; lee en voz alta sin comprender. Es una afasia receptiva. ¿Dónde está probablemente la lesión isquémica?",
+  "o": [
+   "Frontal inferior izquierda",
+   "Temporal posterior izquierda",
+   "Occipital",
+   "Núcleo caudado izquierdo",
+   "Parietal derecha"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Wernicke (receptiva) = temporal superior POSTERIOR izquierdo** → división inferior de la cerebral media",
+   "**Broca (expresiva) = frontal inferior izquierdo** → división superior"
+  ],
+  "exp": [
+   "Una **afasia receptiva** (de Wernicke) —habla fluida, parafasias, no comprende— se debe a una lesión de la parte **posterior del giro temporal superior** del hemisferio dominante (casi siempre el **izquierdo**).",
+   "Suele ser por oclusión de la **división inferior de la arteria cerebral media**, y muchas veces no hay hemiparesia."
+  ],
+  "why": [
+   "El frontal inferior izquierdo es el área de Broca (afasia expresiva).",
+   "",
+   "Una lesión occipital da defectos visuales, no afasia receptiva.",
+   "El caudado no es un área del lenguaje cortical.",
+   "El hemisferio derecho no suele ser el dominante para el lenguaje."
+  ]
+ },
+ {
+  "id": "pm-g22",
+  "sis": "pm",
+  "tema": "Ojo y oído",
+  "sub": "Vértigo",
+  "sem": 12,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente de 32 años tiene episodios de vértigo y cefalea pulsátil, con fotofobia y fonofobia, que duran varias horas. La audiometría es normal. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Enfermedad de Ménière",
+   "Laberintitis",
+   "Neuritis vestibular",
+   "Schwannoma vestibular",
+   "Migraña vestibular"
+  ],
+  "a": 4,
+  "pepa": [
+   "**Migraña vestibular = vértigo + rasgos de migraña (cefalea pulsátil, foto y fonofobia, aura) + audiometría NORMAL**"
+  ],
+  "exp": [
+   "Episodios de **vértigo** que coinciden con **cefalea pulsátil, fotofobia y fonofobia**, con **audición normal**, sugieren una **migraña vestibular**. Es una de las causas más frecuentes de vértigo recurrente en adultos jóvenes.",
+   "La audiometría normal ayuda a separarla del Ménière, que tiene hipoacusia."
+  ],
+  "why": [
+   "El Ménière tiene hipoacusia en la audiometría.",
+   "La laberintitis tiene hipoacusia y es un episodio único, no recurrente.",
+   "La neuritis es un episodio único de días, sin cefalea.",
+   "El schwannoma da hipoacusia progresiva.",
+   ""
+  ]
+ },
+ {
+  "id": "pm-g23",
+  "sis": "pm",
+  "tema": "Semiología vascular y edema",
+  "sub": "Edema",
+  "sem": 9,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un niño de 5 años tiene, desde hace una hora y tras comer mariscos, hinchazón de párpados y labios. ¿Qué mecanismo forma el edema?",
+  "o": [
+   "Aumento de la permeabilidad capilar",
+   "Menor producción hepática de albúmina",
+   "Acumulación de polisacáridos hidrófilos en la piel",
+   "Disminución de la presión oncótica plasmática",
+   "Obstrucción del flujo linfático"
+  ],
+  "a": 0,
+  "pepa": [
+   "Mecanismos del edema: **↑ presión hidrostática** (cardíaco, venoso) · **↓ presión oncótica** (hepático, renal, desnutrición) · **↑ PERMEABILIDAD** (alergia, inflamación) · **obstrucción linfática**"
+  ],
+  "exp": [
+   "Tras un alérgeno (mariscos), los mastocitos liberan **histamina**, que abre las uniones del endotelio: **aumenta la permeabilidad capilar** y el líquido sale al intersticio. Es un **angioedema alérgico**, en minutos u horas.",
+   "La hipoalbuminemia (hepática, renal) da edema por baja presión oncótica, pero tarda días y es generalizado."
+  ],
+  "why": [
+   "",
+   "La falta de albúmina es crónica y no aparece tras una comida.",
+   "Los polisacáridos hidrófilos son el mecanismo del mixedema.",
+   "La baja presión oncótica es crónica (hepatopatía, síndrome nefrótico).",
+   "La obstrucción linfática da linfedema crónico."
+  ]
+ },
+ {
+  "id": "pm-g24",
+  "sis": "pm",
+  "tema": "Semiología vascular y edema",
+  "sub": "Edema",
+  "sem": 9,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Si un paciente con edema localizado tiene además la piel brillante, caliente y eritematosa, ¿qué tipo de edema sospechas?",
+  "o": [
+   "Inflamatorio",
+   "Cardíaco",
+   "Linfedema crónico",
+   "Mixedema",
+   "Renal"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Signos de Celso: rubor, calor, tumor, dolor** → edema **inflamatorio** (celulitis, absceso, artritis)"
+  ],
+  "exp": [
+   "Edema **localizado** con piel **roja, caliente y brillante** reúne los signos de inflamación: es un **edema inflamatorio**, como en la **celulitis**.",
+   "Los edemas cardíaco y renal son bilaterales, fríos y sin eritema."
+  ],
+  "why": [
+   "",
+   "El edema cardíaco es bilateral, en declive y frío.",
+   "El linfedema es duro, crónico y sin calor.",
+   "El mixedema es duro y sin fóvea, sin signos de inflamación.",
+   "El edema renal es generalizado (en los párpados por la mañana) y frío."
+  ]
+ },
+ {
+  "id": "pm-g25",
+  "sis": "pm",
+  "tema": "Hipertensión endocraneana y meninges",
+  "sub": "Punción lumbar",
+  "sem": 15,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "¿Cuál de estos pacientes con sospecha de meningitis necesita una tomografía cerebral antes de la punción lumbar?",
+  "o": [
+   "Varón de 20 años con cefalea y rigidez de nuca, sin déficit focal",
+   "Mujer de 35 años con fiebre y vómitos",
+   "Paciente con papiledema y somnolencia",
+   "Niño de 8 años con fiebre de 39 °C",
+   "Paciente con exantema petequial aislado"
+  ],
+  "a": 2,
+  "pepa": [
+   "**TC antes de la PL si hay riesgo de herniación**: papiledema, déficit focal, alteración de la conciencia, convulsión reciente, inmunosupresión o > 60 años",
+   "Si se retrasa la PL, **no retrases el antibiótico**"
+  ],
+  "exp": [
+   "Si hay signos de **hipertensión endocraneana** (**papiledema**, **somnolencia**) o de una masa, sacar LCR por abajo puede provocar una **herniación**. Por eso se hace primero una **tomografía**.",
+   "En los demás casos, sin esos signos, se puede hacer la punción directamente."
+  ],
+  "why": [
+   "Sin déficit focal ni alteración de la conciencia, se puede puncionar directo.",
+   "La fiebre y los vómitos solos no obligan a una tomografía.",
+   "",
+   "La fiebre sola no obliga a una tomografía.",
+   "Las petequias sugieren meningococo: se trata ya; la tomografía no es obligatoria por eso."
+  ]
+ },
+ {
+  "id": "pm-g26",
+  "sis": "pm",
+  "tema": "Hipertensión endocraneana y meninges",
+  "sub": "Signos meníngeos",
+  "sem": 15,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una paciente con meningitis, al ser evaluada, flexiona involuntariamente las piernas y acerca las rodillas al tórax. ¿Cómo se llama este signo meníngeo?",
+  "o": [
+   "Kernig, versión 1",
+   "Hoffmann",
+   "Kernig, versión 2",
+   "Schaeffer",
+   "Brudzinski"
+  ],
+  "a": 4,
+  "pepa": [
+   "**Brudzinski: flexionas el CUELLO → se flexionan solas caderas y rodillas**",
+   "**Kernig: con la cadera a 90°, no puede extender la rodilla (dolor)**"
+  ],
+  "exp": [
+   "Al flexionar el cuello del paciente, la tracción sobre las meninges inflamadas hace que **flexione involuntariamente caderas y rodillas**: es el **signo de Brudzinski**.",
+   "El de Kernig se busca al revés: con la cadera flexionada, el paciente no puede extender la rodilla por dolor y resistencia."
+  ],
+  "why": [
+   "Kernig es la resistencia a extender la rodilla, no la flexión involuntaria de las piernas.",
+   "Hoffmann es un signo piramidal en los dedos de la mano.",
+   "Kernig, en cualquiera de sus versiones, evalúa la extensión de la rodilla.",
+   "Schaeffer es una variante del Babinski (al pellizcar el tendón de Aquiles).",
+   ""
+  ]
+ },
+ {
+  "id": "pm-g27",
+  "sis": "pm",
+  "tema": "Ojo y oído",
+  "sub": "Vértigo central",
+  "sem": 12,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente tiene vértigo agudo y no puede caminar sin ayuda. No tiene hipoacusia. ¿Qué sospecha debe considerarse con mayor probabilidad?",
+  "o": [
+   "Vértigo posicional benigno",
+   "Neuritis vestibular clásica",
+   "Causa central, posiblemente cerebelosa",
+   "Enfermedad de Ménière",
+   "Crisis de ansiedad"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Signos de alarma de vértigo CENTRAL: no puede caminar ni sentarse sin apoyo**, nistagmo vertical o que cambia de dirección, HINTS central, déficit neurológico",
+   "El vértigo periférico es muy aparatoso, pero el paciente **puede caminar**"
+  ],
+  "exp": [
+   "En el vértigo **periférico** el paciente se siente muy mal, pero casi siempre **puede ponerse de pie y caminar** con algo de inestabilidad. Si **no puede caminar sin ayuda**, hay que pensar en una causa **central**, sobre todo un **infarto o una hemorragia cerebelosa**.",
+   "Es una señal de alarma que obliga a hacer neuroimagen."
+  ],
+  "why": [
+   "El VPPB dura segundos y no impide caminar entre episodios.",
+   "En la neuritis el paciente puede caminar, aunque inestable.",
+   "",
+   "El Ménière tiene hipoacusia.",
+   "La ansiedad es un diagnóstico de exclusión; aquí hay un signo de alarma."
+  ]
+ },
+ {
+  "id": "pm-g28",
+  "sis": "pm",
+  "tema": "Ojo y oído",
+  "sub": "Fondo de ojo",
+  "sem": 15,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un diabético de 60 años que no siempre toma su medicación tiene menos agudeza visual. En el fondo de ojo hay manchas algodonosas irregulares. ¿Qué conducta es la correcta?",
+  "o": [
+   "Enviarlo a emergencia por una posible hemorragia cerebral",
+   "Enviarlo a casa porque se resuelve sola",
+   "Aislarlo por meningitis",
+   "Controlar la glucosa, buscar otras complicaciones (nefropatía, neuropatía), ajustar el tratamiento y derivar a oftalmología por retinopatía diabética",
+   "Derivar a oftalmología y asumir que no hay otras complicaciones"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Retinopatía diabética = marcador de microangiopatía** → busca **nefropatía y neuropatía**",
+   "Manchas algodonosas = infartos de la capa de fibras nerviosas"
+  ],
+  "exp": [
+   "Las **manchas algodonosas** en un diabético mal controlado indican **retinopatía diabética**, que es una **microangiopatía**. Si la retina tiene daño microvascular, es muy probable que también lo tengan los riñones y los nervios.",
+   "Por eso la conducta completa es controlar la glucosa, buscar las otras complicaciones, ajustar el tratamiento y derivar a oftalmología."
+  ],
+  "why": [
+   "No hay datos de hemorragia cerebral.",
+   "La retinopatía no se resuelve sola y puede llevar a la ceguera.",
+   "No hay nada que sugiera meningitis.",
+   "",
+   "La retinopatía obliga a buscar las otras microangiopatías."
+  ]
+ },
+ {
+  "id": "pm-g29",
+  "sis": "pm",
+  "tema": "Epilepsia",
+  "sub": "Tipos de crisis",
+  "sem": 10,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un familiar con epilepsia tiene una crisis que empieza en el brazo derecho y luego se generaliza a todo el cuerpo. ¿Qué es correcto sobre esta crisis?",
+  "o": [
+   "Afecta solo una región de la corteza",
+   "Es una crisis generalizada secundaria (focal con evolución a tónico-clónica bilateral)",
+   "La clave del diagnóstico es el EEG",
+   "Nunca se compromete la conciencia",
+   "Es una crisis generalizada primaria"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Empieza focal (un brazo) → se extiende a todo el cuerpo = generalizada SECUNDARIA** (hoy: \"focal con evolución a tónico-clónica bilateral\")",
+   "El inicio focal indica un foco en la corteza motora contralateral (izquierda)"
+  ],
+  "exp": [
+   "La crisis **empieza en un lugar** (brazo derecho → corteza motora izquierda) y luego **se extiende a ambos hemisferios**: es una crisis **focal que evoluciona a tónico-clónica bilateral**, lo que antes se llamaba **generalizada secundaria**.",
+   "El diagnóstico es clínico (por la descripción); el EEG apoya, pero no es la clave. Al generalizarse, sí se pierde la conciencia."
+  ],
+  "why": [
+   "Al generalizarse, compromete ambos hemisferios.",
+   "",
+   "El diagnóstico de crisis es clínico; el EEG lo apoya.",
+   "Al generalizarse se pierde la conciencia.",
+   "Una crisis generalizada primaria no tiene un inicio focal."
+  ]
+ },
+ {
+  "id": "pm-g30",
+  "sis": "pm",
+  "tema": "Semiología vascular y edema",
+  "sub": "Mixedema",
+  "sem": 9,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "¿Qué característica clínica es típica del edema por hipotiroidismo severo (mixedema)?",
+  "o": [
+   "Desaparece en el transcurso del día",
+   "Es blando y con signo de fóvea positivo",
+   "Se debe a obstrucción del drenaje linfático",
+   "Es duro, sin fóvea, y aparece sobre todo en la cara y las extremidades",
+   "Es asimétrico, con dolor, calor y eritema"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Mixedema = edema DURO SIN fóvea** por depósito de glucosaminoglucanos (mucopolisacáridos hidrófilos)",
+   "Facies abotagada, párpados hinchados, piel fría y seca"
+  ],
+  "exp": [
+   "En el hipotiroidismo severo se acumulan **glucosaminoglucanos** en la dermis, que atrapan agua. El resultado es un edema **duro**, que **no deja fóvea** al presionar, sobre todo en la **cara** (párpados), las manos y la región pretibial.",
+   "El edema con fóvea (Godet positivo) es el de agua libre: cardíaco, renal o hepático."
+  ],
+  "why": [
+   "El que mejora en el día y empeora en declive es el edema venoso o cardíaco.",
+   "Ese es el edema con agua libre, no el mixedema.",
+   "Ese es el linfedema.",
+   "",
+   "Eso describe un edema inflamatorio (celulitis)."
+  ]
+ },
+ {
+  "id": "pm-g31",
+  "sis": "pm",
+  "tema": "Vías sensoriales y neuropatías",
+  "sub": "Herpes zóster",
+  "sem": 5,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente de 18 años, asmático y usuario frecuente de corticoides sistémicos, tiene lesiones dolorosas punzantes en la cara y el tronco, fiebre que no cede con paracetamol, cefalea intensa y signos meníngeos positivos. ¿Cuál es el diagnóstico presuntivo?",
+  "o": [
+   "Meningitis como complicación de herpes zóster",
+   "Migraña con aura",
+   "Migraña sin aura",
+   "Síndrome de Ramsay Hunt",
+   "Cefalea en racimos"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Inmunosupresión (corticoides) + zóster + fiebre + signos meníngeos = meningitis/encefalitis por varicela-zóster**"
+  ],
+  "exp": [
+   "Un paciente **inmunosuprimido** por corticoides, con **lesiones dolorosas** de zóster, **fiebre**, **cefalea** y **signos meníngeos**, tiene una **complicación neurológica del herpes zóster**: meningitis o meningoencefalitis por el virus.",
+   "Ninguna migraña ni el racimo dan fiebre con signos meníngeos. El Ramsay Hunt es facial y ótico, y no explica la rigidez de nuca."
+  ],
+  "why": [
+   "",
+   "La migraña no da fiebre ni signos meníngeos.",
+   "La migraña no da fiebre ni signos meníngeos.",
+   "El Ramsay Hunt afecta el VII y el oído; no explica el cuadro meníngeo.",
+   "El racimo no da fiebre ni lesiones en la piel."
+  ]
+ },
+ {
+  "id": "pm-g32",
+  "sis": "pm",
+  "tema": "Pares craneales",
+  "sub": "Síndrome de Horner",
+  "sem": 11,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un varón de 58 años tiene ptosis del párpado superior izquierdo desde hace 2 meses, con ganglios cervicales aumentados y pérdida de peso. ¿Qué es correcto?",
+  "o": [
+   "Se debe preguntar por anhidrosis para plantear un síndrome de Horner",
+   "En el síndrome de Horner se afectan el III y el VI par",
+   "Debería tener anhidrosis y midriasis para ser Horner",
+   "No hay signos de alarma; hay que tranquilizarlo",
+   "Tiene una parálisis facial periférica por el compromiso ocular"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Horner = ptosis LEVE + MIOSIS + ANHIDROSIS** (simpático)",
+   "Ganglios + pérdida de peso + Horner → **tumor de Pancoast** o adenopatías cervicales malignas"
+  ],
+  "exp": [
+   "Ptosis con **ganglios cervicales** y **pérdida de peso** hace pensar que algo comprime la vía simpática del cuello o del vértice pulmonar (tumor de Pancoast, linfoma). Para plantear un **síndrome de Horner** hay que buscar los otros dos signos: **miosis** y **anhidrosis**.",
+   "Tiene signos de alarma claros (adenopatías y pérdida de peso): hay que estudiarlo."
+  ],
+  "why": [
+   "",
+   "El Horner es simpático; no afecta pares craneales.",
+   "En el Horner hay miosis, no midriasis: esa es la trampa.",
+   "La pérdida de peso y las adenopatías son signos de alarma.",
+   "La ptosis la produce el músculo tarsal (simpático) o el III, no el facial."
+  ],
+  "img": "img/pmf1-032.jpg"
+ },
+ {
+  "id": "pm-g33",
+  "sis": "pm",
+  "tema": "Semiología general",
+  "sub": "Facies",
+  "sem": 1,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un paciente perdió peso, tolera mal el calor y tiene la piel húmeda y exoftalmos bilateral. ¿Qué tipo de facies es característica?",
+  "o": [
+   "Hipotiroidea",
+   "Dolorosa",
+   "Parkinsoniana",
+   "Hipertiroidea",
+   "Cushingoide"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Hipertiroidea: exoftalmos, mirada brillante y fija, retracción palpebral, piel húmeda y caliente**",
+   "**Hipotiroidea: abotagada, párpados hinchados, piel seca, cejas ralas (signo de Hertoghe)**"
+  ],
+  "exp": [
+   "Pérdida de peso, **intolerancia al calor**, piel **húmeda** y **exoftalmos bilateral** son propios del **hipertiroidismo** (enfermedad de Graves). La facies hipertiroidea muestra ojos saltones, mirada brillante y expresión de sobresalto.",
+   "La hipotiroidea es lo opuesto: cara abotagada, piel seca y fría."
+  ],
+  "why": [
+   "La hipotiroidea es abotagada, con piel seca y fría.",
+   "La facies dolorosa es la expresión de sufrimiento agudo.",
+   "La parkinsoniana es inexpresiva (hipomímica), sin exoftalmos.",
+   "",
+   "La cushingoide es una cara de luna llena y pletórica."
+  ]
+ },
+ {
+  "id": "pm-g34",
+  "sis": "pm",
+  "tema": "Epilepsia",
+  "sub": "Tipos de crisis",
+  "sem": 10,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un niño de 4 años tiene desde hace 10 días episodios de mirada fija con pérdida de conciencia, sin perder el tono postural. Tomografía y resonancia normales; el EEG muestra punta-onda a 3 ciclos por segundo. ¿Qué crisis son?",
+  "o": [
+   "Crisis parcial compleja",
+   "Crisis de ausencia",
+   "Crisis generalizadas secundarias",
+   "Crisis parcial simple",
+   "Seudocrisis"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Ausencia típica = niño, segundos de \"desconexión\" sin caerse, sin confusión posterior, muchas veces al día · EEG punta-onda 3 Hz**",
+   "Se provocan con la **hiperventilación**"
+  ],
+  "exp": [
+   "Episodios breves de **mirada fija y desconexión** sin perder el tono, en un **niño**, con **punta-onda a 3 Hz** en el EEG: son **crisis de ausencia típicas**, generalizadas desde el inicio.",
+   "A diferencia de las crisis focales con alteración de la conciencia, no hay aura ni confusión posterior, y duran pocos segundos."
+  ],
+  "why": [
+   "Las crisis focales con alteración de la conciencia duran más, tienen automatismos y confusión posterior, y su EEG es focal.",
+   "",
+   "No hay un inicio focal ni convulsión tónico-clónica.",
+   "En la crisis focal simple la conciencia se conserva.",
+   "El EEG con punta-onda de 3 Hz confirma que son crisis epilépticas reales."
+  ]
+ },
+ {
+  "id": "pm-g35",
+  "sis": "pm",
+  "tema": "ACV, HSA y trauma",
+  "sub": "Lectura de tomografía",
+  "sem": 7,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una tomografía muestra una lesión hiperdensa al lado derecho de la imagen que desplaza la línea media hacia la izquierda, con hipodensidad alrededor (edema). Para interpretar bien el corte, ¿qué hay que recordar?",
+  "o": [
+   "El lado derecho del corte corresponde al hemisferio izquierdo del paciente",
+   "La hiperdensidad corresponde probablemente a grasa, según las unidades Hounsfield",
+   "El edema vasogénico suele aparecer hiperdenso por infiltración proteica",
+   "El hueso craneal se observa con densidad cercana a 0 UH",
+   "La orientación axial estándar ubica la región frontal arriba y occipital abajo"
+  ],
+  "a": 4,
+  "pepa": [
+   "Corte axial estándar: **frontal arriba, occipital abajo**; derecha del paciente a la izquierda de la imagen."
+  ],
+  "exp": [
+   "⚠ **Nota:** la clave oficial es **e**. La opción **a** también es correcta por convención radiológica (el lado derecho de la imagen corresponde al hemisferio izquierdo del paciente). Si en tu examen aparece, responde e.",
+   "Densidades: hueso (+1000 UH) y sangre aguda hiperdensos; agua 0 UH; grasa negativa (−100 UH); el edema vasogénico es **hipodenso**.",
+   "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 35"
+  ],
+  "why": [
+   "Es verdadera por convención radiológica, pero no es la clave oficial de la cátedra.",
+   "La grasa es hipodensa (−100 UH); la sangre aguda es hiperdensa.",
+   "El edema vasogénico es hipodenso (más agua), no hiperdenso.",
+   "El hueso es lo más denso (≈+1000 UH); 0 UH es el agua.",
+   ""
+  ]
+ },
+ {
+  "id": "pm-g36",
+  "sis": "pm",
+  "tema": "Vías sensoriales y neuropatías",
+  "sub": "Herpes zóster",
+  "sem": 5,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una médica de 32 años, con artritis reumatoide, dermatitis seborreica y estrés intenso, consulta por dolor en la región dorsal izquierda con vesículas agrupadas sobre base eritematosa en una banda que no cruza la línea media. ¿Cuál es el diagnóstico presuntivo?",
+  "o": [
+   "Herpes zóster",
+   "Tiña corporis",
+   "Dermatitis de contacto",
+   "Impétigo ampolloso",
+   "Herpes simple tipo 1"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Zóster = dolor + vesículas agrupadas en banda, unilateral, en un dermatoma**",
+   "Factores: edad, **estrés**, **inmunosupresión** (artritis reumatoide y su tratamiento)"
+  ],
+  "exp": [
+   "Dolor en el dorso con **vesículas agrupadas** en una **banda unilateral** que respeta la línea media es un **herpes zóster**. La artritis reumatoide (y sus inmunosupresores) y el estrés favorecen la reactivación del virus.",
+   "El dolor puede aparecer días antes que las lesiones."
+  ],
+  "why": [
+   "",
+   "La tiña da una placa anular descamativa, sin dolor intenso.",
+   "La dermatitis de contacto pica y sigue la forma del contacto, no un dermatoma.",
+   "El impétigo ampolloso es más de niños, con costras melicéricas.",
+   "El herpes simple da vesículas agrupadas en la boca o los genitales, no en un dermatoma con dolor neuropático."
+  ],
+  "img": "img/pmf1-036.jpg"
+ },
+ {
+  "id": "pm-g37",
+  "sis": "pm",
+  "tema": "Epilepsia",
+  "sub": "Crisis febriles",
+  "sem": 10,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Un lactante de 8 meses tiene una convulsión tónico-clónica generalizada con fiebre que dura 18 minutos, seguida de déficit motor postictal. ¿Qué tipo de episodio es?",
+  "o": [
+   "Crisis convulsiva neonatal",
+   "Crisis febril simple",
+   "Crisis febril compleja",
+   "Crisis febril generalizada",
+   "Meningitis"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Febril SIMPLE: generalizada, < 15 minutos, 1 vez en 24 horas** · **COMPLEJA: focal, > 15 minutos, se repite en 24 horas o deja déficit postictal (Todd)**",
+   "Edad típica: 6 meses a 5 años"
+  ],
+  "exp": [
+   "Las crisis febriles son de los 6 meses a los 5 años. Esta es **compleja** porque **dura más de 15 minutos** (18) y deja **déficit motor postictal** (parálisis de Todd).",
+   "Basta un criterio de complejidad para clasificarla así. En un lactante con fiebre y convulsión siempre hay que pensar también en la meningitis."
+  ],
+  "why": [
+   "Neonatal es en los primeros 28 días de vida.",
+   "Duró más de 15 minutos y dejó déficit: no es simple.",
+   "",
+   "\"Crisis febril generalizada\" no es una categoría de la clasificación.",
+   "Puede haber que descartarla, pero el episodio descrito se clasifica como crisis febril compleja."
+  ]
+ },
+ {
+  "id": "pm-g38",
+  "sis": "pm",
+  "tema": "Semiología de la piel",
+  "sub": "Lesiones secundarias",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "Una mujer de 32 años tiene placas eritematosas bien delimitadas con escamas en codos y rodillas. Al retirar con cuidado las escamas aparecen numerosos puntos de sangrado. ¿Qué signo es?",
+  "o": [
+   "Nikolsky",
+   "Homans",
+   "Gottron",
+   "Auspitz",
+   "Koebner"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Psoriasis: raspado metódico de Brocq → signo de la vela → membrana de Duncan-Buckley → AUSPITZ (rocío hemorrágico)**",
+   "**Koebner** = lesiones nuevas sobre un trauma"
+  ],
+  "exp": [
+   "Placas eritematoescamosas en las **superficies extensoras** (codos, rodillas) son una **psoriasis**. Al retirar las escamas quedan expuestos los capilares dilatados de las papilas dérmicas y aparecen **puntos de sangrado**: es el **signo de Auspitz**.",
+   "El de Koebner también es de la psoriasis, pero se refiere a lesiones nuevas en zonas traumatizadas."
+  ],
+  "why": [
+   "Nikolsky es el despegamiento de la epidermis al frotar (pénfigo, piel escaldada).",
+   "Homans es el dolor en la pantorrilla al hacer dorsiflexión (trombosis venosa profunda).",
+   "Gottron son pápulas en los nudillos (dermatomiositis).",
+   "",
+   "Koebner son lesiones nuevas sobre un traumatismo."
+  ]
+ },
+ {
+  "id": "pm-g39",
+  "sis": "pm",
+  "tema": "Demencias y funciones superiores",
+  "sub": "Minimental",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "En el Minimental de un paciente de 72 años se le pregunta la fecha exacta del día. ¿A qué dominio corresponde?",
+  "o": [
+   "Atención",
+   "Orientación temporal",
+   "Memoria de evocación",
+   "Lenguaje",
+   "Praxia"
+  ],
+  "a": 1,
+  "pepa": [
+   "Minimental: **orientación temporal (5: año, estación, mes, fecha, día) y espacial (5)** · fijación (3) · atención y cálculo (5) · evocación (3) · lenguaje y praxias (9)"
+  ],
+  "exp": [
+   "Preguntar el **día, la fecha, el mes, la estación y el año** evalúa la **orientación temporal** (5 puntos del Minimental). Suele ser de lo primero que se altera en las demencias.",
+   "La atención se evalúa con el cálculo (restar 7) o deletreando al revés, y la evocación pidiendo que repita las 3 palabras después."
+  ],
+  "why": [
+   "La atención se evalúa con restas seriadas o deletreo.",
+   "",
+   "La evocación es recordar las 3 palabras.",
+   "El lenguaje incluye nombrar, repetir, leer y escribir.",
+   "La praxia es copiar los pentágonos."
+  ]
+ },
+ {
+  "id": "pm-g40",
+  "sis": "pm",
+  "tema": "Hipertensión endocraneana y meninges",
+  "sub": "Hipertensión endocraneana",
+  "sem": 15,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "q": "De los siguientes, ¿cuál es el signo más sugestivo de hipertensión endocraneana?",
+  "o": [
+   "Miosis pupilar",
+   "Adenopatías cervicales",
+   "Cefalea holocraneana progresiva",
+   "Pérdida de peso",
+   "Otalgia y otorrea"
+  ],
+  "a": 2,
+  "pepa": [
+   "**HTE: cefalea progresiva (peor al despertar, con Valsalva) + vómitos en proyectil + papiledema** · tardío: VI par, alteración de la conciencia, tríada de Cushing"
+  ],
+  "exp": [
+   "La **hipertensión endocraneana** da una **cefalea holocraneana progresiva**, típicamente peor al despertar y con la tos o el esfuerzo, con **vómitos** y **papiledema**.",
+   "Entre las opciones, es el único signo que la sugiere. La compresión del III par por herniación da midriasis, no miosis."
+  ],
+  "why": [
+   "La herniación da midriasis por compresión del III, no miosis.",
+   "Las adenopatías no son un signo de hipertensión endocraneana.",
+   "",
+   "La pérdida de peso es inespecífica.",
+   "La otalgia y la otorrea son problemas del oído."
+  ]
+ }
+]

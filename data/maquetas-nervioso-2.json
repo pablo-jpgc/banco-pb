@@ -1,0 +1,452 @@
+[
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o26a",
+"sis": "nervioso",
+"tema": "Ojo y oído",
+"name": "Globo ocular · vista anterior",
+"img": "maq/o26a.jpg",
+"marks": [
+{
+"x": 0.5556,
+"y": 0.1887,
+"name": "Músculo recto superior",
+"nota": "Inervado por el oculomotor (III): eleva el ojo, sobre todo en abducción.",
+"alt": [
+"recto superior"
+]
+},
+{
+"x": 0.2556,
+"y": 0.4151,
+"name": "Músculo recto lateral",
+"nota": "Inervado por el abducens (VI): abduce el ojo.",
+"alt": [
+"recto lateral",
+"recto externo"
+]
+},
+{
+"x": 0.8,
+"y": 0.4528,
+"name": "Músculo recto medial",
+"nota": "Inervado por el oculomotor (III): aduce el ojo.",
+"alt": [
+"recto medial",
+"recto interno"
+]
+},
+{
+"x": 0.7,
+"y": 0.4906,
+"name": "Esclera",
+"nota": "Capa fibrosa externa, blanca; se continúa con la córnea.",
+"alt": [
+"esclerotica"
+]
+},
+{
+"x": 0.6444,
+"y": 0.566,
+"name": "Iris",
+"nota": "Regula el tamaño de la pupila: esfínter (parasimpático, III) y dilatador (simpático).",
+"alt": []
+},
+{
+"x": 0.4778,
+"y": 0.566,
+"name": "Pupila",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.5556,
+"y": 0.717,
+"name": "Córnea",
+"nota": "Principal medio de refracción del ojo; su sensibilidad la lleva el V1.",
+"alt": [
+"cornea"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o26b",
+"sis": "nervioso",
+"tema": "Ojo y oído",
+"name": "Globo ocular · corte con retina y cristalino",
+"img": "maq/o26b.jpg",
+"marks": [
+{
+"x": 0.5957,
+"y": 0.25,
+"name": "Mácula",
+"nota": "Zona temporal al disco óptico; en su centro está la fóvea (solo conos).",
+"alt": [
+"macula lutea"
+]
+},
+{
+"x": 0.7021,
+"y": 0.2656,
+"name": "Nervio óptico",
+"nota": "Sale por el disco óptico (punto ciego).",
+"alt": [
+"optico"
+]
+},
+{
+"x": 0.2766,
+"y": 0.5625,
+"name": "Fibras zonulares",
+"nota": "Ligamento suspensorio del cristalino; al contraerse el músculo ciliar se relajan y el cristalino se abomba (acomodación).",
+"alt": [
+"zonula",
+"ligamento suspensorio"
+]
+},
+{
+"x": 0.2128,
+"y": 0.75,
+"name": "Córnea",
+"nota": "",
+"alt": [
+"cornea"
+]
+},
+{
+"x": 0.383,
+"y": 0.6875,
+"name": "Cristalino",
+"nota": "Lente biconvexa; su pérdida de elasticidad con la edad causa presbicia.",
+"alt": [
+"lente",
+"cristalino"
+]
+},
+{
+"x": 0.5319,
+"y": 0.75,
+"name": "Cuerpo ciliar",
+"nota": "Contiene el músculo ciliar (acomodación, parasimpático III) y los procesos ciliares, que producen el humor acuoso.",
+"alt": []
+},
+{
+"x": 0.6809,
+"y": 0.6875,
+"name": "Retina",
+"nota": "",
+"alt": []
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o26c",
+"sis": "nervioso",
+"tema": "Ojo y oído",
+"name": "Globo ocular · mitad posterior",
+"img": "maq/o26c.jpg",
+"marks": [
+{
+"x": 0.5217,
+"y": 0.1515,
+"name": "Coroides",
+"nota": "Capa vascular media; nutre la retina externa.",
+"alt": [
+"coroide"
+]
+},
+{
+"x": 0.2174,
+"y": 0.3485,
+"name": "Mácula",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.8152,
+"y": 0.2576,
+"name": "Ligamento suspensorio (fibras zonulares)",
+"nota": "",
+"alt": [
+"fibras zonulares",
+"ligamento suspensorio",
+"zonula"
+]
+},
+{
+"x": 0.5217,
+"y": 0.8182,
+"name": "Retina",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.7174,
+"y": 0.7576,
+"name": "Cuerpo ciliar",
+"nota": "",
+"alt": []
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o26d",
+"sis": "nervioso",
+"tema": "Ojo y oído",
+"name": "Globo ocular · humor vítreo y capas",
+"img": "maq/o26d.jpg",
+"marks": [
+{
+"x": 0.6,
+"y": 0.4833,
+"name": "Humor vítreo",
+"nota": "Gel transparente que llena la cámara posterior del globo, detrás del cristalino.",
+"alt": [
+"vitreo",
+"cuerpo vitreo"
+]
+},
+{
+"x": 0.7556,
+"y": 0.6,
+"name": "Coroides",
+"nota": "",
+"alt": [
+"coroide"
+]
+},
+{
+"x": 0.6222,
+"y": 0.8667,
+"name": "Esclera",
+"nota": "",
+"alt": [
+"esclerotica",
+"esclerotida"
+]
+},
+{
+"x": 0.2889,
+"y": 0.9167,
+"name": "Córnea",
+"nota": "",
+"alt": [
+"cornea"
+]
+},
+{
+"x": 0.3556,
+"y": 0.8,
+"name": "Cristalino",
+"nota": "",
+"alt": [
+"lente"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o40",
+"sis": "nervioso",
+"tema": "Ojo y oído",
+"name": "Oído medio · membrana timpánica y huesecillos",
+"img": "maq/o40.jpg",
+"marks": [
+{
+"x": 0.5769,
+"y": 0.2308,
+"name": "Cabeza del martillo",
+"nota": "",
+"alt": [
+"martillo",
+"malleus"
+]
+},
+{
+"x": 0.4231,
+"y": 0.3769,
+"name": "Manubrio del martillo",
+"nota": "Está unido a la membrana timpánica.",
+"alt": [
+"manubrio"
+]
+},
+{
+"x": 0.5769,
+"y": 0.5192,
+"name": "Articulación incudomaleolar",
+"nota": "Une el martillo con el yunque.",
+"alt": [
+"incudomaleolar",
+"articulacion incudomaleolar"
+]
+},
+{
+"x": 0.5577,
+"y": 0.6538,
+"name": "Apófisis lateral del martillo",
+"nota": "",
+"alt": [
+"apofisis lateral"
+]
+},
+{
+"x": 0.3173,
+"y": 0.5192,
+"name": "Umbo",
+"nota": "Punto más deprimido de la membrana, donde termina el manubrio.",
+"alt": []
+},
+{
+"x": 0.2596,
+"y": 0.6538,
+"name": "Membrana timpánica",
+"nota": "Separa el oído externo del medio; la sensibilidad de su cara externa la llevan el V3, el X y el VII.",
+"alt": [
+"timpano",
+"membrana timpanica"
+]
+},
+{
+"x": 0.1346,
+"y": 0.7115,
+"name": "Anillo timpánico",
+"nota": "",
+"alt": [
+"anillo"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-e47",
+"sis": "nervioso",
+"tema": "Encéfalo",
+"name": "Encéfalo · corte sagital medio (otro modelo)",
+"img": "maq/e47.jpg",
+"marks": [
+{
+"x": 0.4595,
+"y": 0.4263,
+"name": "Esplenio del cuerpo calloso",
+"nota": "Extremo posterior del cuerpo calloso.",
+"alt": [
+"esplenio",
+"rodete"
+]
+},
+{
+"x": 0.5679,
+"y": 0.3921,
+"name": "Fórnix",
+"nota": "",
+"alt": [
+"fornix",
+"trigono"
+]
+},
+{
+"x": 0.6012,
+"y": 0.3289,
+"name": "Tálamo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.6,
+"y": 0.4974,
+"name": "Hipotálamo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.5548,
+"y": 0.5447,
+"name": "Tectum (colículos)",
+"nota": "",
+"alt": [
+"tectum",
+"coliculos",
+"lamina cuadrigemina"
+]
+},
+{
+"x": 0.5298,
+"y": 0.5895,
+"name": "Puente",
+"nota": "",
+"alt": [
+"protuberancia",
+"puente de varolio"
+]
+},
+{
+"x": 0.5857,
+"y": 0.5579,
+"name": "Nervio oculomotor (III)",
+"nota": "Sale por la fosa interpeduncular.",
+"alt": [
+"oculomotor",
+"iii"
+]
+},
+{
+"x": 0.5024,
+"y": 0.6316,
+"name": "Bulbo raquídeo",
+"nota": "",
+"alt": [
+"bulbo",
+"medula oblongada"
+]
+},
+{
+"x": 0.4214,
+"y": 0.6579,
+"name": "Árbol de la vida (cerebelo)",
+"nota": "",
+"alt": [
+"arbol de la vida",
+"cerebelo"
+]
+},
+{
+"x": 0.606,
+"y": 0.2579,
+"name": "Giro del cíngulo",
+"nota": "",
+"alt": [
+"giro cingulado"
+]
+},
+{
+"x": 0.6667,
+"y": 0.2763,
+"name": "Cuerpo del cuerpo calloso",
+"nota": "",
+"alt": [
+"cuerpo calloso",
+"tronco del cuerpo calloso"
+]
+}
+],
+"d": 0
+}
+]

@@ -1,0 +1,1359 @@
+[
+ {
+  "id": "tg-pa01",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Estratos",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un residente de patología evalúa una lámina de piel sin saber de qué zona viene. Nota que no hay glándulas sebáceas. ¿De dónde es más probable que se haya tomado la biopsia?",
+  "o": [
+   "Mucosa del prepucio",
+   "Bordes laterales de los pies",
+   "Areola mamaria",
+   "Párpados"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Sin glándulas sebáceas = palmas, plantas y bordes de pies y manos** (piel glabra)",
+   "Las glándulas sebáceas **ectópicas** (sin pelo) son la trampa: Tyson (prepucio), Montgomery (areola), Meibomio (párpado), Fordyce (labios)"
+  ],
+  "exp": [
+   "Las glándulas sebáceas acompañan al folículo piloso, así que faltan donde no hay pelo: **palmas, plantas y los bordes laterales de manos y pies** (piel gruesa o glabra).",
+   "Los otros tres sitios son justo los lugares clásicos de **glándulas sebáceas libres**, que desembocan directo en la superficie sin folículo."
+  ],
+  "why": [
+   "El prepucio tiene glándulas sebáceas libres (de Tyson).",
+   "",
+   "La areola tiene glándulas de Montgomery, que son sebáceas.",
+   "Los párpados tienen glándulas de Meibomio (tarsales), que son sebáceas modificadas."
+  ]
+ },
+ {
+  "id": "tg-pa02",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Estratos",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "En una práctica de histología, un estudiante ve una capa epidérmica de queratinocitos poligonales unidos por \"puentes\" bien visibles al microscopio óptico. ¿Qué estructura es la responsable principal de ese aspecto?",
+  "o": [
+   "Desmosomas",
+   "Hemidesmosomas",
+   "Uniones estrechas",
+   "Tonofilamentos de queratina"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Espinoso = espinas = desmosomas** (los \"puentes intercelulares\")",
+   "Hemidesmosoma = célula ↔ membrana basal (piso), no célula ↔ célula"
+  ],
+  "exp": [
+   "Es el **estrato espinoso**. Al fijar el tejido, las células se retraen pero siguen pegadas en los puntos donde hay **desmosomas**; esos puntos se ven como espinas o puentes entre célula y célula.",
+   "Los tonofilamentos de queratina llegan hasta el desmosoma y lo refuerzan, pero el \"puente\" en sí es la unión desmosómica."
+  ],
+  "why": [
+   "",
+   "Los hemidesmosomas anclan la capa basal a la membrana basal; no unen queratinocitos entre sí.",
+   "Las uniones estrechas sellan el paso de agua en el granuloso; no forman puentes visibles.",
+   "Los tonofilamentos son el esqueleto interno que se ancla al desmosoma, no el puente."
+  ]
+ },
+ {
+  "id": "tg-pa03",
+  "sis": "tegumentario",
+  "tema": "Anexos",
+  "sub": "Folículo piloso",
+  "sem": 2,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un paciente tiene alopecia cicatricial progresiva. La histología muestra destrucción inflamatoria de la zona folicular donde viven las células madre epiteliales que regeneran el folículo. ¿Qué estructura se afectó?",
+  "o": [
+   "Una prominencia de la vaina radicular interna estimulada en anágeno",
+   "La parte de la vaina radicular externa cerca de la inserción del músculo piloerector",
+   "El segmento sobre el bulbo asociado a la queratinización de la raíz",
+   "La matriz pilosa proliferativa del bulbo, alrededor de la papila dérmica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Bulge = vaina radicular EXTERNA + músculo piloerector** = reservorio de células madre",
+   "Si destruyes el bulge, el pelo no vuelve: **alopecia cicatricial**"
+  ],
+  "exp": [
+   "Las células madre del folículo están en el **bulge** (protuberancia), una zona de la **vaina radicular externa** a la altura de la inserción del músculo piloerector.",
+   "Si la inflamación destruye el bulge, el folículo no puede regenerarse y queda fibrosis: por eso la alopecia es **cicatricial** y definitiva. En la areata, en cambio, el ataque es al bulbo y el bulge se respeta, por eso el pelo puede volver."
+  ],
+  "why": [
+   "La trampa: el bulge es de la vaina radicular **externa**, no de la interna.",
+   "",
+   "Ese segmento es la zona queratógena; no aloja las células madre.",
+   "La matriz se divide mucho en anágeno, pero se renueva desde el bulge; su daño no es lo que define la alopecia cicatricial."
+  ]
+ },
+ {
+  "id": "tg-pa04",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Barrera cutánea",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un paciente con dermatitis severa tiene xerosis intensa. La biopsia muestra menos lípidos intercelulares en el estrato córneo, con la arquitectura celular conservada. ¿Qué lípidos es más probable que estén disminuidos?",
+  "o": [
+   "Ésteres de colesterol, escualeno y ácidos grasos",
+   "Fosfolípidos, glicoesfingolípidos y ceramidas",
+   "Triglicéridos, ceramidas y fosfolípidos",
+   "Ceras, escualeno y glicoesfingolípidos"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Cuerpos lamelares → fosfolípidos + glucosilceramidas + ceramidas** = el \"cemento\" del córneo",
+   "**Escualeno, ceras y triglicéridos = SEBO** (glándula sebácea), no cemento intercelular"
+  ],
+  "exp": [
+   "Los lípidos entre los corneocitos vienen de los **cuerpos lamelares** (de Odland) del granuloso, que vierten **fosfolípidos, glicoesfingolípidos (glucosilceramidas) y ceramidas**; luego se procesan hasta ceramidas, colesterol y ácidos grasos libres.",
+   "Si faltan, el agua se escapa (más pérdida transepidérmica) y aparece la xerosis, como en la dermatitis atópica."
+  ],
+  "why": [
+   "Escualeno y ésteres de colesterol son componentes típicos del sebo, no del cemento intercelular.",
+   "",
+   "Los triglicéridos son del sebo; no son la base de la barrera del córneo.",
+   "Ceras y escualeno son sebo: la trampa es mezclar la barrera con la glándula sebácea."
+  ]
+ },
+ {
+  "id": "tg-pa05",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Melanogénesis",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "En un cultivo de melanocitos se inhibe selectivamente el factor de transcripción asociado a microftalmia (MITF). ¿Qué cambio es más probable?",
+  "o": [
+   "Disminución de la expresión de genes melanogénicos",
+   "Disminución de la transferencia de melanosomas",
+   "Activación directa de la síntesis de melanina",
+   "Aumento de la actividad de tirosinasa"
+  ],
+  "a": 0,
+  "pepa": [
+   "**MITF = el \"jefe\" que enciende los genes de la melanina** (tirosinasa, TYRP1, DCT)",
+   "MITF es factor de **transcripción**: actúa en el núcleo, no en la transferencia"
+  ],
+  "exp": [
+   "MITF es el **regulador maestro** del melanocito: se une al ADN y activa la transcripción de **tirosinasa, TYRP1 y DCT**, además de genes de supervivencia. Sin MITF, esos genes se expresan menos y cae la producción de melanina.",
+   "La transferencia de melanosomas a los queratinocitos depende de otras proteínas (como el receptor PAR-2 del queratinocito), no directamente de MITF."
+  ],
+  "why": [
+   "",
+   "La transferencia depende de PAR-2 y del contacto dendrita–queratinocito, no del factor de transcripción.",
+   "Es al revés: sin MITF la síntesis baja, no se activa.",
+   "La tirosinasa se expresa menos, así que su actividad no puede subir."
+  ]
+ },
+ {
+  "id": "tg-pa06",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Sífilis",
+  "sem": 7,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un paciente con sífilis terciaria tiene gomas cutáneas. El infectólogo explica que no reflejan una carga bacteriana alta, sino una respuesta inmune persistente contra restos antigénicos. ¿Qué tipo de respuesta predomina?",
+  "o": [
+   "Hipersensibilidad retardada mediada por linfocitos T y macrófagos activados",
+   "Hipersensibilidad inmediata mediada por IgE y eosinófilos",
+   "Citotoxicidad dependiente de anticuerpos contra fibroblastos",
+   "Inmunocomplejos circulantes con depósito cutáneo"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Goma = granuloma = hipersensibilidad tipo IV** (linfocitos T + macrófagos)",
+   "Pocas espiroquetas, mucha inflamación: el daño lo hace el huésped"
+  ],
+  "exp": [
+   "La goma es una lesión **granulomatosa** con necrosis central. Se forma porque los **linfocitos T** siguen activando **macrófagos** contra antígenos del treponema que quedan en el tejido: es una **hipersensibilidad retardada (tipo IV)**.",
+   "Por eso casi no se encuentran treponemas en la goma, aunque la destrucción tisular es grande."
+  ],
+  "why": [
+   "",
+   "La IgE y los eosinófilos son de la hipersensibilidad tipo I (urticaria, alergia), no del granuloma.",
+   "La citotoxicidad por anticuerpos (tipo II) no explica un granuloma.",
+   "Los inmunocomplejos (tipo III) dan vasculitis, no gomas granulomatosas."
+  ]
+ },
+ {
+  "id": "tg-pa07",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Cicatrización y sus alteraciones",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un varón de 58 años con artritis reumatoide recibe prednisona 20 mg al día y consulta por dehiscencia de su herida de herniorrafia. No es diabético ni hipertenso. ¿Por qué mecanismo principal el corticoide afecta su cicatrización?",
+  "o": [
+   "Disminuye la acción del factor de crecimiento epidérmico a nivel vascular",
+   "Disminuye la proliferación de fibroblastos",
+   "Inhibe la activación plaquetaria",
+   "Inhibe la síntesis de colagenasa"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Corticoide = menos inflamación + menos fibroblastos + menos colágeno** → herida débil que se abre",
+   "La vitamina A ayuda a revertir el efecto del corticoide sobre la herida"
+  ],
+  "exp": [
+   "Los glucocorticoides frenan la fase inflamatoria (menos macrófagos y menos factores de crecimiento) y, sobre todo, **disminuyen la proliferación de fibroblastos y la síntesis de colágeno**. Sin suficiente colágeno, la herida no gana fuerza tensil y se abre (dehiscencia).",
+   "También retrasan la epitelización y la angiogénesis, pero lo que mejor explica una dehiscencia es la falta de matriz que sostenga la sutura."
+  ],
+  "why": [
+   "El efecto no es selectivo sobre el factor de crecimiento epidérmico en los vasos.",
+   "",
+   "Los corticoides no inhiben la activación plaquetaria (eso lo hace la aspirina).",
+   "Si se inhibiera la colagenasa habría más colágeno, no menos: no explica la dehiscencia."
+  ]
+ },
+ {
+  "id": "tg-pa08",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Vitíligo",
+  "sem": 5,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un adolescente de 14 años tiene desde hace años manchas más claras que su piel en tronco y brazos, además de manos, pies y alrededor de la boca. Han crecido poco a poco y no pican ni duelen. ¿Cuál es la causa más probable?",
+  "o": [
+   "Destrucción autoinmune de melanocitos",
+   "Mutación del gen del receptor c-Kit",
+   "Infección por hongos dermatofitos",
+   "Mutación en el gen MITF"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Vitíligo = adquirido, progresivo, acral y periorificial** → destrucción autoinmune (CD8)",
+   "**Piebaldismo (c-Kit) = congénito y estable**, con mechón blanco frontal"
+  ],
+  "exp": [
+   "Manchas acrómicas **adquiridas** que **crecen con el tiempo** y se ubican en zonas acrales y alrededor de orificios (boca) son el patrón del **vitíligo**. Los linfocitos T CD8 destruyen los melanocitos.",
+   "Las mutaciones de c-Kit o MITF dan cuadros **congénitos y estables** (piebaldismo, Waardenburg): ya están al nacer y no se expanden."
+  ],
+  "why": [
+   "",
+   "c-Kit es piebaldismo: está desde el nacimiento y no progresa.",
+   "Los dermatofitos dan placas descamativas y con borde activo; no máculas acrómicas acrales.",
+   "MITF alterado (Waardenburg) es congénito y suele ir con sordera."
+  ]
+ },
+ {
+  "id": "tg-pa09",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Queratinización",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un paciente tiene una mutación en TGM1, que codifica la transglutaminasa 1, enzima clave en la formación del estrato córneo. ¿Qué proceso se interrumpe específicamente?",
+  "o": [
+   "La apoptosis final de los queratinocitos para formar corneocitos",
+   "La secreción de lípidos por los cuerpos lamelares",
+   "La síntesis de colágeno VII en la unión dermoepidérmica",
+   "El entrecruzamiento de involucrina y loricrina"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Transglutaminasa = la \"grapadora\"** que une involucrina + loricrina → envoltura cornificada",
+   "TGM1 mutada → **ictiosis lamelar**"
+  ],
+  "exp": [
+   "La transglutaminasa 1 forma enlaces covalentes entre proteínas como **involucrina y loricrina** debajo de la membrana del queratinocito. Así se construye la **envoltura cornificada**, la cáscara dura del corneocito.",
+   "Sin ella, el córneo es defectuoso y aparece la **ictiosis lamelar** congénita."
+  ],
+  "why": [
+   "La muerte del queratinocito es otro proceso; la enzima no la ejecuta.",
+   "La secreción de lípidos depende de los cuerpos lamelares, no de la transglutaminasa.",
+   "El colágeno VII lo forman los queratinocitos basales y fibroblastos; su falla da epidermólisis ampollar distrófica.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-pa10",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Dermatofitos y tiñas",
+  "sem": 7,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un niño de 8 años tiene una placa alopécica descamativa en el cuero cabelludo de dos meses. En las últimas semanas se volvió tumefacta, dolorosa, con pústulas y pus. No tiene fiebre. Se ven hifas septadas y el dermatólogo dice que la inflamación es sobre todo la respuesta del huésped. ¿Qué mecanismo lo explica mejor?",
+  "o": [
+   "Respuesta neutrofílica por sobreinfección bacteriana",
+   "Enzimas queratinolíticas que necrosan el epitelio folicular",
+   "Hipersensibilidad retardada mediada por linfocitos T contra antígenos dermatofíticos",
+   "Reacción eosinofílica mediada por IgE contra proteínas del tallo"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Querión = tiña capitis inflamatoria = hipersensibilidad tipo IV** al hongo",
+   "No es absceso bacteriano: **no se drena**, se trata con antifúngico oral"
+  ],
+  "exp": [
+   "Es un **querión de Celso**: la tiña de la cabeza se vuelve una masa inflamada con pústulas porque el sistema inmune **celular (linfocitos T)** reacciona con fuerza contra los antígenos del dermatofito. Es una **hipersensibilidad retardada**.",
+   "Paradójicamente, esa respuesta fuerte ayuda a eliminar el hongo, pero puede dejar alopecia cicatricial."
+  ],
+  "why": [
+   "Parece absceso, pero la clave es que el dermatólogo dice que es respuesta del huésped; no hay sobreinfección.",
+   "Las queratinasas ayudan al hongo a invadir la queratina, pero no explican esta inflamación intensa.",
+   "",
+   "La IgE no es el mecanismo del querión."
+  ]
+ },
+ {
+  "id": "tg-pa11",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Células de Merkel",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "En piel fetal al microscopio electrónico se ven células grandes y pálidas en la capa basal, asociadas a terminaciones nerviosas aferentes. ¿Cuál es su origen embrionario?",
+  "o": [
+   "Ectodermo",
+   "Endodermo",
+   "Mesodermo lateral",
+   "Mesodermo paraxial"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Merkel = mecanorreceptor del basal + terminación nerviosa** (disco de Merkel)",
+   "Sea cresta neural o epidermis, **las dos son ECTODERMO**"
+  ],
+  "exp": [
+   "Son **células de Merkel**: están en el estrato basal y forman, con una terminación nerviosa, el disco de Merkel, que detecta presión sostenida.",
+   "Se discute si vienen de la cresta neural o de la propia epidermis, pero **ambos orígenes son ectodérmicos**. Por eso la respuesta segura es ectodermo."
+  ],
+  "why": [
+   "",
+   "El endodermo forma el epitelio digestivo y respiratorio, no la piel.",
+   "El mesodermo lateral da la dermis de las extremidades y de la pared, no células epidérmicas.",
+   "El mesodermo paraxial (dermatomo) da la dermis del dorso, no las células de Merkel."
+  ]
+ },
+ {
+  "id": "tg-pa12",
+  "sis": "tegumentario",
+  "tema": "Glándulas",
+  "sub": "Glándula sudorípara apocrina",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "En una lámina de axila se ve una glándula de luz amplia que desemboca en el folículo piloso por encima de la glándula sebácea. ¿Qué característica funcional le corresponde?",
+  "o": [
+   "Termorregula con una secreción acuosa hipotónica",
+   "Empieza a secretar de forma generalizada antes del nacimiento",
+   "Libera lípidos destruyendo por completo sus células",
+   "Produce una secreción viscosa por estímulo adrenérgico después de la pubertad"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Apocrina: Axila, luz Amplia, Adrenérgica, Andrógenos (pubertad)**, desemboca en el folículo **sobre** la sebácea",
+   "Ecrina = colinérgica, termorregula, luz estrecha, directo a la piel"
+  ],
+  "exp": [
+   "Luz amplia + desembocadura en el folículo + axila = **glándula apocrina**. Se activa con las hormonas de la **pubertad** y su secreción, **viscosa**, sale sobre todo por estímulo **adrenérgico** (estrés, emoción).",
+   "Esa secreción no huele sola; el olor aparece cuando las bacterias la degradan."
+  ],
+  "why": [
+   "Eso es la glándula ecrina.",
+   "Ninguna glándula sudorípara secreta de forma generalizada antes de nacer; la apocrina espera a la pubertad.",
+   "Eso es la secreción holocrina de la glándula sebácea.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-pa13",
+  "sis": "tegumentario",
+  "tema": "Glándulas",
+  "sub": "Sudor ecrino",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "En la glándula sudorípara ecrina, después del estímulo con acetilcolina, ¿cuál de estos eventos ocurre primero en la formación del sudor?",
+  "o": [
+   "Salida de Cl⁻ hacia la luz del acino",
+   "Inserción de acuaporina 5 en la membrana apical",
+   "Paso de Na⁺ a la luz por vía paracelular",
+   "Salida de agua siguiendo el gradiente osmótico"
+  ],
+  "a": 0,
+  "pepa": [
+   "Orden: **ACh → Ca²⁺ sube → sale Cl⁻ → Na⁺ lo sigue (paracelular) → agua**",
+   "En el conducto se **reabsorbe** NaCl (CFTR) → el sudor final es **hipotónico**"
+  ],
+  "exp": [
+   "La acetilcolina actúa en receptores muscarínicos M3 de la célula clara, sube el **calcio intracelular** y se abren canales de **cloruro apicales**. El Cl⁻ sale a la luz y crea una carga negativa que arrastra al **Na⁺ entre las células**; detrás de la sal va el **agua**.",
+   "Entre las opciones, el primer paso es la salida de cloruro. El sudor primario es isotónico; después el conducto reabsorbe NaCl y lo vuelve hipotónico."
+  ],
+  "why": [
+   "",
+   "La acuaporina facilita el paso de agua, que va al final, detrás de la sal.",
+   "El sodio sigue al cloruro: va después.",
+   "El agua es lo último: sigue al gradiente que crean el Cl⁻ y el Na⁺."
+  ]
+ },
+ {
+  "id": "tg-pa14",
+  "sis": "tegumentario",
+  "tema": "Anexos",
+  "sub": "Alopecias",
+  "sem": 2,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un varón de 28 años pierde pelo de forma progresiva en la zona frontal y parietal; su padre tuvo el mismo patrón. Tiene alopecia androgénica. ¿Qué fase del ciclo piloso se acorta?",
+  "o": [
+   "Anágeno",
+   "Catágeno",
+   "Telógeno",
+   "Exógeno"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Androgénica = anágeno corto → miniaturización** (pelos cada vez más finos)",
+   "**Efluvio telógeno = más pelos pasan a telógeno** después de un estrés (no se acorta el anágeno)"
+  ],
+  "exp": [
+   "La **dihidrotestosterona** actúa sobre la papila dérmica de los folículos sensibles y **acorta el anágeno**, la fase de crecimiento. Cada ciclo el pelo crece menos tiempo y sale más fino: el folículo se **miniaturiza** hasta dar vello.",
+   "Por eso la calvicie es progresiva y sigue un patrón frontal y del vértex."
+  ],
+  "why": [
+   "",
+   "El catágeno es una transición corta de 2–3 semanas; no es la fase que se altera aquí.",
+   "En la androgénica la proporción de telógeno sube, pero lo que se acorta es el anágeno. La trampa es confundirla con el efluvio telógeno.",
+   "El exógeno es la caída del pelo ya muerto; no se acorta."
+  ]
+ },
+ {
+  "id": "tg-pa15",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Melanogénesis",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un paciente tiene fotoprotección deficiente con un número normal de melanocitos. La biopsia muestra melanosomas ovalados, con matriz filamentosa y mínimo depósito de melanina. ¿En qué estadio está la biogénesis de sus melanosomas?",
+  "o": [
+   "Estadio I, sin estructura vesicular",
+   "Estadio II, con incorporación inicial de enzimas melanogénicas",
+   "Estadio III, con síntesis de melanina en aumento",
+   "Estadio IV, con síntesis máxima de melanina"
+  ],
+  "a": 1,
+  "pepa": [
+   "**I** vesícula sin matriz · **II** matriz filamentosa ordenada, casi sin melanina · **III** melanina sobre los filamentos · **IV** lleno y oscuro",
+   "Ovalado + filamentos + sin pigmento = **estadio II**"
+  ],
+  "exp": [
+   "El melanosoma madura en cuatro estadios. En el **estadio II** ya es **ovalado** y tiene su **matriz de filamentos** ordenada (PMEL), con la tirosinasa recién llegando, pero **casi sin melanina**.",
+   "Si los melanosomas se quedan ahí, no protegen de la radiación UV aunque haya melanocitos suficientes."
+  ],
+  "why": [
+   "En el estadio I todavía no hay matriz filamentosa organizada.",
+   "",
+   "En el estadio III ya se ve melanina depositada sobre los filamentos.",
+   "El estadio IV está lleno de melanina y casi no se ven los filamentos."
+  ]
+ },
+ {
+  "id": "tg-pa16",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Queloide",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "A un paciente de 50 años le hicieron un bypass coronario con esternotomía. Aunque la herida se suturó por planos y cerró por primera intención, quedó la lesión esternal de la imagen (cicatriz elevada que se extiende más allá de la herida). ¿Qué factor predispuso su formación?",
+  "o": [
+   "Baja expresión de receptores para factores de crecimiento en los fibroblastos",
+   "Producción excesiva de colágeno con una fase proliferativa prolongada",
+   "Exceso de actividad de metaloproteinasas tipo colagenasa",
+   "Fases inflamatoria y proliferativa que se resolvieron rápido"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Queloide = demasiado colágeno + proliferación que no se apaga**; sobrepasa los bordes",
+   "Zonas típicas: **esternón, hombros, lóbulos de las orejas**"
+  ],
+  "exp": [
+   "El esternón es una zona clásica de **queloides**. Se forman cuando los fibroblastos siguen **produciendo colágeno** sin freno (más TGF-β y más receptores, no menos) y la fase **proliferativa se prolonga**.",
+   "El resultado es una cicatriz que crece más allá del borde de la herida original."
+  ],
+  "why": [
+   "Es al revés: en el queloide los fibroblastos responden más a los factores de crecimiento.",
+   "",
+   "Más colagenasas degradarían el colágeno: darían una cicatriz débil o atrófica, no un queloide.",
+   "Si las fases terminaran pronto, la cicatriz sería fina."
+  ],
+  "img": "img/tg-pa16.jpg"
+ },
+ {
+  "id": "tg-pa17",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Virus del papiloma humano",
+  "sem": 6,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un varón de 45 años desarrolla verrugas vulgares en zonas de traumatismo repetido. ¿Cuál es el requisito fisiopatológico clave para la infección por VPH?",
+  "o": [
+   "Diseminación hematógena del virus",
+   "Invasión directa de fibroblastos dérmicos",
+   "Invasión de queratinocitos cornificados",
+   "Acceso del virus a las células epiteliales basales"
+  ],
+  "a": 3,
+  "pepa": [
+   "**VPH necesita microtrauma para llegar a la capa BASAL**; se replica a medida que la célula madura",
+   "Por eso las verrugas aparecen donde te golpeas o te rascas"
+  ],
+  "exp": [
+   "El VPH solo puede establecer la infección en las **células basales** del epitelio, que son las que se dividen. Para llegar a ellas necesita una **microlesión**: por eso las verrugas salen en zonas de **traumatismo**.",
+   "Luego el virus completa su ciclo a medida que el queratinocito sube y se diferencia; en las capas altas se ven los **coilocitos**."
+  ],
+  "why": [
+   "El VPH no viaja por la sangre; es un virus local del epitelio.",
+   "El VPH no infecta fibroblastos de la dermis.",
+   "Las células cornificadas están muertas: no pueden iniciar la infección.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-pa18",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Dermatofitos y tiñas",
+  "sem": 7,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un paciente con dermatofitosis crónica tiene recaídas a pesar de un tratamiento parcial. El especialista explica que ciertos componentes de la pared del hongo disminuyen la respuesta epidérmica normal. ¿Qué componente participa más directamente?",
+  "o": [
+   "Mananos",
+   "Exotoxinas",
+   "Colagenasas",
+   "Autoanticuerpos"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Mananos = el \"escudo\" del dermatofito**: frenan la proliferación de linfocitos y la renovación de la epidermis",
+   "Menos recambio epidérmico → el hongo no se descama y se cronifica"
+  ],
+  "exp": [
+   "Los **mananos** de la pared del dermatofito **inhiben la respuesta inmune** (frenan la proliferación de linfocitos T) y **disminuyen la proliferación de los queratinocitos**. Con menos recambio epidérmico, el hongo no se elimina con la descamación.",
+   "Eso explica las formas crónicas y recurrentes, sobre todo por *Trichophyton rubrum*."
+  ],
+  "why": [
+   "",
+   "Los dermatofitos no actúan por exotoxinas.",
+   "Las enzimas que usan son queratinasas, y no explican la menor respuesta epidérmica.",
+   "Los autoanticuerpos son del huésped, no componentes de la pared del hongo."
+  ]
+ },
+ {
+  "id": "tg-pa19",
+  "sis": "tegumentario",
+  "tema": "Anexos",
+  "sub": "Uña",
+  "sem": 2,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un varón de 35 años consulta por los cambios en la uña de la imagen (líneas oscuras longitudinales cerca del borde libre), que aparecieron después de un traumatismo leve. ¿Cuál es el mecanismo de estas lesiones?",
+  "o": [
+   "Lesión vascular del lecho ungueal",
+   "Colonización micótica superficial",
+   "Fragilidad de la lámina ungueal",
+   "Alteración de la queratinización"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Hemorragias en astilla**: líneas rojo-oscuras longitudinales en la parte distal = **sangre de los capilares del lecho**, que corren en surcos longitudinales",
+   "Causa más común: **trauma**; si son múltiples y proximales sin trauma, piensa en **endocarditis**"
+  ],
+  "exp": [
+   "Las líneas oscuras, finas y longitudinales son **hemorragias en astilla**: un golpe rompe los capilares del **lecho ungueal**, que siguen surcos longitudinales, y la sangre queda atrapada bajo la lámina (clave del examen).",
+   "Trampa del examen: si fueran **puntos blancos** (leuconiquia punteada) sería un problema de **queratinización** de la matriz. Mira siempre el color."
+  ],
+  "why": [
+   "",
+   "Los hongos no dan líneas oscuras finas tras un golpe; engrosan y opacan la uña.",
+   "La fragilidad da uñas que se parten o se descaman.",
+   "Eso explicaría la leuconiquia (puntos blancos), no estas líneas oscuras."
+  ],
+  "img": "img/tg-pa19.jpg"
+ },
+ {
+  "id": "tg-pa20",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Síndrome de piel escaldada",
+  "sem": 7,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "q": "Un bebé de 2 meses tiene ampollas flácidas y superficiales sin afectar las mucosas. El pediatra explica que en esta infección bacteriana las mucosas se respetan por la distribución diferente de ciertas proteínas de adhesión. ¿Cuál es la explicación?",
+  "o": [
+   "En las mucosas predomina la desmogleína 3, resistente a las toxinas exfoliativas",
+   "En las mucosas hay proteínas de adhesión que no son cadherinas",
+   "Las queratinas de la mucosa la vuelven inmune a la colonización",
+   "Las mucosas no tienen proteínas desmosómicas funcionales"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Toxina exfoliativa del estafilococo corta la DESMOGLEÍNA 1** → ampolla subcórnea, mucosas libres",
+   "**Dsg1 = piel (capas altas) · Dsg3 = mucosas**: igual que en el pénfigo foliáceo"
+  ],
+  "exp": [
+   "Es el **síndrome de piel escaldada estafilocócica**. Las toxinas exfoliativas son proteasas que cortan la **desmogleína 1**, que abunda en las capas altas de la epidermis.",
+   "En las mucosas, la adhesión depende sobre todo de la **desmogleína 3**, que la toxina no corta. Por eso la boca y los ojos se salvan. Es la misma lógica de compensación que explica el pénfigo foliáceo."
+  ],
+  "why": [
+   "",
+   "Las desmogleínas sí son cadherinas: la mucosa también tiene cadherinas.",
+   "La queratina no da inmunidad contra bacterias.",
+   "La mucosa sí tiene desmosomas funcionales, con Dsg3."
+  ]
+ },
+ {
+  "id": "tg-pb01",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Melanocitos",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un defecto en la unidad epidermomelánica afectaría principalmente:",
+  "o": [
+   "La transferencia eficaz de melanosomas a los queratinocitos",
+   "La síntesis inicial de melanina dentro del melanosoma",
+   "El número absoluto de melanocitos en la epidermis",
+   "La migración embrionaria de los melanoblastos"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Unidad epidermomelánica = 1 melanocito + ~36 queratinocitos** a los que les pasa melanina",
+   "Unidad = **relación**, o sea, **transferencia**"
+  ],
+  "exp": [
+   "La unidad epidermomelánica es la **relación funcional** entre un melanocito y los queratinocitos que lo rodean (unos 36). Lo que define a la unidad es que el melanocito **les transfiere sus melanosomas** por sus dendritas.",
+   "Si esa unidad falla, aunque el melanocito fabrique melanina, la piel no se pigmenta bien."
+  ],
+  "why": [
+   "",
+   "La síntesis ocurre dentro del melanocito; no depende de la unidad con los queratinocitos.",
+   "El número de melanocitos es otra cosa (vitíligo o piebaldismo).",
+   "La migración embrionaria ocurre antes de que exista la unidad."
+  ]
+ },
+ {
+  "id": "tg-pb02",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Cicatrización y sus alteraciones",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un paciente diabético mal controlado tiene una herida quirúrgica con infección persistente y cierre retardado. ¿Qué alteración contribuye más directamente al retraso de la cicatrización?",
+  "o": [
+   "Menos migración epitelial por exceso de fibrina",
+   "Más síntesis de colágeno III desorganizado",
+   "Alteración de la quimiotaxis y la fagocitosis de los neutrófilos",
+   "Hiperplasia exagerada del tejido de granulación"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Diabetes: neutrófilos que no llegan ni comen** + microangiopatía + glicación del colágeno",
+   "Infección persistente → la herida se queda en la fase inflamatoria"
+  ],
+  "exp": [
+   "La hiperglucemia altera la **quimiotaxis, la adherencia y la fagocitosis de los neutrófilos**. La herida no se limpia, se infecta y se queda **atrapada en la fase inflamatoria**, así que no avanza a proliferar.",
+   "A eso se suman la microangiopatía (menos oxígeno) y la glicación del colágeno."
+  ],
+  "why": [
+   "El exceso de fibrina no es el problema central del diabético.",
+   "El diabético produce menos colágeno y de peor calidad, no más.",
+   "",
+   "En el diabético el tejido de granulación es pobre, no exagerado."
+  ]
+ },
+ {
+  "id": "tg-pb03",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Melanogénesis",
+  "sem": 5,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Una mujer de 38 años presenta áreas hiperpigmentadas después de exponerse al sol. ¿Cuál es el mecanismo determinante de su hiperpigmentación?",
+  "o": [
+   "Menor velocidad de degradación de los melanosomas en los queratinocitos",
+   "Más síntesis de melanina por activación de la tirosinasa",
+   "Más migración de melanoblastos desde la cresta neural",
+   "Activación de la vía ventral de migración melanocítica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**UV → daño ADN → p53 → α-MSH → MC1R → AMPc → MITF → tirosinasa** = más melanina",
+   "El bronceado no crea melanocitos nuevos: hace trabajar más a los que hay"
+  ],
+  "exp": [
+   "La radiación UV hace que el queratinocito libere **α-MSH**, que activa el receptor **MC1R** del melanocito; sube el AMPc, se enciende **MITF** y aumenta la **tirosinasa**. Resultado: **más síntesis de melanina**.",
+   "En el adulto, los melanocitos ya están en su sitio: no migran nuevos desde la cresta neural."
+  ],
+  "why": [
+   "La degradación lenta explica en parte las pieles oscuras, pero no la respuesta al sol.",
+   "",
+   "La migración desde la cresta neural ocurre en el embrión, no en una adulta expuesta al sol.",
+   "La migración de los melanoblastos es dorsolateral y embrionaria; la vía ventral es de otras células de la cresta."
+  ]
+ },
+ {
+  "id": "tg-pb04",
+  "sis": "tegumentario",
+  "tema": "Glándulas",
+  "sub": "Acné",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Una adolescente de 15 años con acné severo tiene comedones, pápulas, pústulas y nódulos en la cara. ¿Qué diferencia a un nódulo de una pápula?",
+  "o": [
+   "La pápula es de origen exclusivamente epidérmico",
+   "El nódulo es de origen exclusivamente dérmico",
+   "La pápula es de menor tamaño",
+   "El nódulo es siempre maligno"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Pápula < 1 cm, superficial · Nódulo > 1 cm, profundo** (dermis profunda o hipodermis)",
+   "Desconfía de **EXCLUSIVAMENTE** y **SIEMPRE**: casi nunca es la correcta"
+  ],
+  "exp": [
+   "Pápula y nódulo son lesiones sólidas elevadas. La diferencia práctica es el **tamaño** (pápula < 1 cm; nódulo mayor) y, con él, la **profundidad**: el nódulo se palpa más que se ve porque está en la dermis profunda o la hipodermis.",
+   "Las otras opciones usan palabras absolutas: la pápula puede ser epidérmica **o** dérmica, y el nódulo puede comprometer también la hipodermis. Revisa con tu clave oficial; en la hoja del examen había marcas en otra opción."
+  ],
+  "why": [
+   "Hay pápulas dérmicas (por ejemplo, las del acné inflamatorio): no es exclusivamente epidérmica.",
+   "El nódulo puede comprometer la hipodermis: no es exclusivamente dérmico.",
+   "",
+   "Un nódulo puede ser benigno (por ejemplo, un quiste o el acné nodular)."
+  ]
+ },
+ {
+  "id": "tg-pb05",
+  "sis": "tegumentario",
+  "tema": "Glándulas",
+  "sub": "Acné",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un varón con acné inflamatorio tiene pápulas y pústulas dolorosas. El cultivo del folículo muestra proliferación de *Cutibacterium acnes*. ¿Qué condición del microambiente folicular favorece su crecimiento?",
+  "o": [
+   "Ambiente anaerobio rico en lípidos del sebo",
+   "pH alcalino por el sudor ecrino",
+   "Menos ácidos grasos libres",
+   "Más irrigación dérmica"
+  ],
+  "a": 0,
+  "pepa": [
+   "**C. acnes = anaerobio que come sebo**: el comedón cerrado le da oxígeno bajo y lípidos",
+   "Su lipasa produce **ácidos grasos libres** que inflaman"
+  ],
+  "exp": [
+   "El taponamiento del folículo (comedón) deja un espacio **sin oxígeno y lleno de sebo**. *C. acnes* es **anaerobio** y usa los triglicéridos del sebo como alimento.",
+   "Con su lipasa los convierte en **ácidos grasos libres**, que irritan la pared del folículo y activan la inflamación."
+  ],
+  "why": [
+   "",
+   "El sudor ecrino es ácido, no alcalino, y no es lo que favorece a *C. acnes*.",
+   "Al revés: *C. acnes* aumenta los ácidos grasos libres.",
+   "Más irrigación significa más oxígeno, y eso no favorece a un anaerobio."
+  ]
+ },
+ {
+  "id": "tg-pb06",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Varicela y herpes zóster",
+  "sem": 6,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un varón de 30 años tiene desde hace 3 días una erupción vesiculoampollar en el dermatoma T3 de ambos lados. Tiene fiebre y malestar, y antes de las lesiones sintió ardor en la zona. Hay vesículas agrupadas y muchas pápulas costrosas. ¿Qué característica es atípica y obliga a descartar inmunocompromiso?",
+  "o": [
+   "Predominio de pápulas costrosas",
+   "Dolor antes de las lesiones",
+   "Lesiones bilaterales",
+   "Fiebre"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Zóster = UNILATERAL, un dermatoma**. Bilateral, varios dermatomas o diseminado → **inmunocompromiso**",
+   "El dolor prodrómico es lo típico, no una alarma"
+  ],
+  "exp": [
+   "El herpes zóster se reactiva desde **un** ganglio sensitivo, así que respeta **un dermatoma de un solo lado** y no cruza la línea media. Si las lesiones son **bilaterales**, salen de varios dermatomas o se diseminan, hay que pensar en una **inmunidad celular deprimida** (VIH, cáncer, inmunosupresores).",
+   "El dolor previo, la fiebre leve y las costras son parte del curso normal."
+  ],
+  "why": [
+   "Las costras son la evolución normal de las vesículas a los pocos días.",
+   "El dolor o ardor prodrómico es típico del zóster.",
+   "",
+   "Puede haber fiebre leve en un zóster común."
+  ]
+ },
+ {
+  "id": "tg-pb07",
+  "sis": "tegumentario",
+  "tema": "Anexos",
+  "sub": "Uña",
+  "sem": 2,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un niño de 5 años tiene alteradas varias uñas como se ve en la imagen (la lámina se desprende desde la parte proximal). ¿Qué antecedente se relaciona MÁS con lo que le pasa?",
+  "o": [
+   "Deficiencia grave de hierro",
+   "Alopecia areata",
+   "Exantema viral",
+   "Onicomicosis"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Onicomadesis en un niño = mano-pie-boca** (coxsackie) unas 4–8 semanas antes",
+   "Varias uñas a la vez = causa **sistémica**, no un hongo"
+  ],
+  "exp": [
+   "Cuando **varias uñas** se desprenden desde la parte proximal en un niño, el antecedente típico es un **exantema viral**, sobre todo la enfermedad **mano-pie-boca**. La infección frena la matriz por un tiempo y, semanas después, la uña vieja se separa.",
+   "Es un cambio transitorio: la uña nueva crece normal."
+  ],
+  "why": [
+   "La ferropenia da coiloniquia (uña en cuchara), no desprendimiento proximal.",
+   "La alopecia areata da pits (piqueteado) en la uña.",
+   "",
+   "La onicomicosis suele afectar una o pocas uñas, empieza por el borde distal y engrosa la lámina."
+  ],
+  "img": "img/tg-pb07.jpg"
+ },
+ {
+  "id": "tg-pb08",
+  "sis": "tegumentario",
+  "tema": "Glándulas",
+  "sub": "Sudor ecrino",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "La activación colinérgica de las glándulas sudoríparas ecrinas inicia una cascada iónica que termina en el sudor primario. ¿Qué evento ocurre primero?",
+  "o": [
+   "Entrada de calcio al citoplasma de las células claras",
+   "Movimiento osmótico de agua hacia la luz",
+   "Retracción celular por pérdida de KCl",
+   "Salida de cloruro hacia la luz"
+  ],
+  "a": 0,
+  "pepa": [
+   "**ACh → M3 → Ca²⁺ ↑ (PRIMERO) → Cl⁻ sale → Na⁺ sigue → agua**",
+   "Si en las opciones está el calcio, el calcio va primero"
+  ],
+  "exp": [
+   "La acetilcolina se une a receptores **muscarínicos M3** y lo primero que pasa dentro de la célula clara es la **subida del calcio** intracelular. Ese calcio abre los canales de Cl⁻ apicales y de K⁺ basolaterales.",
+   "Después sale el cloruro, el sodio lo sigue entre las células y el agua va detrás. La célula pierde KCl y se encoge al final."
+  ],
+  "why": [
+   "",
+   "El agua es lo último.",
+   "La retracción ocurre después, cuando ya salieron los iones.",
+   "La salida de cloruro necesita que antes suba el calcio. Ojo: en otro examen, sin la opción del calcio, la respuesta fue el cloruro."
+  ]
+ },
+ {
+  "id": "tg-pb09",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Varicela y herpes zóster",
+  "sem": 6,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un niño de 5 años tiene fiebre y, 24 horas después, un exantema vesicular generalizado sobre base eritematosa, con lesiones en distintos estadios. ¿Qué mecanismo explica la distribución generalizada?",
+  "o": [
+   "Diseminación neural anterógrada desde los ganglios sensitivos",
+   "Replicación viral primaria en la nasofaringe",
+   "Activación masiva de células de Langerhans",
+   "Viremia mediada por linfocitos T infectados"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Varicela = viremia (linfocitos T) → toda la piel** · **Zóster = vía nerviosa → un dermatoma**",
+   "Lesiones en distintos estadios = \"cielo estrellado\""
+  ],
+  "exp": [
+   "En la **varicela**, el virus entra por la vía respiratoria, se replica en las amígdalas y **infecta linfocitos T**, que lo llevan por la sangre (**viremia**) hasta la piel. Por eso las lesiones salen en todo el cuerpo y en oleadas.",
+   "Después el virus queda latente en los ganglios sensitivos; si se reactiva, baja por el nervio y da el zóster en un solo dermatoma."
+  ],
+  "why": [
+   "La diseminación neural es la del zóster: da lesiones en un dermatoma.",
+   "La replicación en la nasofaringe es el inicio, pero no explica que llegue a toda la piel.",
+   "Las células de Langerhans no explican la diseminación.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-pb10",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Dermis",
+  "sem": 1,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un paciente de 22 años tiene piel hiperextensible, cicatrices atróficas y luxaciones recurrentes del hombro. ¿Cuál es el defecto estructural más probable?",
+  "o": [
+   "Alteración de la queratinización epidérmica",
+   "Defecto en la migración de la cresta neural",
+   "Alteración en la síntesis de fibras elásticas",
+   "Mutación en genes del colágeno"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Ehlers-Danlos = colágeno defectuoso**: piel que se estira + articulaciones laxas + cicatrices en \"papel de cigarrillo\"",
+   "**Cutis laxa = elastina**: piel que cuelga y **no vuelve**"
+  ],
+  "exp": [
+   "Piel **hiperextensible** que vuelve a su sitio, **articulaciones laxas** y **cicatrices atróficas** forman la tríada del **síndrome de Ehlers-Danlos**, causado por mutaciones en genes del **colágeno** (I, III o V) o de las enzimas que lo procesan.",
+   "La trampa es la elastina: si fallaran las fibras elásticas, la piel colgaría y no volvería (cutis laxa)."
+  ],
+  "why": [
+   "La queratinización alterada da ictiosis, no hiperlaxitud.",
+   "La cresta neural daría problemas de pigmento o neurológicos.",
+   "Las fibras elásticas alteradas dan cutis laxa: la piel no regresa al estirarla.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-pb11",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Barrera cutánea",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un recién nacido con alteración en la formación del estrato córneo pierde demasiada agua transepidérmica. ¿Qué estructura está afectada principalmente?",
+  "o": [
+   "Uniones adherentes",
+   "Cuerpos lamelares",
+   "Queratina 3",
+   "Cadherinas"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Agua que se escapa = falta el \"cemento\" lipídico = cuerpos lamelares**",
+   "Queratina 3 es de la **córnea del ojo**, no de la piel"
+  ],
+  "exp": [
+   "La barrera contra la pérdida de agua la forman los **lípidos** que los **cuerpos lamelares** del granuloso vierten entre los corneocitos. Si fallan, el córneo queda como una pared de ladrillos sin cemento: el agua se escapa.",
+   "Las uniones adherentes y las cadherinas pegan células, pero no son la barrera hídrica."
+  ],
+  "why": [
+   "Las uniones adherentes dan cohesión mecánica, no impermeabilidad.",
+   "",
+   "La queratina 3 se expresa en el epitelio corneal, no en la epidermis.",
+   "Las cadherinas son proteínas de adhesión; su falla da ampollas, no pérdida de agua."
+  ]
+ },
+ {
+  "id": "tg-pb12",
+  "sis": "tegumentario",
+  "tema": "Glándulas",
+  "sub": "Glándula sudorípara apocrina",
+  "sem": 3,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Una adolescente de 12 años empieza a tener sudoración axilar con olor intenso tras la pubertad. ¿Qué característica histofuncional lo explica?",
+  "o": [
+   "Activación androgénica de las glándulas apocrinas",
+   "Menos reabsorción de sodio en los conductos",
+   "Más glándulas ecrinas axilares",
+   "Menos actividad bacteriana cutánea"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Olor = apocrina (andrógenos de la pubertad) + bacterias** que degradan su secreción",
+   "Las glándulas no aumentan en número: **se activan**"
+  ],
+  "exp": [
+   "Las glándulas **apocrinas** ya existen desde el nacimiento, pero se **activan con los andrógenos de la pubertad**. Su secreción no huele; el olor aparece cuando las **bacterias** de la piel la degradan.",
+   "Por eso el olor axilar empieza en la adolescencia."
+  ],
+  "why": [
+   "",
+   "La reabsorción de sodio es del conducto ecrino y no explica el olor.",
+   "El número de glándulas no aumenta en la pubertad.",
+   "Es al revés: el olor depende de las bacterias."
+  ]
+ },
+ {
+  "id": "tg-pb13",
+  "sis": "tegumentario",
+  "tema": "Pigmentación",
+  "sub": "Piebaldismo",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un paciente con hipopigmentación en parches tiene una mutación del receptor c-Kit de los melanoblastos. ¿En qué etapa del desarrollo melanocítico está el defecto principal?",
+  "o": [
+   "Determinación de las células de la cresta neural hacia el linaje melanocítico",
+   "Transferencia de melanosomas a los queratinocitos suprabasales",
+   "Muerte celular programada de los melanoblastos",
+   "Proliferación y supervivencia de los melanoblastos"
+  ],
+  "a": 3,
+  "pepa": [
+   "**c-Kit + su ligando (SCF) = señal de \"vive, multiplícate y migra\"** para el melanoblasto",
+   "Sin c-Kit → faltan melanocitos en parches → **piebaldismo**"
+  ],
+  "exp": [
+   "El receptor **c-Kit**, activado por el factor de células madre (SCF), es la señal que le permite al melanoblasto **proliferar, sobrevivir y migrar** desde la cresta neural hasta la piel. Si falta, en algunas zonas no llegan melanocitos.",
+   "El resultado es el **piebaldismo**: parches blancos congénitos y estables, con un mechón blanco en la frente."
+  ],
+  "why": [
+   "La determinación del linaje depende de otros factores (como MITF), no de c-Kit.",
+   "La transferencia es una función del melanocito maduro.",
+   "La apoptosis aumenta como consecuencia de no tener la señal, pero el proceso alterado es la proliferación y supervivencia.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-pb14",
+  "sis": "tegumentario",
+  "tema": "Anexos",
+  "sub": "Alopecias",
+  "sem": 2,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un joven de 16 años con trastorno de pánico pierde cabello desde hace 3 meses en áreas que crecen y se multiplican, sin molestias. La tricoscopía muestra pelos en signo de exclamación. Se perdió el privilegio inmune folicular. ¿Cuál de estos NO forma parte de ese inmunoprivilegio?",
+  "o": [
+   "Menos presentación de antígenos a linfocitos T citotóxicos por baja expresión de CMH I",
+   "Ausencia de capilares sanguíneos en la papila dérmica, que impide la llegada de linfocitos",
+   "Menos células presentadoras de antígeno, como las de Langerhans",
+   "Secreción de citocinas inmunosupresoras en el segmento inferior"
+  ],
+  "a": 1,
+  "pepa": [
+   "Privilegio inmune del folículo: **↓CMH I, ↓CMH II, ↓células de Langerhans, citocinas supresoras (TGF-β, α-MSH) y SIN vasos LINFÁTICOS**",
+   "La papila **sí tiene capilares** sanguíneos (nutre al pelo): la trampa cambia linfáticos por sanguíneos"
+  ],
+  "exp": [
+   "Es una **alopecia areata**. El bulbo en anágeno se protege del sistema inmune con **menos CMH I y II**, **pocas células presentadoras** y **citocinas inmunosupresoras**, además de la **ausencia de vasos linfáticos**.",
+   "La papila dérmica **sí tiene capilares sanguíneos**: sin ellos el pelo no podría crecer. Por eso esa opción es la que no forma parte del privilegio."
+  ],
+  "why": [
+   "Esto sí es parte del privilegio: el bulbo expresa poco CMH I.",
+   "",
+   "Esto sí es parte del privilegio.",
+   "Esto sí es parte del privilegio (TGF-β, α-MSH, IGF-1)."
+  ]
+ },
+ {
+  "id": "tg-pb15",
+  "sis": "tegumentario",
+  "tema": "Infecciones de la piel",
+  "sub": "Escabiosis",
+  "sem": 6,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un varón de 28 años tiene prurito intenso, sobre todo nocturno, desde hace 1 semana. Hace 5 semanas estuvo en contacto con un amigo con síntomas parecidos. Tiene pápulas, vesículas y trayectos lineales en espacios interdigitales, muñecas, ombligo y cintura. ¿Por qué tardaron tantas semanas en aparecer los síntomas?",
+  "o": [
+   "Se requiere sensibilización inmunológica",
+   "Al inicio hay pocos parásitos",
+   "El compromiso epidérmico es superficial",
+   "El ciclo de vida del ácaro es lento"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Sarna: primera vez = 3–6 semanas** (hace falta sensibilizarse) · **reinfección = 1–3 días**",
+   "El prurito es una **hipersensibilidad tipo IV** al ácaro, sus huevos y heces"
+  ],
+  "exp": [
+   "El picor de la escabiosis no lo causa el ácaro directamente, sino la **respuesta inmune** contra el ácaro, sus huevos y sus heces. En la primera infección, el cuerpo necesita **semanas para sensibilizarse**; recién entonces aparece el prurito.",
+   "En una reinfección, como ya está sensibilizado, los síntomas aparecen en uno o dos días."
+  ],
+  "why": [
+   "",
+   "Al inicio hay pocos ácaros, pero eso no explica el retraso: en una reinfección con los mismos pocos ácaros los síntomas aparecen en días.",
+   "Que sea superficial no explica el retraso.",
+   "El ciclo del ácaro dura unas 2 semanas; tampoco explica el retraso en la reinfección."
+  ]
+ },
+ {
+  "id": "tg-pb16",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Úlceras crónicas",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un paciente de 65 años con enfermedad arterial periférica tiene una úlcera en el maléolo medial que no cicatriza tras 8 semanas. El lecho es pálido y con poco tejido de granulación. ¿Qué mecanismo explica mejor la cronicidad?",
+  "o": [
+   "Déficit de colagenasas en la remodelación",
+   "Aumento de la proliferación fibroblástica",
+   "Migración acelerada de queratinocitos",
+   "Prolongación de la fase inflamatoria"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Herida crónica = atascada en la fase INFLAMATORIA** (hipoxia, proteasas altas, factores de crecimiento degradados)",
+   "Lecho pálido y sin granulación = **isquemia**"
+  ],
+  "exp": [
+   "Una herida crónica es la que **no logra salir de la fase inflamatoria**. Con poca sangre y oxígeno (enfermedad arterial), hay muchos neutrófilos y **proteasas** que degradan los factores de crecimiento y la matriz; el tejido de granulación casi no se forma.",
+   "Por eso el lecho se ve pálido y la úlcera no progresa. Ojo: en la hoja escaneada había una marca en otra opción, pero el mecanismo aceptado es la inflamación prolongada; confírmalo con tu clave oficial."
+  ],
+  "why": [
+   "En la herida crónica hay exceso de proteasas (MMP), no déficit de colagenasas.",
+   "Es al revés: los fibroblastos están envejecidos y proliferan poco.",
+   "Los queratinocitos del borde no migran bien; no hay migración acelerada.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-pb17",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Fases de la cicatrización",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Un paciente sano tiene una cirugía limpia cerrada por primera intención. A las 48 horas los bordes están bien aproximados y hay mínima inflamación. ¿Qué proceso predomina en este momento?",
+  "o": [
+   "Proliferación y migración de queratinocitos",
+   "Reorganización de proteínas fibrilares",
+   "Apoptosis de los neovasos formados",
+   "Síntesis máxima de colágeno tipo I"
+  ],
+  "a": 0,
+  "pepa": [
+   "**24–48 h: los queratinocitos migran y cierran la superficie** (epitelización)",
+   "**Día 3–5: granulación · 2.ª semana: colágeno · meses: remodelación**"
+  ],
+  "exp": [
+   "En una herida por primera intención, en las primeras **24–48 horas** los queratinocitos de los bordes **proliferan y migran** por debajo de la costra y sellan la superficie.",
+   "La síntesis fuerte de colágeno llega después (días a semanas) y la reorganización y la apoptosis de los vasos sobrantes son de la remodelación, que dura meses."
+  ],
+  "why": [
+   "",
+   "La reorganización del colágeno es de la remodelación, semanas o meses después.",
+   "La regresión de los vasos también es tardía.",
+   "El colágeno tipo I llega a su máximo hacia la segunda o tercera semana, no a las 48 horas."
+  ]
+ },
+ {
+  "id": "tg-pb18",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Queloide",
+  "sem": 4,
+  "tipo": "Clínica",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "q": "Una mujer de 17 años tiene en el lóbulo de la oreja una tumoración nodular dura. Hace unos 18 meses se puso un arete de plata, la zona se infectó y curó al retirarlo y tomar antibióticos. ¿Qué característica histológica es propia de este tipo de cicatriz?",
+  "o": [
+   "Fibras colágenas organizadas de forma desordenada",
+   "Predominio de fibras elásticas desorganizadas",
+   "Ausencia de fibroblastos residuales",
+   "Haces de colágeno III aplanados"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Queloide: haces de colágeno gruesos, hialinos y DESORDENADOS** que pasan el borde de la herida",
+   "**Hipertrófica: colágeno más paralelo**, no pasa el borde, puede mejorar sola"
+  ],
+  "exp": [
+   "Lóbulo de oreja + perforación + nódulo duro que crece = **queloide**. En la histología se ven **haces gruesos y hialinizados de colágeno, desorganizados**, con muchos fibroblastos activos.",
+   "La cicatriz hipertrófica, en cambio, tiene colágeno más ordenado (paralelo a la piel) y no se extiende más allá de la herida."
+  ],
+  "why": [
+   "",
+   "El problema es el colágeno, no las fibras elásticas.",
+   "En el queloide hay muchos fibroblastos activos.",
+   "Los haces aplanados y paralelos son más propios de la cicatriz hipertrófica o normal; en el queloide son gruesos y desordenados."
+  ]
+ },
+ {
+  "id": "tg-f21",
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "sub": "Hemangioma infantil",
+  "sem": 12,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-1",
+  "q": "Una niña de 4 meses tiene una lesión roja brillante, elevada, lobulada y asintomática en la piel (aspecto de fresa). Los padres la notaron poco después de nacer como una \"mancha roja\"; hacia las 6 semanas empezó a crecer hasta los 3 meses y desde entonces no cambia. ¿Cuál es el diagnóstico?",
+  "o": [
+   "Angioma en fresa (hemangioma superficial)",
+   "Hemangioma mixto",
+   "Hemangioma profundo",
+   "Malformación arteriovenosa"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Hemangioma infantil: aparece en las primeras semanas → crece hasta ~3–5 meses → se estabiliza → involuciona en años**",
+   "**Superficial = rojo brillante (fresa) · Profundo = azulado · Malformación = está desde el nacimiento y crece CON el niño**"
+  ],
+  "exp": [
+   "La historia es la de un **hemangioma infantil**: una mancha precursora al nacer, **crecimiento rápido** en los primeros meses y luego una meseta. Si la lesión es **roja brillante y elevada**, está en la dermis superficial: es el **angioma en fresa**.",
+   "El hemangioma profundo se ve azulado y el mixto combina las dos partes. La malformación arteriovenosa no tiene esta fase de crecimiento rápido; crece en proporción al niño y no involuciona."
+  ],
+  "why": [
+   "",
+   "El mixto tiene un componente superficial rojo y uno profundo azulado; depende de la imagen.",
+   "El profundo se ve como un nódulo azulado con piel encima casi normal.",
+   "La malformación no prolifera y luego se estabiliza; crece con el niño y no involuciona."
+  ]
+ },
+ {
+  "id": "tg-f22",
+  "sis": "tegumentario",
+  "tema": "Ampollares y reacciones a fármacos",
+  "sub": "Stevens-Johnson y NET",
+  "sem": 14,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-1",
+  "q": "Un paciente tomó alopurinol durante 15 días y luego hizo fiebre, un exantema maculopapular y lesiones vesiculoampollares. Al examen hay desprendimiento epidérmico en cara, tórax y espalda, ampollas en el miembro superior izquierdo y máculas (Nikolsky negativo) en el brazo derecho. ¿Cuál es el diagnóstico?",
+  "o": [
+   "Sobreposición SSJ/NET",
+   "Necrosis epidérmica tóxica",
+   "Necrólisis epidérmica tóxica (NET)",
+   "Síndrome de Stevens-Johnson (SSJ)"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Desprendimiento: SSJ < 10 % · Sobreposición 10–30 % · NET > 30 %** de superficie corporal",
+   "Es **necróLISIS**, no \"necrosis\": la opción con el nombre mal escrito es una trampa"
+  ],
+  "exp": [
+   "La cara, el tórax y la espalda juntos superan con holgura el **30 % de la superficie corporal**. Con ese desprendimiento, el diagnóstico es **necrólisis epidérmica tóxica**. El alopurinol es uno de los fármacos que más la causan.",
+   "Fíjate en el nombre: el término correcto es **necrólisis** (la epidermis se suelta por apoptosis masiva de los queratinocitos), no \"necrosis\". Las máculas con Nikolsky negativo del otro brazo son lesiones todavía tempranas."
+  ],
+  "why": [
+   "La sobreposición es del 10 al 30 %; cara, tórax y espalda pasan del 30 %.",
+   "El nombre correcto es necrólisis; \"necrosis epidérmica tóxica\" no existe como diagnóstico.",
+   "",
+   "El SSJ compromete menos del 10 % de la superficie."
+  ]
+ },
+ {
+  "id": "tg-f23",
+  "sis": "tegumentario",
+  "tema": "Tumores de la piel",
+  "sub": "Nevus melanocíticos",
+  "sem": 12,
+  "tipo": "Clínica",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-1",
+  "q": "Una mujer de 22 años quiere retirarse una pápula marrón del pecho que tiene desde los 10 años. La microscopía muestra múltiples nidos de células ovoides y homogéneas (ver imagen). ¿Cuál es el diagnóstico?",
+  "o": [
+   "Queratosis seborreica atípica",
+   "Nevus congénito compuesto",
+   "Nevus adquirido intradérmico",
+   "Melanoma maligno nivel II de Clark"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Nevus: juntural (plano) → compuesto → intradérmico (elevado, más claro)** con los años",
+   "Apareció a los 10 años = **adquirido**; pápula + nidos en la dermis = **intradérmico**"
+  ],
+  "exp": [
+   "Apareció a los 10 años, así que es **adquirido**, no congénito. Que sea una **pápula** (elevada) y tenga **nidos de células névicas homogéneas** en la dermis corresponde a un **nevus intradérmico**, la etapa madura del nevus.",
+   "Células homogéneas, sin atipia y en nidos ordenados descartan un melanoma."
+  ],
+  "why": [
+   "La queratosis seborreica es una proliferación de queratinocitos basaloides con quistes córneos; no tiene nidos de células névicas.",
+   "No es congénito: apareció a los 10 años.",
+   "",
+   "El melanoma tendría células atípicas y desordenadas, con crecimiento hacia arriba (pagetoide)."
+  ],
+  "img": "img/tegu-c2071.jpg"
+ }
+]

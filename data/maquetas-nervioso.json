@@ -1,0 +1,1504 @@
+[
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p1a",
+"sis": "nervioso",
+"tema": "Médula y vías",
+"name": "Médula espinal · irrigación anterior",
+"img": "maq/p1a.jpg",
+"marks": [
+{
+"x": 0.4833,
+"y": 0.6552,
+"name": "Arteria espinal anterior",
+"nota": "Irriga los 2/3 anteriores de la médula. Su oclusión da paraplejia y pérdida de dolor y temperatura, con propiocepción conservada.",
+"alt": []
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p1b",
+"sis": "nervioso",
+"tema": "Médula y vías",
+"name": "Médula espinal · irrigación posterior",
+"img": "maq/p1b.jpg",
+"marks": [
+{
+"x": 0.6821,
+"y": 0.5174,
+"name": "Arterias espinales posteriores",
+"nota": "Son dos e irrigan el tercio posterior (cordones posteriores).",
+"alt": [
+"arteria espinal posterior"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p1c",
+"sis": "nervioso",
+"tema": "Médula y vías",
+"name": "Médula espinal · corte transversal",
+"img": "maq/p1c.jpg",
+"marks": [
+{
+"x": 0.4039,
+"y": 0.4286,
+"name": "Fascículo cuneiforme",
+"nota": "Lleva tacto fino y propiocepción del miembro superior (desde T6 hacia arriba); es el más lateral del cordón posterior.",
+"alt": [
+"cuneiforme"
+]
+},
+{
+"x": 0.4474,
+"y": 0.3869,
+"name": "Fascículo grácil",
+"nota": "Lleva tacto fino y propiocepción del miembro inferior; es el más medial.",
+"alt": [
+"gracil"
+]
+},
+{
+"x": 0.5803,
+"y": 0.3869,
+"name": "Asta posterior",
+"nota": "Recibe las fibras sensitivas de la raíz dorsal.",
+"alt": [
+"asta dorsal"
+]
+},
+{
+"x": 0.6592,
+"y": 0.4107,
+"name": "Raíz posterior",
+"nota": "Raíz sensitiva (dorsal).",
+"alt": [
+"raiz dorsal"
+]
+},
+{
+"x": 0.7132,
+"y": 0.4762,
+"name": "Ganglio de la raíz dorsal",
+"nota": "Contiene los somas de las primeras neuronas sensitivas (seudounipolares).",
+"alt": [
+"ganglio dorsal",
+"ganglio espinal"
+]
+},
+{
+"x": 0.7776,
+"y": 0.506,
+"name": "Ramo posterior",
+"nota": "Inerva los músculos profundos del dorso y la piel de la espalda.",
+"alt": [
+"rama posterior",
+"ramo dorsal"
+]
+},
+{
+"x": 0.7974,
+"y": 0.5952,
+"name": "Nervio espinal",
+"nota": "Mixto: une la raíz anterior (motora) y la posterior (sensitiva).",
+"alt": [
+"nervio"
+]
+},
+{
+"x": 0.7579,
+"y": 0.6429,
+"name": "Tronco del nervio espinal",
+"nota": "",
+"alt": [
+"tronco"
+]
+},
+{
+"x": 0.7816,
+"y": 0.6905,
+"name": "Ramo anterior",
+"nota": "Forma los plexos (cervical, braquial, lumbosacro) y los nervios intercostales.",
+"alt": [
+"rama anterior",
+"ramo ventral"
+]
+},
+{
+"x": 0.6632,
+"y": 0.7202,
+"name": "Raíz anterior",
+"nota": "Raíz motora (ventral): axones de las motoneuronas del asta anterior.",
+"alt": [
+"raiz ventral"
+]
+},
+{
+"x": 0.5763,
+"y": 0.6369,
+"name": "Asta lateral",
+"nota": "Solo de T1 a L2 (simpático) y S2–S4 (parasimpático): neuronas preganglionares autonómicas.",
+"alt": [
+"asta intermediolateral"
+]
+},
+{
+"x": 0.5224,
+"y": 0.756,
+"name": "Asta anterior",
+"nota": "Motoneuronas α y γ; su lesión da signos de motoneurona inferior.",
+"alt": [
+"asta ventral"
+]
+},
+{
+"x": 0.4724,
+"y": 0.7083,
+"name": "Comisura blanca anterior",
+"nota": "Aquí cruzan las fibras del espinotalámico (dolor y temperatura); se daña primero en la siringomielia.",
+"alt": [
+"comisura blanca"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p2b",
+"sis": "nervioso",
+"tema": "Irrigación y senos",
+"name": "Senos venosos de la duramadre",
+"img": "maq/p2b.jpg",
+"marks": [
+{
+"x": 0.446,
+"y": 0.228,
+"name": "Seno sagital superior",
+"nota": "En el borde superior de la hoz del cerebro; recibe las granulaciones aracnoideas que reabsorben el LCR.",
+"alt": [
+"seno longitudinal superior"
+]
+},
+{
+"x": 0.636,
+"y": 0.352,
+"name": "Seno sagital inferior",
+"nota": "En el borde libre (inferior) de la hoz; desemboca en el seno recto.",
+"alt": [
+"seno longitudinal inferior"
+]
+},
+{
+"x": 0.364,
+"y": 0.528,
+"name": "Prensa de Herófilo",
+"nota": "Confluencia de los senos (sagital superior, recto, transversos y occipital).",
+"alt": [
+"confluencia de los senos",
+"torcular"
+]
+},
+{
+"x": 0.426,
+"y": 0.496,
+"name": "Seno recto",
+"nota": "En la unión de la hoz y la tienda del cerebelo; recibe la vena de Galeno y el seno sagital inferior.",
+"alt": []
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p3a",
+"sis": "nervioso",
+"tema": "Músculo, vértebra y periferia",
+"name": "Vértebra · vista superior",
+"img": "maq/p3a.jpg",
+"marks": [
+{
+"x": 0.44,
+"y": 0.2048,
+"name": "Núcleo pulposo",
+"nota": "Centro gelatinoso del disco intervertebral; en la hernia discal sale a través del anillo fibroso.",
+"alt": []
+},
+{
+"x": 0.4,
+"y": 0.4096,
+"name": "Carilla articular",
+"nota": "Superficie de las apófisis articulares que forma las articulaciones cigapofisarias.",
+"alt": [
+"carillas articulares",
+"apofisis articular"
+]
+},
+{
+"x": 0.2467,
+"y": 0.4964,
+"name": "Apófisis transversa",
+"nota": "Prolongación lateral del arco vertebral (en tus apuntes figura como 'apófisis lateral').",
+"alt": [
+"apofisis lateral",
+"apofisis laterales"
+]
+},
+{
+"x": 0.52,
+"y": 0.5181,
+"name": "Lámina",
+"nota": "Une la apófisis transversa con la espinosa y forma la pared posterior del agujero vertebral.",
+"alt": []
+},
+{
+"x": 0.48,
+"y": 0.7349,
+"name": "Apófisis espinosa",
+"nota": "Prolongación posterior de la vértebra, la que se palpa en la espalda (en tus apuntes figura como 'transversa').",
+"alt": []
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p4a",
+"sis": "nervioso",
+"tema": "Encéfalo",
+"name": "Cabeza · corte sagital medio",
+"img": "maq/p4a.jpg",
+"marks": [
+{
+"x": 0.6,
+"y": 0.0815,
+"name": "Seno sagital superior",
+"nota": "",
+"alt": [
+"seno longitudinal superior"
+]
+},
+{
+"x": 0.5769,
+"y": 0.2543,
+"name": "Cuerpo calloso",
+"nota": "Principal comisura entre los hemisferios.",
+"alt": []
+},
+{
+"x": 0.5508,
+"y": 0.2864,
+"name": "Fórnix",
+"nota": "Vía eferente del hipocampo hacia los cuerpos mamilares (circuito de Papez).",
+"alt": [
+"fornix",
+"trigono"
+]
+},
+{
+"x": 0.5308,
+"y": 0.3136,
+"name": "Tálamo",
+"nota": "Relevo sensitivo y motor hacia la corteza.",
+"alt": []
+},
+{
+"x": 0.4892,
+"y": 0.3457,
+"name": "Hipotálamo",
+"nota": "Control autónomo, endocrino (hipófisis), temperatura, hambre y sed.",
+"alt": []
+},
+{
+"x": 0.5508,
+"y": 0.3531,
+"name": "Subtálamo",
+"nota": "Su lesión da hemibalismo contralateral.",
+"alt": [
+"nucleo subtalamico"
+]
+},
+{
+"x": 0.5138,
+"y": 0.3679,
+"name": "Mesencéfalo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.5169,
+"y": 0.4173,
+"name": "Puente",
+"nota": "",
+"alt": [
+"protuberancia"
+]
+},
+{
+"x": 0.5631,
+"y": 0.4963,
+"name": "Bulbo raquídeo",
+"nota": "",
+"alt": [
+"bulbo"
+]
+},
+{
+"x": 0.5892,
+"y": 0.4444,
+"name": "Cuarto ventrículo",
+"nota": "Entre el tronco y el cerebelo; drena por los agujeros de Luschka y Magendie.",
+"alt": [
+"iv ventriculo",
+"4 ventriculo"
+]
+},
+{
+"x": 0.6462,
+"y": 0.4568,
+"name": "Cerebelo",
+"nota": "",
+"alt": []
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p4b",
+"sis": "nervioso",
+"tema": "Músculo, vértebra y periferia",
+"name": "Fibra muscular y placa motora",
+"img": "maq/p4b.jpg",
+"marks": [
+{
+"x": 0.2687,
+"y": 0.3143,
+"name": "Túbulos T",
+"nota": "Invaginaciones del sarcolema que llevan el potencial de acción al interior y activan la salida de Ca²⁺ del retículo sarcoplásmico.",
+"alt": [
+"tubulos t",
+"tubulo t"
+]
+},
+{
+"x": 0.6194,
+"y": 0.5771,
+"name": "Núcleo del músculo",
+"nota": "Las fibras esqueléticas son multinucleadas, con núcleos periféricos.",
+"alt": [
+"nucleo"
+]
+},
+{
+"x": 0.6642,
+"y": 0.8143,
+"name": "Axón",
+"nota": "Axón de la motoneurona que forma la placa motora (ACh, receptor nicotínico).",
+"alt": [
+"axon motor"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p5a",
+"sis": "nervioso",
+"tema": "Encéfalo",
+"name": "Encéfalo · cara medial con tronco",
+"img": "maq/p5a.jpg",
+"marks": [
+{
+"x": 0.4603,
+"y": 0.4857,
+"name": "Mesencéfalo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.3333,
+"y": 0.5057,
+"name": "Hipófisis",
+"nota": "",
+"alt": [
+"glandula hipofisis",
+"pituitaria"
+]
+},
+{
+"x": 0.3889,
+"y": 0.6143,
+"name": "Protuberancia",
+"nota": "",
+"alt": [
+"puente"
+]
+},
+{
+"x": 0.4286,
+"y": 0.7857,
+"name": "Bulbo raquídeo",
+"nota": "",
+"alt": [
+"bulbo"
+]
+},
+{
+"x": 0.5873,
+"y": 0.7143,
+"name": "Cerebelo",
+"nota": "",
+"alt": []
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p6a",
+"sis": "nervioso",
+"tema": "Encéfalo",
+"name": "Molde del sistema ventricular",
+"img": "maq/p6a.jpg",
+"marks": [
+{
+"x": 0.3506,
+"y": 0.2747,
+"name": "Cuerpo del ventrículo lateral",
+"nota": "",
+"alt": [
+"cuerpo"
+]
+},
+{
+"x": 0.6558,
+"y": 0.1947,
+"name": "Asta occipital (cuerno posterior)",
+"nota": "",
+"alt": [
+"cuerno posterior",
+"asta occipital",
+"asta posterior"
+]
+},
+{
+"x": 0.1753,
+"y": 0.6667,
+"name": "Asta frontal (cuerno anterior)",
+"nota": "",
+"alt": [
+"cuerno anterior",
+"asta frontal",
+"asta anterior"
+]
+},
+{
+"x": 0.3182,
+"y": 0.5733,
+"name": "Agujero de Monro",
+"nota": "Comunica cada ventrículo lateral con el tercero (agujero interventricular).",
+"alt": [
+"foramen de monro",
+"agujero interventricular"
+]
+},
+{
+"x": 0.4026,
+"y": 0.7813,
+"name": "Asta temporal (cuerno inferior)",
+"nota": "",
+"alt": [
+"cuerno inferior",
+"asta temporal",
+"asta inferior"
+]
+},
+{
+"x": 0.5325,
+"y": 0.5653,
+"name": "Acueducto de Silvio",
+"nota": "Une el III y el IV ventrículo; su estenosis causa hidrocefalia no comunicante.",
+"alt": [
+"acueducto cerebral",
+"acueducto"
+]
+},
+{
+"x": 0.7208,
+"y": 0.6133,
+"name": "Agujero de Luschka",
+"nota": "Son dos, laterales: comunican el IV ventrículo con el espacio subaracnoideo.",
+"alt": [
+"luschka",
+"lushka",
+"agujero lateral"
+]
+},
+{
+"x": 0.7792,
+"y": 0.7013,
+"name": "Agujero de Magendie",
+"nota": "Uno, medial: comunica el IV ventrículo con la cisterna magna.",
+"alt": [
+"magendie",
+"agujero medio"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p7a",
+"sis": "nervioso",
+"tema": "Encéfalo",
+"name": "Encéfalo · corte sagital medio (rotulado en clase)",
+"img": "maq/p7a.jpg",
+"marks": [
+{
+"x": 0.381,
+"y": 0.2667,
+"name": "Giro del cíngulo",
+"nota": "Parte del sistema límbico (circuito de Papez).",
+"alt": [
+"giro cingulado",
+"circunvolucion del cuerpo calloso"
+]
+},
+{
+"x": 0.4381,
+"y": 0.3172,
+"name": "Cuerpo del cuerpo calloso",
+"nota": "",
+"alt": [
+"cuerpo calloso",
+"cuerpo"
+]
+},
+{
+"x": 0.2714,
+"y": 0.4322,
+"name": "Rodilla del cuerpo calloso",
+"nota": "",
+"alt": [
+"rodilla"
+]
+},
+{
+"x": 0.3048,
+"y": 0.469,
+"name": "Pico del cuerpo calloso",
+"nota": "",
+"alt": [
+"pico",
+"rostro"
+]
+},
+{
+"x": 0.444,
+"y": 0.4161,
+"name": "Fórnix",
+"nota": "",
+"alt": [
+"fornix",
+"trigono"
+]
+},
+{
+"x": 0.5119,
+"y": 0.4506,
+"name": "Tálamo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.5905,
+"y": 0.3862,
+"name": "Plexo coroideo",
+"nota": "Produce el LCR (sobre todo en los ventrículos laterales).",
+"alt": []
+},
+{
+"x": 0.6262,
+"y": 0.4943,
+"name": "Glándula pineal",
+"nota": "Secreta melatonina; parte del epitálamo.",
+"alt": [
+"pineal",
+"epifisis"
+]
+},
+{
+"x": 0.5262,
+"y": 0.5103,
+"name": "Subtálamo",
+"nota": "",
+"alt": [
+"nucleo subtalamico"
+]
+},
+{
+"x": 0.4321,
+"y": 0.5402,
+"name": "Hipotálamo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.3929,
+"y": 0.5885,
+"name": "Quiasma óptico",
+"nota": "",
+"alt": [
+"quiasma"
+]
+},
+{
+"x": 0.4869,
+"y": 0.5839,
+"name": "Cuerpos mamilares",
+"nota": "Se dañan en el síndrome de Wernicke-Korsakoff (déficit de tiamina).",
+"alt": [
+"cuerpo mamilar"
+]
+},
+{
+"x": 0.5631,
+"y": 0.5724,
+"name": "Mesencéfalo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.5774,
+"y": 0.5172,
+"name": "Tectum (colículos)",
+"nota": "Colículos superiores (visión) e inferiores (audición).",
+"alt": [
+"tectum",
+"techo del mesencefalo",
+"coliculos",
+"lamina cuadrigemina"
+]
+},
+{
+"x": 0.5048,
+"y": 0.7126,
+"name": "Protuberancia",
+"nota": "",
+"alt": [
+"puente"
+]
+},
+{
+"x": 0.6024,
+"y": 0.646,
+"name": "Cuarto ventrículo",
+"nota": "",
+"alt": [
+"iv ventriculo"
+]
+},
+{
+"x": 0.5774,
+"y": 0.8115,
+"name": "Bulbo raquídeo",
+"nota": "",
+"alt": [
+"bulbo"
+]
+},
+{
+"x": 0.7298,
+"y": 0.6805,
+"name": "Árbol de la vida (cerebelo)",
+"nota": "Sustancia blanca del cerebelo en corte sagital.",
+"alt": [
+"arbol de la vida",
+"cerebelo"
+]
+},
+{
+"x": 0.8143,
+"y": 0.8299,
+"name": "Amígdala cerebelosa",
+"nota": "Tonsila del cerebelo; puede herniarse por el agujero magno.",
+"alt": [
+"tonsila cerebelosa",
+"amigdala"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p7b",
+"sis": "nervioso",
+"tema": "Músculo, vértebra y periferia",
+"name": "Miembro inferior · reflejo rotuliano",
+"img": "maq/p7b.jpg",
+"marks": [
+{
+"x": 0.4274,
+"y": 0.4614,
+"name": "Tendón del cuádriceps",
+"nota": "Al percutirlo se estira el cuádriceps: reflejo rotuliano (L3–L4, nervio femoral).",
+"alt": [
+"tendon rotuliano",
+"tendon del cuadriceps",
+"ligamento rotuliano"
+]
+},
+{
+"x": 0.3387,
+"y": 0.5568,
+"name": "Gastrocnemio (gemelo)",
+"nota": "Interviene en la flexión plantar; reflejo aquíleo (S1).",
+"alt": [
+"gastrocnemio",
+"gemelo",
+"gastronemio"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p8a",
+"sis": "nervioso",
+"tema": "Músculo, vértebra y periferia",
+"name": "Cabeza y cuello · músculos",
+"img": "maq/p8a.jpg",
+"marks": [
+{
+"x": 0.25,
+"y": 0.6562,
+"name": "Trapecio",
+"nota": "Inervado por el nervio accesorio (XI): su lesión da caída del hombro.",
+"alt": []
+},
+{
+"x": 0.4397,
+"y": 0.6458,
+"name": "Esternocleidomastoideo",
+"nota": "Inervado por el XI: gira la cabeza hacia el lado contrario.",
+"alt": [
+"ecm",
+"esternocleidomastoideo"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p8b",
+"sis": "nervioso",
+"tema": "Músculo, vértebra y periferia",
+"name": "Cabeza · glándula parótida",
+"img": "maq/p8b.jpg",
+"marks": [
+{
+"x": 0.527,
+"y": 0.6964,
+"name": "Glándula parótida",
+"nota": "Su secreción la controla el glosofaríngeo (IX): núcleo salival inferior → ganglio ótico. El facial (VII) la atraviesa sin inervarla.",
+"alt": [
+"parotida"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p9",
+"sis": "nervioso",
+"tema": "Irrigación y senos",
+"name": "Base del encéfalo · arterias y senos",
+"img": "maq/p9.jpg",
+"marks": [
+{
+"x": 0.5397,
+"y": 0.2038,
+"name": "Bulbo olfatorio",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.5466,
+"y": 0.2547,
+"name": "Tracto olfatorio",
+"nota": "",
+"alt": [
+"cintilla olfatoria"
+]
+},
+{
+"x": 0.5672,
+"y": 0.3962,
+"name": "Arteria carótida interna",
+"nota": "",
+"alt": [
+"carotida interna",
+"carotida"
+]
+},
+{
+"x": 0.55,
+"y": 0.4208,
+"name": "Arteria comunicante posterior",
+"nota": "Une la carótida interna con la cerebral posterior; su aneurisma comprime el III par.",
+"alt": [
+"comunicante posterior"
+]
+},
+{
+"x": 0.5672,
+"y": 0.4472,
+"name": "Arteria cerebral posterior",
+"nota": "Irriga el lóbulo occipital: su oclusión da hemianopsia homónima.",
+"alt": [
+"cerebral posterior",
+"acp"
+]
+},
+{
+"x": 0.5552,
+"y": 0.4642,
+"name": "Arteria cerebelosa superior",
+"nota": "",
+"alt": [
+"cerebelosa superior",
+"aceres",
+"suca"
+]
+},
+{
+"x": 0.5224,
+"y": 0.4792,
+"name": "Arteria basilar",
+"nota": "Se forma por la unión de las dos vertebrales en el surco basilar de la protuberancia.",
+"alt": [
+"basilar"
+]
+},
+{
+"x": 0.6224,
+"y": 0.5151,
+"name": "Arteria laberíntica",
+"nota": "Irriga el oído interno.",
+"alt": [
+"laberintica",
+"auditiva interna"
+]
+},
+{
+"x": 0.6,
+"y": 0.5491,
+"name": "Arteria cerebelosa anteroinferior",
+"nota": "",
+"alt": [
+"aica",
+"cerebelosa anteroinferior"
+]
+},
+{
+"x": 0.4897,
+"y": 0.6019,
+"name": "Arterias vertebrales",
+"nota": "",
+"alt": [
+"vertebral",
+"vertebrales"
+]
+},
+{
+"x": 0.5052,
+"y": 0.6189,
+"name": "Arteria espinal anterior",
+"nota": "",
+"alt": [
+"espinal anterior"
+]
+},
+{
+"x": 0.5224,
+"y": 0.666,
+"name": "Arteria cerebelosa posteroinferior",
+"nota": "Su oclusión da el síndrome bulbar lateral (Wallenberg).",
+"alt": [
+"pica",
+"cerebelosa posteroinferior"
+]
+},
+{
+"x": 0.4897,
+"y": 0.6943,
+"name": "Vena de Galeno",
+"nota": "Vena cerebral magna; desemboca en el seno recto.",
+"alt": [
+"vena cerebral magna",
+"galeno"
+]
+},
+{
+"x": 0.4776,
+"y": 0.8491,
+"name": "Seno recto",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.6448,
+"y": 0.8283,
+"name": "Seno transverso",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.2879,
+"y": 0.5151,
+"name": "Seno petroso",
+"nota": "",
+"alt": [
+"seno petroso superior"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p10a",
+"sis": "nervioso",
+"tema": "Base del cráneo y tronco",
+"name": "Tronco encefálico · origen de los pares craneales",
+"img": "maq/p10a.jpg",
+"marks": [
+{
+"x": 0.4568,
+"y": 0.245,
+"name": "Nervio oculomotor (III)",
+"nota": "Lesión: ptosis, midriasis, ojo abajo y afuera, diplopía.",
+"alt": [
+"iii",
+"oculomotor",
+"motor ocular comun"
+]
+},
+{
+"x": 0.7682,
+"y": 0.355,
+"name": "Nervio trigémino (V)",
+"nota": "Lesión: pérdida de sensibilidad de la cara y mandíbula desviada hacia el lado lesionado.",
+"alt": [
+"v",
+"trigemino"
+]
+},
+{
+"x": 0.3955,
+"y": 0.635,
+"name": "Nervio abducens (VI)",
+"nota": "Lesión: el ojo no abduce (diplopía horizontal).",
+"alt": [
+"vi",
+"abducens",
+"motor ocular externo"
+]
+},
+{
+"x": 0.5773,
+"y": 0.625,
+"name": "Nervio facial (VII)",
+"nota": "Lesión periférica: parálisis de toda la hemicara (Bell).",
+"alt": [
+"vii",
+"facial"
+]
+},
+{
+"x": 0.6114,
+"y": 0.5975,
+"name": "Nervio vestibulococlear (VIII)",
+"nota": "Lesión: hipoacusia neurosensorial, vértigo.",
+"alt": [
+"viii",
+"vestibulococlear",
+"auditivo"
+]
+},
+{
+"x": 0.5955,
+"y": 0.6725,
+"name": "Nervio glosofaríngeo (IX)",
+"nota": "Lesión: pierde el reflejo nauseoso (aferencia) y el gusto del tercio posterior de la lengua.",
+"alt": [
+"ix",
+"glosofaringeo"
+]
+},
+{
+"x": 0.6045,
+"y": 0.725,
+"name": "Nervio vago (X)",
+"nota": "Lesión: úvula desviada hacia el lado sano, disfonía, disfagia.",
+"alt": [
+"x",
+"vago",
+"neumogastrico"
+]
+},
+{
+"x": 0.4841,
+"y": 0.7575,
+"name": "Nervio hipogloso (XII)",
+"nota": "Sale entre la pirámide y la oliva. Lesión: la lengua se desvía hacia el lado lesionado.",
+"alt": [
+"xii",
+"hipogloso"
+]
+},
+{
+"x": 0.5455,
+"y": 0.8875,
+"name": "Nervio accesorio (XI)",
+"nota": "Lesión: caída del hombro y debilidad para girar la cabeza al lado contrario.",
+"alt": [
+"xi",
+"accesorio",
+"espinal"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p10b",
+"sis": "nervioso",
+"tema": "Base del cráneo y tronco",
+"name": "Tronco encefálico · vista posterior",
+"img": "maq/p10b.jpg",
+"marks": [
+{
+"x": 0.4955,
+"y": 0.5022,
+"name": "Nervio troclear (IV)",
+"nota": "Único par que sale por detrás del tronco y que se cruza. Lesión: diplopía vertical al mirar abajo y adentro (bajar escaleras).",
+"alt": [
+"iv",
+"troclear",
+"patetico"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p11a",
+"sis": "nervioso",
+"tema": "Encéfalo",
+"name": "Corte horizontal · núcleos basales",
+"img": "maq/p11a.jpg",
+"marks": [
+{
+"x": 0.5846,
+"y": 0.2684,
+"name": "Núcleo caudado",
+"nota": "Junto con el putamen forma el núcleo estriado; se atrofia en la enfermedad de Huntington.",
+"alt": [
+"caudado"
+]
+},
+{
+"x": 0.4923,
+"y": 0.3789,
+"name": "Putamen",
+"nota": "Con el globo pálido forma el núcleo lenticular.",
+"alt": []
+},
+{
+"x": 0.5519,
+"y": 0.4053,
+"name": "Globo pálido externo",
+"nota": "",
+"alt": [
+"globo palido externo",
+"globo palido"
+]
+},
+{
+"x": 0.6115,
+"y": 0.4474,
+"name": "Globo pálido interno",
+"nota": "Principal salida de los núcleos basales hacia el tálamo.",
+"alt": [
+"globo palido interno"
+]
+},
+{
+"x": 0.6404,
+"y": 0.4868,
+"name": "Cápsula interna",
+"nota": "Entre el lenticular (afuera) y el caudado y el tálamo (adentro); por su brazo posterior pasa la vía corticoespinal.",
+"alt": [
+"capsula interna"
+]
+},
+{
+"x": 0.7038,
+"y": 0.4895,
+"name": "Tálamo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.4577,
+"y": 0.3895,
+"name": "Cápsula externa",
+"nota": "",
+"alt": [
+"capsula externa"
+]
+},
+{
+"x": 0.4288,
+"y": 0.4632,
+"name": "Claustro",
+"nota": "",
+"alt": [
+"antemuro"
+]
+},
+{
+"x": 0.3808,
+"y": 0.4211,
+"name": "Ínsula",
+"nota": "Lóbulo de la ínsula, en el fondo de la cisura de Silvio.",
+"alt": [
+"insula",
+"lobulo de la insula"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p11b",
+"sis": "nervioso",
+"tema": "Encéfalo",
+"name": "Diencéfalo y tronco · corte sagital",
+"img": "maq/p11b.jpg",
+"marks": [
+{
+"x": 0.3367,
+"y": 0.1579,
+"name": "Cuerpo calloso",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.4592,
+"y": 0.2579,
+"name": "Septum pellucidum",
+"nota": "Lámina delgada entre los dos ventrículos laterales.",
+"alt": [
+"septum",
+"septo pelucido",
+"septum pelucidum"
+]
+},
+{
+"x": 0.3878,
+"y": 0.3632,
+"name": "Fórnix",
+"nota": "Forma parte del circuito de Papez.",
+"alt": [
+"fornix",
+"trigono"
+]
+},
+{
+"x": 0.3776,
+"y": 0.4211,
+"name": "Tálamo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.4388,
+"y": 0.4737,
+"name": "Hipotálamo",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.449,
+"y": 0.5316,
+"name": "Cuerpos mamilares",
+"nota": "",
+"alt": [
+"cuerpo mamilar"
+]
+},
+{
+"x": 0.5102,
+"y": 0.5526,
+"name": "Hipófisis",
+"nota": "Controlada por el hipotálamo (hormonas liberadoras y la neurohipófisis).",
+"alt": [
+"pituitaria"
+]
+},
+{
+"x": 0.2653,
+"y": 0.4868,
+"name": "Subtálamo",
+"nota": "Su lesión da hemibalismo contralateral.",
+"alt": [
+"nucleo subtalamico"
+]
+},
+{
+"x": 0.2694,
+"y": 0.6316,
+"name": "Cuarto ventrículo",
+"nota": "",
+"alt": [
+"iv ventriculo"
+]
+}
+],
+"d": 0
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-p12b",
+"sis": "nervioso",
+"tema": "Base del cráneo y tronco",
+"name": "Base del cráneo · fosas y agujeros",
+"img": "maq/p12b.jpg",
+"marks": [
+{
+"x": 0.4679,
+"y": 0.2308,
+"name": "Lámina cribosa del etmoides",
+"nota": "La atraviesan los filetes del nervio olfatorio (I). Su fractura da rinorraquia y anosmia.",
+"alt": [
+"lamina cribosa"
+]
+},
+{
+"x": 0.5208,
+"y": 0.2115,
+"name": "Apófisis crista galli",
+"nota": "Inserción de la hoz del cerebro.",
+"alt": [
+"crista galli"
+]
+},
+{
+"x": 0.2604,
+"y": 0.3135,
+"name": "Ala menor del esfenoides",
+"nota": "",
+"alt": [
+"ala menor"
+]
+},
+{
+"x": 0.2019,
+"y": 0.3558,
+"name": "Ala mayor del esfenoides",
+"nota": "",
+"alt": [
+"ala mayor"
+]
+},
+{
+"x": 0.4283,
+"y": 0.3558,
+"name": "Conducto óptico",
+"nota": "Pasan el nervio óptico (II) y la arteria oftálmica.",
+"alt": [
+"canal optico",
+"agujero optico"
+]
+},
+{
+"x": 0.4509,
+"y": 0.3923,
+"name": "Silla turca",
+"nota": "Aloja la hipófisis.",
+"alt": [
+"silla turca"
+]
+},
+{
+"x": 0.6075,
+"y": 0.3846,
+"name": "Apófisis clinoides anterior",
+"nota": "",
+"alt": [
+"clinoides anterior",
+"apofisis clinoides"
+]
+},
+{
+"x": 0.6509,
+"y": 0.4077,
+"name": "Hendidura esfenoidal",
+"nota": "Fisura orbitaria superior: pasan III, IV, V1 y VI y la vena oftálmica superior.",
+"alt": [
+"fisura orbitaria superior",
+"hendidura esfenoidal"
+]
+},
+{
+"x": 0.3849,
+"y": 0.3923,
+"name": "Agujero redondo mayor",
+"nota": "Pasa el nervio maxilar (V2).",
+"alt": [
+"agujero redondo",
+"redondo mayor"
+]
+},
+{
+"x": 0.6736,
+"y": 0.4577,
+"name": "Agujero oval",
+"nota": "Pasa el nervio mandibular (V3).",
+"alt": [
+"oval"
+]
+},
+{
+"x": 0.6906,
+"y": 0.4923,
+"name": "Agujero redondo menor (espinoso)",
+"nota": "Pasa la arteria meníngea media: su lesión da hematoma epidural.",
+"alt": [
+"agujero espinoso",
+"redondo menor"
+]
+},
+{
+"x": 0.6094,
+"y": 0.4731,
+"name": "Agujero rasgado anterior",
+"nota": "Por encima pasa la carótida interna.",
+"alt": [
+"agujero rasgado",
+"foramen lacerum"
+]
+},
+{
+"x": 0.3434,
+"y": 0.5404,
+"name": "Conducto auditivo interno",
+"nota": "Pasan el facial (VII), el vestibulococlear (VIII) y la arteria laberíntica.",
+"alt": [
+"cai",
+"conducto auditivo interno"
+]
+},
+{
+"x": 0.2491,
+"y": 0.5673,
+"name": "Peñasco del temporal",
+"nota": "Su fractura da otorraquia y signo de Battle.",
+"alt": [
+"penasco",
+"porcion petrosa"
+]
+},
+{
+"x": 0.6604,
+"y": 0.5808,
+"name": "Agujero rasgado posterior",
+"nota": "Agujero yugular: pasan IX, X, XI y la vena yugular interna.",
+"alt": [
+"agujero yugular",
+"rasgado posterior"
+]
+},
+{
+"x": 0.4113,
+"y": 0.6,
+"name": "Conducto del hipogloso (cóndilo)",
+"nota": "Pasa el nervio hipogloso (XII).",
+"alt": [
+"conducto del hipogloso",
+"condileo anterior"
+]
+},
+{
+"x": 0.517,
+"y": 0.6423,
+"name": "Agujero magno",
+"nota": "Pasan el bulbo, las arterias vertebrales y la raíz espinal del XI.",
+"alt": [
+"foramen magno",
+"agujero occipital"
+]
+},
+{
+"x": 0.5434,
+"y": 0.7885,
+"name": "Cresta occipital interna",
+"nota": "",
+"alt": []
+},
+{
+"x": 0.5566,
+"y": 0.8635,
+"name": "Protuberancia occipital interna",
+"nota": "Aquí se ubica la confluencia de los senos.",
+"alt": []
+},
+{
+"x": 0.334,
+"y": 0.8385,
+"name": "Surco del seno transverso",
+"nota": "",
+"alt": [
+"seno transverso"
+]
+}
+],
+"d": 0
+}
+]

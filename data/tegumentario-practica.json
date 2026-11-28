@@ -1,0 +1,466 @@
+[
+ {
+  "id": "tg-c001",
+  "sis": "tegumentario",
+  "tema": "Psoriasis",
+  "sub": "Histología",
+  "sem": 9,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Un varón de 40 años tiene placas eritematosas con escama plateada en codos y rodillas. ¿Qué hallazgo histológico esperas?",
+  "o": [
+   "Espongiosis con vesículas intraepidérmicas",
+   "Paraqueratosis con microabscesos de Munro y papilas con capilares dilatados",
+   "Infiltrado en banda con cuerpos de Civatte",
+   "Acantólisis suprabasal"
+  ],
+  "a": 1,
+  "pepa": [
+   "Psoriasis: **acantosis regular, paraqueratosis, Munro (neutrófilos en córneo), Kogoj (en espinoso), hipogranulosis**, capilares tortuosos"
+  ],
+  "exp": [
+   "La psoriasis muestra hiperproliferación con núcleos retenidos en el córneo y neutrófilos en microabscesos."
+  ],
+  "why": [
+   "Es eccema.",
+   "",
+   "Es liquen plano.",
+   "Es pénfigo."
+  ]
+ },
+ {
+  "id": "tg-c002",
+  "sis": "tegumentario",
+  "tema": "Psoriasis",
+  "sub": "Artritis",
+  "sem": 9,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "Un paciente con psoriasis tiene un dedo del pie entero hinchado «en salchicha» y dolor en el talón. ¿Qué tiene?",
+  "o": [
+   "Gota",
+   "Artritis psoriásica con dactilitis y entesitis",
+   "Artritis reumatoide",
+   "Celulitis"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Artritis psoriásica**: dactilitis, entesitis, IFD, onicopatía · seronegativa"
+  ],
+  "exp": [
+   "La dactilitis y la entesitis son típicas de la artritis psoriásica."
+  ],
+  "why": [
+   "La gota es monoarticular con cristales, sin dactilitis típica.",
+   "",
+   "La AR respeta las IFD y no da dactilitis.",
+   "No hay fiebre ni puerta de entrada."
+  ]
+ },
+ {
+  "id": "tg-c003",
+  "sis": "tegumentario",
+  "tema": "Dermatitis seborreica",
+  "sub": "Clínica",
+  "sem": 9,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Un lactante de 2 meses tiene escamas amarillentas y grasosas adheridas al cuero cabelludo, sin prurito, y eritema en los pliegues. ¿Diagnóstico?",
+  "o": [
+   "Dermatitis atópica",
+   "Dermatitis seborreica infantil (costra láctea)",
+   "Tiña capitis",
+   "Psoriasis"
+  ],
+  "a": 1,
+  "pepa": [
+   "Lactante < 3 meses + escama **amarilla grasosa** + no pica = **seborreica** · atópica: > 3 meses, mejillas, **pica**"
+  ],
+  "exp": [
+   "Escama grasosa en cuero cabelludo de un lactante pequeño sin prurito: costra láctea."
+  ],
+  "why": [
+   "La atópica pica y empieza en mejillas después de los 3 meses.",
+   "",
+   "La tiña capitis es rara a esta edad.",
+   "Es rara y daría escama plateada."
+  ]
+ },
+ {
+  "id": "tg-c004",
+  "sis": "tegumentario",
+  "tema": "Liquen plano",
+  "sub": "Clínica",
+  "sem": 9,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Qué describe las estrías de Wickham del liquen plano?",
+  "o": [
+   "Líneas blancas finas sobre las pápulas por engrosamiento del granuloso",
+   "Surcos del ácaro",
+   "Escamas plateadas",
+   "Telangiectasias"
+  ],
+  "a": 0,
+  "pepa": [
+   "Liquen plano: **6 P** + **Wickham** (hipergranulosis) + mucosa oral reticulada"
+  ],
+  "exp": [
+   "Las estrías de Wickham corresponden a hipergranulosis focal."
+  ],
+  "why": [
+   "",
+   "Es de la sarna.",
+   "Es de la psoriasis.",
+   "Es del basocelular."
+  ]
+ },
+ {
+  "id": "tg-c005",
+  "sis": "tegumentario",
+  "tema": "Dermatitis atópica",
+  "sub": "Clínica",
+  "sem": 10,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Un niño de 6 años tiene eccema pruriginoso en pliegues de codos y rodillas, piel seca, y su padre tiene asma. ¿Qué criterio es el más importante para el diagnóstico?",
+  "o": [
+   "Prurito",
+   "IgE elevada",
+   "Eosinofilia",
+   "Prueba del parche positiva"
+  ],
+  "a": 0,
+  "pepa": [
+   "Atópica: **prurito obligatorio** + morfología/distribución según la edad + cronicidad + atopia personal o familiar"
+  ],
+  "exp": [
+   "Sin prurito no hay dermatitis atópica: es el criterio mayor."
+  ],
+  "why": [
+   "",
+   "Apoya, pero no es necesaria.",
+   "Inespecífica.",
+   "Es para dermatitis de contacto alérgica."
+  ]
+ },
+ {
+  "id": "tg-c006",
+  "sis": "tegumentario",
+  "tema": "Dermatitis atópica",
+  "sub": "Complicaciones",
+  "sem": 10,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Un niño con dermatitis atópica tiene de pronto erosiones en sacabocados, agrupadas y dolorosas en la cara, con fiebre. ¿Qué complicación es?",
+  "o": [
+   "Impétigo",
+   "Eccema herpético (erupción variceliforme de Kaposi)",
+   "Dermatitis de contacto",
+   "Varicela"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Eccema herpético** = VHS sobre piel atópica → urgencia, aciclovir"
+  ],
+  "exp": [
+   "Erosiones monomorfas en sacabocado y fiebre en un atópico: eccema herpético."
+  ],
+  "why": [
+   "Daría costras melicéricas.",
+   "",
+   "No da erosiones en sacabocados con fiebre.",
+   "Daría lesiones en distintos estadios generalizadas."
+  ]
+ },
+ {
+  "id": "tg-c007",
+  "sis": "tegumentario",
+  "tema": "Eccemas",
+  "sub": "Histología",
+  "sem": 10,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Cuál es el hallazgo histológico común a todos los eccemas agudos?",
+  "o": [
+   "Espongiosis",
+   "Acantólisis",
+   "Paraqueratosis con Munro",
+   "Necrosis de queratinocitos de todo el espesor"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Espongiosis** = edema entre queratinocitos → vesículas microscópicas"
+  ],
+  "exp": [
+   "Todo eccema agudo tiene espongiosis."
+  ],
+  "why": [
+   "",
+   "Es de pénfigo.",
+   "Es de psoriasis.",
+   "Es de NET."
+  ]
+ },
+ {
+  "id": "tg-c008",
+  "sis": "tegumentario",
+  "tema": "Urticaria",
+  "sub": "Fisiopatología",
+  "sem": 10,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Qué célula y mediador explican el habón de la urticaria aguda alérgica?",
+  "o": [
+   "Mastocito e histamina",
+   "Linfocito T y granzima",
+   "Neutrófilo y elastasa",
+   "Eosinófilo y proteína básica mayor"
+  ],
+  "a": 0,
+  "pepa": [
+   "Urticaria aguda: **IgE → mastocito → histamina** → vasodilatación y edema dérmico"
+  ],
+  "exp": [
+   "El mastocito libera histamina: edema y prurito."
+  ],
+  "why": [
+   "",
+   "Eso es tipo IV.",
+   "No es el mecanismo.",
+   "Participan, pero no son el inicio del habón."
+  ]
+ },
+ {
+  "id": "tg-c009",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Nevos",
+  "sem": 12,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Qué característica clínica del ABCDE sugiere MÁS malignidad en un nevo?",
+  "o": [
+   "Diámetro de 5 mm",
+   "Simetría",
+   "Evolución: cambio reciente de tamaño, color o forma",
+   "Color marrón uniforme"
+  ],
+  "a": 2,
+  "pepa": [
+   "**E (evolución)** es el criterio más sensible del ABCDE"
+  ],
+  "exp": [
+   "Un nevo que cambia es el que más preocupa."
+  ],
+  "why": [
+   "Por debajo de 6 mm no suma.",
+   "Es de benignidad.",
+   "",
+   "Es de benignidad."
+  ]
+ },
+ {
+  "id": "tg-c010",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Nevo de halo",
+  "sem": 12,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "Un adolescente tiene un nevo rodeado de un anillo blanco que apareció hace meses. ¿Qué explica el halo?",
+  "o": [
+   "Infección micótica",
+   "Respuesta inmune de linfocitos T contra los melanocitos del nevo",
+   "Falta de migración de melanoblastos",
+   "Hipopigmentación posinflamatoria por trauma"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Nevo de Sutton**: linfocitos T destruyen melanocitos (puede asociarse a vitiligo)"
+  ],
+  "exp": [
+   "El halo se debe a destrucción inmunitaria de melanocitos alrededor del nevo."
+  ],
+  "why": [
+   "No hay hongo.",
+   "",
+   "Eso es piebaldismo (congénito).",
+   "No hubo trauma."
+  ]
+ },
+ {
+  "id": "tg-c011",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Hemangioma",
+  "sem": 12,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Qué marcador distingue al hemangioma infantil de otras lesiones vasculares?",
+  "o": [
+   "GLUT-1",
+   "CD1a",
+   "CK20",
+   "Melan-A"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hemangioma infantil = **GLUT-1+** · malformaciones y hemangiomas congénitos: GLUT-1−"
+  ],
+  "exp": [
+   "GLUT-1 es positivo solo en el hemangioma infantil."
+  ],
+  "why": [
+   "",
+   "Es de Langerhans.",
+   "Es de Merkel.",
+   "Es de melanocitos."
+  ]
+ },
+ {
+  "id": "tg-c012",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Hemangioma",
+  "sem": 12,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Un hemangioma infantil en el párpado superior de un lactante de 2 meses crece rápido. ¿Por qué requiere tratamiento precoz?",
+  "o": [
+   "Por riesgo de malignización",
+   "Por riesgo de ambliopía",
+   "Porque nunca involuciona",
+   "Porque sangra siempre"
+  ],
+  "a": 1,
+  "pepa": [
+   "Hemangiomas de **alto riesgo**: periocular (ambliopía), vía aérea (barba), lumbosacros, segmentarios faciales (PHACE) → **propranolol**"
+  ],
+  "exp": [
+   "Un hemangioma periocular puede tapar el eje visual y causar ambliopía."
+  ],
+  "why": [
+   "Son benignos.",
+   "",
+   "Involucionan, pero lentamente.",
+   "Pueden ulcerarse, pero no es lo principal aquí."
+  ]
+ },
+ {
+  "id": "tg-c013",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "SSJ/NET",
+  "sem": 14,
+  "tipo": "Teoría",
+  "ex": "final",
+  "q": "¿Cuál es la primera medida ante un paciente con sospecha de NET?",
+  "o": [
+   "Iniciar antibióticos de amplio espectro",
+   "Suspender el fármaco sospechoso",
+   "Aplicar corticoides tópicos",
+   "Hacer prueba del parche"
+  ],
+  "a": 1,
+  "pepa": [
+   "NET: **retirar el fármaco** + manejo tipo gran quemado · SCORTEN para pronóstico"
+  ],
+  "exp": [
+   "Retirar el fármaco causal mejora la supervivencia."
+  ],
+  "why": [
+   "No se dan profilácticos.",
+   "",
+   "No sirve.",
+   "Está contraindicada en la fase aguda."
+  ]
+ },
+ {
+  "id": "tg-c014",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "Shock tóxico",
+  "sem": 14,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Una mujer joven usa un tampón por 2 días y presenta fiebre, hipotensión y eritema difuso tipo quemadura solar; luego descama palmas y plantas. ¿Mecanismo?",
+  "o": [
+   "Toxinas superantígenos que activan masivamente linfocitos T",
+   "Anticuerpos contra desmogleína 1",
+   "Apoptosis por fármacos",
+   "Hipersensibilidad tipo I"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Shock tóxico**: TSST-1 (S. aureus) / exotoxinas (S. pyogenes) = **superantígenos** → tormenta de citoquinas"
+  ],
+  "exp": [
+   "Los superantígenos activan linfocitos T sin presentación normal y liberan citoquinas masivamente."
+  ],
+  "why": [
+   "",
+   "Eso es SSSS.",
+   "No hay fármaco.",
+   "No es IgE."
+  ]
+ },
+ {
+  "id": "tg-c015",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "Eritrodermia",
+  "sem": 14,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Un paciente con eritrodermia (más del 90 % de la piel roja y descamada) llega con escalofríos y temperatura de 35 °C. ¿Por qué?",
+  "o": [
+   "Infección viral",
+   "Pérdida de calor por vasodilatación cutánea generalizada",
+   "Hipotiroidismo",
+   "Fármacos"
+  ],
+  "a": 1,
+  "pepa": [
+   "Eritrodermia: **hipotermia**, pérdida de líquidos y proteínas, insuficiencia cardíaca de alto gasto, sepsis"
+  ],
+  "exp": [
+   "La piel vasodilatada en toda su superficie pierde calor sin control."
+  ],
+  "why": [
+   "No es la causa directa.",
+   "",
+   "No hay datos.",
+   "No hay datos."
+  ]
+ },
+ {
+  "id": "tg-c016",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "Eritema multiforme",
+  "sem": 14,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "q": "Un joven tiene lesiones en diana de 3 anillos en palmas y dorso de manos, 10 días después de un herpes labial. ¿Diagnóstico?",
+  "o": [
+   "Síndrome de Stevens-Johnson",
+   "Eritema multiforme menor",
+   "Urticaria",
+   "Vasculitis"
+  ],
+  "a": 1,
+  "pepa": [
+   "**EM**: dianas **típicas** acrales, tras **VHS** · **SSJ**: dianas **atípicas** planas en tronco, por **fármacos**"
+  ],
+  "exp": [
+   "Dianas típicas en manos tras herpes: eritema multiforme."
+  ],
+  "why": [
+   "No hay fármaco y las dianas son típicas y acrales.",
+   "",
+   "Los habones duran menos de 24 h y no hacen dianas fijas.",
+   "Daría púrpura palpable."
+  ]
+ }
+]

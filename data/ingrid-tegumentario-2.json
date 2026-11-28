@@ -1,0 +1,1201 @@
+[
+ {
+  "id": "ing-101",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 1,
+  "tema": "Ingrid 🔥",
+  "sub": "CK10 vs K5/K14",
+  "tipo": "Trampa",
+  "q": "Un marcador de inmunohistoquímica tiñe intensamente el estrato espinoso y el granuloso, pero deja sin color la capa basal. ¿Contra qué proteína está dirigido?",
+  "o": [
+   "Citoqueratina 5",
+   "Citoqueratina 14",
+   "Citoqueratina 10",
+   "Filagrina"
+  ],
+  "a": 2,
+  "pepa": [
+   "Parciales 2020-0 y 2021-1: «CK10 → estrato **espinoso**»",
+   "K5/K14 = basal · K1/K10 = suprabasal · filagrina = granuloso"
+  ],
+  "exp": [
+   "Mira, a la Dra. Ingrid le encanta preguntar queratinas al revés: te describe **dónde se tiñe** y tú tienes que decir la proteína. Si la basal queda en blanco y todo lo de arriba se tiñe, es una queratina **suprabasal**: **K10** (con K1).",
+   "No caigas en filagrina: esa solo aparece desde el granuloso, así que el espinoso quedaría sin teñir."
+  ],
+  "why": [
+   "K5 se expresa justo en la capa basal, que aquí quedó sin color.",
+   "K14 acompaña a K5 en la basal.",
+   "",
+   "La filagrina aparece en el granuloso; el espinoso no se teñiría."
+  ]
+ },
+ {
+  "id": "ing-102",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 1,
+  "tema": "Ingrid 🔥",
+  "sub": "Evaporación",
+  "tipo": "Trampa",
+  "q": "Un turista está en el desierto a 42 °C con 15 % de humedad, sin viento y a pleno sol. ¿Por cuál de estos mecanismos está PERDIENDO calor?",
+  "o": [
+   "Radiación",
+   "Conducción con la arena",
+   "Convección",
+   "Evaporación"
+  ],
+  "a": 3,
+  "pepa": [
+   "Parcial 2021-1: «¿qué mecanismo es **incapaz** de aumentar tu temperatura? → **evaporación**»"
+  ],
+  "exp": [
+   "Trampa clásica de la doctora: con el ambiente más caliente que tú, radiación, conducción y convección te **meten** calor. La única que te lo **saca** es la evaporación, y con humedad baja funciona perfecto.",
+   "Si te cambian la humedad a 90 %, ni la evaporación te salva: ahí viene el golpe de calor."
+  ],
+  "why": [
+   "El sol y el ambiente a 42 °C te hacen ganar calor por radiación.",
+   "La arena caliente te pasa calor.",
+   "El aire está más caliente que tú (y sin viento casi no hay convección).",
+   ""
+  ]
+ },
+ {
+  "id": "ing-103",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 1,
+  "tema": "Ingrid 🔥",
+  "sub": "Lesiones elementales",
+  "tipo": "Trampa",
+  "q": "Una lesión sólida, elevada, de 8 mm de diámetro y 1,5 cm de profundidad, que se palpa más de lo que se ve, ¿cómo se describe mejor?",
+  "o": [
+   "Pápula",
+   "Placa",
+   "Nódulo",
+   "Tumor"
+  ],
+  "a": 2,
+  "pepa": [
+   "Parcial 2026-0: «¿qué diferencia un nódulo de una pápula?» → tamaño **y profundidad**"
+  ],
+  "exp": [
+   "Aquí la doctora te pone el número **8 mm** para que digas pápula sin pensar. Pero fíjate: es **profunda** y se palpa más de lo que se ve. Eso es nódulo: lo define que esté en dermis profunda o hipodermis, no solo el diámetro.",
+   "Pápula = superficial y pequeña; placa = ancha y plana; nódulo = profundo."
+  ],
+  "why": [
+   "Tiene el tamaño, pero no es superficial: la pista es «se palpa más de lo que se ve».",
+   "Una placa es más ancha que alta y superficial.",
+   "",
+   "Tumor se reserva para masas grandes."
+  ]
+ },
+ {
+  "id": "ing-104",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 2,
+  "tema": "Ingrid 🔥",
+  "sub": "Onicólisis vs onicomadesis",
+  "tipo": "Trampa",
+  "q": "Un niño tuvo enfermedad mano-pie-boca hace 6 semanas y ahora las uñas se le desprenden. ¿Por dónde empieza el desprendimiento y cómo se llama?",
+  "o": [
+   "Por el borde libre: onicólisis",
+   "Por la parte proximal: onicomadesis",
+   "Por los pliegues laterales: onicocriptosis",
+   "Por toda la lámina a la vez: anoniquia"
+  ],
+  "a": 1,
+  "pepa": [
+   "Parcial 2026-0: niño con varias uñas alteradas → **exantema viral**",
+   "Final 2024-2: «uñas separadas del lecho» (trabajadora) → **onicólisis**"
+  ],
+  "exp": [
+   "Mira, a la Dra. Ingrid le gusta hacerte confundir onicólisis con onicomadesis porque las dos «despegan» la uña. No te olvides: **onicólisis = empieza en el borde libre (distal)**, por trauma o químicos; **onicomadesis = empieza en la base (proximal)** porque la matriz se detuvo, típico tras virus o fiebre.",
+   "Varias uñas a la vez en un niño después de una virosis = onicomadesis."
+  ],
+  "why": [
+   "La onicólisis empieza distal y no se relaciona con virosis previa.",
+   "",
+   "Onicocriptosis es la uña encarnada.",
+   "Anoniquia es ausencia congénita de uña."
+  ]
+ },
+ {
+  "id": "ing-105",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 2,
+  "tema": "Ingrid 🔥",
+  "sub": "Privilegio inmune",
+  "tipo": "Trampa",
+  "q": "Todos estos mecanismos mantienen el privilegio inmunológico del folículo en anágeno, EXCEPTO:",
+  "o": [
+   "Baja expresión de MHC I en el bulbo",
+   "Secreción local de TGF-β y α-MSH",
+   "Ausencia de vasos linfáticos en la papila",
+   "Aumento de células de Langerhans en la matriz"
+  ],
+  "a": 3,
+  "pepa": [
+   "Parcial 2026-1 (desarrollo): «indica 4 mecanismos del privilegio inmune folicular»",
+   "Parcial 2025-2: «ausencia de linfáticos»"
+  ],
+  "exp": [
+   "Ojo con el EXCEPTO: la doctora mete una opción que suena inmunológica pero va **al revés**. El privilegio es **esconderse**: menos MHC, menos presentadoras, más inmunosupresores y sin linfáticos. «**Aumento** de Langerhans» haría lo contrario: más presentación de antígenos.",
+   "Cuando el privilegio se cae, aparece la alopecia areata."
+  ],
+  "why": [
+   "Sí forma parte: menos MHC I = menos ataque de T CD8.",
+   "Sí: son inmunosupresores locales.",
+   "Sí: sin linfáticos no se drenan antígenos al ganglio.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-106",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 2,
+  "tema": "Ingrid 🔥",
+  "sub": "Hirsutismo vs hipertricosis",
+  "tipo": "Trampa",
+  "q": "Una niña de 8 años recibe fenitoína por epilepsia y le aparece vello en la espalda y las extremidades. ¿Qué tiene?",
+  "o": [
+   "Hirsutismo por fármacos",
+   "Hipertricosis adquirida",
+   "Pubertad precoz",
+   "Hipertricosis congénita"
+  ],
+  "a": 1,
+  "pepa": [
+   "Parcial 2024-1: minoxidil → **hipertricosis**",
+   "Parcial 2025-0: nevus de Becker → hipertricosis"
+  ],
+  "exp": [
+   "Esta es de las favoritas: te ponen un fármaco y «hirsutismo por fármacos» como opción tentadora. Pero hirsutismo es **pelo terminal en zonas andrógeno-dependientes de la mujer**. La fenitoína, el minoxidil y la ciclosporina dan **hipertricosis**: más pelo en cualquier lado, sin andrógenos.",
+   "Además es una niña de 8 años: el hirsutismo casi no se usa antes de la pubertad."
+  ],
+  "why": [
+   "La fenitoína no actúa por andrógenos.",
+   "",
+   "No hay signos puberales.",
+   "No estaba desde el nacimiento."
+  ]
+ },
+ {
+  "id": "ing-107",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 3,
+  "tema": "Ingrid 🔥",
+  "sub": "Tyson vs sebáceas foliculares",
+  "tipo": "Trampa",
+  "q": "¿Cuál de estas glándulas NO se forma como yema del folículo piloso?",
+  "o": [
+   "Sebáceas de la frente",
+   "Apocrinas de la axila",
+   "Sebáceas de Meibomio del párpado",
+   "Sebáceas del cuero cabelludo"
+  ],
+  "a": 2,
+  "pepa": [
+   "Parcial 2023-2: «yema epitelial del folículo» → sebáceas faciales (no Tyson)"
+  ],
+  "exp": [
+   "La doctora siempre esconde una **sebácea ectópica** entre las normales. No te olvides de la lista: **Tyson** (prepucio), **Montgomery** (areola), **Meibomio** (párpado) y **Fordyce** (labios) desembocan directo, **sin folículo**.",
+   "Y recuerda que la apocrina también nace del folículo (yema superior): por eso drena en el infundíbulo."
+  ],
+  "why": [
+   "Son sebáceas foliculares: nacen del folículo.",
+   "Las apocrinas nacen del folículo (yema superior).",
+   "",
+   "Nacen del folículo."
+  ]
+ },
+ {
+  "id": "ing-108",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 3,
+  "tema": "Ingrid 🔥",
+  "sub": "Sudor y sodio",
+  "tipo": "Trampa",
+  "q": "Un deportista tiene sudor con sodio muy alto y la secreción del acino es normal. ¿Qué parte de la glándula ecrina falla?",
+  "o": [
+   "Las células claras del acino",
+   "Las células oscuras del acino",
+   "El conducto, que no reabsorbe sodio",
+   "Las células mioepiteliales"
+  ],
+  "a": 2,
+  "pepa": [
+   "Parcial 2024-1: sodio en sudor 144 mEq/L → célula **ductal**",
+   "Parcial 2026-1: «¿qué ocurre primero?» → salida de **Cl⁻** al lumen"
+  ],
+  "exp": [
+   "Aquí la trampa es pensar que más sodio = el acino secreta más. No: el acino siempre saca un sudor **isotónico**, y es el **conducto** el que reabsorbe el sodio para que salga hipotónico. Si el sodio sale alto, el que falla es el conducto (como en la fibrosis quística).",
+   "Células claras = agua y electrolitos; oscuras = glucoproteínas; mioepiteliales = exprimen."
+  ],
+  "why": [
+   "Secretan el sudor primario, que el enunciado dice que es normal.",
+   "Secretan glucoproteínas.",
+   "",
+   "Solo contraen la glándula."
+  ]
+ },
+ {
+  "id": "ing-109",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 3,
+  "tema": "Ingrid 🔥",
+  "sub": "Acné: orden",
+  "tipo": "Trampa",
+  "q": "Ordena la patogenia del acné desde el primer evento:",
+  "o": [
+   "Seborrea → C. acnes → hiperqueratinización → inflamación",
+   "Hiperqueratinización infundibular → seborrea → C. acnes → inflamación",
+   "Inflamación → hiperqueratinización → seborrea → C. acnes",
+   "C. acnes → inflamación → seborrea → comedón"
+  ],
+  "a": 1,
+  "pepa": [
+   "Parcial 2023-2, Parcial 2025-2 y Final 2026-0: lesión inicial → **hiperqueratinización del infundíbulo**"
+  ],
+  "exp": [
+   "Esta pregunta salió **tres veces** con distinto disfraz. La doctora pone la seborrea primero porque «más grasa» suena lógico. Pero el primer evento es el **tapón de queratina** (microcomedón); sin tapón, el sebo sale y C. acnes no tiene dónde crecer.",
+   "Algunos autores dicen que la inflamación subclínica es aún más precoz, pero en este curso la respuesta es la hiperqueratinización."
+  ],
+  "why": [
+   "La seborrea es necesaria, pero no es lo primero.",
+   "",
+   "La inflamación es lo último en las lesiones visibles.",
+   "C. acnes necesita el tapón previo."
+  ]
+ },
+ {
+  "id": "ing-110",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 4,
+  "tema": "Ingrid 🔥",
+  "sub": "Grado vs extensión",
+  "tipo": "Trampa",
+  "q": "Un varón tiene quemaduras de 2.º grado profundo en el 12 % de la superficie, incluida toda la palma de la mano derecha, sin inhalación. ¿Cómo se clasifica?",
+  "o": [
+   "Menor, porque es menos del 15 %",
+   "Moderado, por la extensión",
+   "Mayor, porque compromete la mano",
+   "Crítico, por ser 2.º grado profundo"
+  ],
+  "a": 2,
+  "pepa": [
+   "Parcial 2021-1: genitales 1 % → **crítico** (zona especial)",
+   "Parcial 2024-1: 9 % tórax → menor"
+  ],
+  "exp": [
+   "Mira, a la Dra. Ingrid le gusta que te quedes solo con el porcentaje. Pero las **zonas especiales** (cara, manos, pies, genitales, periné, grandes articulaciones) suben la categoría aunque el % sea bajo. La mano es zona funcional: ya no es menor.",
+   "Si además hubiera inhalación, se va directo a crítico."
+  ],
+  "why": [
+   "Con una mano comprometida ya no es menor.",
+   "El porcentaje solo lo dejaría en moderado, pero la mano sube la categoría.",
+   "",
+   "No hay inhalación ni otros criterios de crítico."
+  ]
+ },
+ {
+  "id": "ing-111",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 4,
+  "tema": "Ingrid 🔥",
+  "sub": "Zonas de Jackson",
+  "tipo": "Trampa",
+  "q": "¿En qué zona de Jackson un mal manejo inicial (poca reanimación con líquidos) hace que la quemadura se profundice?",
+  "o": [
+   "Coagulación",
+   "Estasis",
+   "Hiperemia",
+   "Ninguna: la profundidad se define al momento"
+  ],
+  "a": 1,
+  "pepa": [
+   "Parcial 2024-1: «parte que no se recupera» → **coagulación**",
+   "Parcial 2020-0: «mayor probabilidad de recuperarse» → **hiperemia**"
+  ],
+  "exp": [
+   "La doctora pregunta las tres zonas por turnos. La que **depende de ti** es la de **estasis**: está viva pero mal perfundida; si no reanimas bien, se necrosa y la quemadura «avanza». Coagulación ya está muerta; hiperemia siempre se salva."
+  ],
+  "why": [
+   "Ya está necrosada: no cambia.",
+   "",
+   "Se recupera casi siempre.",
+   "La quemadura puede profundizarse en las primeras 48 h."
+  ]
+ },
+ {
+  "id": "ing-112",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 4,
+  "tema": "Ingrid 🔥",
+  "sub": "Hipertrófica vs queloide",
+  "tipo": "Trampa",
+  "q": "Una cicatriz de esternotomía es elevada, dura y SOBREPASA los bordes de la herida original, apareció meses después y no ha regresado en 2 años. ¿Qué es y qué la explica?",
+  "o": [
+   "Hipertrófica, por más destrucción de colágeno",
+   "Queloide, por TGF-β alto y menos colagenasas",
+   "Hipertrófica, por más contracción miofibroblástica",
+   "Queloide, por fase inflamatoria corta"
+  ],
+  "a": 1,
+  "pepa": [
+   "Parcial 2026-1 (cicatriz esternal): **exceso de colágeno con fase proliferativa prolongada**",
+   "Parcial 2023-2 y 2024-1: imagen de cicatriz → TGF-β vs colagenasas"
+  ],
+  "exp": [
+   "Clave de oro: **¿sobrepasa los bordes?** Sí = queloide; no = hipertrófica. La doctora te pone «hipertrófica» con un mecanismo lindo para que caigas. Queloide: aparece tarde, no regresa, invade piel sana, y se explica por **TGF-β alto** y **colagenasas bajas**.",
+   "Esternón, hombros y lóbulos de la oreja son sus zonas favoritas."
+  ],
+  "why": [
+   "Destruir colágeno da cicatriz atrófica.",
+   "",
+   "La hipertrófica no sobrepasa los bordes.",
+   "Es al revés: la inflamación y proliferación se prolongan."
+  ]
+ },
+ {
+  "id": "ing-113",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 5,
+  "tema": "Ingrid 🔥",
+  "sub": "Albinismo vs vitiligo",
+  "tipo": "Trampa",
+  "q": "¿Qué hallazgo en la biopsia diferencia mejor el albinismo del vitiligo?",
+  "o": [
+   "En el albinismo no hay melanocitos",
+   "En el vitiligo hay melanocitos sin tirosinasa",
+   "En el albinismo los melanocitos están presentes; en el vitiligo faltan",
+   "En ambos faltan los melanocitos"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2024-1: gemelas albinas → **maduración de melanosomas**",
+   "Parcial 2026-1: vitiligo → **destrucción autoinmune de melanocitos**"
+  ],
+  "exp": [
+   "Mira, la doctora juega con que los dos son «blancos». Pero el **albinismo** tiene melanocitos normales en número que **no fabrican** melanina; el **vitiligo** los **destruye**. Si te piden distinguirlos en la biopsia: ¿hay melanocitos o no?"
+  ],
+  "why": [
+   "Es al revés: en el albinismo sí hay melanocitos.",
+   "En el vitiligo no hay melanocitos.",
+   "",
+   "En el albinismo sí hay."
+  ]
+ },
+ {
+  "id": "ing-114",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 5,
+  "tema": "Ingrid 🔥",
+  "sub": "Nevo azul / efecto Tyndall",
+  "tipo": "Trampa",
+  "q": "¿Por qué el nevo azul se ve azul si sus melanocitos producen melanina marrón?",
+  "o": [
+   "Porque fabrican un pigmento azul distinto",
+   "Porque la melanina está en la dermis profunda y la luz se dispersa (efecto Tyndall)",
+   "Porque tienen hemosiderina",
+   "Porque los melanocitos están en la capa córnea"
+  ],
+  "a": 1,
+  "pepa": [
+   "Color según profundidad: **epidermis = marrón · dermis = azul-gris**"
+  ],
+  "exp": [
+   "Esta es trampa de física. La melanina siempre es marrón-negra, pero cuando está **profunda en la dermis**, la luz que vuelve es la azul: **efecto Tyndall**. Por eso el nevo azul, la mancha mongólica y el melasma dérmico se ven grisáceos-azules."
+  ],
+  "why": [
+   "No hay pigmento azul.",
+   "",
+   "La hemosiderina da color pardo-rojizo.",
+   "Los melanocitos no viven en el córneo."
+  ]
+ },
+ {
+  "id": "ing-115",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 5,
+  "tema": "Ingrid 🔥",
+  "sub": "Bronceado",
+  "tipo": "Trampa",
+  "q": "Tras exponerse al sol, una persona fototipo III se broncea. ¿Qué NO ocurre?",
+  "o": [
+   "Más actividad de la tirosinasa",
+   "Más α-MSH por los queratinocitos",
+   "Más transferencia de melanosomas",
+   "Aumento marcado del número de melanocitos por migración desde la cresta neural"
+  ],
+  "a": 3,
+  "pepa": [
+   "Parcial 2026-0: hiperpigmentación tras sol → **tirosinasa**, no migración"
+  ],
+  "exp": [
+   "La doctora pone «migración desde la cresta neural» porque suena embriológico y bonito. Pero la cresta neural solo migra en el **embrión**. El sol aumenta la **actividad**, no inventa melanocitos nuevos desde la cresta."
+  ],
+  "why": [
+   "Sí ocurre: es el paso clave.",
+   "Sí: p53 → POMC → α-MSH.",
+   "Sí: más melanosomas pasan a los queratinocitos.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-116",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 6,
+  "tema": "Ingrid 🔥",
+  "sub": "DCA vs irritativa",
+  "tipo": "Trampa",
+  "q": "Una peluquera tiene eccema en el dorso de las manos que empeora a las 48 horas de usar un tinte nuevo y además aparece en el cuello, donde no tocó el tinte. ¿Qué mecanismo explica el cuello?",
+  "o": [
+   "Daño directo de la barrera por el tinte",
+   "Hipersensibilidad tipo IV con diseminación tras sensibilización",
+   "Hipersensibilidad tipo I por IgE",
+   "Infección secundaria"
+  ],
+  "a": 1,
+  "pepa": [
+   "Final 2024-1: reloj → **sensibilización y elicitación**",
+   "Final 2025-2: desinfectantes en horas → **barrera y lípidos** (irritativa)"
+  ],
+  "exp": [
+   "Pista doble de la doctora: **48 h** de latencia y lesiones **a distancia**. La irritativa se queda donde tocó y aparece en horas. La alérgica (tipo IV) necesita sensibilización, tarda 24–72 h y puede extenderse más allá del contacto."
+  ],
+  "why": [
+   "Eso es irritativa: se limita a la zona de contacto.",
+   "",
+   "La tipo I da habones en minutos.",
+   "No hay datos de infección."
+  ]
+ },
+ {
+  "id": "ing-117",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 6,
+  "tema": "Ingrid 🔥",
+  "sub": "Sarna: dónde raspar",
+  "tipo": "Trampa",
+  "q": "¿Cuál es la mejor lesión para confirmar sarna en un adulto inmunocompetente?",
+  "o": [
+   "Una excoriación del abdomen",
+   "Una pápula de la axila",
+   "El final de un surco interdigital",
+   "Una costra del cuero cabelludo"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2024-1: raspado con aceite → **surco**"
+  ],
+  "exp": [
+   "Ojo: en la sarna clásica la mayoría de las lesiones son **reacción de hipersensibilidad** sin ácaros. El ácaro está al **final del surco** (eminencia acarina). Las costras con muchos ácaros solo son de la sarna **noruega** (inmunosuprimidos)."
+  ],
+  "why": [
+   "Por rascado, sin ácaros.",
+   "Es reacción inmune; rara vez tiene el ácaro.",
+   "",
+   "Solo en sarna costrosa, y raro en cuero cabelludo de adultos."
+  ]
+ },
+ {
+  "id": "ing-118",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 6,
+  "tema": "Ingrid 🔥",
+  "sub": "VPH por tipo",
+  "tipo": "Trampa",
+  "q": "Relaciona bien el tipo de VPH con la lesión:",
+  "o": [
+   "VPH 1 → verruga plantar",
+   "VPH 6 → cáncer de cérvix",
+   "VPH 16 → condiloma acuminado",
+   "VPH 2 → verruga plana"
+  ],
+  "a": 0,
+  "pepa": [
+   "Final 2026-0: verruga plantar dolorosa → **VPH 1 y 2**"
+  ],
+  "exp": [
+   "La doctora mezcla los números para ver si los tienes claros. **1** plantar · **2 y 4** vulgar · **3 y 10** plana · **6 y 11** condiloma (bajo riesgo) · **16 y 18** cáncer."
+  ],
+  "why": [
+   "",
+   "6 es de bajo riesgo (condiloma).",
+   "16 es oncogénico (cáncer), no condiloma.",
+   "La plana es 3 y 10."
+  ]
+ },
+ {
+  "id": "ing-119",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 7,
+  "tema": "Ingrid 🔥",
+  "sub": "Impétigo: complicación",
+  "tipo": "Trampa",
+  "q": "Un niño con impétigo no ampolloso por S. pyogenes recibe antibiótico tópico y se cura. ¿Qué complicación NO se previene con el tratamiento?",
+  "o": [
+   "Celulitis",
+   "Glomerulonefritis postestreptocócica",
+   "Diseminación a otros niños",
+   "Ectima"
+  ],
+  "a": 1,
+  "pepa": [
+   "Parcial 2025-2: impétigo → **glomerulonefritis postestreptocócica**"
+  ],
+  "exp": [
+   "Mira, la doctora sabe que te aprendiste «impétigo → glomerulonefritis». La vuelta de tuerca: tratar el impétigo **no previene** la glomerulonefritis (sí la fiebre reumática en la faringitis). Por eso hay que vigilar orina y presión."
+  ],
+  "why": [
+   "Tratar evita que la infección progrese.",
+   "",
+   "Tratar corta el contagio.",
+   "Tratar evita que profundice."
+  ]
+ },
+ {
+  "id": "ing-120",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 7,
+  "tema": "Ingrid 🔥",
+  "sub": "Sífilis: VDRL",
+  "tipo": "Trampa",
+  "q": "Una paciente con sífilis secundaria tratada tiene VDRL negativo un año después, pero FTA-ABS sigue positivo. ¿Cómo se interpreta?",
+  "o": [
+   "Fracaso del tratamiento",
+   "Reinfección",
+   "Respuesta adecuada: las treponémicas quedan positivas de por vida",
+   "Sífilis latente tardía activa"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2026-0: exantema palmoplantar con VDRL + → **diseminación hematógena**"
+  ],
+  "exp": [
+   "Trampa de laboratorio: **no treponémicas** (VDRL, RPR) siguen la actividad y bajan con el tratamiento. **Treponémicas** (FTA-ABS, TPHA) quedan positivas **para siempre**. VDRL negativo + FTA positivo tras tratar = curada."
+  ],
+  "why": [
+   "El VDRL negativo indica buena respuesta.",
+   "El VDRL estaría subiendo.",
+   "",
+   "El VDRL sería positivo."
+  ]
+ },
+ {
+  "id": "ing-121",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 7,
+  "tema": "Ingrid 🔥",
+  "sub": "Querion",
+  "tipo": "Trampa",
+  "q": "Un niño tiene en el cuero cabelludo una placa inflamada, dolorosa y con pus por varios orificios, con adenopatía. Le dieron antibiótico 10 días sin mejoría. ¿Qué tratamiento le falta?",
+  "o": [
+   "Otro antibiótico de más espectro",
+   "Drenaje quirúrgico",
+   "Antifúngico oral (griseofulvina o terbinafina)",
+   "Corticoide tópico"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2024-2: «reacción dermatofítica, querion, tiña de la mano»"
+  ],
+  "exp": [
+   "La doctora te dibuja un «absceso» para que pienses en bacterias. Pero en un niño, una placa supurada del cuero cabelludo que no responde a antibióticos es un **querion de Celso**: tiña capitis inflamatoria. Se trata con antifúngico **oral** (el tópico no llega al folículo)."
+  ],
+  "why": [
+   "No es bacteriano.",
+   "Drenar un querion empeora y deja alopecia.",
+   "",
+   "No trata el hongo."
+  ]
+ },
+ {
+  "id": "ing-122",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 9,
+  "tema": "Ingrid 🔥",
+  "sub": "Psoriasis vs liquen plano",
+  "tipo": "Trampa",
+  "q": "Una paciente tiene pápulas violáceas en muñecas y lesiones blancas reticuladas en la mucosa yugal. ¿Qué hallazgo histológico esperas?",
+  "o": [
+   "Microabscesos de Munro",
+   "Paraqueratosis confluente",
+   "Infiltrado en banda con cuerpos de Civatte",
+   "Acantólisis suprabasal"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2024-1: liquen plano → **vulva**",
+   "Final 2025-0: liquen + hepatitis C → **apoptosis por CD8**"
+  ],
+  "exp": [
+   "Clásico de Ingrid: te mezcla la histología de psoriasis con la de liquen. **Psoriasis**: paraqueratosis y **Munro**. **Liquen plano**: infiltrado **en banda**, **hipergranulosis** (granuloso grueso, por eso las estrías de Wickham) y **cuerpos de Civatte**."
+  ],
+  "why": [
+   "Es de psoriasis.",
+   "Es de psoriasis.",
+   "",
+   "Es de pénfigo."
+  ]
+ },
+ {
+  "id": "ing-123",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 9,
+  "tema": "Ingrid 🔥",
+  "sub": "Psoriasis guttata",
+  "tipo": "Trampa",
+  "q": "Un adolescente tiene muchas pápulas descamativas pequeñas «en gota» en el tronco, 2 semanas después de una faringitis. ¿Qué se relaciona con el desencadenante?",
+  "o": [
+   "Malassezia",
+   "Streptococcus pyogenes",
+   "Virus del herpes 7",
+   "Staphylococcus aureus"
+  ],
+  "a": 1,
+  "pepa": [
+   "Psoriasis guttata = faringitis **estreptocócica** previa (superantígenos)"
+  ],
+  "exp": [
+   "La doctora pone la gota tras la faringitis para ver si piensas en **pitiriasis rosada** (herpes 6/7) o en **guttata** (estreptococo). La rosada empieza con un **medallón heraldo** y sigue líneas de «árbol de navidad»; la guttata viene tras la **faringitis**."
+  ],
+  "why": [
+   "Se asocia a dermatitis seborreica.",
+   "",
+   "Se asocia a pitiriasis rosada.",
+   "No es el típico desencadenante."
+  ]
+ },
+ {
+  "id": "ing-124",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 9,
+  "tema": "Ingrid 🔥",
+  "sub": "Koebner",
+  "tipo": "Trampa",
+  "q": "¿En cuál de estas enfermedades NO se espera fenómeno de Koebner?",
+  "o": [
+   "Psoriasis",
+   "Liquen plano",
+   "Vitiligo",
+   "Pénfigo vulgar"
+  ],
+  "a": 3,
+  "pepa": [
+   "Final 2025-0: lesiones inducidas por trauma → **liquen plano**",
+   "Parcial 2025-2: vitiligo tras rasguño → **Koebner**"
+  ],
+  "exp": [
+   "La doctora cambia el sentido de la pregunta: antes te pedía el que sí, ahora el que no. Koebner: **psoriasis, liquen plano, vitiligo**, verrugas planas. El pénfigo tiene **Nikolsky** (la piel se despega al frotar), que no es lo mismo."
+  ],
+  "why": [
+   "Sí tiene Koebner.",
+   "Sí tiene Koebner.",
+   "Sí tiene Koebner.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-125",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 10,
+  "tema": "Ingrid 🔥",
+  "sub": "Atopia: barrera",
+  "tipo": "Trampa",
+  "q": "En la dermatitis atópica, ¿cuál es la alteración PRIMARIA más aceptada?",
+  "o": [
+   "Hipersensibilidad tipo I a alimentos",
+   "Defecto de barrera por filagrina con respuesta Th2",
+   "Infección por S. aureus",
+   "Exceso de sebo"
+  ],
+  "a": 1,
+  "pepa": [
+   "Final 2025-2: «deficiencia de filagrina» como distractor de la irritativa"
+  ],
+  "exp": [
+   "La doctora usa la **filagrina** en dos preguntas distintas: en la **atópica** es la respuesta (barrera rota de base + **Th2**, IL-4/IL-13); en la **irritativa** es el distractor (ahí la barrera se daña desde afuera)."
+  ],
+  "why": [
+   "Puede coexistir, pero no es lo primario.",
+   "",
+   "S. aureus coloniza y empeora, pero es secundario.",
+   "La piel atópica es seca."
+  ]
+ },
+ {
+  "id": "ing-126",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 10,
+  "tema": "Ingrid 🔥",
+  "sub": "Urticaria vs angioedema",
+  "tipo": "Trampa",
+  "q": "¿Qué dato diferencia el angioedema de la urticaria?",
+  "o": [
+   "El angioedema pica más",
+   "El angioedema afecta dermis profunda e hipodermis, dura más y duele",
+   "La urticaria afecta labios y párpados",
+   "La urticaria nunca es por IgE"
+  ],
+  "a": 1,
+  "pepa": [
+   "Final 2025-2: placas evanescentes < 24 h → **urticaria**"
+  ],
+  "exp": [
+   "Te ponen «pica más» para que te confundas: el **habón** de la urticaria **pica** y dura **< 24 h** (dermis superficial). El **angioedema** es profundo, **duele o arde**, dura hasta **72 h** y le gustan labios, párpados y genitales.",
+   "Angioedema sin habones recurrente = pensar en bradicinina (IECA, déficit de C1-inhibidor)."
+  ],
+  "why": [
+   "Es al revés: la urticaria pica más.",
+   "",
+   "Eso es angioedema.",
+   "La urticaria aguda suele ser por IgE."
+  ]
+ },
+ {
+  "id": "ing-127",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 10,
+  "tema": "Ingrid 🔥",
+  "sub": "Elicitación",
+  "tipo": "Trampa",
+  "q": "En la dermatitis de contacto alérgica, ¿qué ocurre en la fase de elicitación?",
+  "o": [
+   "La célula de Langerhans presenta el hapteno por primera vez en el ganglio",
+   "Se generan linfocitos T de memoria",
+   "Los linfocitos T de memoria reconocen el hapteno en la piel y liberan citoquinas",
+   "Se producen IgE contra el hapteno"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2024-1: «2 fases: sensibilización y elicitación»"
+  ],
+  "exp": [
+   "La doctora mezcla las fases. **Sensibilización** (primer contacto, 10–15 días, sin lesiones): Langerhans → ganglio → T de memoria. **Elicitación** (nuevo contacto, 24–72 h): los T de memoria reconocen el hapteno en la piel y dan el eccema."
+  ],
+  "why": [
+   "Eso es sensibilización.",
+   "Eso es sensibilización.",
+   "",
+   "La DCA no es por IgE."
+  ]
+ },
+ {
+  "id": "ing-128",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 11,
+  "tema": "Ingrid 🔥",
+  "sub": "Compensación de desmogleínas",
+  "tipo": "Trampa",
+  "q": "Una paciente tiene erosiones dolorosas en la boca y ampollas flácidas en la piel. ¿Contra qué tiene anticuerpos?",
+  "o": [
+   "Solo desmogleína 1",
+   "Solo desmogleína 3",
+   "Desmogleína 1 y 3",
+   "Colágeno XVII"
+  ],
+  "a": 2,
+  "pepa": [
+   "Parcial 2026-1: mucosas → predomina **Dsg3**",
+   "Final 2024-2: «destrucción autoinmune de desmogleínas 3 y 1»"
+  ],
+  "exp": [
+   "Teoría de la **compensación**, la favorita de la doctora: **solo Dsg3** = pénfigo **mucoso** (la piel se salva porque tiene Dsg1). **Dsg1 + Dsg3** = pénfigo **mucocutáneo**. **Solo Dsg1** = foliáceo (sin mucosas).",
+   "Si tiene boca **y** piel, son las dos."
+  ],
+  "why": [
+   "Daría solo piel (foliáceo), sin boca.",
+   "Daría solo boca; la piel se protege con Dsg1.",
+   "",
+   "Es penfigoide: ampollas tensas, rara vez en boca."
+  ]
+ },
+ {
+  "id": "ing-129",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 11,
+  "tema": "Ingrid 🔥",
+  "sub": "Nikolsky",
+  "tipo": "Trampa",
+  "q": "¿En cuál de estas enfermedades el signo de Nikolsky es NEGATIVO?",
+  "o": [
+   "Pénfigo vulgar",
+   "Necrólisis epidérmica tóxica",
+   "Síndrome de piel escaldada estafilocócica",
+   "Penfigoide ampolloso"
+  ],
+  "a": 3,
+  "pepa": [
+   "Final 2026-0: penfigoide → separación **subepidérmica**, ampolla tensa"
+  ],
+  "exp": [
+   "Mira, la doctora sabe que asocias Nikolsky con «ampollas». Pero en el **penfigoide** la epidermis entera está bien pegada entre sí; la ampolla es **tensa** y no se despega al frotar piel sana. Nikolsky +: pénfigo, NET y piel escaldada."
+  ],
+  "why": [
+   "Positivo.",
+   "Positivo.",
+   "Positivo.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-130",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 11,
+  "tema": "Ingrid 🔥",
+  "sub": "IFD",
+  "tipo": "Trampa",
+  "q": "La IFD muestra depósitos granulares de IgA en las papilas dérmicas de un paciente con vesículas muy pruriginosas en codos y rodillas. ¿Con qué se asocia?",
+  "o": [
+   "Hepatitis C",
+   "Enfermedad celíaca",
+   "Diabetes mellitus",
+   "Lupus"
+  ],
+  "a": 1,
+  "pepa": [
+   "S15: inmunofluorescencia para **IgA** → dermatitis herpetiforme"
+  ],
+  "exp": [
+   "Patrones de IFD que la doctora intercambia: **IgG intercelular** = pénfigo · **IgG/C3 lineal en la membrana basal** = penfigoide · **IgA granular en papilas** = **dermatitis herpetiforme** (celiaquía)."
+  ],
+  "why": [
+   "Se asocia a liquen plano.",
+   "",
+   "Se asocia a acantosis y necrobiosis lipoídica.",
+   "Da banda lúpica granular IgG/IgM/C3 en la unión."
+  ]
+ },
+ {
+  "id": "ing-131",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 12,
+  "tema": "Ingrid 🔥",
+  "sub": "Hemangioma vs malformación",
+  "tipo": "Trampa",
+  "q": "¿Qué dato apoya hemangioma infantil y NO malformación vascular?",
+  "o": [
+   "Presente y completa al nacer",
+   "Crece en proporción al niño",
+   "Crece rápido en las primeras semanas y luego involuciona",
+   "Empeora en la pubertad"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2025-2: lactante de 5 semanas que se eleva → **fase proliferativa**",
+   "Final 2026-1: angioma en fresa"
+  ],
+  "exp": [
+   "La doctora te describe «roja desde que nació» para que digas malformación. El **hemangioma** puede tener un **precursor** al nacer, pero lo que lo define es **proliferar rápido** en semanas-meses y luego **involucionar** (GLUT-1+). La malformación está completa al nacer, crece **con** el niño y **nunca** involuciona."
+  ],
+  "why": [
+   "Describe una malformación.",
+   "Describe una malformación.",
+   "",
+   "Las malformaciones pueden empeorar con hormonas; no el hemangioma."
+  ]
+ },
+ {
+  "id": "ing-132",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 12,
+  "tema": "Ingrid 🔥",
+  "sub": "Nevo de unión",
+  "tipo": "Trampa",
+  "q": "Un nevo adquirido plano (mácula) en un niño: ¿dónde están sus nidos?",
+  "o": [
+   "Dermis reticular",
+   "Unión dermoepidérmica",
+   "Hipodermis",
+   "Estrato córneo"
+  ],
+  "a": 1,
+  "pepa": [
+   "Final 2026-0: mácula marrón simétrica → **unión dermoepidérmica**"
+  ],
+  "exp": [
+   "Truco de la doctora: la **forma** te dice la **profundidad**. Plano = **unión** · pápula marrón = **compuesto** · pápula blanda color piel en adulto = **intradérmico**. Con los años el nevo «se hunde» en la dermis."
+  ],
+  "why": [
+   "Eso sería intradérmico (elevado).",
+   "",
+   "No llegan ahí.",
+   "No hay melanocitos en el córneo."
+  ]
+ },
+ {
+  "id": "ing-133",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 12,
+  "tema": "Ingrid 🔥",
+  "sub": "Queratosis seborreica",
+  "tipo": "Trampa",
+  "q": "Un paciente de 60 años desarrolla en 3 meses decenas de queratosis seborreicas pruriginosas. ¿Qué debes buscar?",
+  "o": [
+   "Melanoma",
+   "Adenocarcinoma, sobre todo gástrico",
+   "Hepatitis C",
+   "Lupus"
+  ],
+  "a": 1,
+  "pepa": [
+   "Signo de **Leser-Trélat**"
+  ],
+  "exp": [
+   "La queratosis seborreica es benigna y aburrida… hasta que aparecen **muchas de golpe**: signo de **Leser-Trélat**, marcador de **neoplasia interna** (adenocarcinoma gástrico). La doctora lo pone como «¿qué buscar?»."
+  ],
+  "why": [
+   "Las seborreicas no se transforman en melanoma.",
+   "",
+   "Se asocia a liquen plano.",
+   "No se relaciona."
+  ]
+ },
+ {
+  "id": "ing-134",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 13,
+  "tema": "Ingrid 🔥",
+  "sub": "Basocelular vs escamoso",
+  "tipo": "Trampa",
+  "q": "¿Qué hallazgo histológico es del carcinoma basocelular y NO del escamoso?",
+  "o": [
+   "Perlas córneas",
+   "Puentes intercelulares",
+   "Empalizada periférica con hendidura de retracción",
+   "Atipia que invade la dermis"
+  ],
+  "a": 2,
+  "pepa": [
+   "Final 2026-0: «bien diferenciado» → **queratinización concéntrica**",
+   "Parcial 2024-2: basocelular nódulo ulcerativo"
+  ],
+  "exp": [
+   "La doctora pone todas las palabras histológicas juntas. Separa: **basocelular** = nidos basaloides, **empalizada** y **retracción** (hendiduras). **Escamoso** = **perlas córneas** y puentes. Ambos invaden dermis."
+  ],
+  "why": [
+   "Son del escamoso.",
+   "Son del escamoso.",
+   "",
+   "Ambos invaden la dermis."
+  ]
+ },
+ {
+  "id": "ing-135",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 13,
+  "tema": "Ingrid 🔥",
+  "sub": "Melanoma acral",
+  "tipo": "Trampa",
+  "q": "Una mujer peruana de 55 años tiene una mancha negra irregular en la planta que creció en un año. ¿Qué tipo de melanoma es más probable y qué lo caracteriza?",
+  "o": [
+   "Lentigo maligno: daño solar crónico",
+   "Acral lentiginoso: no depende del sol, más común en piel oscura",
+   "Nodular: sin fase radial",
+   "Extensión superficial: el más común en caucásicos"
+  ],
+  "a": 1,
+  "pepa": [
+   "Final 2024-1: «el más común en asiáticos y afroamericanos»"
+  ],
+  "exp": [
+   "En Perú la doctora adora el **acral lentiginoso**: palmas, plantas y uñas, **no relacionado con el sol**, el más frecuente en piel oscura y asiáticos. Signo de **Hutchinson** si invade el pliegue de la uña."
+  ],
+  "why": [
+   "Es de la cara de ancianos.",
+   "",
+   "El nodular es elevado, no una mancha plana de un año.",
+   "No en esta localización ni población."
+  ]
+ },
+ {
+  "id": "ing-136",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 13,
+  "tema": "Ingrid 🔥",
+  "sub": "Breslow",
+  "tipo": "Trampa",
+  "q": "Un melanoma tiene Breslow de 0,6 mm con ulceración. ¿Qué afirmación es correcta?",
+  "o": [
+   "Es in situ",
+   "La ulceración empeora el pronóstico aunque sea delgado",
+   "El Breslow se mide desde la base",
+   "Con menos de 1 mm nunca da metástasis"
+  ],
+  "a": 1,
+  "pepa": [
+   "Final 2026-0: Breslow 0,8 mm sin ulceración → **bajo riesgo**"
+  ],
+  "exp": [
+   "La doctora cambia un solo dato: ahora **sí hay úlcera**. La ulceración sube el estadio (T1b) aunque el tumor sea delgado. Breslow se mide desde el **granuloso** hasta la célula más profunda; si existe Breslow, ya **no** es in situ."
+  ],
+  "why": [
+   "Con Breslow ya invadió la dermis.",
+   "",
+   "Se mide desde el estrato granuloso.",
+   "Siempre hay algo de riesgo."
+  ]
+ },
+ {
+  "id": "ing-137",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 14,
+  "tema": "Ingrid 🔥",
+  "sub": "SSJ vs NET vs SSSS",
+  "tipo": "Trampa",
+  "q": "Un neonato tiene eritema doloroso y desprendimiento superficial extenso, sin compromiso de mucosas y sin fármacos. ¿Qué lo diferencia de la NET?",
+  "o": [
+   "En la NET no hay Nikolsky",
+   "El plano es subcorneal (granuloso) y no hay mucosas",
+   "La NET no tiene fiebre",
+   "Es por linfocitos T"
+  ],
+  "a": 1,
+  "pepa": [
+   "Final 2024-2: neonato con ampollas flácidas → **SSSS**",
+   "Final 2024-2: «destrucción de Dsg1 por toxinas»"
+  ],
+  "exp": [
+   "Mira, la doctora te pone dos desprendimientos parecidos. **SSSS**: toxina → Dsg1 → plano **subcorneal**, **sin mucosas**, niños. **NET**: fármaco → apoptosis → plano **subepidérmico**, **con mucosas**, adultos."
+  ],
+  "why": [
+   "Ambos tienen Nikolsky positivo.",
+   "",
+   "Ambos pueden tener fiebre.",
+   "La SSSS es por toxina, no por linfocitos."
+  ]
+ },
+ {
+  "id": "ing-138",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 14,
+  "tema": "Ingrid 🔥",
+  "sub": "Superficie en SSJ/NET",
+  "tipo": "Trampa",
+  "q": "Un paciente tiene desprendimiento epidérmico del 8 % tras empezar lamotrigina. ¿Qué es?",
+  "o": [
+   "Síndrome de Stevens-Johnson",
+   "Sobreposición SSJ/NET",
+   "Necrólisis epidérmica tóxica",
+   "Eritema multiforme mayor"
+  ],
+  "a": 0,
+  "pepa": [
+   "Parciales 2020-0 y 2021-1: 30 % → **sobreposición**"
+  ],
+  "exp": [
+   "Números que la doctora mueve cada año: **< 10 % SSJ · 10–30 % sobreposición · > 30 % NET**. Aquí 8 %: SSJ. Y ojo: el eritema multiforme es por **herpes**, con dianas típicas en zonas acrales, no por fármacos."
+  ],
+  "why": [
+   "",
+   "Hace falta 10–30 %.",
+   "Hace falta más de 30 %.",
+   "El eritema multiforme se asocia a herpes, no a fármacos."
+  ]
+ },
+ {
+  "id": "ing-139",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 14,
+  "tema": "Ingrid 🔥",
+  "sub": "Urticaria por IECA",
+  "tipo": "Trampa",
+  "q": "Un paciente que toma enalapril tiene episodios de hinchazón de labios y lengua, SIN habones ni prurito. No responde a antihistamínicos. ¿Qué mediador está implicado?",
+  "o": [
+   "Histamina",
+   "Bradicinina",
+   "IgE",
+   "Leucotrienos"
+  ],
+  "a": 1,
+  "pepa": [
+   "Angioedema sin habones → **bradicinina** (IECA, déficit de C1-inhibidor)"
+  ],
+  "exp": [
+   "La doctora quita los habones a propósito. Angioedema **sin** urticaria y **sin** respuesta a antihistamínicos = **bradicinina**. El IECA impide que se degrade. Hay que suspenderlo."
+  ],
+  "why": [
+   "Daría habones y respondería a antihistamínicos.",
+   "",
+   "Sería urticaria alérgica con habones.",
+   "No es el mecanismo de los IECA."
+  ]
+ }
+]
