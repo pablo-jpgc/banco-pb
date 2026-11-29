@@ -2293,6 +2293,11 @@
 "img": [
 "img/fic-pm-02-12-52.jpg",
 "img/fic-pm-02-08-42.jpg"
+],
+"hy": [
+"Epilepsia = **≥ 2 crisis no provocadas** separadas por > 24 h; las provocadas (fiebre, hipoglucemia, alcohol) no cuentan.",
+"**Ausencias**: niño, mirada fija, **punta-onda 3 Hz**, etosuximida · **mioclónica juvenil**: mioclonías al despertar.",
+"**Estatus** = > 5 min → **benzodiacepina** · estudio de imagen de elección: **RM**."
 ]
 },
 {
@@ -2319,6 +2324,11 @@
 "img": [
 "img/fic-pm-11-32-481.jpg",
 "img/fic-pm-11-40-502.jpg"
+],
+"hy": [
+"**Periférico**: nistagmo **unidireccional** que se **inhibe con la fijación**, puede haber hipoacusia, la marcha es posible.",
+"**Central**: nistagmo vertical o bidireccional, **no se inhibe**, **ataxia severa** y otros signos neurológicos.",
+"**VPPB**: < 1 min, posicional (**Dix-Hallpike**, Epley) · HINTS con **impulso cefálico normal** = sospecha de ACV."
 ]
 },
 {
@@ -2333,6 +2343,11 @@
 "sem": 12,
 "img": [
 "img/fic-pm-09-28-107.jpg"
+],
+"hy": [
+"Tétrada: **vértigo** (20 min–12 h) + **hipoacusia neurosensorial fluctuante** de baja frecuencia + **tinnitus** + **plenitud ótica**.",
+"Causa: **hidrops endolinfático**.",
+"Tratamiento inicial: **restricción de sal ± diuréticos** · vs migraña vestibular: ahí la audiometría es normal."
 ]
 },
 {
@@ -2348,6 +2363,11 @@
 "img": [
 "img/fic-pm-08-04-23.jpg",
 "img/fic-pm-08-07-39.jpg"
+],
+"hy": [
+"Signos **ipsilaterales** a la lesión.",
+"Hemisferios: **dismetría, disdiadococinesia, temblor intencional** · vermis: **ataxia de tronco** y marcha.",
+"Romberg: inestable **con ojos abiertos y cerrados** · el Romberg que empeora al cerrar los ojos es **sensitivo**."
 ]
 },
 {
@@ -2363,6 +2383,11 @@
 "img": [
 "img/fic-pm-06-24-128.jpg",
 "img/fic-pm-06-22-118.jpg"
+],
+"hy": [
+"**Bell**: periférica, idiopática, máximo déficit en **≤ 72 h** → **corticoides** + protección ocular.",
+"**Ramsay Hunt**: VVZ en el **ganglio geniculado** → **vesículas en el CAE** + otalgia + parálisis facial.",
+"Progresiva por semanas o sin mejoría en 3–4 meses → buscar **tumor**."
 ]
 },
 {
@@ -2393,6 +2418,11 @@
 "img/fic-pm-07-09-49.jpg",
 "img/fic-pm-07-12-60.jpg",
 "img/fic-pm-07-10-53.jpg"
+],
+"hy": [
+"**LR6 SO4**: recto lateral = VI · oblicuo superior = IV · el resto = III.",
+"**III**: ptosis + **midriasis** + ojo **abajo y afuera**.",
+"**IV**: diplopía vertical al **bajar escaleras**, inclina la cabeza al lado sano · **VI**: ojo desviado **hacia adentro**."
 ]
 },
 {
@@ -2418,7 +2448,12 @@
 "que": "Microangiopatía de la retina en diabetes.",
 "clin": "**No proliferativa**: microaneurismas, hemorragias en puntos y manchas, **exudados duros**, **manchas algodonosas**.\n**Proliferativa**: **neovasos** (riesgo de hemorragia vítrea y desprendimiento).\nIndica daño microvascular: buscar nefropatía y neuropatía; control glucémico y derivar a oftalmología.",
 "rec": "Neovasos = proliferativa. Tratamiento: láser/anti-VEGF.",
-"sem": 11
+"sem": 11,
+"hy": [
+"**No proliferativa**: microaneurismas, hemorragias, **exudados duros**, **manchas algodonosas**.",
+"**Proliferativa** = **neovasos** → hemorragia vítrea y desprendimiento de retina.",
+"Es daño **microvascular**: buscar nefropatía y neuropatía · tratamiento: **láser / anti-VEGF**."
+]
 },
 {
 "ficha": true,
@@ -2447,6 +2482,11 @@
 "sem": 11,
 "img": [
 "img/fic-pm-11-35-489.jpg"
+],
+"hy": [
+"Rama **coclear** = audición (susurro, **Rinne, Weber**, audiometría) · rama **vestibular** = equilibrio.",
+"Vestibular: Romberg, marcha, **Dix-Hallpike** y **HINTS**.",
+"Hipoacusia **unilateral progresiva + tinnitus** → **RM** (schwannoma vestibular)."
 ]
 },
 {
@@ -2463,6 +2503,11 @@
 "img/fic-pm-07-01-9.jpg",
 "img/fic-pm-07-15-76.jpg",
 "img/fic-pm-07-05-36.jpg"
+],
+"hy": [
+"**Corneal**: aferente **V1**, eferente **VII** · **fotomotor**: aferente **II**, eferente **III** · **nauseoso**: aferente **IX**, eferente **X**.",
+"Ningún ojo parpadea al estimular un lado = falla la **aferencia (V)** de ese lado · un solo lado no parpadea = falla el **VII** de ese lado.",
+"Lesión del **vago**: la úvula se desvía **al lado sano** · ECM derecho gira la cabeza a la **izquierda**."
 ]
 },
 {
@@ -2474,7 +2519,12 @@
 "que": "**Delirium**: síndrome confusional **agudo, fluctuante**, con **inatención**, desorientación, inversión del ciclo sueño-vigilia; desencadenante médico (infección, fármacos). **Reversible**.\n**Demencia**: deterioro cognitivo **crónico y progresivo** con repercusión funcional.",
 "clin": "Alzheimer: amnesia reciente, atrofia hipocampal, placas amiloides + ovillos tau.\nLewy: alucinaciones visuales, fluctuación, parkinsonismo, sensibilidad a neurolépticos.\nDFT conductual: **desinhibición y cambios de personalidad**.\nVascular: curso escalonado.\nHidrocefalia normotensiva: marcha magnética + incontinencia + demencia (tratable).\nPseudodemencia: depresión.",
 "rec": "Delirium: tratar la causa y evitar benzodiacepinas.",
-"sem": 13
+"sem": 13,
+"hy": [
+"**Delirium**: **agudo, fluctuante**, con **inatención**, desencadenante médico, reversible · **demencia**: crónica y progresiva.",
+"**Lewy**: alucinaciones visuales + fluctuación + parkinsonismo + sensibilidad a neurolépticos · **DFT**: desinhibición y cambios de personalidad.",
+"**Hidrocefalia normotensiva** (tratable): marcha magnética + incontinencia + demencia · vascular = curso **escalonado**."
+]
 },
 {
 "ficha": true,
@@ -2485,7 +2535,12 @@
 "que": "Tamizaje cognitivo de **30 puntos**; no diagnostica.",
 "clin": "Dominios: orientación temporal (5) y espacial (5), registro (3), atención/cálculo (5), evocación (3), lenguaje (8) y praxia constructiva.\nGuía: 24–30 normal; 19–23 leve; 10–18 moderado; ≤9 grave.\nTras un puntaje bajo: laboratorio (B12, TSH), imagen y evaluación completa.",
 "rec": "La fecha = orientación temporal.",
-"sem": 13
+"sem": 13,
+"hy": [
+"Tamizaje de **30 puntos**; **no diagnostica**.",
+"Guía: **24–30** normal · 19–23 leve · 10–18 moderado · **≤ 9** grave.",
+"Puntaje bajo → pedir **B12, TSH**, imagen y evaluación completa."
+]
 },
 {
 "ficha": true,
@@ -2500,6 +2555,11 @@
 "img": [
 "img/fic-ner-29-19.jpg",
 "img/fic-pm-08-07-39.jpg"
+],
+"hy": [
+"**Bradicinesia** (indispensable) + **temblor de reposo** o **rigidez en rueda dentada**.",
+"No motores tempranos: **hiposmia**, trastorno de conducta del **sueño REM**, estreñimiento.",
+"Tratamiento: **levodopa + carbidopa** · evitar neurolépticos."
 ]
 },
 {
@@ -2515,6 +2575,11 @@
 "img": [
 "img/fic-pm-17-m-i11.jpg",
 "img/fic-pm-17-m-i12.jpg"
+],
+"hy": [
+"De menor a mayor: **letargia → obnubilación → estupor → coma**.",
+"**Estupor**: solo despierta con estímulos **intensos o dolorosos** · coma: no despierta con nada.",
+"El **delirium** no es un nivel de vigilia: es una alteración aguda de la **atención**."
 ]
 },
 {
@@ -2531,6 +2596,11 @@
 "img/fic-pm-33-03-24.jpg",
 "img/fic-pm-33-05-40.jpg",
 "img/fic-pm-33-07-50.jpg"
+],
+"hy": [
+"**ACM izquierda**: hemiplejia **faciobraquial derecha** + **afasia** + mirada desviada **hacia la lesión**.",
+"**ACA**: predomina la **pierna** · **ACP**: **hemianopsia homónima** contralateral.",
+"TC sin contraste para **descartar hemorragia** (puede ser normal al inicio) · trombólisis hasta **4,5 h**."
 ]
 },
 {
@@ -2579,6 +2649,11 @@
 "img": [
 "img/fic-pm-21-21-167.jpg",
 "img/fic-pm-33-08-56.jpg"
+],
+"hy": [
+"La **derecha de la imagen** es el hemisferio **izquierdo** del paciente.",
+"Densidad: **hueso > sangre aguda > parénquima > LCR > grasa > aire**.",
+"Sangre aguda = **blanca** · edema e isquemia = **oscuros** · para epilepsia se prefiere **RM**."
 ]
 },
 {
@@ -2609,7 +2684,12 @@
 "que": "Aumento de la presión intracraneal por masa, edema, hidrocefalia, hemorragia o infección.",
 "clin": "Cefalea **holocraneana progresiva** (matutina, peor con Valsalva), **vómitos en proyectil**, **papiledema**, alteración del sensorio.\nTardío: **tríada de Cushing** (hipertensión + bradicardia + respiración irregular).\nManejo: cabecera a 30°, osmoterapia; **no** punción lumbar con masa.",
 "rec": "Papiledema o somnolencia: TC antes de puncionar.",
-"sem": 15
+"sem": 15,
+"hy": [
+"Cefalea **matutina** que empeora con Valsalva + **vómitos en proyectil** + **papiledema**.",
+"Tardío: **tríada de Cushing** = hipertensión + **bradicardia** + respiración irregular.",
+"Con papiledema o somnolencia: **TC antes de puncionar** · cabecera a 30° y osmoterapia."
+]
 },
 {
 "ficha": true,
@@ -2620,7 +2700,12 @@
 "que": "Inflamación de las meninges por bacterias (neumococo, meningococo, Haemophilus, **Listeria**), virus (**enterovirus**) u hongos/TB (crónica).",
 "clin": "**LCR bacteriano**: neutrófilos, glucosa baja, proteínas altas.\n**Viral**: linfocitos, glucosa normal.\n**Criptocócica**: tinta china positiva (VIH).\nTC antes de la punción si hay papiledema, alteración de conciencia, déficit focal o convulsión.\n**Petequias/púrpura** = meningococo: antibiótico inmediato.",
 "rec": "Listeria: embarazadas, recién nacidos, ancianos, inmunodeprimidos (ampicilina).",
-"sem": 15
+"sem": 15,
+"hy": [
+"LCR **bacteriano**: neutrófilos, **glucosa baja**, proteínas altas · **viral**: linfocitos, glucosa normal.",
+"**Petequias o púrpura** = meningococo → antibiótico **inmediato** · tinta china + = criptococo (VIH).",
+"**Listeria** (embarazadas, neonatos, ancianos, inmunodeprimidos) → agregar **ampicilina**."
+]
 },
 {
 "ficha": true,
@@ -2636,6 +2721,11 @@
 "img/fic-pm-35-m-i5.jpg",
 "img/fic-pm-35-m-i4.jpg",
 "img/fic-pm-35-m-i27.jpg"
+],
+"hy": [
+"Starling: ↑ presión **hidrostática**, ↓ presión **oncótica**, ↑ **permeabilidad**, obstrucción **linfática**.",
+"Renal/nefrótico: **palpebral matutino** · cardiaco: bilateral, en declive, con fóvea · **mixedema**: duro, **sin fóvea**.",
+"Unilateral + dolor + factores trombóticos = **TVP** → eco Doppler · angioedema por IECA = **bradicinina**."
 ]
 },
 {
@@ -2710,6 +2800,11 @@
 "sem": 4,
 "img": [
 "img/fic-teg-21-05-53.jpg"
+],
+"hy": [
+"Niño con placas de alopecia **con descamación** y **pelos rotos a un mismo nivel**.",
+"Diagnóstico: **KOH y cultivo**.",
+"Tratamiento **oral** (griseofulvina o terbinafina) · pelos a distinta altura = tricotilomanía · piel lisa = areata."
 ]
 },
 {
@@ -2728,6 +2823,11 @@
 "img": [
 "img/fic-teg-ssss.jpg",
 "img/fic-teg-ssss2.jpg"
+],
+"hy": [
+"Toxina exfoliativa de *S. aureus* contra la **desmogleína 1**.",
+"Niño **< 5 años** con fiebre + ampollas flácidas + **Nikolsky +**, **sin mucosas**.",
+"Tratamiento: **antiestafilocócico** · si hay mucosas y fármaco, piensa en NET."
 ]
 },
 {
@@ -2743,6 +2843,11 @@
 "img": [
 "img/fic-teg-12-04-181.jpg",
 "img/fic-teg-12-02-154.jpg"
+],
+"hy": [
+"**Terry** (blanca, sin lúnula, banda distal rosada) = **cirrosis** · **coiloniquia** = ferropenia.",
+"**Acropaquia** (pérdida del ángulo de Lovibond) = patología **pulmonar** crónica.",
+"Mancha oscura **sin trauma** que no avanza con el crecimiento → descartar **melanoma**."
 ]
 },
 {
@@ -2758,6 +2863,11 @@
 "img": [
 "img/fic-teg-11-12-60.jpg",
 "img/fic-teg-11-15-71.jpg"
+],
+"hy": [
+"**Androgenética** femenina: adelgazamiento difuso con la **línea frontal conservada**.",
+"**Areata**: placas **lisas** con pelos en **signo de exclamación**.",
+"**Tricotilomanía**: pelos rotos a **distintas** longitudes · tiña: rotos a la **misma** altura y con escama."
 ]
 }
 ]

@@ -16,6 +16,11 @@
 "img": [
 "img/fic-ner-11-13.jpg",
 "img/fic-ner-11-6.jpg"
+],
+"hy": [
+"**Fisura orbitaria superior**: III, IV, V1 y VI · **redondo** = V2 · **oval** = V3 · **espinoso** = arteria meníngea media.",
+"**Agujero yugular**: IX, X y XI · **conducto del hipogloso**: XII · **conducto auditivo interno**: VII y VIII.",
+"Fractura de fosa anterior: **ojos de mapache**, rinorraquia, anosmia · fosa media: **signo de Battle**, otorraquia."
 ]
 },
 {
@@ -54,6 +59,11 @@
 "img": [
 "img/fic-ner-11-5.jpg",
 "img/fic-ner-11-4.jpg"
+],
+"hy": [
+"Línea media de adelante hacia atrás: **quiasma → infundíbulo → cuerpos mamilares → fosa interpeduncular**.",
+"Adenoma hipofisario comprime el quiasma desde abajo → **hemianopsia bitemporal**.",
+"Cuerpos mamilares + déficit de **tiamina** = Wernicke-Korsakoff · el **III** sale por la fosa interpeduncular."
 ]
 },
 {
@@ -110,6 +120,11 @@
 "img": [
 "img/fic-ner-11-4.jpg",
 "img/fic-ner-12-14.jpg"
+],
+"hy": [
+"El **IV** es el único que sale por la cara **dorsal** (y cruza): diplopía al bajar escaleras.",
+"**V** en la cara lateral del puente · **VI** en el surco bulbopontino · **VII y VIII** en el ángulo pontocerebeloso.",
+"**XII** = surco **preolivar** · **IX, X y XI** = surco **retroolivar**."
 ]
 },
 {
@@ -130,6 +145,11 @@
 "img": [
 "img/fic-ner-19-11.jpg",
 "img/fic-ner-19-13.jpg"
+],
+"hy": [
+"**Precentral** = motor · **postcentral** = sensitivo; los separa el **surco central (Rolando)**.",
+"Infarto de cerebral **anterior** → pierna · cerebral **media** → cara y brazo.",
+"**Broca** (frontal): no fluida, comprende · **Wernicke** (temporal): fluida, no comprende."
 ]
 },
 {
@@ -166,6 +186,11 @@
 "img": [
 "img/fic-ner-4-35.jpg",
 "img/fic-ner-4-32.jpg"
+],
+"hy": [
+"Laterales → **agujero interventricular** → III → **acueducto** → IV → Luschka (laterales) y Magendie (medio).",
+"III = **diencéfalo** · acueducto = **mesencéfalo** · IV = entre puente/bulbo y **cerebelo**.",
+"Obstrucción del acueducto → hidrocefalia **no comunicante** (IV normal) · falla de reabsorción → **comunicante**."
 ]
 },
 {
@@ -183,6 +208,11 @@
 "img": [
 "img/fic-ner-5-6.jpg",
 "img/fic-ner-5-10.jpg"
+],
+"hy": [
+"Raíz **dorsal** = sensitiva, con el **ganglio espinal** (cuerpos de las neuronas sensitivas) · raíz **ventral** = motora.",
+"El nervio espinal es **mixto**: nace de la unión de ambas raíces.",
+"Zóster: latente en el **ganglio de la raíz dorsal** → lesiones en su dermatoma."
 ]
 },
 {
@@ -202,6 +232,11 @@
 "img": [
 "img/fic-ner-4-14.jpg",
 "img/fic-ner-4-10.jpg"
+],
+"hy": [
+"De afuera hacia adentro: **dura, aracnoides, pía** · el LCR va en el espacio **subaracnoideo**.",
+"**Epidural**: arteria meníngea media, **biconvexo**, intervalo lúcido · **subdural**: venas puente, **media luna**.",
+"**Hoz** separa los hemisferios · **tienda** separa supra e infratentorial; por su borde se hernia el **uncus** (III par)."
 ]
 },
 {
@@ -222,6 +257,11 @@
 "img": [
 "img/fic-ner-21-9.jpg",
 "img/fic-ner-21-8.jpg"
+],
+"hy": [
+"Une la circulación **anterior** (carótidas internas) con la **posterior** (vertebrales → basilar).",
+"Aneurisma más frecuente: **comunicante anterior** → hemorragia subaracnoidea.",
+"Aneurisma de **comunicante posterior** comprime el **III**: ptosis + midriasis."
 ]
 }
 ]

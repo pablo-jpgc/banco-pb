@@ -40,6 +40,11 @@
 "img": [
 "img/fic-ner-11-16.jpg",
 "img/fic-ner-11-17.jpg"
+],
+"hy": [
+"Mesencéfalo: **III** (fosa interpeduncular) y **IV** (dorsal) · puente: **V** (cara lateral).",
+"Surco bulbopontino: **VI** medial, **VII y VIII** lateral · bulbo: **XII** preolivar, **IX-X-XI** retroolivar.",
+"Par craneal **ipsilateral** + vía larga **contralateral** = síndrome alterno (Weber III, Millard-Gubler VI-VII, Dejerine XII)."
 ]
 },
 {
@@ -2150,6 +2155,11 @@
 "img": [
 "img/fic-ner-27-20.jpg",
 "img/fic-ner-27-23.jpg"
+],
+"hy": [
+"Ambos son **motores puros**: XI → ECM y trapecio · XII → músculos de la lengua.",
+"Lesión del **XII**: la lengua se desvía **hacia el lado lesionado** y se atrofia.",
+"XI sube por el **agujero magno** y sale por el **yugular** · XII sale por el **conducto del hipogloso**."
 ]
 },
 {
@@ -4415,7 +4425,12 @@
 "ubic": "Capilares cerebrales: endotelio con uniones estrechas → lámina basal → pericitos → pies de los astrocitos.\nAusente en los órganos circunventriculares (área postrema, neurohipófisis).",
 "func": "Permite paso de sustancias liposolubles y de glucosa (GLUT1); bloquea la mayoría de proteínas y lipoproteínas.",
 "clin": "Hipertensión grave: ruptura de la BHE y edema vasogénico (PRES).\nInfección o tumor: alteración de la barrera.\nDrogas liposolubles (etanol, heroína, nicotina) la atraviesan con facilidad.",
-"rec": "Orden: Endotelio – lámina Basal – Pericito – pie del Astrocito."
+"rec": "Orden: Endotelio – lámina Basal – Pericito – pie del Astrocito.",
+"hy": [
+"Capas: **endotelio con uniones estrechas** → lámina basal → pericitos → **pies de astrocitos**.",
+"No hay BHE en los **órganos circunventriculares** (área postrema, neurohipófisis).",
+"Pasan los liposolubles y la glucosa por **GLUT1** · su ruptura en HTA grave da edema **vasogénico** (PRES)."
+]
 },
 {
 "ficha": true,
@@ -4433,7 +4448,12 @@
 "func": "Insulina: síntesis de colesterol neuronal y sinaptogénesis. Hormonas tiroideas: mielinización y desarrollo. Vitamina D (calcitriol): neuroprotección y neurotrofinas. BDNF: sube con el ejercicio aeróbico y favorece la neurogénesis.\nEncéfalo: glucosa (GLUT1); en ayuno prolongado, cuerpos cetónicos.",
 "clin": "Hipotiroidismo congénito: discapacidad intelectual.\nCortisol crónico: atrofia hipocampal.\nHipoglucemia: neuroglucopenia con confusión y convulsiones.",
 "rec": "Insulina → colesterol; tiroides → mielina; ejercicio → BDNF.",
-"sem": 14
+"sem": 14,
+"hy": [
+"Insulina → **colesterol** neuronal · tiroides → **mielina** · ejercicio aeróbico → **BDNF**.",
+"**Hipotiroidismo congénito** → discapacidad intelectual · cortisol crónico → **atrofia hipocampal**.",
+"Combustible del encéfalo: **glucosa (GLUT1)**; en ayuno prolongado, **cuerpos cetónicos**."
+]
 },
 {
 "id": "nervi-c01150",
