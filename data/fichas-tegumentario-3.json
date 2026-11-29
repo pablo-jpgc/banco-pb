@@ -1,0 +1,77 @@
+[
+{
+"ficha": true,
+"id": "tf-s15-graves",
+"sis": "tegumentario",
+"sem": 15,
+"tema": "Piel y enfermedades sistémicas",
+"titulo": "Enfermedad de Graves: piel",
+"alt": [
+"graves",
+"mixedema pretibial",
+"hipertiroidismo",
+"enfermedad tiroidea"
+],
+"que": "Hipertiroidismo autoinmune por **anticuerpos estimulantes del receptor de TSH (TRAb/TSI)**. Los mismos anticuerpos activan **fibroblastos** de órbita y piel pretibial → depósito de **glucosaminoglicanos (ácido hialurónico)**.",
+"ubic": "**Piel caliente, húmeda, suave y aterciopelada** (vasodilatación + hiperhidrosis), eritema palmar, **onicólisis de Plummer** (4.º dedo), pelo fino y alopecia difusa.\n**Mixedema pretibial** (dermopatía tiroidea): placas/nódulos **cara anterior de piernas**, color piel-amarillo-marrón, **piel de naranja**, no deja fóvea.\n**Acropaquia tiroidea**: dedos en palillo de tambor + reacción perióstica.",
+"func": "TRAb → estimulan TSH-R en tirocitos (↑T3/T4) y en fibroblastos → GAG que atrapan agua. Por eso la **tríada de Graves** = **oftalmopatía + dermopatía + acropaquia**.",
+"clin": "Dermopatía casi siempre **con oftalmopatía** (exoftalmos), suele aparecer después. Tratamiento local: **corticoide tópico oclusivo / intralesional**. El hipertiroidismo se trata con metimazol, yodo radiactivo o cirugía (no revierte la dermopatía).",
+"rec": "Graves = **piel caliente y húmeda**; hipotiroidismo = **piel fría, seca y áspera** (mixedema generalizado, con fóvea no). Mixedema **pretibial = Graves** (no hipotiroidismo).",
+"hy": [
+"**Mixedema pretibial = Graves** (por TRAb), no hipotiroidismo: piel de naranja en cara anterior de piernas, sin fóvea.",
+"Tríada: **oftalmopatía + dermopatía + acropaquia**.",
+"Hiper: piel caliente/húmeda, onicólisis de Plummer · Hipo: fría, seca, carotenodermia, cola de cejas (signo de Hertoghe)."
+]
+},
+{
+"ficha": true,
+"id": "tf-s15-les",
+"sis": "tegumentario",
+"sem": 15,
+"tema": "Piel y enfermedades sistémicas",
+"titulo": "Lupus eritematoso sistémico: piel",
+"alt": [
+"lupus",
+"les",
+"eritema malar",
+"lupus cutaneo",
+"lupus eritematoso"
+],
+"que": "Enfermedad autoinmune multisistémica (mujer joven) con **ANA**, **anti-dsDNA** y **anti-Sm** (específicos). La piel es el **2.º órgano más afectado**; la **fotosensibilidad** (UV-B) desencadena lesiones.",
+"ubic": "**Lupus cutáneo agudo**: **eritema malar en alas de mariposa** que **respeta los surcos nasogenianos**, fotosensible, no deja cicatriz.\n**Subagudo**: placas anulares/psoriasiformes en zonas fotoexpuestas (anti-Ro), sin cicatriz.\n**Crónico/discoide**: placas eritematosas con **escama adherente, tapones foliculares**, atrofia, **cicatriz y alopecia cicatricial**, hipo/hiperpigmentación.\nOtros: **úlceras orales indoloras**, alopecia no cicatricial, vasculitis, Raynaud, livedo.",
+"func": "Fallo en la eliminación de cuerpos apoptóticos (UV → apoptosis de queratinocitos) → autoantígenos → inmunocomplejos. Histología: **dermatitis de interfase** (degeneración vacuolar de la basal). **IFD: banda lúpica** (IgG/IgM/C3 granular en la unión dermoepidérmica).",
+"clin": "Criterios: eritema malar, discoide, fotosensibilidad y úlceras orales son criterios cutáneos. Solo ~5–10 % del discoide progresa a LES. Tratamiento: **fotoprotección**, corticoide tópico, **hidroxicloroquina** (antipalúdico, control oftalmológico).",
+"rec": "Mariposa que **respeta el surco nasogeniano** = LES; si lo toca, piensa en dermatitis seborreica/rosácea. Discoide = **cicatriz**; agudo = **sin cicatriz**.",
+"hy": [
+"Eritema malar **respeta surcos nasogenianos** y no deja cicatriz; el **discoide deja cicatriz y alopecia cicatricial**.",
+"Específicos: **anti-dsDNA** (actividad renal) y **anti-Sm**; subagudo y lupus neonatal = **anti-Ro**.",
+"Histología: **dermatitis de interfase**; IFD: **banda lúpica** en la unión dermoepidérmica.",
+"Tratamiento base: fotoprotección + **hidroxicloroquina**."
+]
+},
+{
+"ficha": true,
+"id": "tf-s15-cushing",
+"sis": "tegumentario",
+"sem": 15,
+"tema": "Piel y enfermedades sistémicas",
+"titulo": "Síndrome de Cushing: piel",
+"alt": [
+"cushing",
+"hipercortisolismo",
+"glandulas suprarrenales",
+"cushing y addison"
+],
+"que": "Exceso crónico de **glucocorticoides** (la causa más común es **iatrogénica**; endógena: adenoma hipofisario = enfermedad de Cushing). El cortisol **inhibe fibroblastos y síntesis de colágeno** → piel atrófica y frágil.",
+"ubic": "**Estrías rojo-vinosas anchas (>1 cm)** en abdomen, flancos, muslos, mamas.\n**Facies de luna llena**, plétora facial, **giba de búfalo** (dorsocervical), **obesidad central** con extremidades delgadas.\n**Piel fina y atrófica**, **equimosis fáciles**, mala cicatrización, **acné esteroideo** (monomorfo, sin comedones), hirsutismo, **acantosis nigricans**, infecciones (tiña versicolor, candidiasis).",
+"func": "Cortisol ↓ colágeno y proliferación de fibroblastos → atrofia y rotura dérmica (estrías). Fragilidad capilar → equimosis. Redistribución de grasa por insulina/cortisol. Si es ACTH-dependiente, la ACTH estimula MC1R → **hiperpigmentación**.",
+"clin": "Tamizaje: **cortisol libre urinario 24 h**, cortisol salival nocturno o **supresión con 1 mg de dexametasona**. Luego ACTH para ubicar origen. Diferenciar de **Addison**: hiperpigmentación de pliegues, mucosas y cicatrices por ↑ACTH (sin estrías).",
+"rec": "Cushing: **estrías violáceas anchas + equimosis + piel fina**. Addison: **piel bronceada** (↑ACTH/MSH). Acné por corticoides = **monomorfo, sin comedones**.",
+"hy": [
+"Estrías **rojo-vinosas, anchas (>1 cm)** = Cushing (las de embarazo/obesidad son finas y blanquecinas con el tiempo).",
+"Mecanismo: cortisol **inhibe fibroblastos y colágeno** → atrofia, equimosis, mala cicatrización.",
+"Causa más frecuente: **iatrogénica** (corticoides). Endógena más común: adenoma hipofisario (enfermedad de Cushing).",
+"Addison vs Cushing: hiperpigmentación (↑ACTH) en pliegues y mucosas = Addison."
+]
+}
+]

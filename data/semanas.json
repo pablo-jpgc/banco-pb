@@ -1,6 +1,6 @@
 [
 {"semanas":true,"sis":"tegumentario","nota":"Semanas según actividades y lecturas del Drive (Tegumentario 2026). S11 deducida.",
- "lista":{"1":"Histología y embriología de la piel","2":"Anexos: pelo y uñas","3":"Glándulas cutáneas y acné","4":"Cicatrización, quemaduras y úlceras","5":"Sistema pigmentario y fotoprotección","6":"Inmunidad cutánea e infecciones virales y sarna","7":"Infecciones bacterianas, micóticas y sífilis","8":"Examen parcial","9":"Enfermedades papuloescamosas","10":"Enfermedades eccematosas","11":"Ampollares y piel en enfermedades sistémicas","12":"Neoplasias benignas de la piel","13":"Neoplasias malignas de la piel","14":"Emergencias en dermatología"},
+ "lista":{"1":"Histología y embriología de la piel","2":"Anexos: pelo y uñas","3":"Glándulas cutáneas y acné","4":"Cicatrización, quemaduras y úlceras","5":"Sistema pigmentario y fotoprotección","6":"Inmunidad cutánea e infecciones virales y sarna","7":"Infecciones bacterianas, micóticas y sífilis","8":"Examen parcial","9":"Enfermedades papuloescamosas","10":"Enfermedades eccematosas","11":"Enfermedades ampollares","12":"Neoplasias benignas de la piel","13":"Neoplasias malignas de la piel","14":"Emergencias en dermatología","15":"Piel en enfermedades sistémicas: Graves, LES y Cushing"},
  "map":{"Estratos":1,"Células de Langerhans":1,"Vitamina D":1,"Receptores":1,"Barrera cutánea":1,"Embriología de la piel":1,"Estrato basal":1,"Corpúsculo de Meissner":1,"Queratinización":1,"Células de Merkel":1,
   "Pelo y alopecias":2,"Folículo piloso":2,"Alopecias":2,"Uña":2,"Uñas":2,"Ciclo del pelo":2,
   "Glándulas":3,"Glándulas sudoríparas":3,"Acné":3,"Glándula sudorípara apocrina":3,"Glándula sebácea":3,"Sudor ecrino":3,"Glándula sudorípara ecrina":3,
@@ -10,7 +10,7 @@
   "Sífilis":7,"Dermatofitos y tiñas":7,"Impétigo":7,"Síndrome de piel escaldada":7,"Dermatofitos":7,
   "Psoriasis":9,"Liquen plano":9,"Dermatitis seborreica y pitiriasis rosada":9,
   "Dermatitis atópica":10,"Dermatitis de contacto":10,"Dermatitis alérgica de contacto":10,
-  "Unión dermoepidérmica":11,"Enfermedades ampollares":11,"Pénfigos":11,"Pénfigo vulgar":11,"Penfigoide ampolloso":11,"Acantosis nigricans":11,"Lupus cutáneo":11,"Piel y enfermedades sistémicas":11,
+  "Unión dermoepidérmica":11,"Enfermedades ampollares":11,"Pénfigos":11,"Pénfigo vulgar":11,"Penfigoide ampolloso":11,"Acantosis nigricans":15,"Lupus cutáneo":15,"Piel y enfermedades sistémicas":15,
   "Nevus melanocíticos":12,"Nevus melanocítico":12,"Hemangioma infantil":12,"Queratosis seborreica":12,"Hemangiomas":12,
   "Carcinomas":13,"Melanoma":13,"Carcinoma espinocelular":13,"Carcinoma basocelular":13,"Queratosis actínica":13,
   "Stevens-Johnson y NET":14,"Síndrome de Stevens-Johnson y NET":14,"Urticaria y angioedema":14,"Urticaria":14}},

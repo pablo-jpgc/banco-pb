@@ -1,0 +1,239 @@
+[
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o10a",
+"sis": "nervioso",
+"tema": "Ojo y oído",
+"fase": "post",
+"name": "Fondo de ojo (maqueta)",
+"img": "maq/o10a.jpg",
+"marks": [
+{
+"x": 0.489,
+"y": 0.404,
+"name": "Papila óptica",
+"alt": [
+"disco optico",
+"papila"
+],
+"nota": "Punto ciego: salida del nervio óptico y entrada de la arteria central de la retina."
+},
+{
+"x": 0.5,
+"y": 0.608,
+"name": "Mácula lútea",
+"alt": [
+"macula",
+"fovea",
+"macula lutea"
+],
+"nota": "Zona de la visión central; temporal a la papila."
+},
+{
+"x": 0.764,
+"y": 0.59,
+"name": "Vasos retinianos nasales",
+"alt": [
+"vasos retinales nasales",
+"vasos retinianos"
+]
+},
+{
+"x": 0.686,
+"y": 0.645,
+"name": "Vasos retinianos inferiores",
+"alt": [
+"vasos retinales inferiores"
+]
+},
+{
+"x": 0.518,
+"y": 0.843,
+"name": "Retina",
+"nota": "Capa fotosensible que capta la luz."
+}
+]
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o10b",
+"sis": "nervioso",
+"tema": "Base del cráneo y tronco",
+"fase": "post",
+"name": "Encéfalo · cara inferior con bulbo",
+"img": "maq/o10b.jpg",
+"marks": [
+{
+"x": 0.539,
+"y": 0.16,
+"name": "Bulbo olfatorio"
+},
+{
+"x": 0.543,
+"y": 0.298,
+"name": "Tracto olfatorio"
+},
+{
+"x": 0.29,
+"y": 0.228,
+"name": "Lóbulo frontal",
+"alt": [
+"frontal"
+]
+},
+{
+"x": 0.43,
+"y": 0.488,
+"name": "Puente",
+"alt": [
+"protuberancia",
+"puente de varolio"
+]
+},
+{
+"x": 0.497,
+"y": 0.491,
+"name": "Nervio abducens (VI)",
+"alt": [
+"abducens",
+"motor ocular externo",
+"vi par"
+]
+},
+{
+"x": 0.536,
+"y": 0.54,
+"name": "Nervio glosofaríngeo (IX)",
+"alt": [
+"glosofaringeo",
+"ix par"
+]
+},
+{
+"x": 0.475,
+"y": 0.59,
+"name": "Pirámide bulbar",
+"alt": [
+"piramide",
+"piramides bulbares"
+]
+},
+{
+"x": 0.52,
+"y": 0.634,
+"name": "Oliva bulbar",
+"alt": [
+"oliva"
+]
+},
+{
+"x": 0.47,
+"y": 0.795,
+"name": "Bulbo raquídeo",
+"alt": [
+"bulbo",
+"medula oblongada"
+]
+},
+{
+"x": 0.583,
+"y": 0.874,
+"name": "Hemisferio cerebeloso",
+"alt": [
+"cerebelo",
+"hemisferio cerebelar"
+]
+}
+]
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o25a",
+"sis": "nervioso",
+"tema": "Base del cráneo y tronco",
+"fase": "post",
+"name": "Tronco encefálico · vista posterior (colículos)",
+"img": "maq/o25a.jpg",
+"marks": [
+{
+"x": 0.78,
+"y": 0.346,
+"name": "Colículo superior",
+"alt": [
+"coliculo superior",
+"tuberculo cuadrigemino superior"
+],
+"nota": "Reflejos visuales y mirada vertical; nivel del núcleo del III."
+},
+{
+"x": 0.753,
+"y": 0.404,
+"name": "Colículo inferior",
+"alt": [
+"coliculo inferior",
+"tuberculo cuadrigemino inferior"
+],
+"nota": "Relevo de la vía auditiva; justo debajo sale el IV par."
+}
+]
+},
+{
+"maqueta": true,
+"demo": true,
+"id": "maq-o25b",
+"sis": "nervioso",
+"tema": "Base del cráneo y tronco",
+"fase": "post",
+"name": "Tronco encefálico · cara anterior",
+"img": "maq/o25b.jpg",
+"marks": [
+{
+"x": 0.54,
+"y": 0.07,
+"name": "Quiasma óptico",
+"alt": [
+"quiasma"
+]
+},
+{
+"x": 0.665,
+"y": 0.195,
+"name": "Tracto óptico",
+"alt": [
+"tractos opticos",
+"cintilla optica"
+]
+},
+{
+"x": 0.41,
+"y": 0.27,
+"name": "Pedúnculo cerebral",
+"alt": [
+"pedunculo cerebral",
+"pedunculos cerebrales"
+]
+},
+{
+"x": 0.56,
+"y": 0.334,
+"name": "Fosa interpeduncular",
+"alt": [
+"fosa interpeduncular"
+],
+"nota": "Origen aparente del III par."
+},
+{
+"x": 0.84,
+"y": 0.415,
+"name": "Nervio trigémino (V)",
+"alt": [
+"trigemino",
+"v par"
+]
+}
+]
+}
+]

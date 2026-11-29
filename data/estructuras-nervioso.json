@@ -1,0 +1,649 @@
+[
+{
+"estructuras": true,
+"sis": "nervioso",
+"map": {
+"Acueducto de Silvio": {
+"f": "Comunica el III con el IV ventrículo; atraviesa el mesencéfalo.",
+"l": "Su estenosis da hidrocefalia no comunicante (III y laterales dilatados, IV normal): cefalea, vómitos, papiledema; en lactantes macrocefalia y ojos en sol poniente."
+},
+"Agujero de Luschka": {
+"f": "Aperturas laterales del IV ventrículo: drenan LCR al espacio subaracnoideo (cisterna pontocerebelosa).",
+"l": "Obstrucción (junto con Magendie, p. ej. Dandy-Walker) → hidrocefalia obstructiva con IV ventrículo dilatado."
+},
+"Agujero de Magendie": {
+"f": "Apertura media del IV ventrículo hacia la cisterna magna.",
+"l": "Atresia (Dandy-Walker) → IV ventrículo quístico, hidrocefalia, ataxia."
+},
+"Agujero de Monro": {
+"f": "Agujero interventricular: une cada ventrículo lateral con el III.",
+"l": "Obstrucción (quiste coloide) → hidrocefalia de ese ventrículo lateral; cefalea posicional, incluso muerte súbita."
+},
+"Agujero magno": {
+"f": "Pasa el bulbo/médula, arterias vertebrales y espinales, raíz espinal del XI.",
+"l": "Herniación amigdalina por aquí → compresión bulbar: paro respiratorio, bradicardia, coma (Chiari)."
+},
+"Agujero oval": {
+"f": "Pasa V3 (nervio mandibular) y la arteria meníngea accesoria.",
+"l": "Lesión de V3: anestesia del mentón y labio inferior, debilidad de masticadores (mandíbula se desvía al lado lesionado)."
+},
+"Agujero rasgado anterior": {
+"f": "Cerrado por cartílago en vida; la carótida interna pasa por encima (desde el conducto carotídeo); nervio petroso mayor.",
+"l": "Fractura de base media puede lesionar la carótida (fístula carótido-cavernosa: exoftalmos pulsátil)."
+},
+"Agujero rasgado posterior": {
+"f": "Foramen yugular: pasan IX, X, XI y la vena yugular interna.",
+"l": "Síndrome del foramen yugular (Vernet): disfagia, disfonía, pérdida del gusto 1/3 posterior, debilidad del ECM y trapecio."
+},
+"Agujero redondo mayor": {
+"f": "Foramen redondo: pasa V2 (nervio maxilar).",
+"l": "Lesión de V2: anestesia de mejilla, labio superior, ala nasal y dientes superiores."
+},
+"Agujero redondo menor (espinoso)": {
+"f": "Foramen espinoso: pasa la arteria meníngea media.",
+"l": "Fractura temporal (pterion) rompe la meníngea media → hematoma epidural: intervalo lúcido, midriasis ipsilateral."
+},
+"Ala mayor del esfenoides": {
+"f": "Forma parte de la fosa craneal media y de la pared lateral de la órbita; contiene forámenes redondo, oval y espinoso.",
+"l": "Fracturas aquí comprometen V2/V3 y la meníngea media."
+},
+"Ala menor del esfenoides": {
+"f": "Límite entre fosa craneal anterior y media; contiene el conducto óptico.",
+"l": "Fractura → lesión del nervio óptico: ceguera monocular, defecto pupilar aferente."
+},
+"Amígdala cerebelosa": {
+"f": "Parte inferior del lóbulo posterior del cerebelo, junto al agujero magno.",
+"l": "Herniación amigdalina (Chiari, HTE) → compresión del bulbo: apnea, bradicardia, muerte."
+},
+"Anillo timpánico": {
+"f": "Anillo óseo donde se fija la membrana timpánica.",
+"l": "Su lesión acompaña perforaciones/fracturas: hipoacusia de conducción."
+},
+"Apófisis clinoides anterior": {
+"f": "Proyección del ala menor; inserción del tentorio; relación con carótida interna y II par.",
+"l": "Aneurismas paraclinoideos comprimen el nervio óptico: déficit visual."
+},
+"Apófisis crista galli": {
+"f": "Inserción anterior de la hoz del cerebro.",
+"l": "Fractura de fosa anterior → rinorraquia, anosmia, ojos de mapache."
+},
+"Apófisis espinosa": {
+"f": "Inserción de ligamentos y músculos posteriores; palpable en la línea media.",
+"l": "Fractura (p. ej. C7) suele ser estable; sirve de referencia para punción lumbar."
+},
+"Apófisis lateral del martillo": {
+"f": "Relieve del martillo visible en la otoscopia (marca el pliegue de la pars flácida).",
+"l": "Su pérdida de visibilidad indica abombamiento timpánico (otitis media)."
+},
+"Apófisis transversa": {
+"f": "Inserción muscular; en cervicales tiene el agujero transverso (arteria vertebral).",
+"l": "Fractura cervical puede lesionar la arteria vertebral → isquemia posterior."
+},
+"Arteria basilar": {
+"f": "Une ambas vertebrales; irriga puente, cerebelo (AICA, SCA) y termina en las cerebrales posteriores.",
+"l": "Oclusión → síndrome de enclaustramiento (locked-in): cuadriplejia y anartria con conciencia y movimientos verticales oculares conservados."
+},
+"Arteria carótida interna": {
+"f": "Irriga los 2/3 anteriores del hemisferio (ACA, ACM) y el ojo (oftálmica).",
+"l": "Oclusión → hemiplejia y hemianestesia contralaterales, afasia (hemisferio dominante), amaurosis fugax."
+},
+"Arteria cerebelosa anteroinferior": {
+"f": "AICA: rama de la basilar; irriga puente lateral, cerebelo anterior y da la laberíntica.",
+"l": "Síndrome pontino lateral: parálisis facial periférica, sordera y vértigo ipsilaterales, ataxia, pérdida dolor/temperatura cruzada."
+},
+"Arteria cerebelosa posteroinferior": {
+"f": "PICA: rama de la vertebral; irriga bulbo lateral y cerebelo inferior.",
+"l": "Síndrome de Wallenberg: disfagia, disfonía, Horner ipsilateral, vértigo, ataxia; dolor/temperatura cara ipsi y cuerpo contra."
+},
+"Arteria cerebelosa superior": {
+"f": "Rama distal de la basilar; irriga cara superior del cerebelo y mesencéfalo dorsal.",
+"l": "Infarto → ataxia ipsilateral, disartria; vecina del III y IV par."
+},
+"Arteria cerebral posterior": {
+"f": "Rama terminal de la basilar; irriga lóbulo occipital, temporal inferior y tálamo.",
+"l": "Hemianopsia homónima contralateral con respeto macular; alexia sin agrafia; síndrome talámico."
+},
+"Arteria comunicante posterior": {
+"f": "Une carótida interna con cerebral posterior (polígono de Willis).",
+"l": "Su aneurisma comprime el III par: ptosis, midriasis, ojo abajo y afuera (pupila afectada primero)."
+},
+"Arteria espinal anterior": {
+"f": "Irriga los 2/3 anteriores de la médula (astas anteriores, corticoespinal, espinotalámico).",
+"l": "Síndrome medular anterior: paraplejia, pérdida de dolor/temperatura, propiocepción y vibración conservadas."
+},
+"Arteria laberíntica": {
+"f": "Rama de la AICA; irriga el oído interno.",
+"l": "Oclusión → sordera súbita y vértigo ipsilaterales."
+},
+"Arterias espinales posteriores": {
+"f": "Irrigan el 1/3 posterior de la médula (cordones posteriores).",
+"l": "Pérdida de propiocepción, vibración y tacto fino; Romberg positivo."
+},
+"Arterias vertebrales": {
+"f": "Ramas de la subclavia; pasan por agujeros transversos y el magno; forman la basilar; dan PICA y espinales.",
+"l": "Disección/oclusión → infarto bulbar lateral (Wallenberg), vértigo, ataxia; robo de la subclavia."
+},
+"Articulación incudomaleolar": {
+"f": "Une martillo y yunque: transmite la vibración del tímpano.",
+"l": "Luxación por trauma → hipoacusia de conducción (Rinne negativo, Weber al lado afectado)."
+},
+"Asta anterior": {
+"f": "Somas de motoneuronas α y γ: salida motora somática.",
+"l": "Signos de motoneurona inferior: parálisis flácida, atrofia, fasciculaciones, hiporreflexia (polio, ELA)."
+},
+"Asta frontal (cuerno anterior)": {
+"f": "Parte anterior del ventrículo lateral, en el lóbulo frontal; lateral a ella la cabeza del caudado.",
+"l": "Su dilatación aparece en hidrocefalia; en Huntington se ensancha por atrofia del caudado."
+},
+"Asta lateral": {
+"f": "Neuronas preganglionares simpáticas (T1–L2).",
+"l": "Lesión T1 → síndrome de Horner (ptosis, miosis, anhidrosis); pérdida de control vasomotor."
+},
+"Asta occipital (cuerno posterior)": {
+"f": "Prolongación posterior del ventrículo lateral en el lóbulo occipital.",
+"l": "Se dilata en hidrocefalia (colpocefalia)."
+},
+"Asta posterior": {
+"f": "Recibe aferencias sensitivas (dolor, temperatura) de la raíz dorsal.",
+"l": "Pérdida sensitiva segmentaria del mismo lado; dolor neuropático."
+},
+"Asta temporal (cuerno inferior)": {
+"f": "Ventrículo lateral en el lóbulo temporal; su pared medial es el hipocampo.",
+"l": "Su dilatación precoz es signo de hidrocefalia; atrofia hipocampal (Alzheimer) la agranda."
+},
+"Axón": {
+"f": "Conduce el potencial de acción desde el soma hasta la placa motora.",
+"l": "Axonotmesis/neuropatía → debilidad, atrofia y pérdida de reflejos (signos de MNI)."
+},
+"Bulbo olfatorio": {
+"f": "Recibe los axones del I par (atraviesan la lámina cribosa) y forma el tracto olfatorio.",
+"l": "Anosmia (trauma de fosa anterior, meningioma del surco olfatorio, Kallmann).",
+"o": "Origen real: Neuronas olfatorias de la mucosa nasal → células mitrales del bulbo. Origen aparente: Bulbo olfatorio (lámina cribosa)."
+},
+"Bulbo raquídeo": {
+"f": "Centros cardiorrespiratorios; núcleos IX–XII; decusación piramidal y lemniscal.",
+"l": "Wallenberg (lateral) o síndrome bulbar medial: hemiplejia contralateral + lengua desviada al lado lesionado; paro respiratorio."
+},
+"Cabeza del martillo": {
+"f": "Parte superior del martillo, en el ático; articula con el yunque.",
+"l": "Colesteatoma del ático la erosiona → hipoacusia conductiva."
+},
+"Carilla articular": {
+"f": "Forma las articulaciones cigapofisarias entre vértebras.",
+"l": "Artrosis facetaria → dolor lumbar/cervical y estenosis foraminal con radiculopatía."
+},
+"Cerebelo": {
+"f": "Coordina movimiento, equilibrio y tono (ipsilateral).",
+"l": "Ataxia ipsilateral, dismetría, disdiadococinesia, temblor intencional, nistagmo, marcha atáxica (Romberg negativo)."
+},
+"Claustro": {
+"f": "Lámina de sustancia gris entre cápsula externa y extrema; integra información multisensorial.",
+"l": "Lesión aislada rara; participa en la conciencia/atención."
+},
+"Comisura blanca anterior": {
+"f": "Lugar donde decusan las fibras del espinotalámico (dolor y temperatura).",
+"l": "Siringomielia → pérdida de dolor y temperatura en capa/esclavina bilateral con tacto conservado."
+},
+"Conducto auditivo interno": {
+"f": "Pasan VII, VIII y la arteria laberíntica.",
+"l": "Schwannoma vestibular → hipoacusia neurosensorial, tinnitus, vértigo; luego parálisis facial y V par."
+},
+"Conducto del hipogloso (cóndilo)": {
+"f": "Pasa el XII par.",
+"l": "Lengua desviada hacia el lado lesionado, atrofia y fasciculaciones."
+},
+"Conducto óptico": {
+"f": "Pasan el nervio óptico (II) y la arteria oftálmica.",
+"l": "Ceguera monocular ipsilateral y defecto pupilar aferente (Marcus Gunn)."
+},
+"Coroides": {
+"f": "Capa vascular del ojo: nutre la retina externa (fotorreceptores).",
+"l": "Coroiditis/desprendimiento → pérdida visual; melanoma coroideo es el tumor ocular primario más común del adulto."
+},
+"Cresta occipital interna": {
+"f": "Inserción de la hoz del cerebelo; aloja el seno occipital.",
+"l": "Referencia anatómica; fractura occipital puede lesionar senos venosos."
+},
+"Cristalino": {
+"f": "Lente biconvexa que acomoda para enfocar de cerca.",
+"l": "Catarata (visión borrosa, pérdida del reflejo rojo); luxación en Marfan (arriba-afuera)."
+},
+"Cuarto ventrículo": {
+"f": "Cavidad entre puente/bulbo y cerebelo; su piso tiene núcleos de pares craneales.",
+"l": "Obstrucción → hidrocefalia; meduloblastoma/ependimoma en niños: ataxia, vómitos, HTE."
+},
+"Cuerpo calloso": {
+"f": "Gran comisura que comunica ambos hemisferios.",
+"l": "Síndrome de desconexión callosa: apraxia y anomia táctil izquierdas; afectado en EM y en agenesia."
+},
+"Cuerpo ciliar": {
+"f": "Produce el humor acuoso y contiene el músculo ciliar (acomodación, parasimpático – III).",
+"l": "Lesión del III o atropina → pérdida de la acomodación (cicloplejia); glaucoma si altera el drenaje."
+},
+"Cuerpo del cuerpo calloso": {
+"f": "Porción central del cuerpo calloso; conecta áreas frontoparietales.",
+"l": "Lesión → desconexión interhemisférica (apraxia de la mano izquierda)."
+},
+"Cuerpo del ventrículo lateral": {
+"f": "Porción central del ventrículo lateral; produce LCR (plexo coroideo).",
+"l": "Dilatado en hidrocefalia."
+},
+"Cuerpos mamilares": {
+"f": "Parte del hipotálamo y del circuito de Papez: memoria.",
+"l": "Wernicke-Korsakoff (déficit de B1): confusión, oftalmoplejia, ataxia, amnesia anterógrada y confabulación."
+},
+"Cápsula externa": {
+"f": "Sustancia blanca entre putamen y claustro.",
+"l": "Hemorragias hipertensivas putaminales pueden extenderse aquí."
+},
+"Cápsula interna": {
+"f": "Pasan las vías corticoespinal, corticobulbar y tálamo-corticales.",
+"l": "Infarto lacunar (lenticuloestriadas) → hemiplejia pura contralateral de cara, brazo y pierna."
+},
+"Córnea": {
+"f": "Superficie transparente; principal poder refractivo; inervada por V1 (reflejo corneal).",
+"l": "Úlcera corneal; abolición del reflejo corneal si lesión de V1 (aferencia) o VII (eferencia)."
+},
+"Esclera": {
+"f": "Capa fibrosa externa que protege y da forma al globo ocular.",
+"l": "Escleritis (dolor intenso, se asocia a artritis reumatoide); esclera azul en osteogénesis imperfecta."
+},
+"Esplenio del cuerpo calloso": {
+"f": "Porción posterior del cuerpo calloso: conecta áreas occipitales (visuales).",
+"l": "Lesión + ACP izquierda → alexia sin agrafia."
+},
+"Esternocleidomastoideo": {
+"f": "Gira la cabeza al lado contrario y flexiona el cuello; inervado por el XI.",
+"l": "Lesión del XI → debilidad para girar la cabeza al lado opuesto; tortícolis si contractura."
+},
+"Fascículo cuneiforme": {
+"f": "Cordón posterior lateral: propiocepción, vibración y tacto fino del miembro superior (sobre T6).",
+"l": "Pérdida de propiocepción y vibración ipsilateral en el brazo."
+},
+"Fascículo grácil": {
+"f": "Cordón posterior medial: propiocepción, vibración y tacto fino del miembro inferior (bajo T6).",
+"l": "Ataxia sensitiva, Romberg positivo (tabes dorsal, déficit de B12)."
+},
+"Fibras zonulares": {
+"f": "Ligamento suspensorio: sostiene el cristalino y transmite la tensión del cuerpo ciliar.",
+"l": "Su rotura (Marfan, homocistinuria, trauma) → luxación del cristalino."
+},
+"Fórnix": {
+"f": "Vía eferente del hipocampo hacia los cuerpos mamilares (circuito de Papez).",
+"l": "Lesión bilateral → amnesia anterógrada."
+},
+"Ganglio de la raíz dorsal": {
+"f": "Somas de las neuronas sensitivas primarias (pseudounipolares).",
+"l": "Ganglionopatía (herpes zóster latente aquí): dolor y vesículas en un dermatoma."
+},
+"Gastrocnemio (gemelo)": {
+"f": "Flexión plantar; su tendón es el aquíleo (reflejo S1–S2).",
+"l": "Radiculopatía S1 → reflejo aquíleo disminuido y debilidad para pararse de puntas."
+},
+"Giro del cíngulo": {
+"f": "Parte del sistema límbico: emoción, motivación y atención.",
+"l": "Lesión → apatía, mutismo acinético; herniación subfalcina lo desplaza bajo la hoz."
+},
+"Globo pálido externo": {
+"f": "Vía indirecta de los núcleos basales (inhibe al subtálamo).",
+"l": "Alteraciones del movimiento (hipercinesias/hipocinesias)."
+},
+"Globo pálido interno": {
+"f": "Salida principal de los núcleos basales hacia el tálamo (inhibitoria).",
+"l": "Diana de estimulación cerebral profunda en Parkinson; lesión → distonía."
+},
+"Glándula parótida": {
+"f": "Glándula salival serosa; inervación secretora por IX (ganglio ótico); la atraviesa el VII.",
+"l": "Tumor o cirugía parotídea → parálisis facial periférica; Frey tras parotidectomía."
+},
+"Glándula pineal": {
+"f": "Secreta melatonina (ritmo circadiano).",
+"l": "Pinealoma comprime el techo del mesencéfalo → síndrome de Parinaud (parálisis de la mirada vertical) e hidrocefalia."
+},
+"Hendidura esfenoidal": {
+"f": "Fisura orbitaria superior: pasan III, IV, V1 y VI, y la vena oftálmica superior.",
+"l": "Síndrome de la fisura orbitaria superior: oftalmoplejia completa, ptosis y anestesia de la frente."
+},
+"Hipotálamo": {
+"f": "Control de temperatura, hambre, sed, sueño y eje hipófisis (ADH, oxitocina, liberadoras).",
+"l": "Diabetes insípida, alteración de la temperatura, obesidad o caquexia, trastornos del sueño."
+},
+"Hipófisis": {
+"f": "Glándula endocrina maestra (adenohipófisis y neurohipófisis), en la silla turca.",
+"l": "Adenoma → hemianopsia bitemporal por compresión del quiasma, hiper o hipopituitarismo."
+},
+"Humor vítreo": {
+"f": "Gel transparente que mantiene la forma del globo y deja pasar la luz.",
+"l": "Hemorragia vítrea (diabetes) → pérdida visual súbita; miodesopsias."
+},
+"Iris": {
+"f": "Regula la pupila: esfínter (parasimpático, III) y dilatador (simpático).",
+"l": "Lesión del III → midriasis; Horner → miosis."
+},
+"Ligamento suspensorio (fibras zonulares)": {
+"f": "Sostiene el cristalino; al contraerse el músculo ciliar se relaja y el cristalino se abomba (visión cercana).",
+"l": "Rotura → subluxación del cristalino (Marfan)."
+},
+"Lámina": {
+"f": "Parte del arco vertebral entre pedículo y apófisis espinosa; techo del canal.",
+"l": "Se reseca en la laminectomía para descomprimir la médula/raíces."
+},
+"Lámina cribosa del etmoides": {
+"f": "Pasan los filetes del nervio olfatorio (I).",
+"l": "Fractura → anosmia y rinorraquia (fístula de LCR), riesgo de meningitis."
+},
+"Manubrio del martillo": {
+"f": "Se inserta en la membrana timpánica; transmite su vibración.",
+"l": "Referencia otoscópica; retraído en disfunción tubárica."
+},
+"Membrana timpánica": {
+"f": "Transforma ondas sonoras en vibración mecánica (oído medio).",
+"l": "Perforación → hipoacusia conductiva, otorrea."
+},
+"Mesencéfalo": {
+"f": "Contiene núcleos III y IV, sustancia negra, núcleo rojo y colículos.",
+"l": "Síndrome de Weber: III par ipsilateral + hemiplejia contralateral; Parkinson por sustancia negra."
+},
+"Mácula": {
+"f": "Zona de mayor agudeza visual central (fóvea, conos).",
+"l": "Degeneración macular → pérdida de la visión central; mancha rojo cereza en oclusión de la arteria central."
+},
+"Músculo recto lateral": {
+"f": "Abducción del ojo; inervado por el VI par.",
+"l": "Parálisis del VI: ojo desviado hacia adentro (endotropia), diplopía horizontal que empeora de lejos."
+},
+"Músculo recto medial": {
+"f": "Aducción del ojo; inervado por el III par.",
+"l": "Parálisis del III: ojo abajo y afuera; oftalmoplejia internuclear si lesión del FLM."
+},
+"Músculo recto superior": {
+"f": "Elevación del ojo (sobre todo en abducción); inervado por el III.",
+"l": "Parálisis del III → no eleva el ojo, diplopía vertical."
+},
+"Nervio abducens (VI)": {
+"f": "Inerva el recto lateral (abducción). Sale del surco bulbopontino.",
+"l": "Endotropia, diplopía horizontal; signo falso localizador en hipertensión endocraneana.",
+"o": "Origen real: Núcleo del abducens (puente, bajo el colículo facial). Origen aparente: Surco bulbopontino, cerca de la línea media."
+},
+"Nervio accesorio (XI)": {
+"f": "Inerva ECM y trapecio.",
+"l": "No puede elevar el hombro ni girar la cabeza al lado contrario.",
+"o": "Origen real: Raíz bulbar: núcleo ambiguo · raíz espinal: núcleo espinal del accesorio (C1–C5). Origen aparente: Surco retroolivar y cara lateral de la médula cervical."
+},
+"Nervio espinal": {
+"f": "Unión de la raíz anterior (motora) y posterior (sensitiva): nervio mixto.",
+"l": "Lesión → déficit motor (MNI) y sensitivo en su territorio."
+},
+"Nervio facial (VII)": {
+"f": "Músculos de la mímica, gusto de 2/3 anteriores, lagrimal y salival (submandibular, sublingual), estapedio.",
+"l": "Parálisis periférica (Bell): toda la hemicara, no cierra el ojo, hiperacusia; la central respeta la frente.",
+"o": "Origen real: Núcleo motor del facial, salival superior, lagrimal y solitario (gusto). Origen aparente: Surco bulbopontino, lateral al VI (con el intermediario)."
+},
+"Nervio glosofaríngeo (IX)": {
+"f": "Gusto y sensibilidad del 1/3 posterior de la lengua, aferencia del reflejo nauseoso, parótida.",
+"l": "Pérdida del reflejo nauseoso (aferente), disfagia leve.",
+"o": "Origen real: Núcleo ambiguo, salival inferior, solitario y espinal del trigémino. Origen aparente: Surco retroolivar (posterior a la oliva)."
+},
+"Nervio hipogloso (XII)": {
+"f": "Inerva los músculos de la lengua.",
+"l": "Lengua desviada hacia el lado lesionado, atrofia y fasciculaciones.",
+"o": "Origen real: Núcleo del hipogloso (bulbo, piso del IV ventrículo). Origen aparente: Surco preolivar (entre pirámide y oliva)."
+},
+"Nervio oculomotor (III)": {
+"f": "Recto superior, inferior, medial, oblicuo inferior, elevador del párpado; parasimpático pupilar.",
+"l": "Ojo abajo y afuera, ptosis, midriasis (aneurisma de comunicante posterior, herniación uncal).",
+"o": "Origen real: Núcleo oculomotor y Edinger-Westphal (mesencéfalo, nivel del colículo superior). Origen aparente: Fosa interpeduncular."
+},
+"Nervio trigémino (V)": {
+"f": "Sensibilidad de la cara (V1, V2, V3) y músculos masticadores (V3).",
+"l": "Anestesia facial, pérdida del reflejo corneal; neuralgia del trigémino (dolor lancinante).",
+"o": "Origen real: Núcleos sensitivo principal, mesencefálico y espinal del trigémino + núcleo motor del V. Origen aparente: Cara anterolateral del puente."
+},
+"Nervio troclear (IV)": {
+"f": "Oblicuo superior (baja el ojo en aducción). Único que sale por la cara dorsal y decusa.",
+"l": "Diplopía vertical al bajar escaleras o leer; inclina la cabeza al lado sano (Bielschowsky).",
+"o": "Origen real: Núcleo troclear (mesencéfalo, nivel del colículo inferior); sus fibras decusan. Origen aparente: Cara dorsal del mesencéfalo, bajo el colículo inferior."
+},
+"Nervio vago (X)": {
+"f": "Faringe, laringe, parasimpático de vísceras torácicas y abdominales.",
+"l": "Úvula desviada al lado sano, disfonía, disfagia, ronquera.",
+"o": "Origen real: Ambiguo (motor), dorsal del vago (visceromotor), solitario (viscerosensitivo), espinal del trigémino. Origen aparente: Surco retroolivar."
+},
+"Nervio vestibulococlear (VIII)": {
+"f": "Audición (coclear) y equilibrio (vestibular).",
+"l": "Hipoacusia neurosensorial, tinnitus, vértigo y nistagmo (schwannoma vestibular).",
+"o": "Origen real: Núcleos vestibulares y cocleares (puente-bulbo). Origen aparente: Surco bulbopontino lateral (ángulo pontocerebeloso)."
+},
+"Nervio óptico": {
+"f": "Lleva la información visual de la retina al quiasma.",
+"l": "Ceguera monocular, defecto pupilar aferente; neuritis óptica en esclerosis múltiple.",
+"o": "Origen real: Células ganglionares de la retina. Origen aparente: Quiasma óptico."
+},
+"Núcleo caudado": {
+"f": "Núcleo basal (estriado): control del movimiento y cognición.",
+"l": "Huntington: atrofia del caudado → corea, demencia, trastornos psiquiátricos."
+},
+"Núcleo del músculo": {
+"f": "Núcleos periféricos de la fibra muscular esquelética (multinucleada).",
+"l": "Núcleos centrales sugieren miopatía o regeneración."
+},
+"Núcleo pulposo": {
+"f": "Centro gelatinoso del disco intervertebral (deriva de la notocorda): amortigua cargas.",
+"l": "Hernia discal posterolateral → radiculopatía (L5–S1 la más común): ciática."
+},
+"Peñasco del temporal": {
+"f": "Porción petrosa del temporal: aloja oído medio e interno y el conducto auditivo interno.",
+"l": "Fractura → hipoacusia, parálisis facial, otorraquia, signo de Battle."
+},
+"Pico del cuerpo calloso": {
+"f": "Porción más inferior y anterior del cuerpo calloso (rostrum), continúa con la lámina terminal.",
+"l": "Referencia anatómica en cortes sagitales."
+},
+"Plexo coroideo": {
+"f": "Produce el LCR (≈500 ml/día).",
+"l": "Papiloma de plexo coroideo → hiperproducción de LCR e hidrocefalia."
+},
+"Prensa de Herófilo": {
+"f": "Confluencia de senos: sagital superior, recto, occipital y transversos.",
+"l": "Trombosis venosa → HTE, cefalea, papiledema, convulsiones."
+},
+"Protuberancia": {
+"f": "Puente: núcleos V–VIII, vías largas, conexión con el cerebelo.",
+"l": "Locked-in (basilar), hemiplejia alterna; mielinólisis pontina central por corrección rápida de Na."
+},
+"Protuberancia occipital interna": {
+"f": "Relieve en el centro de la fosa posterior; corresponde a la confluencia de senos.",
+"l": "Referencia de la prensa de Herófilo."
+},
+"Puente": {
+"f": "Núcleos del V al VIII; conecta el cerebro con el cerebelo (pedúnculos).",
+"l": "Síndromes pontinos: parálisis del VI y VII con hemiplejia contralateral (Millard-Gubler); locked-in."
+},
+"Pupila": {
+"f": "Orificio del iris que regula la entrada de luz.",
+"l": "Midriasis arreactiva (III par, herniación); miosis (Horner, opioides); Argyll Robertson (sífilis)."
+},
+"Putamen": {
+"f": "Núcleo basal (estriado lateral): circuitos motores.",
+"l": "Sitio más frecuente de hemorragia hipertensiva → hemiplejia contralateral."
+},
+"Quiasma óptico": {
+"f": "Cruce de fibras nasales de ambas retinas.",
+"l": "Hemianopsia bitemporal (adenoma hipofisario, craneofaringioma).",
+"o": "Origen real: Células ganglionares de la retina (II par). Origen aparente: Quiasma óptico."
+},
+"Ramo anterior": {
+"f": "Ramo ventral del nervio espinal: músculos y piel anterolateral; forma los plexos.",
+"l": "Lesión → déficit del plexo correspondiente (braquial, lumbosacro)."
+},
+"Ramo posterior": {
+"f": "Ramo dorsal del nervio espinal: músculos profundos y piel del dorso.",
+"l": "Dolor y debilidad paravertebral segmentaria."
+},
+"Raíz anterior": {
+"f": "Motora (eferente): axones de motoneuronas del asta anterior.",
+"l": "Debilidad, atrofia e hiporreflexia en el miotoma (MNI)."
+},
+"Raíz posterior": {
+"f": "Sensitiva (aferente): lleva la información al asta posterior; tiene el ganglio.",
+"l": "Dolor y pérdida sensitiva en el dermatoma; arreflexia (se corta el arco)."
+},
+"Retina": {
+"f": "Capa neural con fotorreceptores (conos y bastones) que transforma la luz en impulsos.",
+"l": "Desprendimiento de retina: fotopsias, moscas volantes y cortina en el campo visual."
+},
+"Rodilla del cuerpo calloso": {
+"f": "Porción anterior curva del cuerpo calloso; conecta lóbulos frontales.",
+"l": "Lesión → desconexión frontal; afectado en EM y Marchiafava-Bignami."
+},
+"Seno petroso": {
+"f": "Drena el seno cavernoso hacia el transverso/sigmoide (superior) o la yugular (inferior).",
+"l": "Trombosis → afectación del VI par (síndrome de Gradenigo con otitis)."
+},
+"Seno recto": {
+"f": "Recibe la vena de Galeno y el seno sagital inferior; drena a la prensa de Herófilo.",
+"l": "Trombosis venosa profunda → infartos talámicos bilaterales, alteración de conciencia."
+},
+"Seno sagital inferior": {
+"f": "En el borde libre de la hoz; drena al seno recto.",
+"l": "Trombosis venosa → HTE."
+},
+"Seno sagital superior": {
+"f": "En el borde adherido de la hoz; absorbe el LCR por las granulaciones aracnoideas.",
+"l": "Trombosis → HTE, cefalea, papiledema, convulsiones (ej. posparto, anticonceptivos)."
+},
+"Seno transverso": {
+"f": "Desde la prensa de Herófilo hasta el sigmoide.",
+"l": "Trombosis (por otitis/mastoiditis) → cefalea, HTE."
+},
+"Septum pellucidum": {
+"f": "Lámina entre los dos ventrículos laterales.",
+"l": "Su ausencia se asocia a displasia septo-óptica."
+},
+"Silla turca": {
+"f": "Aloja la hipófisis (fosa hipofisaria).",
+"l": "Silla agrandada/erosionada en adenoma; silla turca vacía."
+},
+"Subtálamo": {
+"f": "Núcleo subtalámico: vía indirecta de los núcleos basales (excita al pálido interno).",
+"l": "Hemibalismo contralateral (movimientos violentos de lanzamiento)."
+},
+"Surco del seno transverso": {
+"f": "Marca ósea por donde corre el seno transverso.",
+"l": "Referencia; fracturas aquí pueden romper el seno."
+},
+"Tectum (colículos)": {
+"f": "Colículos superiores (reflejos visuales, mirada vertical) e inferiores (vía auditiva).",
+"l": "Síndrome de Parinaud por pinealoma: parálisis de la mirada vertical hacia arriba."
+},
+"Tendón del cuádriceps": {
+"f": "Transmite la fuerza del cuádriceps; su percusión (rotuliano) explora L3–L4.",
+"l": "Hiporreflexia en lesión L4/femoral (MNI); hiperreflexia en lesión de MNS."
+},
+"Tracto olfatorio": {
+"f": "Lleva la información olfatoria del bulbo a la corteza olfatoria.",
+"l": "Anosmia ipsilateral (meningioma del surco olfatorio: síndrome de Foster Kennedy)."
+},
+"Trapecio": {
+"f": "Eleva y retrae el hombro; inervado por el XI.",
+"l": "Hombro caído, no puede encoger el hombro; escápula alada lateral."
+},
+"Tronco del nervio espinal": {
+"f": "Segmento corto del nervio espinal que sale por el agujero de conjunción.",
+"l": "Compresión foraminal (hernia, osteofitos) → radiculopatía."
+},
+"Tálamo": {
+"f": "Estación de relevo sensitivo y motor hacia la corteza (todas las sensaciones menos el olfato).",
+"l": "Síndrome talámico (Dejerine-Roussy): hemianestesia contralateral y luego dolor talámico."
+},
+"Túbulos T": {
+"f": "Invaginaciones del sarcolema que llevan el potencial al interior de la fibra (acoplamiento excitación-contracción).",
+"l": "Alteraciones en el acoplamiento → debilidad (canalopatías, hipertermia maligna)."
+},
+"Umbo": {
+"f": "Punto central de la membrana timpánica (extremo del manubrio); origen del cono luminoso.",
+"l": "Cono luminoso ausente o desplazado en otitis media."
+},
+"Vena de Galeno": {
+"f": "Vena cerebral magna: drena estructuras profundas al seno recto.",
+"l": "Malformación de la vena de Galeno en neonatos → insuficiencia cardiaca, hidrocefalia."
+},
+"Árbol de la vida (cerebelo)": {
+"f": "Sustancia blanca del cerebelo en patrón arborescente (corte sagital).",
+"l": "Lesión cerebelosa → ataxia ipsilateral."
+},
+"Ínsula": {
+"f": "Corteza oculta bajo el surco lateral: gusto, interocepción, función visceral.",
+"l": "Infarto de ACM la afecta precozmente (pérdida del ribete insular en TAC)."
+},
+"Canal central": {
+"f": "Resto de la luz del tubo neural, con LCR.",
+"l": "Se dilata en la siringomielia: pérdida de dolor y temperatura en esclavina."
+},
+"Cordón posterior": {
+"f": "Propiocepción consciente, vibración y tacto fino (ipsilateral).",
+"l": "Ataxia sensitiva, Romberg positivo (B12, tabes dorsal)."
+},
+"Tracto corticoespinal lateral": {
+"f": "Vía motora voluntaria (decusa en el bulbo).",
+"l": "Signos de MNS ipsilaterales bajo la lesión medular: Babinski, hiperreflexia, espasticidad."
+},
+"Fisura media anterior": {
+"f": "Surco de la cara anterior; corre la arteria espinal anterior.",
+"l": "Referencia anatómica del síndrome medular anterior."
+},
+"Papila óptica": {
+"f": "Salida del nervio óptico y entrada de vasos centrales; no tiene fotorreceptores (punto ciego).",
+"l": "Papiledema (borde borroso) en hipertensión endocraneana; excavación aumentada en glaucoma."
+},
+"Mácula lútea": {
+"f": "Visión central y de detalle (fóvea con solo conos).",
+"l": "Pérdida de visión central (degeneración macular); mancha rojo cereza en oclusión de la arteria central."
+},
+"Vasos retinianos nasales": {
+"f": "Ramas de la arteria y vena central de la retina: irrigan las capas internas de la retina.",
+"l": "Oclusión arterial → pérdida visual súbita indolora; retinopatía diabética/hipertensiva."
+},
+"Vasos retinianos inferiores": {
+"f": "Ramas inferiores de la arteria y vena central de la retina.",
+"l": "Oclusión de rama → defecto altitudinal superior del campo visual."
+},
+"Lóbulo frontal": {
+"f": "Corteza motora, área de Broca (dominante), funciones ejecutivas y personalidad.",
+"l": "Hemiparesia contralateral, afasia de Broca, desinhibición, reflejos de liberación."
+},
+"Pirámide bulbar": {
+"f": "Contiene el tracto corticoespinal; en su parte inferior decusa (decusación piramidal).",
+"l": "Síndrome bulbar medial: hemiplejia contralateral + lengua desviada al lado lesionado (XII)."
+},
+"Oliva bulbar": {
+"f": "Núcleo olivar inferior: envía fibras trepadoras al cerebelo (aprendizaje motor).",
+"l": "Su lesión da temblor palatino (mioclono) por hipertrofia olivar; referencia: XII sale por delante, IX–XI por detrás."
+},
+"Hemisferio cerebeloso": {
+"f": "Coordinación de extremidades ipsilaterales.",
+"l": "Ataxia apendicular ipsilateral: dismetría, disdiadococinesia, temblor intencional."
+},
+"Colículo superior": {
+"f": "Reflejos visuales (orientación) y control de la mirada vertical.",
+"l": "Síndrome de Parinaud (pinealoma): parálisis de la mirada hacia arriba, pupilas disociadas."
+},
+"Colículo inferior": {
+"f": "Relevo de la vía auditiva hacia el cuerpo geniculado medial.",
+"l": "Alteración de la localización del sonido; el IV par sale justo debajo."
+},
+"Tracto óptico": {
+"f": "Lleva fibras temporales ipsilaterales y nasales contralaterales al cuerpo geniculado lateral.",
+"l": "Hemianopsia homónima contralateral (incongruente)."
+},
+"Pedúnculo cerebral": {
+"f": "Contiene las vías corticoespinal y corticobulbar (pie del pedúnculo).",
+"l": "Síndrome de Weber: hemiplejia contralateral + III par ipsilateral."
+},
+"Fosa interpeduncular": {
+"f": "Espacio entre los pedúnculos; origen aparente del III par.",
+"l": "Aneurismas de la bifurcación basilar comprimen el III par aquí."
+}
+}
+}
+]
