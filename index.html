@@ -723,7 +723,9 @@ function groups(list){const m=new Map();for(const q of list){const k=q.tema||"Ge
 const isSist=x=>x.sis==="tegumentario"&&/sist[eé]mic/i.test(x.tema||"");
 const T15=/graves|tiroid|mixedema|lupus|malar|\bles\b|cushing|suprarrenal/i;
 const fuera=x=>isSist(x)&&!T15.test([x.sub,x.titulo,x.q].join(" "));
-const semOf=x=>{if(isSist(x))return 15;if(Number.isInteger(x.sem))return x.sem;const m=(SEMS[x.sis]||{}).map||{};return m[x.sub]||m[x.titulo]||m[x.tema]||0};
+/* PB1: semanas según el sílabo 2026-2 (el parcial es S8, la unidad 3 corre una semana) */
+const PB1T={"Enzimas":7,"Metabolismo energético":13,"Membrana y transporte":10,"ADN, ARN y proteínas":9,"Señalización y excitabilidad":11,"Citoesqueleto, músculo y matriz":12,"Ciclo celular y cáncer":14,"Meiosis y herencia":15};
+const semOf=x=>{if(isSist(x))return 15;if(x.sis==="pb1"&&PB1T[x.tema])return PB1T[x.tema];if(Number.isInteger(x.sem))return x.sem;const m=(SEMS[x.sis]||{}).map||{};return m[x.sub]||m[x.titulo]||m[x.tema]||0};
 const wkName=(s,n)=>((SEMS[s]||{}).lista||{})[n]||"";
 const gLabel=x=>{const n=SEMS[x.sis]?semOf(x):0;return n?`S${n} · ${wkName(x.sis,n)}`:(x.tema||"General")};
 function groupW(list){const m=new Map();for(const x of list){const k=gLabel(x);if(!m.has(k))m.set(k,{n:SEMS[x.sis]?semOf(x):0,l:[]});m.get(k).l.push(x)}return [...m.entries()].sort((a,b)=>(a[1].n||99)-(b[1].n||99)).map(([k,v])=>[k,v.l,v.n])}
