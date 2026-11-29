@@ -1,2355 +1,2371 @@
 [
- {
-  "id": "sn-p01",
-  "sis": "nervioso",
-  "tema": "Base del cráneo",
-  "sub": "Fracturas de base de cráneo",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Tras un traumatismo craneal, un paciente presenta equimosis retroauricular sobre la apófisis mastoides y sale líquido claro por el oído. ¿Qué fosa está fracturada?",
-  "o": [
-   "Fosa craneal anterior",
-   "Fosa craneal media (porción petrosa del temporal)",
-   "Fosa craneal posterior (escama del occipital)",
-   "Bóveda (parietal)"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Signo de Battle (mastoides) + otorraquia = fosa media / peñasco del temporal**",
-   "**Ojos de mapache + rinorraquia + anosmia = fosa anterior (lámina cribosa del etmoides)**"
-  ],
-  "exp": [
-   "La **equimosis retroauricular** (signo de Battle) y la **otorraquia** indican fractura de la **porción petrosa del temporal**, en la fosa craneal media. Puede lesionar el facial (VII) y el vestibulococlear (VIII), que pasan por el conducto auditivo interno.",
-   "En la fosa anterior, la fractura de la lámina cribosa del etmoides da rinorraquia, anosmia y equimosis periorbitaria ('ojos de mapache')."
-  ],
-  "why": [
-   "La fosa anterior da ojos de mapache y rinorraquia.",
-   "",
-   "La fosa posterior no explica la otorraquia ni el signo de Battle.",
-   "Una fractura de bóveda no produce estos signos de base."
-  ]
- },
- {
-  "id": "sn-p02",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Síndromes alternos",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente tiene parálisis del III par derecho (ptosis, midriasis, ojo abajo y afuera) y hemiplejia izquierda. ¿Dónde está la lesión?",
-  "o": [
-   "Bulbo izquierdo",
-   "Protuberancia derecha",
-   "Mesencéfalo derecho (pedúnculo cerebral)",
-   "Cápsula interna izquierda"
-  ],
-  "a": 2,
-  "pepa": [
-   "**Síndrome alterno = par craneal del lado de la lesión + hemiplejia del lado opuesto**",
-   "III + hemiplejia = **Weber** (mesencéfalo) · VI/VII + hemiplejia = protuberancia · XII + hemiplejia = bulbo"
-  ],
-  "exp": [
-   "En el tronco, el núcleo o las fibras del par craneal se lesionan **del mismo lado**, mientras que la vía corticoespinal, que aún no cruzó, da **hemiplejia contralateral**. Es un **síndrome alterno** o hemiplejia cruzada.",
-   "III par derecho + hemiplejia izquierda = **síndrome de Weber**, por lesión del **pedúnculo cerebral derecho** en el mesencéfalo (ramas de la cerebral posterior)."
-  ],
-  "why": [
-   "Una lesión bulbar afectaría el XII par, no el III.",
-   "La protuberancia contiene los núcleos del VI y del VII, no del III.",
-   "",
-   "La cápsula interna no explica la parálisis del III par."
-  ],
-  "ficha": "Tronco encefálico"
- },
- {
-  "id": "sn-p03",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Pares craneales",
-  "tipo": "Teoría",
-  "ex": "final",
-  "q": "¿Qué par craneal es el único que sale por la cara posterior del tronco encefálico?",
-  "o": [
-   "Oculomotor (III)",
-   "Troclear (IV)",
-   "Abducens (VI)",
-   "Hipogloso (XII)"
-  ],
-  "a": 1,
-  "pepa": [
-   "**IV par = el más delgado, el único que sale por detrás y el único que cruza**"
-  ],
-  "exp": [
-   "El **nervio troclear (IV)** emerge por la **cara dorsal** del mesencéfalo, justo debajo de los colículos inferiores, y sus fibras **se cruzan** antes de salir. Es el más delgado y el de trayecto intracraneal más largo.",
-   "Inerva el oblicuo superior; su lesión da diplopía vertical que empeora al mirar hacia abajo y adentro (bajar escaleras)."
-  ],
-  "why": [
-   "El III sale por la fosa interpeduncular, en la cara anterior.",
-   "",
-   "El VI sale por el surco bulboprotuberancial, en la cara anterior.",
-   "El XII sale entre la pirámide y la oliva, en la cara anterior del bulbo."
-  ]
- },
- {
-  "id": "sn-p04",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Pares craneales",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente diabético refiere diplopía horizontal que empeora al mirar a la derecha; el ojo derecho no se desplaza hacia afuera. ¿Qué nervio está afectado?",
-  "o": [
-   "III derecho",
-   "IV derecho",
-   "VI derecho",
-   "VI izquierdo"
-  ],
-  "a": 2,
-  "pepa": [
-   "**VI par = recto lateral = abducir** (LR6 SO4, el resto III)",
-   "Lesión del VI = el ojo queda desviado hacia adentro (esotropía)"
-  ],
-  "exp": [
-   "El **abducens (VI)** inerva el **recto lateral**, que mueve el ojo hacia afuera. Si está lesionado, el ojo derecho no puede abducir y la visión doble aumenta al mirar a la derecha.",
-   "Por su largo trayecto intracraneal, el VI se afecta en la hipertensión endocraneana y en la diabetes (mononeuropatía isquémica)."
-  ],
-  "why": [
-   "El III daría ptosis y ojo abajo y afuera.",
-   "El IV da diplopía vertical.",
-   "",
-   "El VI izquierdo afectaría la mirada hacia la izquierda."
-  ]
- },
- {
-  "id": "sn-p05",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Vía óptica",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente con un adenoma de hipófisis que comprime el quiasma óptico pierde la mitad temporal del campo visual de ambos ojos. ¿Cómo se llama el defecto?",
-  "o": [
-   "Hemianopsia homónima derecha",
-   "Hemianopsia bitemporal",
-   "Cuadrantanopsia superior",
-   "Ceguera monocular"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Quiasma = cruzan las fibras nasales (que ven el campo temporal)** → hemianopsia bitemporal",
-   "Después del quiasma (cintilla, radiaciones, corteza) = defectos **homónimos**"
-  ],
-  "exp": [
-   "En el quiasma se **cruzan las fibras de la retina nasal**, que reciben la luz del **campo visual temporal**. Un tumor hipofisario que presiona el quiasma desde abajo daña esas fibras y produce **hemianopsia bitemporal** (visión 'en túnel' horizontal).",
-   "Las lesiones detrás del quiasma dan defectos homónimos (el mismo lado del campo en ambos ojos)."
-  ],
-  "why": [
-   "La hemianopsia homónima es por lesión posterior al quiasma.",
-   "",
-   "La cuadrantanopsia se debe a lesiones de las radiaciones ópticas.",
-   "La ceguera monocular es por lesión del nervio óptico, antes del quiasma."
-  ],
-  "ficha": "Vía óptica"
- },
- {
-  "id": "sn-p06",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Vía óptica",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un tumor temporal compromete las radiaciones ópticas que pasan por el lóbulo temporal derecho (asa de Meyer). ¿Qué defecto de campo visual se espera?",
-  "o": [
-   "Cuadrantanopsia superior izquierda ('pastel en el cielo')",
-   "Cuadrantanopsia inferior izquierda",
-   "Hemianopsia bitemporal",
-   "Cuadrantanopsia superior derecha"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Temporal = superior (Meyer, 'pastel en el cielo')** · **Parietal = inferior**",
-   "Siempre del lado contrario a la lesión"
-  ],
-  "exp": [
-   "Las fibras de las radiaciones ópticas que pasan por el **lóbulo temporal** (asa de Meyer) llevan la información de la **retina inferior**, que ve el **campo superior**. Al lesionarlas del lado derecho se pierde el **cuadrante superior izquierdo** de ambos ojos.",
-   "Las fibras parietales llevan el campo inferior."
-  ],
-  "why": [
-   "",
-   "El campo inferior corresponde a las fibras parietales.",
-   "La bitemporal es del quiasma.",
-   "El defecto es contralateral a la lesión."
-  ]
- },
- {
-  "id": "sn-p07",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Reflejos pupilares",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Al iluminar el ojo derecho no se contrae ninguna pupila, pero al iluminar el izquierdo se contraen las dos. ¿Dónde está la lesión?",
-  "o": [
-   "Nervio óptico derecho",
-   "Nervio óptico izquierdo",
-   "III par derecho",
-   "III par izquierdo"
-  ],
-  "a": 0,
-  "pepa": [
-   "Vía aferente = **II par** · Vía eferente = **III par** (Edinger-Westphal)",
-   "Falla la aferencia de un ojo = ninguna pupila responde al iluminar ese ojo, pero ambas responden al iluminar el otro (defecto pupilar aferente)"
-  ],
-  "exp": [
-   "El reflejo fotomotor entra por el **nervio óptico** y sale por el **III par** de **ambos lados** (por eso hay reflejo directo y consensual). Si al iluminar el ojo derecho no responde ninguna pupila, la luz no está 'entrando' por ese ojo: **lesión aferente del óptico derecho**.",
-   "Como el III par de ambos lados funciona, las dos pupilas se contraen al iluminar el ojo izquierdo."
-  ],
-  "why": [
-   "",
-   "Si fallara el óptico izquierdo, el problema aparecería al iluminar el izquierdo.",
-   "Una lesión del III derecho dejaría la pupila derecha dilatada sin importar qué ojo se ilumine.",
-   "Una lesión del III izquierdo afectaría solo la pupila izquierda."
-  ]
- },
- {
-  "id": "sn-p08",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Retina",
-  "tipo": "Teoría",
-  "ex": "final",
-  "q": "¿Qué fotorreceptores predominan en la fóvea y para qué sirven?",
-  "o": [
-   "Bastones, para la visión nocturna",
-   "Conos, para la agudeza visual y el color",
-   "Células ganglionares con melanopsina, para el ritmo circadiano",
-   "Bastones y conos por igual, para el campo periférico"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Fóvea = solo conos** (máxima agudeza y color) · **Periferia = bastones** (poca luz, movimiento)",
-   "Papila = punto ciego (sin fotorreceptores)"
-  ],
-  "exp": [
-   "La **fóvea**, en el centro de la mácula, tiene casi exclusivamente **conos**, muy juntos y con conexión casi uno a uno con las células ganglionares. Por eso es la zona de **máxima agudeza visual y visión del color**.",
-   "Los bastones predominan en la periferia y sirven para ver con poca luz."
-  ],
-  "why": [
-   "Los bastones están en la periferia, no en la fóvea.",
-   "",
-   "Las células con melanopsina están en la capa ganglionar y no forman imágenes.",
-   "La fóvea no tiene bastones."
-  ]
- },
- {
-  "id": "sn-p09",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Ametropías",
-  "tipo": "Teoría",
-  "ex": "final",
-  "q": "¿Qué defecto de refracción tiene un paciente cuyo ojo es demasiado largo y forma la imagen delante de la retina, y qué lente lo corrige?",
-  "o": [
-   "Hipermetropía; lente convergente",
-   "Miopía; lente divergente",
-   "Presbicia; lente divergente",
-   "Astigmatismo; lente esférica"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Miope = ve de cerca, no de lejos; imagen delante de la retina; lente divergente (−)**",
-   "Hipermétrope = imagen detrás; lente convergente (+) · Presbicia = pierde la acomodación con la edad (+)"
-  ],
-  "exp": [
-   "En la **miopía** el ojo es demasiado largo (o refracta demasiado) y la imagen de los objetos lejanos se forma **delante de la retina**. Se corrige con una **lente divergente** (negativa), que separa los rayos antes de que entren al ojo."
-  ],
-  "why": [
-   "La hipermetropía es lo contrario: imagen detrás de la retina.",
-   "",
-   "La presbicia se corrige con lentes convergentes para leer.",
-   "El astigmatismo se corrige con lentes cilíndricas."
-  ]
- },
- {
-  "id": "sn-p10",
-  "sis": "nervioso",
-  "tema": "Audición y equilibrio",
-  "sub": "Audición",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "En la prueba de Weber el sonido se lateraliza al oído derecho y en el Rinne derecho la conducción ósea es mayor que la aérea. ¿Qué tipo de hipoacusia tiene?",
-  "o": [
-   "Neurosensorial derecha",
-   "De conducción derecha",
-   "Neurosensorial izquierda",
-   "De conducción izquierda"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Conducción: Weber va al oído malo + Rinne negativo (hueso > aire)**",
-   "**Neurosensorial: Weber va al oído bueno + Rinne positivo pero disminuido**"
-  ],
-  "exp": [
-   "En la hipoacusia de **conducción** (cerumen, otitis, otosclerosis) el ruido ambiental no llega bien a ese oído, así que el sonido por hueso se **percibe más fuerte del lado enfermo** (Weber lateraliza ahí) y el Rinne se invierte (**hueso > aire**).",
-   "Por eso esto corresponde a una hipoacusia de conducción derecha."
-  ],
-  "why": [
-   "En la neurosensorial derecha el Weber iría al izquierdo y el Rinne seguiría siendo aire > hueso.",
-   "",
-   "No coincide con el lado de los hallazgos.",
-   "El lado afectado es el derecho."
-  ]
- },
- {
-  "id": "sn-p11",
-  "sis": "nervioso",
-  "tema": "Audición y equilibrio",
-  "sub": "Sistema vestibular",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente tiene vértigo de segundos al acostarse o girar en la cama, sin hipoacusia. La maniobra de Dix-Hallpike reproduce el vértigo con nistagmo. ¿Qué tiene y qué lo causa?",
-  "o": [
-   "Ménière, por hidrops endolinfático",
-   "Vértigo posicional paroxístico benigno, por otolitos en un conducto semicircular",
-   "Neuronitis vestibular, por inflamación viral del nervio",
-   "Schwannoma vestibular, por un tumor del VIII par"
-  ],
-  "a": 1,
-  "pepa": [
-   "**VPPB = segundos + cambios de posición + Dix-Hallpike positivo** → otoconias sueltas (sobre todo en el canal posterior)",
-   "Tratamiento: maniobra de Epley"
-  ],
-  "exp": [
-   "En el **VPPB**, cristales de carbonato de calcio (**otoconias**) se desprenden del utrículo y caen a un **conducto semicircular** (generalmente el posterior). Al mover la cabeza se desplazan y estimulan la cúpula, dando un vértigo breve con nistagmo.",
-   "Es la causa más frecuente de vértigo y se trata con maniobras de reposicionamiento (Epley)."
-  ],
-  "why": [
-   "Ménière da crisis de horas con hipoacusia y tinnitus.",
-   "",
-   "La neuronitis da vértigo continuo de días.",
-   "El schwannoma da hipoacusia progresiva y rara vez vértigo posicional."
-  ]
- },
- {
-  "id": "sn-p12",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Nervios bulbares",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Al decir 'aaa', la úvula se desvía a la derecha y el paladar izquierdo no se eleva. ¿Qué nervio está lesionado?",
-  "o": [
-   "Vago (X) derecho",
-   "Vago (X) izquierdo",
-   "Hipogloso (XII) izquierdo",
-   "Glosofaríngeo (IX) derecho"
-  ],
-  "a": 1,
-  "pepa": [
-   "**X par: la úvula se va hacia el lado SANO** · **XII par: la lengua se va hacia el lado ENFERMO**"
-  ],
-  "exp": [
-   "El **vago** inerva los músculos del paladar blando. Si el izquierdo está lesionado, solo se contrae el lado derecho y **jala la úvula hacia la derecha** (lado sano), mientras el paladar izquierdo queda caído.",
-   "En cambio, con una lesión del hipogloso, la lengua protruida se desvía **hacia el lado lesionado** porque el geniogloso sano la empuja."
-  ],
-  "why": [
-   "Con lesión del X derecho, la úvula se iría a la izquierda.",
-   "",
-   "El hipogloso mueve la lengua, no el paladar.",
-   "El IX es sobre todo sensitivo de la faringe (reflejo nauseoso)."
-  ]
- },
- {
-  "id": "sn-p13",
-  "sis": "nervioso",
-  "tema": "Cerebelo y diencéfalo",
-  "sub": "Cerebelo",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un niño tiene ataxia del tronco con marcha de base amplia, pero las pruebas dedo-nariz son normales. ¿Qué parte del cerebelo está lesionada?",
-  "o": [
-   "Hemisferio cerebeloso derecho",
-   "Vermis",
-   "Núcleo dentado",
-   "Pedúnculo cerebeloso superior"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Vermis = línea media = tronco y marcha** (meduloblastoma en niños, alcohol en adultos)",
-   "**Hemisferios = extremidades del MISMO lado** (dismetría, temblor de intención)"
-  ],
-  "exp": [
-   "El **vermis** (y el lóbulo floculonodular) controla la musculatura axial y el equilibrio. Su lesión da **ataxia del tronco y de la marcha**, con base amplia, pero con las extremidades relativamente coordinadas.",
-   "Los **hemisferios** controlan la coordinación de las extremidades del **mismo lado**; su lesión da dismetría y temblor de intención ipsilaterales."
-  ],
-  "why": [
-   "Un hemisferio lesionado daría dismetría en las extremidades derechas.",
-   "",
-   "El dentado (hemisferios) afecta las extremidades.",
-   "El pedúnculo superior es la salida principal: daría alteraciones de extremidades."
-  ]
- },
- {
-  "id": "sn-p14",
-  "sis": "nervioso",
-  "tema": "Cerebelo y diencéfalo",
-  "sub": "Diencéfalo",
-  "tipo": "Teoría",
-  "ex": "final",
-  "q": "¿Qué estructura del diencéfalo controla los ritmos circadianos, recibiendo información directa de la retina?",
-  "o": [
-   "Núcleo supraquiasmático del hipotálamo",
-   "Núcleo geniculado lateral del tálamo",
-   "Epitálamo (habénula)",
-   "Núcleo ventral posterolateral del tálamo"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Supraquiasmático = reloj biológico**, recibe la vía retinohipotalámica (células con melanopsina) → controla la melatonina (pineal)"
-  ],
-  "exp": [
-   "El **núcleo supraquiasmático** del hipotálamo, encima del quiasma, es el **reloj circadiano**. Recibe información de luz directa desde la retina por las células ganglionares con melanopsina y regula, a través de la glándula pineal, la secreción de **melatonina**."
-  ],
-  "why": [
-   "",
-   "El geniculado lateral es el relevo de la vía visual hacia la corteza.",
-   "La habénula participa en la motivación; la pineal es la que secreta melatonina, pero no es el reloj.",
-   "El VPL es el relevo sensitivo del cuerpo."
-  ]
- },
- {
-  "id": "sn-p15",
-  "sis": "nervioso",
-  "tema": "Cerebelo y diencéfalo",
-  "sub": "Tálamo",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente pierde la sensibilidad de todo el hemicuerpo izquierdo, incluida la cara, y semanas después aparece un dolor quemante intenso en esa zona. ¿Dónde está la lesión?",
-  "o": [
-   "Corteza motora derecha",
-   "Tálamo derecho (núcleos ventrales posteriores)",
-   "Cordón posterior izquierdo",
-   "Cerebelo derecho"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Tálamo = estación de relevo sensitivo**: VPL (cuerpo) y VPM (cara)",
-   "Dolor talámico = síndrome de Dejerine-Roussy"
-  ],
-  "exp": [
-   "Toda la sensibilidad del cuerpo pasa por el **tálamo** antes de llegar a la corteza: el **VPL** recibe la del cuerpo y el **VPM** la de la cara. Un infarto del tálamo derecho causa pérdida sensitiva de **todo el hemicuerpo izquierdo**.",
-   "Después puede aparecer un dolor neuropático intenso: el **síndrome talámico de Dejerine-Roussy**."
-  ],
-  "why": [
-   "La corteza motora daría debilidad, no pérdida sensitiva.",
-   "",
-   "El cordón posterior no lleva la sensibilidad de la cara y sería del mismo lado.",
-   "El cerebelo no produce pérdida sensitiva."
-  ]
- },
- {
-  "id": "sn-p16",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Núcleos basales",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente tiene movimientos involuntarios amplios y violentos de lanzamiento del brazo derecho. ¿Qué estructura está lesionada?",
-  "o": [
-   "Núcleo subtalámico izquierdo",
-   "Núcleo subtalámico derecho",
-   "Sustancia negra derecha",
-   "Cerebelo derecho"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Hemibalismo = núcleo subtalámico del lado OPUESTO**",
-   "Parkinson = sustancia negra · Huntington = caudado"
-  ],
-  "exp": [
-   "El **hemibalismo** son movimientos involuntarios violentos, como de lanzamiento, en una mitad del cuerpo. Se debe a una lesión (a menudo un infarto lacunar) del **núcleo subtalámico contralateral**, que normalmente frena el movimiento a través de la vía indirecta.",
-   "Sin ese freno, el tálamo y la corteza quedan desinhibidos y aparecen movimientos excesivos."
-  ],
-  "why": [
-   "",
-   "Es del lado opuesto al movimiento.",
-   "La sustancia negra da Parkinson (movimientos de menos).",
-   "El cerebelo da ataxia y temblor de intención, no balismo."
-  ]
- },
- {
-  "id": "sn-p17",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Corteza cerebral",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente con lesión del lóbulo parietal derecho ignora el lado izquierdo de su cuerpo y del espacio: solo se afeita la mitad derecha de la cara. ¿Cómo se llama?",
-  "o": [
-   "Agnosia visual",
-   "Heminegligencia",
-   "Apraxia ideomotora",
-   "Afasia de conducción"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Heminegligencia = parietal DERECHO** → ignora el lado izquierdo",
-   "Parietal izquierdo = síndrome de Gerstmann (agrafia, acalculia, agnosia digital, confusión derecha-izquierda)"
-  ],
-  "exp": [
-   "La **heminegligencia** es la falta de atención al hemiespacio contralateral. Es típica de lesiones del **lóbulo parietal derecho**, porque el hemisferio derecho atiende ambos lados del espacio y el izquierdo solo el derecho.",
-   "El paciente no tiene un problema visual: simplemente no presta atención al lado izquierdo (come solo la mitad del plato, dibuja medio reloj)."
-  ],
-  "why": [
-   "La agnosia visual es no reconocer lo que ve.",
-   "",
-   "La apraxia es no ejecutar actos aprendidos.",
-   "La afasia de conducción es un problema del lenguaje."
-  ]
- },
- {
-  "id": "sn-p18",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Corteza cerebral",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente con un tumor frontal tiene desinhibición, conductas inapropiadas y cambios de personalidad. ¿Qué región está afectada?",
-  "o": [
-   "Corteza prefrontal",
-   "Giro precentral",
-   "Giro poscentral",
-   "Corteza occipital"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Prefrontal = personalidad, juicio y conducta social** (caso Phineas Gage)"
-  ],
-  "exp": [
-   "La **corteza prefrontal** (en especial la orbitofrontal y ventromedial) regula la personalidad, el juicio, la planificación y el control de impulsos. Su lesión produce **desinhibición** y cambios de conducta, como en el caso de Phineas Gage."
-  ],
-  "why": [
-   "",
-   "El giro precentral es la corteza motora primaria.",
-   "El poscentral es la corteza somestésica primaria.",
-   "El occipital es la corteza visual."
-  ]
- },
- {
-  "id": "sn-p19",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Vascularización del encéfalo",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente tiene debilidad y pérdida sensitiva de predominio en la pierna derecha, con abulia. ¿Qué arteria está ocluida?",
-  "o": [
-   "Cerebral media izquierda",
-   "Cerebral anterior izquierda",
-   "Cerebral posterior izquierda",
-   "Basilar"
-  ],
-  "a": 1,
-  "pepa": [
-   "**ACA = pierna** (cara medial) · **ACM = cara y brazo + lenguaje** · **ACP = visión**",
-   "Homúnculo: la pierna está en la cara medial del hemisferio"
-  ],
-  "exp": [
-   "La **arteria cerebral anterior** irriga la **cara medial** de los lóbulos frontal y parietal, donde el homúnculo representa la **pierna**. Su oclusión izquierda da debilidad y pérdida sensitiva de la pierna derecha, y por compromiso frontal, abulia o incontinencia."
-  ],
-  "why": [
-   "La media afectaría sobre todo cara y brazo, con afasia.",
-   "",
-   "La posterior daría hemianopsia.",
-   "La basilar daría compromiso del tronco, a menudo bilateral."
-  ]
- },
- {
-  "id": "sn-p20",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Hematomas",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Tras un golpe en la región temporal, un joven pierde el conocimiento, se recupera unas horas (intervalo lúcido) y luego se deteriora. La TC muestra una colección biconvexa (en lente). ¿Qué vaso se lesionó?",
-  "o": [
-   "Venas puente",
-   "Arteria meníngea media",
-   "Arteria comunicante anterior",
-   "Arteria cerebral media"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Epidural = arterial (meníngea media), lente biconvexa, intervalo lúcido, no cruza suturas**",
-   "**Subdural = venas puente, semiluna, ancianos y alcohólicos, sí cruza suturas**"
-  ],
-  "exp": [
-   "Un golpe en el **pterion** puede fracturar el temporal y romper la **arteria meníngea media**. La sangre despega la duramadre del hueso y forma un **hematoma epidural** con forma de **lente biconvexa** que no cruza las suturas. Es típico el **intervalo lúcido**.",
-   "Es una emergencia quirúrgica porque crece rápido (sangrado arterial)."
-  ],
-  "why": [
-   "Las venas puente forman el hematoma subdural (semiluna).",
-   "",
-   "La comunicante anterior es un sitio típico de aneurisma (hemorragia subaracnoidea).",
-   "La cerebral media no produce un hematoma extradural."
-  ],
-  "ficha": "Meninges y hematomas"
- },
- {
-  "id": "sn-p21",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Sensorio y conciencia",
-  "tipo": "Teoría",
-  "ex": "final",
-  "q": "¿Qué estructura mantiene el estado de vigilia y su lesión bilateral produce coma?",
-  "o": [
-   "Sistema reticular activador ascendente del tronco",
-   "Cerebelo",
-   "Núcleo caudado",
-   "Corteza occipital"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Coma = falla el SRAA (tronco/tálamo) o ambos hemisferios**",
-   "Una lesión cortical unilateral NO produce coma"
-  ],
-  "exp": [
-   "El **sistema reticular activador ascendente** (formación reticular de la parte alta del tronco y sus proyecciones al tálamo) mantiene la **vigilia**. El coma aparece cuando se lesiona este sistema o cuando hay daño **bilateral** y difuso de los hemisferios."
-  ],
-  "why": [
-   "",
-   "El cerebelo coordina; no mantiene la vigilia.",
-   "El caudado participa en el control motor.",
-   "La corteza occipital es visual; una lesión unilateral no da coma."
-  ]
- },
- {
-  "id": "sn-p22",
-  "sis": "nervioso",
-  "tema": "Sistema límbico",
-  "sub": "Memoria",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Un paciente operado de ambos hipocampos ya no puede formar recuerdos nuevos, aunque recuerda bien su infancia. ¿Qué tipo de amnesia tiene?",
-  "o": [
-   "Amnesia retrógrada",
-   "Amnesia anterógrada",
-   "Amnesia global transitoria",
-   "Agnosia"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Hipocampo = guarda recuerdos NUEVOS** (memoria declarativa) → su daño da amnesia anterógrada",
-   "Caso H.M."
-  ],
-  "exp": [
-   "El **hipocampo** es necesario para **consolidar** la memoria declarativa nueva. Sin él, el paciente no puede formar recuerdos a partir de la lesión (**amnesia anterógrada**), pero conserva los recuerdos antiguos, que ya están almacenados en la corteza."
-  ],
-  "why": [
-   "La retrógrada es perder recuerdos previos a la lesión.",
-   "",
-   "La amnesia global transitoria es un episodio reversible de horas.",
-   "La agnosia es un trastorno del reconocimiento, no de la memoria."
-  ]
- },
- {
-  "id": "sn-p23",
-  "sis": "nervioso",
-  "tema": "Sistema límbico",
-  "sub": "Sistema límbico",
-  "tipo": "Teoría",
-  "ex": "final",
-  "q": "¿Qué estructura límbica es clave en el reconocimiento del miedo y cuya lesión bilateral produce el síndrome de Klüver-Bucy (hiperoralidad, hipersexualidad, falta de miedo)?",
-  "o": [
-   "Amígdala",
-   "Hipocampo",
-   "Cuerpo mamilar",
-   "Giro cingulado"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Amígdala = miedo y emociones** · **Hipocampo = memoria** · **Cuerpos mamilares = Wernicke-Korsakoff (tiamina)**"
-  ],
-  "exp": [
-   "La **amígdala**, en el lóbulo temporal anterior, procesa las emociones, sobre todo el **miedo**. Su lesión bilateral produce el **síndrome de Klüver-Bucy**: placidez, falta de miedo, hiperoralidad e hipersexualidad (por ejemplo, en la encefalitis herpética)."
-  ],
-  "why": [
-   "",
-   "El hipocampo se relaciona con la memoria.",
-   "Los cuerpos mamilares se dañan en el síndrome de Wernicke-Korsakoff.",
-   "El cingulado participa en la atención y la emoción, pero no explica este síndrome."
-  ]
- },
- {
-  "id": "sn-p24",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Nervio trigémino",
-  "tipo": "Clínica",
-  "ex": "final",
-  "q": "Al tocar la córnea derecha con un algodón, no parpadea ningún ojo; al tocar la izquierda, parpadean ambos. ¿Qué nervio está afectado?",
-  "o": [
-   "Facial derecho",
-   "Trigémino derecho (rama oftálmica)",
-   "Facial izquierdo",
-   "Óptico derecho"
-  ],
-  "a": 1,
-  "pepa": [
-   "Reflejo corneal: **aferente V1 (trigémino)** · **eferente VII (facial)**",
-   "Si falla el aferente, no parpadea ninguno; si falla el eferente, no parpadea solo ese ojo"
-  ],
-  "exp": [
-   "El reflejo corneal entra por la **rama oftálmica del trigémino (V1)** y sale por el **facial** de ambos lados. Si al tocar la córnea derecha no parpadea ningún ojo, el estímulo no está entrando: lesión del **trigémino derecho**.",
-   "Como al tocar la córnea izquierda parpadean ambos, los dos faciales funcionan."
-  ],
-  "why": [
-   "Con el facial derecho lesionado, al tocar la córnea derecha parpadearía al menos el ojo izquierdo.",
-   "",
-   "El facial izquierdo afectaría el parpadeo del ojo izquierdo en ambas pruebas.",
-   "El óptico no participa en el reflejo corneal."
-  ]
- },
- {
-  "ficha": true,
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "titulo": "Tronco encefálico",
-  "que": "Conecta el cerebro con la médula: mesencéfalo, protuberancia y bulbo.",
-  "ubic": "Mesencéfalo: III y IV. Protuberancia: V, VI, VII y VIII. Bulbo: IX, X, XI y XII. El IV es el único que sale por detrás.",
-  "func": "Contiene los núcleos de los pares craneales, las vías largas (corticoespinal, lemnisco medial, espinotalámica), la formación reticular (vigilia) y centros cardiorrespiratorios.",
-  "clin": "**Síndromes alternos**: par craneal del lado de la lesión + hemiplejia contralateral. Weber (III, mesencéfalo), Millard-Gubler (VI/VII, protuberancia), bulbar medial (XII).",
-  "rec": "Regla de los 4: 4 pares arriba (I–IV), 4 en la protuberancia (V–VIII), 4 en el bulbo (IX–XII)."
- },
- {
-  "ficha": true,
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "titulo": "Vía óptica",
-  "que": "Camino de la información visual: retina → nervio óptico → quiasma → cintilla → geniculado lateral → radiaciones → corteza occipital (cisura calcarina).",
-  "ubic": "En el quiasma se cruzan las fibras **nasales** (campo temporal). Las radiaciones pasan por el lóbulo temporal (asa de Meyer, campo superior) y el parietal (campo inferior).",
-  "func": "Cada hemisferio recibe el campo visual contralateral de ambos ojos.",
-  "clin": "Nervio óptico: ceguera de un ojo. Quiasma (hipófisis): **hemianopsia bitemporal**. Cintilla: hemianopsia homónima. Temporal: cuadrantanopsia superior. Parietal: inferior. Occipital: homónima con **respeto macular**.",
-  "rec": "Quiasma = bitemporal; después = homónimo; temporal = arriba ('pastel en el cielo')."
- },
- {
-  "ficha": true,
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "titulo": "Meninges y hematomas",
-  "que": "Tres capas: duramadre, aracnoides y piamadre.",
-  "ubic": "Espacio epidural (entre hueso y dura), subdural (entre dura y aracnoides) y subaracnoideo (con LCR y las grandes arterias).",
-  "func": "Protegen el encéfalo y contienen el LCR.",
-  "clin": "**Epidural**: arteria meníngea media, lente biconvexa, intervalo lúcido. **Subdural**: venas puente, semiluna, ancianos y alcohólicos. **Subaracnoidea**: aneurisma, cefalea en trueno, sangre en cisternas.",
-  "rec": "Epidural = arteria y lente; subdural = vena y luna."
- },
- {
-  "ficha": true,
-  "sis": "nervioso",
-  "tema": "Cerebelo y diencéfalo",
-  "titulo": "Cerebelo",
-  "que": "Órgano de la coordinación motora y el equilibrio.",
-  "ubic": "Fosa posterior; unido al tronco por tres pedúnculos (superior: salida al mesencéfalo y tálamo; medio: entrada desde la protuberancia; inferior: entrada desde la médula y el vestíbulo).",
-  "func": "Vermis: tronco y marcha. Hemisferios: coordinación de las extremidades **del mismo lado**. Lóbulo floculonodular: equilibrio y movimientos oculares.",
-  "clin": "Signos: dismetría, disdiadococinesia, temblor de intención, ataxia, nistagmo, disartria escándida, hipotonía. Romberg alterado con ojos abiertos y cerrados.",
-  "rec": "Cerebelo trabaja del mismo lado."
- },
- {
-  "id": "sn-a01",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "Receptores autonómicos",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "¿Qué receptor, al activarse, relaja el músculo liso bronquial y aumenta el volumen de aire que llega a los alvéolos?",
-  "o": [
-   "Alfa-1 adrenérgico",
-   "Beta-2 adrenérgico",
-   "N1 colinérgico",
-   "N2 colinérgico"
-  ],
-  "a": 1,
-  "pepa": [
-   "**β2 = broncodilata** (salbutamol) · β1 = corazón · α1 = vasocontricción"
-  ],
-  "exp": [
-   "Los receptores **β2 adrenérgicos** del músculo liso bronquial, al activarse por la adrenalina, aumentan el AMPc y relajan el músculo: **broncodilatación**. Por eso los agonistas β2 (salbutamol) se usan en el asma."
-  ],
-  "why": [
-   "α1 contrae el músculo liso vascular (vasoconstricción).",
-   "",
-   "Los nicotínicos N1 están en los ganglios autónomos.",
-   "Los nicotínicos N2 están en la placa motora."
-  ]
- },
- {
-  "id": "sn-a02",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "GABA",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "La conversión de glutamato en GABA la cataliza la glutamato descarboxilasa; si falla, aumenta la excitabilidad neuronal (convulsiones). ¿Qué cofactor vitamínico necesita esta enzima?",
-  "o": [
-   "Melatonina",
-   "Magnesio",
-   "1,25-(OH)₂ colecalciferol",
-   "Piridoxina (B6)"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Descarboxilasas usan B6 (fosfato de piridoxal)**",
-   "Déficit de B6 (isoniazida) → convulsiones"
-  ],
-  "exp": [
-   "La **glutamato descarboxilasa (GAD)** necesita **fosfato de piridoxal**, la forma activa de la **vitamina B6**. Sin ella se forma menos GABA y predominan los estímulos excitadores, por eso el déficit de B6 (por ejemplo, con isoniazida) puede dar convulsiones."
-  ],
-  "why": [
-   "La melatonina es una hormona, no un cofactor de la GAD.",
-   "El magnesio no es una vitamina ni el cofactor de esta enzima.",
-   "La vitamina D activa no participa en esta reacción.",
-   ""
-  ]
- },
- {
-  "id": "sn-a03",
-  "sis": "nervioso",
-  "tema": "Médula, vías y reflejos",
-  "sub": "Síndromes medulares",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un varón de 75 años con dificultad progresiva para la marcha tiene espasticidad, hiperreflexia, pérdida de la palestesia en las piernas y Romberg positivo. Toma metformina hace más de 5 años y tenía cobalamina baja. ¿Qué síndrome explica mejor el cuadro?",
-  "o": [
-   "Síndrome medular: degeneración combinada subaguda",
-   "Síndrome extrapiramidal por afección de las vías directas",
-   "Síndrome parkinsoniano",
-   "Síndrome cerebeloso por atrofia del vermis anterior"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Déficit de B12 = cordones posteriores + corticoespinal** (degeneración combinada subaguda)",
-   "Metformina reduce la absorción de B12"
-  ],
-  "exp": [
-   "El déficit de **vitamina B12** (la metformina reduce su absorción) daña la mielina de los **cordones posteriores** (pérdida de vibración, Romberg +) y del **corticoespinal lateral** (espasticidad, hiperreflexia). Esa combinación es la **degeneración combinada subaguda**."
-  ],
-  "why": [
-   "",
-   "Lo extrapiramidal da rigidez y bradicinesia, no pérdida de palestesia.",
-   "El parkinsonismo no explica la pérdida de vibración ni la hiperreflexia.",
-   "El síndrome cerebeloso da un Romberg alterado también con ojos abiertos, sin espasticidad ni pérdida de palestesia."
-  ],
-  "ficha": "Cordón posterior"
- },
- {
-  "id": "sn-a04",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "Miastenia gravis",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Una mujer de 25 años con miastenia gravis (anticuerpos antirreceptor de acetilcolina) mejora con piridostigmina. Además de la diplopía, ¿qué problema tendría si la dejara?",
-  "o": [
-   "Anisocoria",
-   "Disgeusia",
-   "Disfagia y dificultad para masticar",
-   "Bradicardia"
-  ],
-  "a": 2,
-  "pepa": [
-   "**Miastenia = debilidad que empeora con el uso**: ojos (ptosis, diplopía) y bulbares (masticar, tragar, hablar)",
-   "Afecta músculo esquelético; las pupilas son normales"
-  ],
-  "exp": [
-   "En la miastenia gravis los anticuerpos bloquean y destruyen los **receptores nicotínicos** de la placa motora del **músculo esquelético**. Además de los músculos oculares, se afectan los **bulbares**: maseteros, faringe y lengua, con **disfagia y dificultad para masticar**, que empeoran con el uso."
-  ],
-  "why": [
-   "Las pupilas dependen de músculo liso (receptores muscarínicos): no se afectan.",
-   "El gusto es sensitivo; no depende de la placa motora.",
-   "",
-   "La bradicardia sería un efecto muscarínico, más propio del exceso de piridostigmina."
-  ]
- },
- {
-  "id": "sn-a05",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "Miastenia gravis",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "En la misma paciente con miastenia gravis, ¿cómo se explica la diplopía antes de iniciar la piridostigmina?",
-  "o": [
-   "Falla en la exocitosis de acetilcolina en la unión neuromuscular de los músculos oculares",
-   "Los anticuerpos bloquean receptores de músculos inervados por el facial",
-   "Insuficiente acción colinérgica nicotínica en los músculos extraoculares",
-   "Daño inmune directo de los axones de los nervios oculomotores"
-  ],
-  "a": 2,
-  "pepa": [
-   "La falla es **postsináptica** (receptor nicotínico), no de liberación",
-   "Liberación de ACh alterada = Lambert-Eaton o botulismo"
-  ],
-  "exp": [
-   "La acetilcolina se libera normalmente, pero los anticuerpos reducen los **receptores nicotínicos** de la placa motora. Los **músculos extraoculares** son muy sensibles a esa pérdida, porque necesitan descargas rápidas y precisas: aparece la diplopía. La piridostigmina inhibe la acetilcolinesterasa y deja más ACh para los receptores que quedan."
-  ],
-  "why": [
-   "La exocitosis falla en el Lambert-Eaton y el botulismo, no en la miastenia.",
-   "Los músculos oculares los inervan el III, el IV y el VI, no el facial.",
-   "",
-   "El problema es de la placa motora, no de los axones."
-  ]
- },
- {
-  "id": "sn-a06",
-  "sis": "nervioso",
-  "tema": "Médula, vías y reflejos",
-  "sub": "Lesión medular",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un obrero cae de 5 metros: tiene paraplejia, pérdida de sensibilidad en las piernas y el tronco desde el ombligo y no controla esfínteres. ¿Dónde está la lesión?",
-  "o": [
-   "Supratentorial, en ambos hemisferios",
-   "Tronco encefálico, lesión pontina basilar",
-   "Médula espinal, a nivel torácico",
-   "Cono medular"
-  ],
-  "a": 2,
-  "pepa": [
-   "**Nivel sensitivo en el ombligo = T10** → lesión medular torácica",
-   "Cono medular = silla de montar y esfínteres, con las piernas casi respetadas"
-  ],
-  "exp": [
-   "Paraplejia con **nivel sensitivo** (pérdida desde el ombligo, dermatoma **T10**) y alteración de esfínteres indica una **lesión de la médula torácica**. El cono medular daría anestesia en silla de montar sin un nivel en el tronco."
-  ],
-  "why": [
-   "Una lesión cerebral bilateral no da un nivel sensitivo en el tronco.",
-   "Una lesión pontina afectaría pares craneales y probablemente los brazos.",
-   "",
-   "El cono medular no explica la pérdida desde el ombligo."
-  ]
- },
- {
-  "id": "sn-a07",
-  "sis": "nervioso",
-  "tema": "Médula, vías y reflejos",
-  "sub": "Lesión medular",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "En el obrero con lesión medular torácica, ¿qué vías sensitivas NO se han afectado?",
-  "o": [
-   "Espinocerebelosas",
-   "Espinotalámicas",
-   "Corticobulbares",
-   "Trigémino-talámicas"
-  ],
-  "a": 3,
-  "pepa": [
-   "Lo que entra **por encima** de la lesión sigue intacto: la cara (trigémino) entra en el tronco"
-  ],
-  "exp": [
-   "Las vías **trigémino-talámicas** llevan la sensibilidad de la **cara** desde el tronco encefálico hasta el tálamo, sin pasar por la médula torácica. Por eso no se afectan. Las espinotalámicas y espinocerebelosas de las piernas sí atraviesan la zona lesionada."
-  ],
-  "why": [
-   "Las espinocerebelosas de las piernas suben por la médula torácica lesionada.",
-   "Las espinotalámicas de las piernas también pasan por la lesión.",
-   "Las corticobulbares son motoras, no sensitivas.",
-   ""
-  ]
- },
- {
-  "id": "sn-a08",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Irrigación medular",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "En el obrero con lesión medular torácica, ¿qué sistema vascular irriga la estructura comprometida?",
-  "o": [
-   "Sistema carotídeo",
-   "Sistema vertebrobasilar",
-   "Arterias espinales toracolumbares (radiculares)",
-   "Ramas para el epicono y el cono medular"
-  ],
-  "a": 2,
-  "pepa": [
-   "Médula torácica = arterias espinales anterior y posteriores **reforzadas por radiculares** (Adamkiewicz en T9–L2)"
-  ],
-  "exp": [
-   "La médula torácica recibe sangre de las **arterias espinales** reforzadas por arterias **radiculares segmentarias** que vienen de las intercostales y lumbares; la más importante es la de **Adamkiewicz**. El sistema vertebrobasilar irriga sobre todo la médula cervical alta y el tronco."
-  ],
-  "why": [
-   "El sistema carotídeo irriga el cerebro anterior.",
-   "El vertebrobasilar irriga el tronco, el cerebelo y la médula cervical alta.",
-   "",
-   "Las ramas del cono no irrigan la médula torácica."
-  ]
- },
- {
-  "id": "sn-a09",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "Intoxicación por organofosforados",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente intoxicado con organofosforados tiene pupilas puntiformes, sialorrea, broncorrea, bradicardia y ruidos hidroaéreos aumentados. ¿Qué problemas dependen exclusivamente de estructuras inervadas por el vago?",
-  "o": [
-   "Sialorrea, broncorrea, bradicardia y ruidos hidroaéreos aumentados",
-   "Sialorrea y ruidos hidroaéreos aumentados",
-   "Pupilas puntiformes y sialorrea",
-   "Broncorrea, bradicardia y ruidos hidroaéreos aumentados"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Vago = corazón, bronquios e intestino** · Glándulas salivales = VII y IX · Pupila = III"
-  ],
-  "exp": [
-   "El vago lleva el parasimpático al **corazón** (bradicardia), los **bronquios** (broncorrea) y el **tubo digestivo** hasta el colon transverso (más peristaltismo). La **salivación** depende del facial (submandibular, sublingual) y del glosofaríngeo (parótida), y la **pupila** del oculomotor."
-  ],
-  "why": [
-   "La sialorrea no depende del vago.",
-   "La sialorrea no depende del vago.",
-   "La pupila depende del III y la saliva del VII y el IX.",
-   ""
-  ]
- },
- {
-  "id": "sn-a10",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Seno cavernoso",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "En el mismo paciente intoxicado, ¿qué problema afecta estructuras inervadas por fibras de nervios que pasan por el seno cavernoso?",
-  "o": [
-   "Pupilas puntiformes",
-   "Sialorrea",
-   "Broncorrea y bradicardia",
-   "Ruidos hidroaéreos aumentados"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Seno cavernoso: III, IV, V1, V2 y VI** (+ carótida interna)",
-   "El III lleva el parasimpático del esfínter de la pupila"
-  ],
-  "exp": [
-   "El **oculomotor (III)** atraviesa la pared del **seno cavernoso** y lleva las fibras parasimpáticas (Edinger-Westphal → ganglio ciliar) que contraen el **esfínter de la pupila**. El exceso de acetilcolina produce **miosis** (pupilas puntiformes)."
-  ],
-  "why": [
-   "",
-   "La saliva depende del VII y el IX, que no pasan por el seno cavernoso.",
-   "Dependen del vago.",
-   "Dependen del vago."
-  ]
- },
- {
-  "id": "sn-a11",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "Intoxicación por organofosforados",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "¿Cómo explica la intoxicación por organofosforados los problemas del paciente?",
-  "o": [
-   "Inhibición de la enzima que degrada la acetilcolina en las sinapsis colinérgicas",
-   "Destrucción de la sinaptobrevina en el botón colinérgico",
-   "Bloqueo selectivo de receptores colinérgicos en las placas motoras",
-   "Acción agonista directa sobre los receptores colinérgicos"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Organofosforado = inhibe la acetilcolinesterasa** → exceso de ACh (muscarínico + nicotínico)",
-   "Antídotos: atropina y pralidoxima"
-  ],
-  "exp": [
-   "Los organofosforados **inhiben la acetilcolinesterasa**, así que la acetilcolina se acumula en todas las sinapsis colinérgicas: efectos **muscarínicos** (miosis, secreciones, bradicardia, diarrea) y **nicotínicos** (fasciculaciones y debilidad)."
-  ],
-  "why": [
-   "",
-   "Destruir la sinaptobrevina es la acción de la toxina tetánica o botulínica.",
-   "El bloqueo de los receptores nicotínicos lo hace el curare.",
-   "No estimulan directamente los receptores: aumentan la ACh."
-  ]
- },
- {
-  "id": "sn-a12",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Hemorragia subaracnoidea",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un joven de 18 años con 'el peor dolor de cabeza de su vida' tiene un aneurisma de la arteria comunicante anterior. Si se rompiera, ¿en qué espacio sangraría?",
-  "o": [
-   "Intraparenquimal",
-   "Seno cavernoso",
-   "Epidural",
-   "Subaracnoideo"
-  ],
-  "a": 3,
-  "pepa": [
-   "**El polígono de Willis está en el espacio subaracnoideo** → aneurisma roto = HSA"
-  ],
-  "exp": [
-   "Las arterias del **polígono de Willis** corren por el **espacio subaracnoideo**, bañadas en LCR. La rotura de un aneurisma sacular (la comunicante anterior es el sitio más frecuente) produce una **hemorragia subaracnoidea**."
-  ],
-  "why": [
-   "El sangrado puede extenderse al parénquima, pero el espacio inicial es el subaracnoideo.",
-   "El seno cavernoso contiene la carótida interna, no la comunicante anterior.",
-   "El hematoma epidural es por la arteria meníngea media.",
-   ""
-  ],
-  "ficha": "Meninges y hematomas"
- },
- {
-  "id": "sn-a13",
-  "sis": "nervioso",
-  "tema": "Cerebelo y diencéfalo",
-  "sub": "Hipotálamo",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "Una mujer de 28 años, sin embarazo ni lactancia, tiene galactorrea y prolactina alta. ¿Qué estructura del diencéfalo regula la producción de prolactina?",
-  "o": [
-   "Núcleo arcuato",
-   "Núcleo supraquiasmático",
-   "Núcleo ventromedial",
-   "Cuerpos mamilares"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Núcleo arcuato → dopamina → inhibe la prolactina** (vía tuberoinfundibular)",
-   "Antipsicóticos (bloquean D2) = hiperprolactinemia"
-  ],
-  "exp": [
-   "Las neuronas dopaminérgicas del **núcleo arcuato** (vía tuberoinfundibular) liberan **dopamina** a la circulación portal hipofisaria, que **inhibe** la secreción de prolactina. Si esa inhibición falla, sube la prolactina y aparece galactorrea."
-  ],
-  "why": [
-   "",
-   "El supraquiasmático es el reloj circadiano.",
-   "El ventromedial es el centro de la saciedad.",
-   "Los cuerpos mamilares participan en la memoria."
-  ]
- },
- {
-  "id": "sn-a14",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Nervio vago",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Sobre el nervio vago, que da ramos cardíacos, bronquiales, esofágicos, gástricos y hepáticos, y el laríngeo recurrente, ¿qué afirmación es correcta?",
-  "o": [
-   "Su actividad en las vísceras abdominales inhibe el peristaltismo",
-   "Su lesión compromete el volumen de la voz",
-   "Estimula directamente la relajación del esfínter anal interno",
-   "Lleva información de baro y quimiorreceptores al núcleo ambiguo"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Laríngeo recurrente** (rama del vago) inerva casi toda la laringe → su lesión da **disfonía**",
-   "Aferencias viscerales del vago → **núcleo solitario**, no el ambiguo"
-  ],
-  "exp": [
-   "El vago da el **nervio laríngeo recurrente**, que inerva los músculos intrínsecos de la laringe. Su lesión produce **disfonía** (voz débil o ronca). Su actividad parasimpática **aumenta** el peristaltismo, y sus aferencias viscerales llegan al **núcleo solitario**."
-  ],
-  "why": [
-   "El parasimpático aumenta el peristaltismo.",
-   "",
-   "El esfínter anal interno depende del parasimpático sacro.",
-   "Las aferencias de baro y quimiorreceptores van al núcleo del tracto solitario; el ambiguo es motor."
-  ]
- },
- {
-  "id": "sn-a15",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Vía óptica",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "¿Qué estructura talámica, al lesionarse, compromete los hemicampos visuales izquierdos?",
-  "o": [
-   "Núcleo geniculado lateral derecho",
-   "Colículo superior izquierdo",
-   "Ganglio ciliar izquierdo",
-   "Tracto óptico derecho"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Hemicampo izquierdo = vía visual derecha** (detrás del quiasma)",
-   "Geniculado lateral = relevo visual del tálamo"
-  ],
-  "exp": [
-   "Detrás del quiasma, cada lado de la vía lleva el **campo visual contralateral**. El **núcleo geniculado lateral** es el relevo visual del **tálamo**: si se lesiona el derecho, se pierden los hemicampos izquierdos (hemianopsia homónima izquierda)."
-  ],
-  "why": [
-   "",
-   "El colículo superior está en el mesencéfalo y no forma la imagen.",
-   "El ganglio ciliar es parasimpático del ojo.",
-   "La cintilla óptica también daría ese defecto, pero no es una estructura talámica."
-  ],
-  "ficha": "Vía óptica"
- },
- {
-  "id": "sn-a16",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Lesión hemisférica",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente con un tumor tiene desviación de la mirada hacia la derecha, pupilas normales, hemiparesia izquierda con hiperreflexia y Babinski izquierdo. ¿Dónde está el tumor?",
-  "o": [
-   "Supratentorial, en los lóbulos frontal y parietal derechos",
-   "Rodilla y brazo posterior de la cápsula interna izquierda",
-   "Infratentorial, en el hemisferio cerebeloso izquierdo",
-   "Mesencéfalo, en el pedúnculo cerebral derecho"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Lesión hemisférica: los ojos miran hacia la lesión** (campo ocular frontal) y la hemiparesia es contralateral"
-  ],
-  "exp": [
-   "La lesión del **campo ocular frontal** derecho deja actuar al izquierdo y los ojos se desvían **hacia la lesión** (derecha). La hemiparesia izquierda con signos piramidales confirma una lesión de la corteza motora derecha. Con pupilas normales, el mesencéfalo no está afectado."
-  ],
-  "why": [
-   "",
-   "Una lesión izquierda daría hemiparesia derecha.",
-   "El cerebelo no da hemiparesia piramidal ni desviación de la mirada.",
-   "Una lesión del pedúnculo afectaría el III par (pupila dilatada, ptosis)."
-  ]
- },
- {
-  "id": "sn-a17",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Síndrome de Horner",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente tiene ptosis leve, la pupila derecha más pequeña y falta de sudoración periorbitaria derecha, sin diplopía. ¿Qué estructura está lesionada con más probabilidad?",
-  "o": [
-   "Nervio óptico derecho",
-   "Ramos motores somáticos del facial derecho",
-   "Axones del núcleo de Edinger-Westphal derecho",
-   "Ramas de las raíces ventrales de los nervios torácicos altos derechos (vía simpática)"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Horner = ptosis + miosis + anhidrosis** → vía simpática (T1, cadena cervical)",
-   "Edinger-Westphal es parasimpático: su lesión da midriasis, no miosis"
-  ],
-  "exp": [
-   "La tríada **ptosis, miosis y anhidrosis** es el **síndrome de Horner**, por lesión de la **vía simpática**. Las fibras preganglionares salen de la médula torácica alta (T1) por las **raíces ventrales**, suben por la cadena simpática cervical y llegan al ojo."
-  ],
-  "why": [
-   "El óptico no regula la pupila de esta forma ni la sudoración.",
-   "El facial no produce miosis ni anhidrosis.",
-   "Una lesión parasimpática daría una pupila dilatada.",
-   ""
-  ],
-  "ficha": "Cadena simpática",
-  "img": "img/nervi-c01030.jpg"
- },
- {
-  "id": "sn-a18",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Síndromes alternos",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Varón de 60 años con diplopía al mirar a la izquierda por falta de abducción del ojo izquierdo, más apalestesia, hemiparesia espástica e hiperreflexia derechas. ¿Dónde está la lesión isquémica?",
-  "o": [
-   "Pedúnculo cerebral izquierdo",
-   "Puente medial izquierdo",
-   "Ángulo pontocerebeloso derecho",
-   "Brazo posterior de la cápsula interna izquierda"
-  ],
-  "a": 1,
-  "pepa": [
-   "**VI par + hemiparesia contralateral + lemnisco medial = protuberancia medial** (síndrome de Foville/Raymond)"
-  ],
-  "exp": [
-   "El **VI par izquierdo** (núcleo o fascículo) indica el lado y el nivel: **protuberancia izquierda**. La hemiparesia derecha es por el **corticoespinal** y la pérdida de vibración (apalestesia) derecha por el **lemnisco medial**, ambos mediales en la protuberancia."
-  ],
-  "why": [
-   "El pedúnculo afectaría el III par.",
-   "",
-   "Una lesión derecha daría síntomas del VI derecho.",
-   "La cápsula interna no explica la parálisis del VI."
-  ],
-  "ficha": "Tronco encefálico"
- },
- {
-  "id": "sn-a19",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Irrigación del tronco",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "En el paciente con lesión de la protuberancia medial izquierda, ¿qué arteria se obstruyó?",
-  "o": [
-   "Cerebelosa superior izquierda",
-   "Ramas pontinas (paramedianas) izquierdas de la basilar",
-   "Cerebelosa posteroinferior derecha",
-   "Ramas lenticuloestriadas izquierdas"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Protuberancia medial = ramas paramedianas de la basilar**",
-   "Bulbo lateral = PICA (Wallenberg) · Bulbo medial = espinal anterior"
-  ],
-  "exp": [
-   "La zona **medial de la protuberancia** la irrigan las **ramas paramedianas (pontinas) de la arteria basilar**. Su oclusión da el síndrome pontino medial."
-  ],
-  "why": [
-   "La cerebelosa superior irriga el cerebelo superior y la protuberancia lateral alta.",
-   "",
-   "La PICA irriga el bulbo lateral, y del otro lado.",
-   "Las lenticuloestriadas irrigan los núcleos basales y la cápsula interna."
-  ]
- },
- {
-  "id": "sn-a20",
-  "sis": "nervioso",
-  "tema": "Base del cráneo",
-  "sub": "Agujeros",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente siente un cuerpo extraño en el ojo. ¿Por qué agujero de la base del cráneo pasa el nervio que transmite esa sensibilidad?",
-  "o": [
-   "Agujero óptico",
-   "Hendidura esfenoidal (fisura orbitaria superior)",
-   "Agujero oval",
-   "Agujero redondo mayor"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Sensibilidad del ojo = V1 (oftálmico)** → pasa por la hendidura esfenoidal",
-   "V2 = redondo mayor · V3 = oval"
-  ],
-  "exp": [
-   "La córnea y la conjuntiva reciben la sensibilidad de la rama **oftálmica del trigémino (V1)**, a través del nervio nasociliar. El V1 entra a la órbita por la **hendidura esfenoidal** (fisura orbitaria superior)."
-  ],
-  "why": [
-   "Por el agujero óptico pasa el nervio óptico (visión, no tacto).",
-   "",
-   "Por el oval pasa el V3.",
-   "Por el redondo mayor pasa el V2."
-  ]
- },
- {
-  "id": "sn-a21",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Nervios bulbares",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente tiene disfonía y disfagia de tres semanas, caída del velo del paladar derecho y reflejo nauseoso disminuido al estimular el pilar derecho. ¿Qué está comprometido?",
-  "o": [
-   "Rama mandibular del V derecho",
-   "Nervios VII y VIII derechos",
-   "Nervios que se originan en el surco retroolivar derecho (IX y X)",
-   "Nervios de los núcleos ambiguo y solitario izquierdos"
-  ],
-  "a": 2,
-  "pepa": [
-   "**IX, X y XI salen por el surco retroolivar** · XII sale por el preolivar"
-  ],
-  "exp": [
-   "Reflejo nauseoso disminuido (aferencia **IX**), velo del paladar caído y disfonía (eferencia **X**): los nervios afectados son el **glosofaríngeo y el vago derechos**, que emergen por el **surco retroolivar** del bulbo."
-  ],
-  "why": [
-   "El V3 no inerva el paladar ni la laringe.",
-   "El VII y el VIII no explican la disfagia ni la disfonía.",
-   "",
-   "Los síntomas son derechos, no izquierdos."
-  ]
- },
- {
-  "id": "sn-a22",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Infarto de la cerebral anterior",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un varón de 70 años, fumador, hace un ACV isquémico y fallece días después. La autopsia muestra un infarto en la cara medial (región parasagital) del lóbulo frontal izquierdo. ¿Qué alteración tuvo con más probabilidad al ingresar?",
-  "o": [
-   "Monoplejía crural derecha",
-   "Heminegligencia derecha",
-   "Hemiplejia derecha",
-   "Afasia de Broca"
-  ],
-  "a": 0,
-  "pepa": [
-   "**ACA = pierna contralateral** (cara medial del homúnculo)"
-  ],
-  "exp": [
-   "La **cara medial** del lóbulo frontal, irrigada por la **arteria cerebral anterior**, contiene la representación motora de la **pierna**. Un infarto parasagital izquierdo da **debilidad de la pierna derecha** (monoplejía crural)."
-  ],
-  "why": [
-   "",
-   "La heminegligencia es por lesiones parietales derechas y afecta el lado izquierdo.",
-   "La hemiplejia completa es típica de la cerebral media o la cápsula interna.",
-   "La afasia de Broca es de la cerebral media (frontal inferior)."
-  ]
- },
- {
-  "id": "sn-a23",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Irrigación del ojo",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente tiene amaurosis del ojo izquierdo por oclusión de la arteria que irriga la retina. ¿De qué arteria se origina la arteria del ojo?",
-  "o": [
-   "Cerebral anterior",
-   "Comunicante anterior",
-   "Cerebral media",
-   "Carótida interna"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Arteria oftálmica = primera rama de la carótida interna** → central de la retina",
-   "Amaurosis fugaz = aviso de enfermedad carotídea"
-  ],
-  "exp": [
-   "La **arteria oftálmica** nace de la **carótida interna** al salir del seno cavernoso, y de ella sale la **arteria central de la retina**. Por eso una placa carotídea puede dar amaurosis fugaz."
-  ],
-  "why": [
-   "La cerebral anterior es otra rama terminal de la carótida, pero no da la oftálmica.",
-   "La comunicante anterior une las dos cerebrales anteriores.",
-   "La cerebral media irriga la cara lateral del hemisferio.",
-   ""
-  ]
- },
- {
-  "id": "sn-a24",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Ángulo pontocerebeloso",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un tumor del ángulo pontocerebeloso derecho compromete solo los nervios V, VII, VIII, IX y X derechos. ¿Qué signo se presentará?",
-  "o": [
-   "Caída del velo del paladar del lado izquierdo",
-   "Imposibilidad de arrugar la frente del lado izquierdo",
-   "Reflejo nauseoso ausente o disminuido al estimular los pilares derechos",
-   "Pupila tónica derecha al iluminar cualquier ojo"
-  ],
-  "a": 2,
-  "pepa": [
-   "Lesión de nervios = signos **del mismo lado**",
-   "IX = aferente del reflejo nauseoso"
-  ],
-  "exp": [
-   "Al comprimir los nervios derechos, los signos aparecen del **lado derecho**. El **glosofaríngeo (IX)** lleva la aferencia del reflejo nauseoso, así que al estimular los pilares derechos el reflejo estará disminuido."
-  ],
-  "why": [
-   "Con el X derecho afectado, cae el velo derecho.",
-   "El VII derecho afectaría la frente derecha.",
-   "",
-   "La pupila depende del III, que no está comprometido."
-  ],
-  "img": "img/nervi-c01075.jpg"
- },
- {
-  "id": "sn-a25",
-  "sis": "nervioso",
-  "tema": "Base del cráneo",
-  "sub": "Agujeros",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Tras un accidente, un hombre tiene una fractura cerca del agujero oval. ¿Qué hallazgo esperarías?",
-  "o": [
-   "Pérdida del reflejo mandibular",
-   "Ageusia del tercio posterior de la lengua",
-   "Desviación de la lengua hacia la lesión",
-   "Pérdida de sensibilidad del párpado inferior, mejilla y labio superior"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Oval = V3** → masticación y reflejo mandibular (maseterino)",
-   "Párpado inferior, mejilla, labio superior = V2 (redondo mayor)"
-  ],
-  "exp": [
-   "Por el **agujero oval** pasa el **nervio mandibular (V3)**, que inerva los músculos de la masticación y lleva el reflejo mandibular (maseterino), tanto su aferencia como su eferencia."
-  ],
-  "why": [
-   "",
-   "El tercio posterior de la lengua depende del IX.",
-   "La lengua depende del XII (conducto del hipogloso).",
-   "Eso es el territorio del V2 (agujero redondo mayor)."
-  ]
- },
- {
-  "id": "sn-a26",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Vía óptica",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente con secuela de infarto cerebral tiene hemianopsia homónima derecha con respeto macular. ¿Dónde está la lesión?",
-  "o": [
-   "En la retina de ambos ojos, salvo la mácula",
-   "Corteza pericalcarina derecha",
-   "Tractos geniculocalcarinos izquierdos",
-   "Corteza occipital izquierda, salvo la zona de la visión central"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Respeto macular = corteza occipital** (ACP), porque el polo occipital tiene doble irrigación (ACM)"
-  ],
-  "exp": [
-   "El **respeto macular** es típico del infarto de la **corteza occipital** por oclusión de la **cerebral posterior**: el polo occipital, donde está la mácula, recibe sangre también de la cerebral media. Un defecto derecho indica lesión **izquierda**."
-  ],
-  "why": [
-   "Una lesión retiniana no daría un defecto homónimo.",
-   "Una lesión derecha daría un defecto izquierdo.",
-   "Las radiaciones darían un defecto sin respeto macular claro.",
-   ""
-  ],
-  "ficha": "Vía óptica"
- },
- {
-  "id": "sn-a27",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Afasias",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Tras un accidente, un varón de 30 años obedece órdenes simples, pero al pedirle su dirección dice con mucho esfuerzo: 'Casa... Surco... vivo'. ¿Qué área está comprometida?",
-  "o": [
-   "Corteza occipital derecha",
-   "Área frontal perisilviana izquierda (Broca)",
-   "Área temporal de Wernicke",
-   "Corteza parietal derecha"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Habla telegráfica con esfuerzo + comprensión conservada = Broca** (frontal inferior izquierdo)"
-  ],
-  "exp": [
-   "Comprende órdenes pero su lenguaje es **no fluido, telegráfico y con esfuerzo**: es una **afasia de Broca**, por lesión del área frontal **perisilviana** del hemisferio **izquierdo**."
-  ],
-  "why": [
-   "La corteza occipital es visual.",
-   "",
-   "Wernicke daría lenguaje fluido sin comprensión.",
-   "La parietal derecha da heminegligencia."
-  ]
- },
- {
-  "id": "sn-a28",
-  "sis": "nervioso",
-  "tema": "Base del cráneo",
-  "sub": "Fracturas de base de cráneo",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente de 22 años no responde al dolor intenso y tiene hematoma periorbitario bilateral (ojos de mapache). ¿Qué sugiere?",
-  "o": [
-   "Hemorragia subaracnoidea",
-   "Fractura de la base del cráneo, fosa anterior",
-   "Lesión del III par",
-   "Hematoma subdural crónico"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Ojos de mapache = fosa anterior** · **Battle = fosa media**"
-  ],
-  "exp": [
-   "La equimosis periorbitaria bilateral (**ojos de mapache**) indica fractura de la **fosa craneal anterior** (techo de la órbita, lámina cribosa). Puede acompañarse de rinorraquia y anosmia."
-  ],
-  "why": [
-   "La HSA no produce ojos de mapache.",
-   "",
-   "La lesión del III da ptosis y midriasis, no hematomas.",
-   "El subdural crónico no se presenta así."
-  ]
- },
- {
-  "id": "sn-a29",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Herniación y tercer par",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Mujer de 67 años tras un accidente, somnolienta, con ptosis derecha, pupila derecha dilatada y arrefléxica, y hemiparesia izquierda. ¿Qué región está comprometida?",
-  "o": [
-   "Mesencéfalo derecho (territorio vertebrobasilar)",
-   "Corteza frontal izquierda",
-   "Médula cervical",
-   "Cerebelo izquierdo"
-  ],
-  "a": 0,
-  "pepa": [
-   "**III par + hemiparesia contralateral = mesencéfalo** (Weber o herniación uncal)",
-   "Mesencéfalo = ramas de la basilar y la cerebral posterior"
-  ],
-  "exp": [
-   "La parálisis del **III derecho** (ptosis, midriasis arrefléxica) con **hemiparesia izquierda** indica compromiso del **mesencéfalo derecho** (pedúnculo cerebral), ya sea por herniación uncal o por isquemia. Esa región la irrigan ramas del **sistema vertebrobasilar** (basilar y cerebral posterior)."
-  ],
-  "why": [
-   "",
-   "Una lesión cortical izquierda no explica el III derecho.",
-   "La médula no tiene pares craneales.",
-   "El cerebelo no da ptosis ni hemiparesia."
-  ]
- },
- {
-  "id": "sn-a30",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Fondo de ojo",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "En el fondo de ojo, ¿dónde hay un área sin fotorreceptores?",
-  "o": [
-   "Mácula",
-   "Fóvea",
-   "Papila óptica (disco óptico)",
-   "Retina periférica"
-  ],
-  "a": 2,
-  "pepa": [
-   "**Papila = punto ciego** (salen los axones, no hay conos ni bastones)",
-   "Fóvea = solo conos"
-  ],
-  "exp": [
-   "En la **papila óptica** salen los axones de las células ganglionares para formar el nervio óptico y entran los vasos: no hay fotorreceptores. Es el **punto ciego**."
-  ],
-  "why": [
-   "La mácula tiene muchos conos.",
-   "La fóvea tiene la mayor densidad de conos.",
-   "",
-   "La periferia tiene sobre todo bastones."
-  ]
- },
- {
-  "id": "sn-a31",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Fondo de ojo",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "En el fondo de ojo, ¿dónde se concentran los fotorreceptores que permiten ver los colores?",
-  "o": [
-   "En la mácula (fóvea)",
-   "En la papila óptica",
-   "En la retina periférica",
-   "En los vasos de la retina"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Conos = color y detalle → fóvea**"
-  ],
-  "exp": [
-   "Los **conos**, responsables de la visión del color y de la agudeza, se concentran en la **mácula**, sobre todo en la **fóvea**."
-  ],
-  "why": [
-   "",
-   "La papila no tiene fotorreceptores.",
-   "En la periferia predominan los bastones.",
-   "Los vasos no tienen fotorreceptores."
-  ]
- },
- {
-  "id": "sn-a32",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "Hormonas y cerebro",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "¿Qué hormona promueve la síntesis de colesterol en neuronas y glía y favorece la sinaptogénesis cortical?",
-  "o": [
-   "Insulina",
-   "Cortisol",
-   "BDNF",
-   "Colecalciferol"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Insulina en el cerebro = síntesis de colesterol (SREBP2) y sinapsis**; su resistencia se asocia a deterioro cognitivo"
-  ],
-  "exp": [
-   "La **insulina** estimula en neuronas y glía la síntesis de **colesterol** (vía SREBP2), necesario para formar membranas y sinapsis. La resistencia cerebral a la insulina se relaciona con el deterioro cognitivo."
-  ],
-  "why": [
-   "",
-   "El cortisol en exceso es más bien neurotóxico (hipocampo).",
-   "El BDNF es un factor neurotrófico, no una hormona metabólica.",
-   "La vitamina D no es la que estimula esta síntesis de colesterol."
-  ]
- },
- {
-  "id": "sn-a33",
-  "sis": "nervioso",
-  "tema": "Sistema límbico",
-  "sub": "Wernicke",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Una mujer con 4 semanas de gestación, náuseas y poco apetito presenta confusión, nistagmo y ataxia, y mejora con vitaminas B. ¿Qué tuvo?",
-  "o": [
-   "Falla funcional de los cuerpos mamilares por déficit de tiamina (encefalopatía de Wernicke)",
-   "Síndrome cerebeloso por insuficiencia vertebrobasilar",
-   "Afasia de Wernicke",
-   "Atrofia parahipocampal por insuficiencia vascular"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Wernicke = confusión + oftalmoplejía/nistagmo + ataxia** por déficit de **B1 (tiamina)**",
-   "Vómitos del embarazo, alcoholismo, desnutrición"
-  ],
-  "exp": [
-   "La tríada **confusión, nistagmo (u oftalmoplejía) y ataxia** con desnutrición (náuseas e hiporexia del embarazo) es la **encefalopatía de Wernicke**, por déficit de **tiamina**. Se afectan sobre todo los **cuerpos mamilares** y la región periventricular."
-  ],
-  "why": [
-   "",
-   "No hay datos vasculares y mejoró con vitaminas.",
-   "La afasia de Wernicke es un trastorno del lenguaje, otra cosa.",
-   "No es una atrofia vascular."
-  ]
- },
- {
-  "id": "sn-a34",
-  "sis": "nervioso",
-  "tema": "Audición y equilibrio",
-  "sub": "Órgano de Corti",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "Sobre el órgano de Corti, ¿qué afirmación es correcta?",
-  "o": [
-   "Está en la rampa vestibular",
-   "Está bañado por un líquido con poco K⁺ y mucho Na⁺",
-   "Forma parte del aparato vestibular",
-   "La lesión de sus células ciliadas produce hipoacusia neurosensorial"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Corti = rampa media (conducto coclear) con endolinfa (mucho K⁺)**",
-   "Células ciliadas dañadas = sordera neurosensorial (ototóxicos, ruido)"
-  ],
-  "exp": [
-   "El **órgano de Corti** está en el **conducto coclear (rampa media)**, sobre la membrana basilar, bañado por **endolinfa**, rica en **K⁺**. Sus **células ciliadas** transforman la vibración en señal nerviosa; si se dañan (ruido, ototóxicos), hay **hipoacusia neurosensorial**."
-  ],
-  "why": [
-   "Está en la rampa media, no en la vestibular.",
-   "La endolinfa es rica en K⁺ y pobre en Na⁺.",
-   "Es auditivo, no vestibular.",
-   ""
-  ]
- },
- {
-  "id": "sn-b01",
-  "sis": "nervioso",
-  "tema": "Médula, vías y reflejos",
-  "sub": "Vía piramidal",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "En la sinapsis entre las dos motoneuronas de la vía piramidal, ¿qué receptor de neurotransmisor es más probable en la membrana postsináptica?",
-  "o": [
-   "GABA",
-   "Glutamato",
-   "Adrenalina",
-   "Acetilcolina"
-  ],
-  "a": 1,
-  "pepa": [
-   "**MNS → MNI = glutamato** · **MNI → músculo = acetilcolina**"
-  ],
-  "exp": [
-   "La motoneurona superior (corteza) libera **glutamato** sobre la motoneurona inferior del asta anterior. La acetilcolina es la que libera la motoneurona inferior en la placa motora."
-  ],
-  "why": [
-   "El GABA es inhibitorio (interneuronas).",
-   "",
-   "La adrenalina no es el transmisor de la vía piramidal.",
-   "La ACh actúa en la placa motora, no entre las dos motoneuronas."
-  ]
- },
- {
-  "id": "sn-b02",
-  "sis": "nervioso",
-  "tema": "Neurotransmisión y autónomo",
-  "sub": "Receptores",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "Un fármaco actúa sobre neuronas periféricas con un inicio lento y un efecto prolongado de varios segundos, produciendo hiperpolarización. ¿Qué receptor es más probable que modifique?",
-  "o": [
-   "Ionotrópico que moviliza cloro",
-   "Ionotrópico que moviliza sodio",
-   "Metabotrópico que moviliza calcio",
-   "Metabotrópico que moviliza potasio"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Ionotrópico = rápido (ms)** · **Metabotrópico = lento y prolongado**",
-   "Hiperpolarizar = salir K⁺ (o entrar Cl⁻)"
-  ],
-  "exp": [
-   "Un efecto **lento y prolongado** indica un receptor **metabotrópico** (acoplado a proteína G). Si además **hiperpolariza**, lo más probable es que abra canales de **K⁺** (como GABA-B o M2), dejando salir el potasio."
-  ],
-  "why": [
-   "Los ionotrópicos de cloro hiperpolarizan, pero son rápidos.",
-   "El sodio despolarizaría.",
-   "El calcio despolarizaría.",
-   ""
-  ]
- },
- {
-  "id": "sn-b03",
-  "sis": "nervioso",
-  "tema": "Audición y equilibrio",
-  "sub": "Pruebas auditivas",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Una mujer con infecciones de oído desde la niñez tiene un colesteatoma en el oído derecho que daña el oído medio. ¿Qué esperas en la prueba de Rinne?",
-  "o": [
-   "Conducción aérea mayor que la ósea en el oído derecho",
-   "Conducción ósea mayor que la aérea en el oído derecho",
-   "Conducción aérea menor que la ósea en el oído izquierdo",
-   "Conducción ósea mayor que la aérea en el oído izquierdo"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Oído medio dañado = hipoacusia de conducción → Rinne negativo** (hueso > aire) en ese oído"
-  ],
-  "exp": [
-   "El colesteatoma destruye la cadena de huesecillos del **oído medio**: la vibración aérea no llega bien, pero la ósea sí. En el **oído derecho** el Rinne sale **negativo**: conducción ósea mayor que la aérea."
-  ],
-  "why": [
-   "Eso es un Rinne normal.",
-   "",
-   "El oído izquierdo está sano.",
-   "El oído izquierdo está sano."
-  ]
- },
- {
-  "id": "sn-b10",
-  "sis": "nervioso",
-  "tema": "Audición y equilibrio",
-  "sub": "Pruebas auditivas",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Una mujer tiene vértigo y sordera del oído derecho tras tomar azitromicina (ototóxica), con daño solo del lado derecho. ¿Qué signo encontrarás?",
-  "o": [
-   "Weber lateralizado al oído izquierdo",
-   "Rinne: aérea menor que ósea en ambos oídos",
-   "Al instilar agua fría en el oído izquierdo, nistagmo con fase rápida a la izquierda",
-   "Pérdida de sensibilidad táctil del pabellón derecho"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Neurosensorial: Weber va al oído SANO**",
-   "Calóricas: frío → fase rápida al lado opuesto (COWS)"
-  ],
-  "exp": [
-   "El ototóxico daña el **oído interno**: hipoacusia **neurosensorial** derecha. En el Weber, el sonido se oye más en el **oído sano** (izquierdo)."
-  ],
-  "why": [
-   "",
-   "En la neurosensorial el Rinne sigue siendo aire > hueso.",
-   "El agua fría en el oído izquierdo da fase rápida hacia la derecha.",
-   "La sensibilidad del pabellón no depende del oído interno."
-  ]
- },
- {
-  "id": "sn-b11",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Pares craneales",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un hombre tiene diplopía solo al mirar a la izquierda, no puede llevar el ojo izquierdo hacia afuera, y el resto del examen neurológico es normal. ¿Qué se lesionó?",
-  "o": [
-   "Oculomotor izquierdo",
-   "Abducens izquierdo",
-   "Puente medial izquierdo",
-   "Campo ocular derecho"
-  ],
-  "a": 1,
-  "pepa": [
-   "Lesión aislada sin otros signos = **nervio**, no tronco"
-  ],
-  "exp": [
-   "No poder **abducir** el ojo izquierdo indica lesión del **abducens izquierdo**. Como no hay hemiparesia ni otros signos, la lesión está en el nervio y no en la protuberancia."
-  ],
-  "why": [
-   "El oculomotor afectaría la aducción, la pupila o el párpado.",
-   "",
-   "Una lesión pontina medial daría también hemiparesia contralateral.",
-   "Una lesión del campo ocular frontal da desviación conjugada, no falla de un solo ojo."
-  ]
- },
- {
-  "id": "sn-b12",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Vía óptica",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un tumor cerebral produce cuadrantanopsia homónima inferior izquierda. ¿Dónde está?",
-  "o": [
-   "Quiasma óptico",
-   "Cintilla óptica derecha",
-   "Lóbulo parietal derecho",
-   "Asa de Meyer derecha"
-  ],
-  "a": 2,
-  "pepa": [
-   "**Parietal = campo inferior** · **Temporal (Meyer) = campo superior**"
-  ],
-  "exp": [
-   "Las radiaciones ópticas que pasan por el **lóbulo parietal** llevan el **campo visual inferior**. Un tumor parietal **derecho** produce una cuadrantanopsia homónima **inferior izquierda**."
-  ],
-  "why": [
-   "El quiasma da hemianopsia bitemporal.",
-   "La cintilla da hemianopsia homónima completa.",
-   "",
-   "El asa de Meyer da el cuadrante superior."
-  ],
-  "ficha": "Vía óptica"
- },
- {
-  "id": "sn-b13",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Retina",
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "q": "En la retinopatía diabética, ¿qué zona de la retina al lesionarse produce ceguera central con campo periférico conservado?",
-  "o": [
-   "Fóvea",
-   "Disco óptico",
-   "Retina cercana a la ora serrata",
-   "Papila óptica"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Fóvea = visión central** · su daño (edema macular) = ceguera central"
-  ],
-  "exp": [
-   "La **fóvea**, en el centro de la mácula, da la **visión central** y fina. Si se daña, como en el edema macular diabético, se pierde la visión central y la periferia se conserva."
-  ],
-  "why": [
-   "",
-   "El disco óptico no tiene fotorreceptores; su daño afecta las fibras del nervio.",
-   "La periferia daña el campo periférico.",
-   "La papila es el disco óptico."
-  ]
- },
- {
-  "id": "sn-b14",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Parkinson",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "¿En qué corte axial del tronco está el núcleo dopaminérgico que se pierde en el Parkinson y cómo se llama?",
-  "o": [
-   "Mesencéfalo; sustancia negra",
-   "Puente rostral; locus coeruleus",
-   "Surco bulboprotuberancial; núcleo rojo",
-   "Bulbo; núcleo ambiguo"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Sustancia negra = mesencéfalo**, entre el pie del pedúnculo y el tegmento"
-  ],
-  "exp": [
-   "La **sustancia negra pars compacta**, cuyas neuronas dopaminérgicas se pierden en el **Parkinson**, está en el **mesencéfalo**, entre el pie del pedúnculo cerebral y el tegmento."
-  ],
-  "why": [
-   "",
-   "El locus coeruleus es noradrenérgico y está en la protuberancia.",
-   "El núcleo rojo está en el mesencéfalo, pero no es el del Parkinson.",
-   "El núcleo ambiguo es motor de faringe y laringe."
-  ]
- },
- {
-  "id": "sn-b16",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Nervio trigémino",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un niño siente un cuerpo extraño en el ojo derecho. ¿Qué nervio lleva esta sensibilidad al sistema nervioso central?",
-  "o": [
-   "Óptico",
-   "Oftálmico (V1)",
-   "Motor ocular común",
-   "Ciliar"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Tacto, dolor de córnea y conjuntiva = V1** · El óptico solo ve"
-  ],
-  "exp": [
-   "La sensibilidad general de la **córnea y la conjuntiva** la lleva la rama **oftálmica del trigémino (V1)**. El nervio óptico solo transmite la visión."
-  ],
-  "why": [
-   "El óptico transmite visión, no dolor.",
-   "",
-   "El motor ocular común es motor.",
-   "Los nervios ciliares son ramas del V1 y del ganglio ciliar; el nervio que llega al SNC es el oftálmico."
-  ]
- },
- {
-  "id": "sn-b17",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Nervio trigémino",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente tiene una úlcera dolorosa en la mucosa del paladar duro. ¿Qué nervio lleva esta información?",
-  "o": [
-   "Maxilar (V2)",
-   "Mandibular (V3)",
-   "Lingual",
-   "Glosofaríngeo"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Paladar duro, dientes superiores, mejilla = V2 (maxilar)**"
-  ],
-  "exp": [
-   "La mucosa del **paladar duro** recibe la sensibilidad de los nervios palatinos y nasopalatino, ramas del **maxilar (V2)**."
-  ],
-  "why": [
-   "",
-   "El V3 inerva la mandíbula y el piso de la boca.",
-   "El lingual (V3) es de los dos tercios anteriores de la lengua.",
-   "El glosofaríngeo es de la faringe y el tercio posterior de la lengua."
-  ]
- },
- {
-  "id": "sn-b18",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Nervio facial",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "¿Qué nervio inerva el músculo orbicular de los ojos?",
-  "o": [
-   "Facial (ramas motoras)",
-   "Intermedio de Wrisberg (VII bis)",
-   "Motor ocular común",
-   "Ramas del plexo simpático del ojo"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Cerrar el ojo = orbicular = VII** · Abrir = elevador del párpado (III) + Müller (simpático)"
-  ],
-  "exp": [
-   "El **orbicular de los ojos**, que cierra los párpados, es un músculo de la mímica y lo inervan las **ramas motoras (temporales y cigomáticas) del facial**."
-  ],
-  "why": [
-   "",
-   "El intermedio lleva gusto y fibras parasimpáticas, no motoras de la mímica.",
-   "El III inerva el elevador del párpado (abre el ojo).",
-   "El simpático inerva el músculo tarsal de Müller."
-  ]
- },
- {
-  "id": "sn-b19",
-  "sis": "nervioso",
-  "tema": "Sistema límbico",
-  "sub": "Circuito de Papez",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "¿Qué núcleo hipotalámico forma parte del circuito de Papez y se compromete con la carencia de vitaminas B?",
-  "o": [
-   "Supraquiasmático",
-   "Lámina cuadrigémina",
-   "Ventromedial",
-   "Cuerpos mamilares"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Papez: hipocampo → fórnix → cuerpos mamilares → tálamo anterior → cíngulo → hipocampo**"
-  ],
-  "exp": [
-   "Los **cuerpos mamilares** reciben el fórnix y envían fibras al tálamo anterior dentro del **circuito de Papez** (memoria). Se dañan en el déficit de **tiamina**."
-  ],
-  "why": [
-   "El supraquiasmático es el reloj circadiano.",
-   "La lámina cuadrigémina está en el mesencéfalo, no en el hipotálamo.",
-   "El ventromedial regula la saciedad.",
-   ""
-  ]
- },
- {
-  "id": "sn-b20",
-  "sis": "nervioso",
-  "tema": "Sistema límbico",
-  "sub": "Wernicke-Korsakoff",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "¿Qué problema agudo aparece ante una carencia importante de tiamina?",
-  "o": [
-   "Enfermedad de Alzheimer",
-   "Enfermedad de Parkinson",
-   "Encefalopatía de Wernicke-Korsakoff",
-   "Corea de Huntington"
-  ],
-  "a": 2,
-  "pepa": [
-   "**B1 = Wernicke (agudo: confusión, ojos, ataxia) → Korsakoff (crónico: amnesia y confabulación)**"
-  ],
-  "exp": [
-   "El déficit de **tiamina** produce la **encefalopatía de Wernicke** (aguda) y, si no se trata, el **síndrome de Korsakoff** (amnesia con confabulación), con daño de los cuerpos mamilares."
-  ],
-  "why": [
-   "El Alzheimer es degenerativo y crónico.",
-   "El Parkinson se debe a la pérdida dopaminérgica.",
-   "",
-   "La corea de Huntington es genética."
-  ]
- },
- {
-  "id": "sn-b21",
-  "sis": "nervioso",
-  "tema": "Visión y vía óptica",
-  "sub": "Vía óptica",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un paciente tiene un defecto en los campos visuales de ambos ojos tras una lesión encefálica. ¿Qué estructura, al dañarse, lo explica?",
-  "o": [
-   "Núcleo de Edinger-Westphal",
-   "Ganglio ciliar",
-   "Cuerpo geniculado lateral",
-   "Tegmento mesencefálico"
-  ],
-  "a": 2,
-  "pepa": [
-   "Defecto **de ambos ojos** = lesión **posterior al quiasma** (geniculado, radiaciones, corteza)"
-  ],
-  "exp": [
-   "Detrás del quiasma, cada vía lleva información de **ambos ojos**. El **cuerpo geniculado lateral** es el relevo talámico de la vía visual: su lesión da hemianopsia homónima."
-  ],
-  "why": [
-   "Edinger-Westphal controla la miosis, no el campo visual.",
-   "El ganglio ciliar es parasimpático de la pupila.",
-   "",
-   "El tegmento no forma parte de la vía visual primaria."
-  ]
- },
- {
-  "id": "sn-b23",
-  "sis": "nervioso",
-  "tema": "Cerebelo y diencéfalo",
-  "sub": "Melatonina",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Un adolescente con insomnio revisa el celular antes de dormir. ¿Por qué vía la luz inhibe la producción de melatonina?",
-  "o": [
-   "Retina → tálamo → corteza calcarina",
-   "Retina → tegmento mesencefálico → ganglio ciliar",
-   "Retina → núcleo supraquiasmático → simpático → pineal",
-   "Retina → lámina cuadrigémina → médula espinal"
-  ],
-  "a": 2,
-  "pepa": [
-   "**Luz azul → células con melanopsina → supraquiasmático → simpático cervical → pineal** (frena la melatonina)"
-  ],
-  "exp": [
-   "La luz (sobre todo azul) activa las células ganglionares con **melanopsina**, que van al **núcleo supraquiasmático**. Este regula, por una vía **simpática** que baja a la médula y sube por el ganglio cervical superior, a la **glándula pineal**, que reduce la **melatonina**."
-  ],
-  "why": [
-   "Esa es la vía de la visión consciente.",
-   "Esa es la vía del reflejo pupilar.",
-   "",
-   "No es la vía que regula la pineal."
-  ]
- },
- {
-  "id": "sn-b24",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Corteza prefrontal",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Tras un TEC con fractura de la fosa anterior hace dos años, una mujer se volvió desinhibida en eventos sociales. ¿Qué área se lesionó?",
-  "o": [
-   "Áreas corticales prefrontales",
-   "Corteza parahipocampal",
-   "Corteza perisilviana derecha",
-   "Corteza pericalcarina"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Fosa anterior = lóbulos frontales (orbitofrontal)** → desinhibición"
-  ],
-  "exp": [
-   "La fosa craneal anterior aloja los **lóbulos frontales**. El daño de la **corteza prefrontal** (sobre todo orbitofrontal) produce **desinhibición** y cambios de personalidad."
-  ],
-  "why": [
-   "",
-   "La parahipocampal participa en la memoria.",
-   "La perisilviana derecha se relaciona con la prosodia.",
-   "La pericalcarina es visual."
-  ]
- },
- {
-  "id": "sn-b25",
-  "sis": "nervioso",
-  "tema": "Núcleos basales y corteza",
-  "sub": "Agnosias",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Una mujer de 78 años con olvidos de eventos recientes que empeoran desde hace dos años no reconoce a su hijo al verlo, sin problemas visuales. ¿Qué tiene y qué corteza está afectada?",
-  "o": [
-   "Anosognosia; tálamos",
-   "Apraxia; corteza prerolándica",
-   "Prosopagnosia; corteza temporooccipital",
-   "Afasia de Broca; corteza perisilviana izquierda"
-  ],
-  "a": 2,
-  "pepa": [
-   "**No reconoce caras = prosopagnosia** → giro fusiforme (temporooccipital)"
-  ],
-  "exp": [
-   "No reconocer rostros conocidos con la visión conservada es **prosopagnosia**, por lesión de la **corteza temporooccipital** ventral (giro fusiforme). En la demencia puede aparecer por la degeneración de estas áreas."
-  ],
-  "why": [
-   "La anosognosia es no reconocer la propia enfermedad.",
-   "La apraxia es no ejecutar actos aprendidos.",
-   "",
-   "La afasia de Broca es un trastorno del lenguaje."
-  ]
- },
- {
-  "id": "sn-b27",
-  "sis": "nervioso",
-  "tema": "Tronco encefálico y pares craneales",
-  "sub": "Síndrome bulbar lateral",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Tras un infarto, un paciente pierde el reflejo nauseoso en los pilares derechos, tiene disfonía, pérdida de dolor y temperatura en el hemicuerpo izquierdo y dismetría derecha. ¿Dónde está la lesión y qué arteria se ocluyó?",
-  "o": [
-   "Hemisferio cerebeloso izquierdo; cerebelosa superior",
-   "Hemisferio cerebeloso y bulbo lateral derechos; cerebelosa posteroinferior (PICA)",
-   "Ángulo pontocerebeloso izquierdo; AICA",
-   "Bulbo medial derecho; espinal anterior"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Wallenberg = bulbo lateral (PICA)**: IX-X del mismo lado + dolor y temperatura del cuerpo contralateral + ataxia ipsilateral",
-   "Bulbo medial = XII + hemiparesia + lemnisco medial"
-  ],
-  "exp": [
-   "IX y X derechos (reflejo nauseoso, disfonía), **espinotalámico** cortado (dolor y temperatura del hemicuerpo **izquierdo**) y dismetría derecha (pedúnculo cerebeloso inferior y cerebelo derechos): es el **síndrome bulbar lateral (Wallenberg)**, por oclusión de la **PICA** (o la vertebral) derecha."
-  ],
-  "why": [
-   "La lesión es derecha y la arteria no es la cerebelosa superior.",
-   "",
-   "El ángulo pontocerebeloso no explica la pérdida termoalgésica contralateral.",
-   "El bulbo medial daría hemiparesia y lesión del XII."
-  ]
- },
- {
-  "id": "sn-b29",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Infarto de la cerebral posterior",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "¿Qué arteria, al obstruirse, produce hemianopsia derecha con preservación de la mácula?",
-  "o": [
-   "Cerebral posterior izquierda",
-   "Oftálmica derecha",
-   "Cerebral media izquierda",
-   "Coroidea anterior izquierda"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Hemianopsia homónima con respeto macular = ACP contralateral**"
-  ],
-  "exp": [
-   "La **cerebral posterior izquierda** irriga la corteza occipital izquierda, que recibe el campo visual derecho. La **mácula se respeta** porque el polo occipital también recibe sangre de la cerebral media."
-  ],
-  "why": [
-   "",
-   "La oftálmica daría ceguera de un ojo.",
-   "La cerebral media daría déficit motor y de lenguaje, y la radiación sin respeto macular.",
-   "La coroidea anterior da hemianopsia con hemiplejia (cápsula interna), sin respeto macular."
-  ]
- },
- {
-  "id": "sn-b30",
-  "sis": "nervioso",
-  "tema": "Vascularización y conciencia",
-  "sub": "Irrigación del encéfalo",
-  "tipo": "Clínica",
-  "ex": "final",
-  "real": true,
-  "q": "Una mujer de 28 años tiene un meningioma de la hoz del cerebro que podría comprimir las estructuras con las que contacta. ¿Qué arteria irriga principalmente esas estructuras?",
-  "o": [
-   "Cerebral media",
-   "Cerebral anterior",
-   "Cerebral posterior",
-   "Tronco de la basilar"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Hoz = línea media → cara medial de los hemisferios = ACA** (pierna)"
-  ],
-  "exp": [
-   "La hoz del cerebro está en la **cisura interhemisférica**, junto a la **cara medial** de los hemisferios, que irriga la **arteria cerebral anterior**. Un meningioma parasagital puede dar debilidad de las piernas."
-  ],
-  "why": [
-   "La cerebral media irriga la cara lateral.",
-   "",
-   "La cerebral posterior irriga el occipital y la cara inferior del temporal.",
-   "La basilar irriga el tronco."
-  ]
- }
+{
+"id": "sn-p01",
+"sis": "nervioso",
+"tema": "Base del cráneo",
+"sub": "Fracturas de base de cráneo",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Tras un traumatismo craneal, un paciente presenta equimosis retroauricular sobre la apófisis mastoides y sale líquido claro por el oído. ¿Qué fosa está fracturada?",
+"o": [
+"Fosa craneal anterior",
+"Fosa craneal media (porción petrosa del temporal)",
+"Fosa craneal posterior (escama del occipital)",
+"Bóveda (parietal)"
+],
+"a": 1,
+"pepa": [
+"**Signo de Battle (mastoides) + otorraquia = fosa media / peñasco del temporal**",
+"**Ojos de mapache + rinorraquia + anosmia = fosa anterior (lámina cribosa del etmoides)**"
+],
+"exp": [
+"La **equimosis retroauricular** (signo de Battle) y la **otorraquia** indican fractura de la **porción petrosa del temporal**, en la fosa craneal media. Puede lesionar el facial (VII) y el vestibulococlear (VIII), que pasan por el conducto auditivo interno.",
+"En la fosa anterior, la fractura de la lámina cribosa del etmoides da rinorraquia, anosmia y equimosis periorbitaria ('ojos de mapache')."
+],
+"why": [
+"La fosa anterior da ojos de mapache y rinorraquia.",
+"",
+"La fosa posterior no explica la otorraquia ni el signo de Battle.",
+"Una fractura de bóveda no produce estos signos de base."
+]
+},
+{
+"id": "sn-p02",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Síndromes alternos",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente tiene parálisis del III par derecho (ptosis, midriasis, ojo abajo y afuera) y hemiplejia izquierda. ¿Dónde está la lesión?",
+"o": [
+"Bulbo izquierdo",
+"Protuberancia derecha",
+"Mesencéfalo derecho (pedúnculo cerebral)",
+"Cápsula interna izquierda"
+],
+"a": 2,
+"pepa": [
+"**Síndrome alterno = par craneal del lado de la lesión + hemiplejia del lado opuesto**",
+"III + hemiplejia = **Weber** (mesencéfalo) · VI/VII + hemiplejia = protuberancia · XII + hemiplejia = bulbo"
+],
+"exp": [
+"En el tronco, el núcleo o las fibras del par craneal se lesionan **del mismo lado**, mientras que la vía corticoespinal, que aún no cruzó, da **hemiplejia contralateral**. Es un **síndrome alterno** o hemiplejia cruzada.",
+"III par derecho + hemiplejia izquierda = **síndrome de Weber**, por lesión del **pedúnculo cerebral derecho** en el mesencéfalo (ramas de la cerebral posterior)."
+],
+"why": [
+"Una lesión bulbar afectaría el XII par, no el III.",
+"La protuberancia contiene los núcleos del VI y del VII, no del III.",
+"",
+"La cápsula interna no explica la parálisis del III par."
+],
+"ficha": "Tronco encefálico"
+},
+{
+"id": "sn-p03",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Pares craneales",
+"tipo": "Teoría",
+"ex": "final",
+"q": "¿Qué par craneal es el único que sale por la cara posterior del tronco encefálico?",
+"o": [
+"Oculomotor (III)",
+"Troclear (IV)",
+"Abducens (VI)",
+"Hipogloso (XII)"
+],
+"a": 1,
+"pepa": [
+"**IV par = el más delgado, el único que sale por detrás y el único que cruza**"
+],
+"exp": [
+"El **nervio troclear (IV)** emerge por la **cara dorsal** del mesencéfalo, justo debajo de los colículos inferiores, y sus fibras **se cruzan** antes de salir. Es el más delgado y el de trayecto intracraneal más largo.",
+"Inerva el oblicuo superior; su lesión da diplopía vertical que empeora al mirar hacia abajo y adentro (bajar escaleras)."
+],
+"why": [
+"El III sale por la fosa interpeduncular, en la cara anterior.",
+"",
+"El VI sale por el surco bulboprotuberancial, en la cara anterior.",
+"El XII sale entre la pirámide y la oliva, en la cara anterior del bulbo."
+]
+},
+{
+"id": "sn-p04",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Pares craneales",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente diabético refiere diplopía horizontal que empeora al mirar a la derecha; el ojo derecho no se desplaza hacia afuera. ¿Qué nervio está afectado?",
+"o": [
+"III derecho",
+"IV derecho",
+"VI derecho",
+"VI izquierdo"
+],
+"a": 2,
+"pepa": [
+"**VI par = recto lateral = abducir** (LR6 SO4, el resto III)",
+"Lesión del VI = el ojo queda desviado hacia adentro (esotropía)"
+],
+"exp": [
+"El **abducens (VI)** inerva el **recto lateral**, que mueve el ojo hacia afuera. Si está lesionado, el ojo derecho no puede abducir y la visión doble aumenta al mirar a la derecha.",
+"Por su largo trayecto intracraneal, el VI se afecta en la hipertensión endocraneana y en la diabetes (mononeuropatía isquémica)."
+],
+"why": [
+"El III daría ptosis y ojo abajo y afuera.",
+"El IV da diplopía vertical.",
+"",
+"El VI izquierdo afectaría la mirada hacia la izquierda."
+]
+},
+{
+"id": "sn-p05",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Vía óptica",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente con un adenoma de hipófisis que comprime el quiasma óptico pierde la mitad temporal del campo visual de ambos ojos. ¿Cómo se llama el defecto?",
+"o": [
+"Hemianopsia homónima derecha",
+"Hemianopsia bitemporal",
+"Cuadrantanopsia superior",
+"Ceguera monocular"
+],
+"a": 1,
+"pepa": [
+"**Quiasma = cruzan las fibras nasales (que ven el campo temporal)** → hemianopsia bitemporal",
+"Después del quiasma (cintilla, radiaciones, corteza) = defectos **homónimos**"
+],
+"exp": [
+"En el quiasma se **cruzan las fibras de la retina nasal**, que reciben la luz del **campo visual temporal**. Un tumor hipofisario que presiona el quiasma desde abajo daña esas fibras y produce **hemianopsia bitemporal** (visión 'en túnel' horizontal).",
+"Las lesiones detrás del quiasma dan defectos homónimos (el mismo lado del campo en ambos ojos)."
+],
+"why": [
+"La hemianopsia homónima es por lesión posterior al quiasma.",
+"",
+"La cuadrantanopsia se debe a lesiones de las radiaciones ópticas.",
+"La ceguera monocular es por lesión del nervio óptico, antes del quiasma."
+],
+"ficha": "Vía óptica"
+},
+{
+"id": "sn-p06",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Vía óptica",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un tumor temporal compromete las radiaciones ópticas que pasan por el lóbulo temporal derecho (asa de Meyer). ¿Qué defecto de campo visual se espera?",
+"o": [
+"Cuadrantanopsia superior izquierda ('pastel en el cielo')",
+"Cuadrantanopsia inferior izquierda",
+"Hemianopsia bitemporal",
+"Cuadrantanopsia superior derecha"
+],
+"a": 0,
+"pepa": [
+"**Temporal = superior (Meyer, 'pastel en el cielo')** · **Parietal = inferior**",
+"Siempre del lado contrario a la lesión"
+],
+"exp": [
+"Las fibras de las radiaciones ópticas que pasan por el **lóbulo temporal** (asa de Meyer) llevan la información de la **retina inferior**, que ve el **campo superior**. Al lesionarlas del lado derecho se pierde el **cuadrante superior izquierdo** de ambos ojos.",
+"Las fibras parietales llevan el campo inferior."
+],
+"why": [
+"",
+"El campo inferior corresponde a las fibras parietales.",
+"La bitemporal es del quiasma.",
+"El defecto es contralateral a la lesión."
+]
+},
+{
+"id": "sn-p07",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Reflejos pupilares",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Al iluminar el ojo derecho no se contrae ninguna pupila, pero al iluminar el izquierdo se contraen las dos. ¿Dónde está la lesión?",
+"o": [
+"Nervio óptico derecho",
+"Nervio óptico izquierdo",
+"III par derecho",
+"III par izquierdo"
+],
+"a": 0,
+"pepa": [
+"Vía aferente = **II par** · Vía eferente = **III par** (Edinger-Westphal)",
+"Falla la aferencia de un ojo = ninguna pupila responde al iluminar ese ojo, pero ambas responden al iluminar el otro (defecto pupilar aferente)"
+],
+"exp": [
+"El reflejo fotomotor entra por el **nervio óptico** y sale por el **III par** de **ambos lados** (por eso hay reflejo directo y consensual). Si al iluminar el ojo derecho no responde ninguna pupila, la luz no está 'entrando' por ese ojo: **lesión aferente del óptico derecho**.",
+"Como el III par de ambos lados funciona, las dos pupilas se contraen al iluminar el ojo izquierdo."
+],
+"why": [
+"",
+"Si fallara el óptico izquierdo, el problema aparecería al iluminar el izquierdo.",
+"Una lesión del III derecho dejaría la pupila derecha dilatada sin importar qué ojo se ilumine.",
+"Una lesión del III izquierdo afectaría solo la pupila izquierda."
+]
+},
+{
+"id": "sn-p08",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Retina",
+"tipo": "Teoría",
+"ex": "final",
+"q": "¿Qué fotorreceptores predominan en la fóvea y para qué sirven?",
+"o": [
+"Bastones, para la visión nocturna",
+"Conos, para la agudeza visual y el color",
+"Células ganglionares con melanopsina, para el ritmo circadiano",
+"Bastones y conos por igual, para el campo periférico"
+],
+"a": 1,
+"pepa": [
+"**Fóvea = solo conos** (máxima agudeza y color) · **Periferia = bastones** (poca luz, movimiento)",
+"Papila = punto ciego (sin fotorreceptores)"
+],
+"exp": [
+"La **fóvea**, en el centro de la mácula, tiene casi exclusivamente **conos**, muy juntos y con conexión casi uno a uno con las células ganglionares. Por eso es la zona de **máxima agudeza visual y visión del color**.",
+"Los bastones predominan en la periferia y sirven para ver con poca luz."
+],
+"why": [
+"Los bastones están en la periferia, no en la fóvea.",
+"",
+"Las células con melanopsina están en la capa ganglionar y no forman imágenes.",
+"La fóvea no tiene bastones."
+]
+},
+{
+"id": "sn-p09",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Ametropías",
+"tipo": "Teoría",
+"ex": "final",
+"q": "¿Qué defecto de refracción tiene un paciente cuyo ojo es demasiado largo y forma la imagen delante de la retina, y qué lente lo corrige?",
+"o": [
+"Hipermetropía; lente convergente",
+"Miopía; lente divergente",
+"Presbicia; lente divergente",
+"Astigmatismo; lente esférica"
+],
+"a": 1,
+"pepa": [
+"**Miope = ve de cerca, no de lejos; imagen delante de la retina; lente divergente (−)**",
+"Hipermétrope = imagen detrás; lente convergente (+) · Presbicia = pierde la acomodación con la edad (+)"
+],
+"exp": [
+"En la **miopía** el ojo es demasiado largo (o refracta demasiado) y la imagen de los objetos lejanos se forma **delante de la retina**. Se corrige con una **lente divergente** (negativa), que separa los rayos antes de que entren al ojo."
+],
+"why": [
+"La hipermetropía es lo contrario: imagen detrás de la retina.",
+"",
+"La presbicia se corrige con lentes convergentes para leer.",
+"El astigmatismo se corrige con lentes cilíndricas."
+]
+},
+{
+"id": "sn-p10",
+"sis": "nervioso",
+"tema": "Audición y equilibrio",
+"sub": "Audición",
+"tipo": "Clínica",
+"ex": "final",
+"q": "En la prueba de Weber el sonido se lateraliza al oído derecho y en el Rinne derecho la conducción ósea es mayor que la aérea. ¿Qué tipo de hipoacusia tiene?",
+"o": [
+"Neurosensorial derecha",
+"De conducción derecha",
+"Neurosensorial izquierda",
+"De conducción izquierda"
+],
+"a": 1,
+"pepa": [
+"**Conducción: Weber va al oído malo + Rinne negativo (hueso > aire)**",
+"**Neurosensorial: Weber va al oído bueno + Rinne positivo pero disminuido**"
+],
+"exp": [
+"En la hipoacusia de **conducción** (cerumen, otitis, otosclerosis) el ruido ambiental no llega bien a ese oído, así que el sonido por hueso se **percibe más fuerte del lado enfermo** (Weber lateraliza ahí) y el Rinne se invierte (**hueso > aire**).",
+"Por eso esto corresponde a una hipoacusia de conducción derecha."
+],
+"why": [
+"En la neurosensorial derecha el Weber iría al izquierdo y el Rinne seguiría siendo aire > hueso.",
+"",
+"No coincide con el lado de los hallazgos.",
+"El lado afectado es el derecho."
+]
+},
+{
+"id": "sn-p11",
+"sis": "nervioso",
+"tema": "Audición y equilibrio",
+"sub": "Sistema vestibular",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente tiene vértigo de segundos al acostarse o girar en la cama, sin hipoacusia. La maniobra de Dix-Hallpike reproduce el vértigo con nistagmo. ¿Qué tiene y qué lo causa?",
+"o": [
+"Ménière, por hidrops endolinfático",
+"Vértigo posicional paroxístico benigno, por otolitos en un conducto semicircular",
+"Neuronitis vestibular, por inflamación viral del nervio",
+"Schwannoma vestibular, por un tumor del VIII par"
+],
+"a": 1,
+"pepa": [
+"**VPPB = segundos + cambios de posición + Dix-Hallpike positivo** → otoconias sueltas (sobre todo en el canal posterior)",
+"Tratamiento: maniobra de Epley"
+],
+"exp": [
+"En el **VPPB**, cristales de carbonato de calcio (**otoconias**) se desprenden del utrículo y caen a un **conducto semicircular** (generalmente el posterior). Al mover la cabeza se desplazan y estimulan la cúpula, dando un vértigo breve con nistagmo.",
+"Es la causa más frecuente de vértigo y se trata con maniobras de reposicionamiento (Epley)."
+],
+"why": [
+"Ménière da crisis de horas con hipoacusia y tinnitus.",
+"",
+"La neuronitis da vértigo continuo de días.",
+"El schwannoma da hipoacusia progresiva y rara vez vértigo posicional."
+]
+},
+{
+"id": "sn-p12",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Nervios bulbares",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Al decir 'aaa', la úvula se desvía a la derecha y el paladar izquierdo no se eleva. ¿Qué nervio está lesionado?",
+"o": [
+"Vago (X) derecho",
+"Vago (X) izquierdo",
+"Hipogloso (XII) izquierdo",
+"Glosofaríngeo (IX) derecho"
+],
+"a": 1,
+"pepa": [
+"**X par: la úvula se va hacia el lado SANO** · **XII par: la lengua se va hacia el lado ENFERMO**"
+],
+"exp": [
+"El **vago** inerva los músculos del paladar blando. Si el izquierdo está lesionado, solo se contrae el lado derecho y **jala la úvula hacia la derecha** (lado sano), mientras el paladar izquierdo queda caído.",
+"En cambio, con una lesión del hipogloso, la lengua protruida se desvía **hacia el lado lesionado** porque el geniogloso sano la empuja."
+],
+"why": [
+"Con lesión del X derecho, la úvula se iría a la izquierda.",
+"",
+"El hipogloso mueve la lengua, no el paladar.",
+"El IX es sobre todo sensitivo de la faringe (reflejo nauseoso)."
+]
+},
+{
+"id": "sn-p13",
+"sis": "nervioso",
+"tema": "Cerebelo y diencéfalo",
+"sub": "Cerebelo",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un niño tiene ataxia del tronco con marcha de base amplia, pero las pruebas dedo-nariz son normales. ¿Qué parte del cerebelo está lesionada?",
+"o": [
+"Hemisferio cerebeloso derecho",
+"Vermis",
+"Núcleo dentado",
+"Pedúnculo cerebeloso superior"
+],
+"a": 1,
+"pepa": [
+"**Vermis = línea media = tronco y marcha** (meduloblastoma en niños, alcohol en adultos)",
+"**Hemisferios = extremidades del MISMO lado** (dismetría, temblor de intención)"
+],
+"exp": [
+"El **vermis** (y el lóbulo floculonodular) controla la musculatura axial y el equilibrio. Su lesión da **ataxia del tronco y de la marcha**, con base amplia, pero con las extremidades relativamente coordinadas.",
+"Los **hemisferios** controlan la coordinación de las extremidades del **mismo lado**; su lesión da dismetría y temblor de intención ipsilaterales."
+],
+"why": [
+"Un hemisferio lesionado daría dismetría en las extremidades derechas.",
+"",
+"El dentado (hemisferios) afecta las extremidades.",
+"El pedúnculo superior es la salida principal: daría alteraciones de extremidades."
+]
+},
+{
+"id": "sn-p14",
+"sis": "nervioso",
+"tema": "Cerebelo y diencéfalo",
+"sub": "Diencéfalo",
+"tipo": "Teoría",
+"ex": "final",
+"q": "¿Qué estructura del diencéfalo controla los ritmos circadianos, recibiendo información directa de la retina?",
+"o": [
+"Núcleo supraquiasmático del hipotálamo",
+"Núcleo geniculado lateral del tálamo",
+"Epitálamo (habénula)",
+"Núcleo ventral posterolateral del tálamo"
+],
+"a": 0,
+"pepa": [
+"**Supraquiasmático = reloj biológico**, recibe la vía retinohipotalámica (células con melanopsina) → controla la melatonina (pineal)"
+],
+"exp": [
+"El **núcleo supraquiasmático** del hipotálamo, encima del quiasma, es el **reloj circadiano**. Recibe información de luz directa desde la retina por las células ganglionares con melanopsina y regula, a través de la glándula pineal, la secreción de **melatonina**."
+],
+"why": [
+"",
+"El geniculado lateral es el relevo de la vía visual hacia la corteza.",
+"La habénula participa en la motivación; la pineal es la que secreta melatonina, pero no es el reloj.",
+"El VPL es el relevo sensitivo del cuerpo."
+]
+},
+{
+"id": "sn-p15",
+"sis": "nervioso",
+"tema": "Cerebelo y diencéfalo",
+"sub": "Tálamo",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente pierde la sensibilidad de todo el hemicuerpo izquierdo, incluida la cara, y semanas después aparece un dolor quemante intenso en esa zona. ¿Dónde está la lesión?",
+"o": [
+"Corteza motora derecha",
+"Tálamo derecho (núcleos ventrales posteriores)",
+"Cordón posterior izquierdo",
+"Cerebelo derecho"
+],
+"a": 1,
+"pepa": [
+"**Tálamo = estación de relevo sensitivo**: VPL (cuerpo) y VPM (cara)",
+"Dolor talámico = síndrome de Dejerine-Roussy"
+],
+"exp": [
+"Toda la sensibilidad del cuerpo pasa por el **tálamo** antes de llegar a la corteza: el **VPL** recibe la del cuerpo y el **VPM** la de la cara. Un infarto del tálamo derecho causa pérdida sensitiva de **todo el hemicuerpo izquierdo**.",
+"Después puede aparecer un dolor neuropático intenso: el **síndrome talámico de Dejerine-Roussy**."
+],
+"why": [
+"La corteza motora daría debilidad, no pérdida sensitiva.",
+"",
+"El cordón posterior no lleva la sensibilidad de la cara y sería del mismo lado.",
+"El cerebelo no produce pérdida sensitiva."
+]
+},
+{
+"id": "sn-p16",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Núcleos basales",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente tiene movimientos involuntarios amplios y violentos de lanzamiento del brazo derecho. ¿Qué estructura está lesionada?",
+"o": [
+"Núcleo subtalámico izquierdo",
+"Núcleo subtalámico derecho",
+"Sustancia negra derecha",
+"Cerebelo derecho"
+],
+"a": 0,
+"pepa": [
+"**Hemibalismo = núcleo subtalámico del lado OPUESTO**",
+"Parkinson = sustancia negra · Huntington = caudado"
+],
+"exp": [
+"El **hemibalismo** son movimientos involuntarios violentos, como de lanzamiento, en una mitad del cuerpo. Se debe a una lesión (a menudo un infarto lacunar) del **núcleo subtalámico contralateral**, que normalmente frena el movimiento a través de la vía indirecta.",
+"Sin ese freno, el tálamo y la corteza quedan desinhibidos y aparecen movimientos excesivos."
+],
+"why": [
+"",
+"Es del lado opuesto al movimiento.",
+"La sustancia negra da Parkinson (movimientos de menos).",
+"El cerebelo da ataxia y temblor de intención, no balismo."
+]
+},
+{
+"id": "sn-p17",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Corteza cerebral",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente con lesión del lóbulo parietal derecho ignora el lado izquierdo de su cuerpo y del espacio: solo se afeita la mitad derecha de la cara. ¿Cómo se llama?",
+"o": [
+"Agnosia visual",
+"Heminegligencia",
+"Apraxia ideomotora",
+"Afasia de conducción"
+],
+"a": 1,
+"pepa": [
+"**Heminegligencia = parietal DERECHO** → ignora el lado izquierdo",
+"Parietal izquierdo = síndrome de Gerstmann (agrafia, acalculia, agnosia digital, confusión derecha-izquierda)"
+],
+"exp": [
+"La **heminegligencia** es la falta de atención al hemiespacio contralateral. Es típica de lesiones del **lóbulo parietal derecho**, porque el hemisferio derecho atiende ambos lados del espacio y el izquierdo solo el derecho.",
+"El paciente no tiene un problema visual: simplemente no presta atención al lado izquierdo (come solo la mitad del plato, dibuja medio reloj)."
+],
+"why": [
+"La agnosia visual es no reconocer lo que ve.",
+"",
+"La apraxia es no ejecutar actos aprendidos.",
+"La afasia de conducción es un problema del lenguaje."
+]
+},
+{
+"id": "sn-p18",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Corteza cerebral",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente con un tumor frontal tiene desinhibición, conductas inapropiadas y cambios de personalidad. ¿Qué región está afectada?",
+"o": [
+"Corteza prefrontal",
+"Giro precentral",
+"Giro poscentral",
+"Corteza occipital"
+],
+"a": 0,
+"pepa": [
+"**Prefrontal = personalidad, juicio y conducta social** (caso Phineas Gage)"
+],
+"exp": [
+"La **corteza prefrontal** (en especial la orbitofrontal y ventromedial) regula la personalidad, el juicio, la planificación y el control de impulsos. Su lesión produce **desinhibición** y cambios de conducta, como en el caso de Phineas Gage."
+],
+"why": [
+"",
+"El giro precentral es la corteza motora primaria.",
+"El poscentral es la corteza somestésica primaria.",
+"El occipital es la corteza visual."
+]
+},
+{
+"id": "sn-p19",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Vascularización del encéfalo",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente tiene debilidad y pérdida sensitiva de predominio en la pierna derecha, con abulia. ¿Qué arteria está ocluida?",
+"o": [
+"Cerebral media izquierda",
+"Cerebral anterior izquierda",
+"Cerebral posterior izquierda",
+"Basilar"
+],
+"a": 1,
+"pepa": [
+"**ACA = pierna** (cara medial) · **ACM = cara y brazo + lenguaje** · **ACP = visión**",
+"Homúnculo: la pierna está en la cara medial del hemisferio"
+],
+"exp": [
+"La **arteria cerebral anterior** irriga la **cara medial** de los lóbulos frontal y parietal, donde el homúnculo representa la **pierna**. Su oclusión izquierda da debilidad y pérdida sensitiva de la pierna derecha, y por compromiso frontal, abulia o incontinencia."
+],
+"why": [
+"La media afectaría sobre todo cara y brazo, con afasia.",
+"",
+"La posterior daría hemianopsia.",
+"La basilar daría compromiso del tronco, a menudo bilateral."
+]
+},
+{
+"id": "sn-p20",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Hematomas",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Tras un golpe en la región temporal, un joven pierde el conocimiento, se recupera unas horas (intervalo lúcido) y luego se deteriora. La TC muestra una colección biconvexa (en lente). ¿Qué vaso se lesionó?",
+"o": [
+"Venas puente",
+"Arteria meníngea media",
+"Arteria comunicante anterior",
+"Arteria cerebral media"
+],
+"a": 1,
+"pepa": [
+"**Epidural = arterial (meníngea media), lente biconvexa, intervalo lúcido, no cruza suturas**",
+"**Subdural = venas puente, semiluna, ancianos y alcohólicos, sí cruza suturas**"
+],
+"exp": [
+"Un golpe en el **pterion** puede fracturar el temporal y romper la **arteria meníngea media**. La sangre despega la duramadre del hueso y forma un **hematoma epidural** con forma de **lente biconvexa** que no cruza las suturas. Es típico el **intervalo lúcido**.",
+"Es una emergencia quirúrgica porque crece rápido (sangrado arterial)."
+],
+"why": [
+"Las venas puente forman el hematoma subdural (semiluna).",
+"",
+"La comunicante anterior es un sitio típico de aneurisma (hemorragia subaracnoidea).",
+"La cerebral media no produce un hematoma extradural."
+],
+"ficha": "Meninges y hematomas"
+},
+{
+"id": "sn-p21",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Sensorio y conciencia",
+"tipo": "Teoría",
+"ex": "final",
+"q": "¿Qué estructura mantiene el estado de vigilia y su lesión bilateral produce coma?",
+"o": [
+"Sistema reticular activador ascendente del tronco",
+"Cerebelo",
+"Núcleo caudado",
+"Corteza occipital"
+],
+"a": 0,
+"pepa": [
+"**Coma = falla el SRAA (tronco/tálamo) o ambos hemisferios**",
+"Una lesión cortical unilateral NO produce coma"
+],
+"exp": [
+"El **sistema reticular activador ascendente** (formación reticular de la parte alta del tronco y sus proyecciones al tálamo) mantiene la **vigilia**. El coma aparece cuando se lesiona este sistema o cuando hay daño **bilateral** y difuso de los hemisferios."
+],
+"why": [
+"",
+"El cerebelo coordina; no mantiene la vigilia.",
+"El caudado participa en el control motor.",
+"La corteza occipital es visual; una lesión unilateral no da coma."
+]
+},
+{
+"id": "sn-p22",
+"sis": "nervioso",
+"tema": "Sistema límbico",
+"sub": "Memoria",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Un paciente operado de ambos hipocampos ya no puede formar recuerdos nuevos, aunque recuerda bien su infancia. ¿Qué tipo de amnesia tiene?",
+"o": [
+"Amnesia retrógrada",
+"Amnesia anterógrada",
+"Amnesia global transitoria",
+"Agnosia"
+],
+"a": 1,
+"pepa": [
+"**Hipocampo = guarda recuerdos NUEVOS** (memoria declarativa) → su daño da amnesia anterógrada",
+"Caso H.M."
+],
+"exp": [
+"El **hipocampo** es necesario para **consolidar** la memoria declarativa nueva. Sin él, el paciente no puede formar recuerdos a partir de la lesión (**amnesia anterógrada**), pero conserva los recuerdos antiguos, que ya están almacenados en la corteza."
+],
+"why": [
+"La retrógrada es perder recuerdos previos a la lesión.",
+"",
+"La amnesia global transitoria es un episodio reversible de horas.",
+"La agnosia es un trastorno del reconocimiento, no de la memoria."
+]
+},
+{
+"id": "sn-p23",
+"sis": "nervioso",
+"tema": "Sistema límbico",
+"sub": "Sistema límbico",
+"tipo": "Teoría",
+"ex": "final",
+"q": "¿Qué estructura límbica es clave en el reconocimiento del miedo y cuya lesión bilateral produce el síndrome de Klüver-Bucy (hiperoralidad, hipersexualidad, falta de miedo)?",
+"o": [
+"Amígdala",
+"Hipocampo",
+"Cuerpo mamilar",
+"Giro cingulado"
+],
+"a": 0,
+"pepa": [
+"**Amígdala = miedo y emociones** · **Hipocampo = memoria** · **Cuerpos mamilares = Wernicke-Korsakoff (tiamina)**"
+],
+"exp": [
+"La **amígdala**, en el lóbulo temporal anterior, procesa las emociones, sobre todo el **miedo**. Su lesión bilateral produce el **síndrome de Klüver-Bucy**: placidez, falta de miedo, hiperoralidad e hipersexualidad (por ejemplo, en la encefalitis herpética)."
+],
+"why": [
+"",
+"El hipocampo se relaciona con la memoria.",
+"Los cuerpos mamilares se dañan en el síndrome de Wernicke-Korsakoff.",
+"El cingulado participa en la atención y la emoción, pero no explica este síndrome."
+]
+},
+{
+"id": "sn-p24",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Nervio trigémino",
+"tipo": "Clínica",
+"ex": "final",
+"q": "Al tocar la córnea derecha con un algodón, no parpadea ningún ojo; al tocar la izquierda, parpadean ambos. ¿Qué nervio está afectado?",
+"o": [
+"Facial derecho",
+"Trigémino derecho (rama oftálmica)",
+"Facial izquierdo",
+"Óptico derecho"
+],
+"a": 1,
+"pepa": [
+"Reflejo corneal: **aferente V1 (trigémino)** · **eferente VII (facial)**",
+"Si falla el aferente, no parpadea ninguno; si falla el eferente, no parpadea solo ese ojo"
+],
+"exp": [
+"El reflejo corneal entra por la **rama oftálmica del trigémino (V1)** y sale por el **facial** de ambos lados. Si al tocar la córnea derecha no parpadea ningún ojo, el estímulo no está entrando: lesión del **trigémino derecho**.",
+"Como al tocar la córnea izquierda parpadean ambos, los dos faciales funcionan."
+],
+"why": [
+"Con el facial derecho lesionado, al tocar la córnea derecha parpadearía al menos el ojo izquierdo.",
+"",
+"El facial izquierdo afectaría el parpadeo del ojo izquierdo en ambas pruebas.",
+"El óptico no participa en el reflejo corneal."
+]
+},
+{
+"ficha": true,
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"titulo": "Tronco encefálico",
+"que": "Conecta el cerebro con la médula: mesencéfalo, protuberancia y bulbo.",
+"ubic": "Mesencéfalo: III y IV. Protuberancia: V, VI, VII y VIII. Bulbo: IX, X, XI y XII. El IV es el único que sale por detrás.",
+"func": "Contiene los núcleos de los pares craneales, las vías largas (corticoespinal, lemnisco medial, espinotalámica), la formación reticular (vigilia) y centros cardiorrespiratorios.",
+"clin": "**Síndromes alternos**: par craneal del lado de la lesión + hemiplejia contralateral. Weber (III, mesencéfalo), Millard-Gubler (VI/VII, protuberancia), bulbar medial (XII).",
+"rec": "Regla de los 4: 4 pares arriba (I–IV), 4 en la protuberancia (V–VIII), 4 en el bulbo (IX–XII).",
+"img": [
+"img/fic-ner-11-16.jpg",
+"img/fic-ner-11-19.jpg"
+]
+},
+{
+"ficha": true,
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"titulo": "Vía óptica",
+"que": "Camino de la información visual: retina → nervio óptico → quiasma → cintilla → geniculado lateral → radiaciones → corteza occipital (cisura calcarina).",
+"ubic": "En el quiasma se cruzan las fibras **nasales** (campo temporal). Las radiaciones pasan por el lóbulo temporal (asa de Meyer, campo superior) y el parietal (campo inferior).",
+"func": "Cada hemisferio recibe el campo visual contralateral de ambos ojos.",
+"clin": "Nervio óptico: ceguera de un ojo. Quiasma (hipófisis): **hemianopsia bitemporal**. Cintilla: hemianopsia homónima. Temporal: cuadrantanopsia superior. Parietal: inferior. Occipital: homónima con **respeto macular**.",
+"rec": "Quiasma = bitemporal; después = homónimo; temporal = arriba ('pastel en el cielo').",
+"img": [
+"img/fic-ner-1-2.jpg",
+"img/fic-ner-1-5.jpg"
+]
+},
+{
+"ficha": true,
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"titulo": "Meninges y hematomas",
+"que": "Tres capas: duramadre, aracnoides y piamadre.",
+"ubic": "Espacio epidural (entre hueso y dura), subdural (entre dura y aracnoides) y subaracnoideo (con LCR y las grandes arterias).",
+"func": "Protegen el encéfalo y contienen el LCR.",
+"clin": "**Epidural**: arteria meníngea media, lente biconvexa, intervalo lúcido. **Subdural**: venas puente, semiluna, ancianos y alcohólicos. **Subaracnoidea**: aneurisma, cefalea en trueno, sangre en cisternas.",
+"rec": "Epidural = arteria y lente; subdural = vena y luna.",
+"img": [
+"img/fic-ner-4-11.jpg",
+"img/fic-ner-4-19.jpg"
+]
+},
+{
+"ficha": true,
+"sis": "nervioso",
+"tema": "Cerebelo y diencéfalo",
+"titulo": "Cerebelo",
+"que": "Órgano de la coordinación motora y el equilibrio.",
+"ubic": "Fosa posterior; unido al tronco por tres pedúnculos (superior: salida al mesencéfalo y tálamo; medio: entrada desde la protuberancia; inferior: entrada desde la médula y el vestíbulo).",
+"func": "Vermis: tronco y marcha. Hemisferios: coordinación de las extremidades **del mismo lado**. Lóbulo floculonodular: equilibrio y movimientos oculares.",
+"clin": "Signos: dismetría, disdiadococinesia, temblor de intención, ataxia, nistagmo, disartria escándida, hipotonía. Romberg alterado con ojos abiertos y cerrados.",
+"rec": "Cerebelo trabaja del mismo lado.",
+"img": [
+"img/fic-ner-2-7.jpg",
+"img/fic-ner-2-14.jpg"
+]
+},
+{
+"id": "sn-a01",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "Receptores autonómicos",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "¿Qué receptor, al activarse, relaja el músculo liso bronquial y aumenta el volumen de aire que llega a los alvéolos?",
+"o": [
+"Alfa-1 adrenérgico",
+"Beta-2 adrenérgico",
+"N1 colinérgico",
+"N2 colinérgico"
+],
+"a": 1,
+"pepa": [
+"**β2 = broncodilata** (salbutamol) · β1 = corazón · α1 = vasocontricción"
+],
+"exp": [
+"Los receptores **β2 adrenérgicos** del músculo liso bronquial, al activarse por la adrenalina, aumentan el AMPc y relajan el músculo: **broncodilatación**. Por eso los agonistas β2 (salbutamol) se usan en el asma."
+],
+"why": [
+"α1 contrae el músculo liso vascular (vasoconstricción).",
+"",
+"Los nicotínicos N1 están en los ganglios autónomos.",
+"Los nicotínicos N2 están en la placa motora."
+]
+},
+{
+"id": "sn-a02",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "GABA",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "La conversión de glutamato en GABA la cataliza la glutamato descarboxilasa; si falla, aumenta la excitabilidad neuronal (convulsiones). ¿Qué cofactor vitamínico necesita esta enzima?",
+"o": [
+"Melatonina",
+"Magnesio",
+"1,25-(OH)₂ colecalciferol",
+"Piridoxina (B6)"
+],
+"a": 3,
+"pepa": [
+"**Descarboxilasas usan B6 (fosfato de piridoxal)**",
+"Déficit de B6 (isoniazida) → convulsiones"
+],
+"exp": [
+"La **glutamato descarboxilasa (GAD)** necesita **fosfato de piridoxal**, la forma activa de la **vitamina B6**. Sin ella se forma menos GABA y predominan los estímulos excitadores, por eso el déficit de B6 (por ejemplo, con isoniazida) puede dar convulsiones."
+],
+"why": [
+"La melatonina es una hormona, no un cofactor de la GAD.",
+"El magnesio no es una vitamina ni el cofactor de esta enzima.",
+"La vitamina D activa no participa en esta reacción.",
+""
+]
+},
+{
+"id": "sn-a03",
+"sis": "nervioso",
+"tema": "Médula, vías y reflejos",
+"sub": "Síndromes medulares",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un varón de 75 años con dificultad progresiva para la marcha tiene espasticidad, hiperreflexia, pérdida de la palestesia en las piernas y Romberg positivo. Toma metformina hace más de 5 años y tenía cobalamina baja. ¿Qué síndrome explica mejor el cuadro?",
+"o": [
+"Síndrome medular: degeneración combinada subaguda",
+"Síndrome extrapiramidal por afección de las vías directas",
+"Síndrome parkinsoniano",
+"Síndrome cerebeloso por atrofia del vermis anterior"
+],
+"a": 0,
+"pepa": [
+"**Déficit de B12 = cordones posteriores + corticoespinal** (degeneración combinada subaguda)",
+"Metformina reduce la absorción de B12"
+],
+"exp": [
+"El déficit de **vitamina B12** (la metformina reduce su absorción) daña la mielina de los **cordones posteriores** (pérdida de vibración, Romberg +) y del **corticoespinal lateral** (espasticidad, hiperreflexia). Esa combinación es la **degeneración combinada subaguda**."
+],
+"why": [
+"",
+"Lo extrapiramidal da rigidez y bradicinesia, no pérdida de palestesia.",
+"El parkinsonismo no explica la pérdida de vibración ni la hiperreflexia.",
+"El síndrome cerebeloso da un Romberg alterado también con ojos abiertos, sin espasticidad ni pérdida de palestesia."
+],
+"ficha": "Cordón posterior"
+},
+{
+"id": "sn-a04",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "Miastenia gravis",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Una mujer de 25 años con miastenia gravis (anticuerpos antirreceptor de acetilcolina) mejora con piridostigmina. Además de la diplopía, ¿qué problema tendría si la dejara?",
+"o": [
+"Anisocoria",
+"Disgeusia",
+"Disfagia y dificultad para masticar",
+"Bradicardia"
+],
+"a": 2,
+"pepa": [
+"**Miastenia = debilidad que empeora con el uso**: ojos (ptosis, diplopía) y bulbares (masticar, tragar, hablar)",
+"Afecta músculo esquelético; las pupilas son normales"
+],
+"exp": [
+"En la miastenia gravis los anticuerpos bloquean y destruyen los **receptores nicotínicos** de la placa motora del **músculo esquelético**. Además de los músculos oculares, se afectan los **bulbares**: maseteros, faringe y lengua, con **disfagia y dificultad para masticar**, que empeoran con el uso."
+],
+"why": [
+"Las pupilas dependen de músculo liso (receptores muscarínicos): no se afectan.",
+"El gusto es sensitivo; no depende de la placa motora.",
+"",
+"La bradicardia sería un efecto muscarínico, más propio del exceso de piridostigmina."
+]
+},
+{
+"id": "sn-a05",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "Miastenia gravis",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "En la misma paciente con miastenia gravis, ¿cómo se explica la diplopía antes de iniciar la piridostigmina?",
+"o": [
+"Falla en la exocitosis de acetilcolina en la unión neuromuscular de los músculos oculares",
+"Los anticuerpos bloquean receptores de músculos inervados por el facial",
+"Insuficiente acción colinérgica nicotínica en los músculos extraoculares",
+"Daño inmune directo de los axones de los nervios oculomotores"
+],
+"a": 2,
+"pepa": [
+"La falla es **postsináptica** (receptor nicotínico), no de liberación",
+"Liberación de ACh alterada = Lambert-Eaton o botulismo"
+],
+"exp": [
+"La acetilcolina se libera normalmente, pero los anticuerpos reducen los **receptores nicotínicos** de la placa motora. Los **músculos extraoculares** son muy sensibles a esa pérdida, porque necesitan descargas rápidas y precisas: aparece la diplopía. La piridostigmina inhibe la acetilcolinesterasa y deja más ACh para los receptores que quedan."
+],
+"why": [
+"La exocitosis falla en el Lambert-Eaton y el botulismo, no en la miastenia.",
+"Los músculos oculares los inervan el III, el IV y el VI, no el facial.",
+"",
+"El problema es de la placa motora, no de los axones."
+]
+},
+{
+"id": "sn-a06",
+"sis": "nervioso",
+"tema": "Médula, vías y reflejos",
+"sub": "Lesión medular",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un obrero cae de 5 metros: tiene paraplejia, pérdida de sensibilidad en las piernas y el tronco desde el ombligo y no controla esfínteres. ¿Dónde está la lesión?",
+"o": [
+"Supratentorial, en ambos hemisferios",
+"Tronco encefálico, lesión pontina basilar",
+"Médula espinal, a nivel torácico",
+"Cono medular"
+],
+"a": 2,
+"pepa": [
+"**Nivel sensitivo en el ombligo = T10** → lesión medular torácica",
+"Cono medular = silla de montar y esfínteres, con las piernas casi respetadas"
+],
+"exp": [
+"Paraplejia con **nivel sensitivo** (pérdida desde el ombligo, dermatoma **T10**) y alteración de esfínteres indica una **lesión de la médula torácica**. El cono medular daría anestesia en silla de montar sin un nivel en el tronco."
+],
+"why": [
+"Una lesión cerebral bilateral no da un nivel sensitivo en el tronco.",
+"Una lesión pontina afectaría pares craneales y probablemente los brazos.",
+"",
+"El cono medular no explica la pérdida desde el ombligo."
+]
+},
+{
+"id": "sn-a07",
+"sis": "nervioso",
+"tema": "Médula, vías y reflejos",
+"sub": "Lesión medular",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "En el obrero con lesión medular torácica, ¿qué vías sensitivas NO se han afectado?",
+"o": [
+"Espinocerebelosas",
+"Espinotalámicas",
+"Corticobulbares",
+"Trigémino-talámicas"
+],
+"a": 3,
+"pepa": [
+"Lo que entra **por encima** de la lesión sigue intacto: la cara (trigémino) entra en el tronco"
+],
+"exp": [
+"Las vías **trigémino-talámicas** llevan la sensibilidad de la **cara** desde el tronco encefálico hasta el tálamo, sin pasar por la médula torácica. Por eso no se afectan. Las espinotalámicas y espinocerebelosas de las piernas sí atraviesan la zona lesionada."
+],
+"why": [
+"Las espinocerebelosas de las piernas suben por la médula torácica lesionada.",
+"Las espinotalámicas de las piernas también pasan por la lesión.",
+"Las corticobulbares son motoras, no sensitivas.",
+""
+]
+},
+{
+"id": "sn-a08",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Irrigación medular",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "En el obrero con lesión medular torácica, ¿qué sistema vascular irriga la estructura comprometida?",
+"o": [
+"Sistema carotídeo",
+"Sistema vertebrobasilar",
+"Arterias espinales toracolumbares (radiculares)",
+"Ramas para el epicono y el cono medular"
+],
+"a": 2,
+"pepa": [
+"Médula torácica = arterias espinales anterior y posteriores **reforzadas por radiculares** (Adamkiewicz en T9–L2)"
+],
+"exp": [
+"La médula torácica recibe sangre de las **arterias espinales** reforzadas por arterias **radiculares segmentarias** que vienen de las intercostales y lumbares; la más importante es la de **Adamkiewicz**. El sistema vertebrobasilar irriga sobre todo la médula cervical alta y el tronco."
+],
+"why": [
+"El sistema carotídeo irriga el cerebro anterior.",
+"El vertebrobasilar irriga el tronco, el cerebelo y la médula cervical alta.",
+"",
+"Las ramas del cono no irrigan la médula torácica."
+]
+},
+{
+"id": "sn-a09",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "Intoxicación por organofosforados",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente intoxicado con organofosforados tiene pupilas puntiformes, sialorrea, broncorrea, bradicardia y ruidos hidroaéreos aumentados. ¿Qué problemas dependen exclusivamente de estructuras inervadas por el vago?",
+"o": [
+"Sialorrea, broncorrea, bradicardia y ruidos hidroaéreos aumentados",
+"Sialorrea y ruidos hidroaéreos aumentados",
+"Pupilas puntiformes y sialorrea",
+"Broncorrea, bradicardia y ruidos hidroaéreos aumentados"
+],
+"a": 3,
+"pepa": [
+"**Vago = corazón, bronquios e intestino** · Glándulas salivales = VII y IX · Pupila = III"
+],
+"exp": [
+"El vago lleva el parasimpático al **corazón** (bradicardia), los **bronquios** (broncorrea) y el **tubo digestivo** hasta el colon transverso (más peristaltismo). La **salivación** depende del facial (submandibular, sublingual) y del glosofaríngeo (parótida), y la **pupila** del oculomotor."
+],
+"why": [
+"La sialorrea no depende del vago.",
+"La sialorrea no depende del vago.",
+"La pupila depende del III y la saliva del VII y el IX.",
+""
+]
+},
+{
+"id": "sn-a10",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Seno cavernoso",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "En el mismo paciente intoxicado, ¿qué problema afecta estructuras inervadas por fibras de nervios que pasan por el seno cavernoso?",
+"o": [
+"Pupilas puntiformes",
+"Sialorrea",
+"Broncorrea y bradicardia",
+"Ruidos hidroaéreos aumentados"
+],
+"a": 0,
+"pepa": [
+"**Seno cavernoso: III, IV, V1, V2 y VI** (+ carótida interna)",
+"El III lleva el parasimpático del esfínter de la pupila"
+],
+"exp": [
+"El **oculomotor (III)** atraviesa la pared del **seno cavernoso** y lleva las fibras parasimpáticas (Edinger-Westphal → ganglio ciliar) que contraen el **esfínter de la pupila**. El exceso de acetilcolina produce **miosis** (pupilas puntiformes)."
+],
+"why": [
+"",
+"La saliva depende del VII y el IX, que no pasan por el seno cavernoso.",
+"Dependen del vago.",
+"Dependen del vago."
+]
+},
+{
+"id": "sn-a11",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "Intoxicación por organofosforados",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "¿Cómo explica la intoxicación por organofosforados los problemas del paciente?",
+"o": [
+"Inhibición de la enzima que degrada la acetilcolina en las sinapsis colinérgicas",
+"Destrucción de la sinaptobrevina en el botón colinérgico",
+"Bloqueo selectivo de receptores colinérgicos en las placas motoras",
+"Acción agonista directa sobre los receptores colinérgicos"
+],
+"a": 0,
+"pepa": [
+"**Organofosforado = inhibe la acetilcolinesterasa** → exceso de ACh (muscarínico + nicotínico)",
+"Antídotos: atropina y pralidoxima"
+],
+"exp": [
+"Los organofosforados **inhiben la acetilcolinesterasa**, así que la acetilcolina se acumula en todas las sinapsis colinérgicas: efectos **muscarínicos** (miosis, secreciones, bradicardia, diarrea) y **nicotínicos** (fasciculaciones y debilidad)."
+],
+"why": [
+"",
+"Destruir la sinaptobrevina es la acción de la toxina tetánica o botulínica.",
+"El bloqueo de los receptores nicotínicos lo hace el curare.",
+"No estimulan directamente los receptores: aumentan la ACh."
+]
+},
+{
+"id": "sn-a12",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Hemorragia subaracnoidea",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un joven de 18 años con 'el peor dolor de cabeza de su vida' tiene un aneurisma de la arteria comunicante anterior. Si se rompiera, ¿en qué espacio sangraría?",
+"o": [
+"Intraparenquimal",
+"Seno cavernoso",
+"Epidural",
+"Subaracnoideo"
+],
+"a": 3,
+"pepa": [
+"**El polígono de Willis está en el espacio subaracnoideo** → aneurisma roto = HSA"
+],
+"exp": [
+"Las arterias del **polígono de Willis** corren por el **espacio subaracnoideo**, bañadas en LCR. La rotura de un aneurisma sacular (la comunicante anterior es el sitio más frecuente) produce una **hemorragia subaracnoidea**."
+],
+"why": [
+"El sangrado puede extenderse al parénquima, pero el espacio inicial es el subaracnoideo.",
+"El seno cavernoso contiene la carótida interna, no la comunicante anterior.",
+"El hematoma epidural es por la arteria meníngea media.",
+""
+],
+"ficha": "Meninges y hematomas"
+},
+{
+"id": "sn-a13",
+"sis": "nervioso",
+"tema": "Cerebelo y diencéfalo",
+"sub": "Hipotálamo",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "Una mujer de 28 años, sin embarazo ni lactancia, tiene galactorrea y prolactina alta. ¿Qué estructura del diencéfalo regula la producción de prolactina?",
+"o": [
+"Núcleo arcuato",
+"Núcleo supraquiasmático",
+"Núcleo ventromedial",
+"Cuerpos mamilares"
+],
+"a": 0,
+"pepa": [
+"**Núcleo arcuato → dopamina → inhibe la prolactina** (vía tuberoinfundibular)",
+"Antipsicóticos (bloquean D2) = hiperprolactinemia"
+],
+"exp": [
+"Las neuronas dopaminérgicas del **núcleo arcuato** (vía tuberoinfundibular) liberan **dopamina** a la circulación portal hipofisaria, que **inhibe** la secreción de prolactina. Si esa inhibición falla, sube la prolactina y aparece galactorrea."
+],
+"why": [
+"",
+"El supraquiasmático es el reloj circadiano.",
+"El ventromedial es el centro de la saciedad.",
+"Los cuerpos mamilares participan en la memoria."
+]
+},
+{
+"id": "sn-a14",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Nervio vago",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Sobre el nervio vago, que da ramos cardíacos, bronquiales, esofágicos, gástricos y hepáticos, y el laríngeo recurrente, ¿qué afirmación es correcta?",
+"o": [
+"Su actividad en las vísceras abdominales inhibe el peristaltismo",
+"Su lesión compromete el volumen de la voz",
+"Estimula directamente la relajación del esfínter anal interno",
+"Lleva información de baro y quimiorreceptores al núcleo ambiguo"
+],
+"a": 1,
+"pepa": [
+"**Laríngeo recurrente** (rama del vago) inerva casi toda la laringe → su lesión da **disfonía**",
+"Aferencias viscerales del vago → **núcleo solitario**, no el ambiguo"
+],
+"exp": [
+"El vago da el **nervio laríngeo recurrente**, que inerva los músculos intrínsecos de la laringe. Su lesión produce **disfonía** (voz débil o ronca). Su actividad parasimpática **aumenta** el peristaltismo, y sus aferencias viscerales llegan al **núcleo solitario**."
+],
+"why": [
+"El parasimpático aumenta el peristaltismo.",
+"",
+"El esfínter anal interno depende del parasimpático sacro.",
+"Las aferencias de baro y quimiorreceptores van al núcleo del tracto solitario; el ambiguo es motor."
+]
+},
+{
+"id": "sn-a15",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Vía óptica",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "¿Qué estructura talámica, al lesionarse, compromete los hemicampos visuales izquierdos?",
+"o": [
+"Núcleo geniculado lateral derecho",
+"Colículo superior izquierdo",
+"Ganglio ciliar izquierdo",
+"Tracto óptico derecho"
+],
+"a": 0,
+"pepa": [
+"**Hemicampo izquierdo = vía visual derecha** (detrás del quiasma)",
+"Geniculado lateral = relevo visual del tálamo"
+],
+"exp": [
+"Detrás del quiasma, cada lado de la vía lleva el **campo visual contralateral**. El **núcleo geniculado lateral** es el relevo visual del **tálamo**: si se lesiona el derecho, se pierden los hemicampos izquierdos (hemianopsia homónima izquierda)."
+],
+"why": [
+"",
+"El colículo superior está en el mesencéfalo y no forma la imagen.",
+"El ganglio ciliar es parasimpático del ojo.",
+"La cintilla óptica también daría ese defecto, pero no es una estructura talámica."
+],
+"ficha": "Vía óptica"
+},
+{
+"id": "sn-a16",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Lesión hemisférica",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente con un tumor tiene desviación de la mirada hacia la derecha, pupilas normales, hemiparesia izquierda con hiperreflexia y Babinski izquierdo. ¿Dónde está el tumor?",
+"o": [
+"Supratentorial, en los lóbulos frontal y parietal derechos",
+"Rodilla y brazo posterior de la cápsula interna izquierda",
+"Infratentorial, en el hemisferio cerebeloso izquierdo",
+"Mesencéfalo, en el pedúnculo cerebral derecho"
+],
+"a": 0,
+"pepa": [
+"**Lesión hemisférica: los ojos miran hacia la lesión** (campo ocular frontal) y la hemiparesia es contralateral"
+],
+"exp": [
+"La lesión del **campo ocular frontal** derecho deja actuar al izquierdo y los ojos se desvían **hacia la lesión** (derecha). La hemiparesia izquierda con signos piramidales confirma una lesión de la corteza motora derecha. Con pupilas normales, el mesencéfalo no está afectado."
+],
+"why": [
+"",
+"Una lesión izquierda daría hemiparesia derecha.",
+"El cerebelo no da hemiparesia piramidal ni desviación de la mirada.",
+"Una lesión del pedúnculo afectaría el III par (pupila dilatada, ptosis)."
+]
+},
+{
+"id": "sn-a17",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Síndrome de Horner",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente tiene ptosis leve, la pupila derecha más pequeña y falta de sudoración periorbitaria derecha, sin diplopía. ¿Qué estructura está lesionada con más probabilidad?",
+"o": [
+"Nervio óptico derecho",
+"Ramos motores somáticos del facial derecho",
+"Axones del núcleo de Edinger-Westphal derecho",
+"Ramas de las raíces ventrales de los nervios torácicos altos derechos (vía simpática)"
+],
+"a": 3,
+"pepa": [
+"**Horner = ptosis + miosis + anhidrosis** → vía simpática (T1, cadena cervical)",
+"Edinger-Westphal es parasimpático: su lesión da midriasis, no miosis"
+],
+"exp": [
+"La tríada **ptosis, miosis y anhidrosis** es el **síndrome de Horner**, por lesión de la **vía simpática**. Las fibras preganglionares salen de la médula torácica alta (T1) por las **raíces ventrales**, suben por la cadena simpática cervical y llegan al ojo."
+],
+"why": [
+"El óptico no regula la pupila de esta forma ni la sudoración.",
+"El facial no produce miosis ni anhidrosis.",
+"Una lesión parasimpática daría una pupila dilatada.",
+""
+],
+"ficha": "Cadena simpática",
+"img": "img/nervi-c01030.jpg"
+},
+{
+"id": "sn-a18",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Síndromes alternos",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Varón de 60 años con diplopía al mirar a la izquierda por falta de abducción del ojo izquierdo, más apalestesia, hemiparesia espástica e hiperreflexia derechas. ¿Dónde está la lesión isquémica?",
+"o": [
+"Pedúnculo cerebral izquierdo",
+"Puente medial izquierdo",
+"Ángulo pontocerebeloso derecho",
+"Brazo posterior de la cápsula interna izquierda"
+],
+"a": 1,
+"pepa": [
+"**VI par + hemiparesia contralateral + lemnisco medial = protuberancia medial** (síndrome de Foville/Raymond)"
+],
+"exp": [
+"El **VI par izquierdo** (núcleo o fascículo) indica el lado y el nivel: **protuberancia izquierda**. La hemiparesia derecha es por el **corticoespinal** y la pérdida de vibración (apalestesia) derecha por el **lemnisco medial**, ambos mediales en la protuberancia."
+],
+"why": [
+"El pedúnculo afectaría el III par.",
+"",
+"Una lesión derecha daría síntomas del VI derecho.",
+"La cápsula interna no explica la parálisis del VI."
+],
+"ficha": "Tronco encefálico"
+},
+{
+"id": "sn-a19",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Irrigación del tronco",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "En el paciente con lesión de la protuberancia medial izquierda, ¿qué arteria se obstruyó?",
+"o": [
+"Cerebelosa superior izquierda",
+"Ramas pontinas (paramedianas) izquierdas de la basilar",
+"Cerebelosa posteroinferior derecha",
+"Ramas lenticuloestriadas izquierdas"
+],
+"a": 1,
+"pepa": [
+"**Protuberancia medial = ramas paramedianas de la basilar**",
+"Bulbo lateral = PICA (Wallenberg) · Bulbo medial = espinal anterior"
+],
+"exp": [
+"La zona **medial de la protuberancia** la irrigan las **ramas paramedianas (pontinas) de la arteria basilar**. Su oclusión da el síndrome pontino medial."
+],
+"why": [
+"La cerebelosa superior irriga el cerebelo superior y la protuberancia lateral alta.",
+"",
+"La PICA irriga el bulbo lateral, y del otro lado.",
+"Las lenticuloestriadas irrigan los núcleos basales y la cápsula interna."
+]
+},
+{
+"id": "sn-a20",
+"sis": "nervioso",
+"tema": "Base del cráneo",
+"sub": "Agujeros",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente siente un cuerpo extraño en el ojo. ¿Por qué agujero de la base del cráneo pasa el nervio que transmite esa sensibilidad?",
+"o": [
+"Agujero óptico",
+"Hendidura esfenoidal (fisura orbitaria superior)",
+"Agujero oval",
+"Agujero redondo mayor"
+],
+"a": 1,
+"pepa": [
+"**Sensibilidad del ojo = V1 (oftálmico)** → pasa por la hendidura esfenoidal",
+"V2 = redondo mayor · V3 = oval"
+],
+"exp": [
+"La córnea y la conjuntiva reciben la sensibilidad de la rama **oftálmica del trigémino (V1)**, a través del nervio nasociliar. El V1 entra a la órbita por la **hendidura esfenoidal** (fisura orbitaria superior)."
+],
+"why": [
+"Por el agujero óptico pasa el nervio óptico (visión, no tacto).",
+"",
+"Por el oval pasa el V3.",
+"Por el redondo mayor pasa el V2."
+]
+},
+{
+"id": "sn-a21",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Nervios bulbares",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente tiene disfonía y disfagia de tres semanas, caída del velo del paladar derecho y reflejo nauseoso disminuido al estimular el pilar derecho. ¿Qué está comprometido?",
+"o": [
+"Rama mandibular del V derecho",
+"Nervios VII y VIII derechos",
+"Nervios que se originan en el surco retroolivar derecho (IX y X)",
+"Nervios de los núcleos ambiguo y solitario izquierdos"
+],
+"a": 2,
+"pepa": [
+"**IX, X y XI salen por el surco retroolivar** · XII sale por el preolivar"
+],
+"exp": [
+"Reflejo nauseoso disminuido (aferencia **IX**), velo del paladar caído y disfonía (eferencia **X**): los nervios afectados son el **glosofaríngeo y el vago derechos**, que emergen por el **surco retroolivar** del bulbo."
+],
+"why": [
+"El V3 no inerva el paladar ni la laringe.",
+"El VII y el VIII no explican la disfagia ni la disfonía.",
+"",
+"Los síntomas son derechos, no izquierdos."
+]
+},
+{
+"id": "sn-a22",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Infarto de la cerebral anterior",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un varón de 70 años, fumador, hace un ACV isquémico y fallece días después. La autopsia muestra un infarto en la cara medial (región parasagital) del lóbulo frontal izquierdo. ¿Qué alteración tuvo con más probabilidad al ingresar?",
+"o": [
+"Monoplejía crural derecha",
+"Heminegligencia derecha",
+"Hemiplejia derecha",
+"Afasia de Broca"
+],
+"a": 0,
+"pepa": [
+"**ACA = pierna contralateral** (cara medial del homúnculo)"
+],
+"exp": [
+"La **cara medial** del lóbulo frontal, irrigada por la **arteria cerebral anterior**, contiene la representación motora de la **pierna**. Un infarto parasagital izquierdo da **debilidad de la pierna derecha** (monoplejía crural)."
+],
+"why": [
+"",
+"La heminegligencia es por lesiones parietales derechas y afecta el lado izquierdo.",
+"La hemiplejia completa es típica de la cerebral media o la cápsula interna.",
+"La afasia de Broca es de la cerebral media (frontal inferior)."
+]
+},
+{
+"id": "sn-a23",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Irrigación del ojo",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente tiene amaurosis del ojo izquierdo por oclusión de la arteria que irriga la retina. ¿De qué arteria se origina la arteria del ojo?",
+"o": [
+"Cerebral anterior",
+"Comunicante anterior",
+"Cerebral media",
+"Carótida interna"
+],
+"a": 3,
+"pepa": [
+"**Arteria oftálmica = primera rama de la carótida interna** → central de la retina",
+"Amaurosis fugaz = aviso de enfermedad carotídea"
+],
+"exp": [
+"La **arteria oftálmica** nace de la **carótida interna** al salir del seno cavernoso, y de ella sale la **arteria central de la retina**. Por eso una placa carotídea puede dar amaurosis fugaz."
+],
+"why": [
+"La cerebral anterior es otra rama terminal de la carótida, pero no da la oftálmica.",
+"La comunicante anterior une las dos cerebrales anteriores.",
+"La cerebral media irriga la cara lateral del hemisferio.",
+""
+]
+},
+{
+"id": "sn-a24",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Ángulo pontocerebeloso",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un tumor del ángulo pontocerebeloso derecho compromete solo los nervios V, VII, VIII, IX y X derechos. ¿Qué signo se presentará?",
+"o": [
+"Caída del velo del paladar del lado izquierdo",
+"Imposibilidad de arrugar la frente del lado izquierdo",
+"Reflejo nauseoso ausente o disminuido al estimular los pilares derechos",
+"Pupila tónica derecha al iluminar cualquier ojo"
+],
+"a": 2,
+"pepa": [
+"Lesión de nervios = signos **del mismo lado**",
+"IX = aferente del reflejo nauseoso"
+],
+"exp": [
+"Al comprimir los nervios derechos, los signos aparecen del **lado derecho**. El **glosofaríngeo (IX)** lleva la aferencia del reflejo nauseoso, así que al estimular los pilares derechos el reflejo estará disminuido."
+],
+"why": [
+"Con el X derecho afectado, cae el velo derecho.",
+"El VII derecho afectaría la frente derecha.",
+"",
+"La pupila depende del III, que no está comprometido."
+],
+"img": "img/nervi-c01075.jpg"
+},
+{
+"id": "sn-a25",
+"sis": "nervioso",
+"tema": "Base del cráneo",
+"sub": "Agujeros",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Tras un accidente, un hombre tiene una fractura cerca del agujero oval. ¿Qué hallazgo esperarías?",
+"o": [
+"Pérdida del reflejo mandibular",
+"Ageusia del tercio posterior de la lengua",
+"Desviación de la lengua hacia la lesión",
+"Pérdida de sensibilidad del párpado inferior, mejilla y labio superior"
+],
+"a": 0,
+"pepa": [
+"**Oval = V3** → masticación y reflejo mandibular (maseterino)",
+"Párpado inferior, mejilla, labio superior = V2 (redondo mayor)"
+],
+"exp": [
+"Por el **agujero oval** pasa el **nervio mandibular (V3)**, que inerva los músculos de la masticación y lleva el reflejo mandibular (maseterino), tanto su aferencia como su eferencia."
+],
+"why": [
+"",
+"El tercio posterior de la lengua depende del IX.",
+"La lengua depende del XII (conducto del hipogloso).",
+"Eso es el territorio del V2 (agujero redondo mayor)."
+]
+},
+{
+"id": "sn-a26",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Vía óptica",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente con secuela de infarto cerebral tiene hemianopsia homónima derecha con respeto macular. ¿Dónde está la lesión?",
+"o": [
+"En la retina de ambos ojos, salvo la mácula",
+"Corteza pericalcarina derecha",
+"Tractos geniculocalcarinos izquierdos",
+"Corteza occipital izquierda, salvo la zona de la visión central"
+],
+"a": 3,
+"pepa": [
+"**Respeto macular = corteza occipital** (ACP), porque el polo occipital tiene doble irrigación (ACM)"
+],
+"exp": [
+"El **respeto macular** es típico del infarto de la **corteza occipital** por oclusión de la **cerebral posterior**: el polo occipital, donde está la mácula, recibe sangre también de la cerebral media. Un defecto derecho indica lesión **izquierda**."
+],
+"why": [
+"Una lesión retiniana no daría un defecto homónimo.",
+"Una lesión derecha daría un defecto izquierdo.",
+"Las radiaciones darían un defecto sin respeto macular claro.",
+""
+],
+"ficha": "Vía óptica"
+},
+{
+"id": "sn-a27",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Afasias",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Tras un accidente, un varón de 30 años obedece órdenes simples, pero al pedirle su dirección dice con mucho esfuerzo: 'Casa... Surco... vivo'. ¿Qué área está comprometida?",
+"o": [
+"Corteza occipital derecha",
+"Área frontal perisilviana izquierda (Broca)",
+"Área temporal de Wernicke",
+"Corteza parietal derecha"
+],
+"a": 1,
+"pepa": [
+"**Habla telegráfica con esfuerzo + comprensión conservada = Broca** (frontal inferior izquierdo)"
+],
+"exp": [
+"Comprende órdenes pero su lenguaje es **no fluido, telegráfico y con esfuerzo**: es una **afasia de Broca**, por lesión del área frontal **perisilviana** del hemisferio **izquierdo**."
+],
+"why": [
+"La corteza occipital es visual.",
+"",
+"Wernicke daría lenguaje fluido sin comprensión.",
+"La parietal derecha da heminegligencia."
+]
+},
+{
+"id": "sn-a28",
+"sis": "nervioso",
+"tema": "Base del cráneo",
+"sub": "Fracturas de base de cráneo",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente de 22 años no responde al dolor intenso y tiene hematoma periorbitario bilateral (ojos de mapache). ¿Qué sugiere?",
+"o": [
+"Hemorragia subaracnoidea",
+"Fractura de la base del cráneo, fosa anterior",
+"Lesión del III par",
+"Hematoma subdural crónico"
+],
+"a": 1,
+"pepa": [
+"**Ojos de mapache = fosa anterior** · **Battle = fosa media**"
+],
+"exp": [
+"La equimosis periorbitaria bilateral (**ojos de mapache**) indica fractura de la **fosa craneal anterior** (techo de la órbita, lámina cribosa). Puede acompañarse de rinorraquia y anosmia."
+],
+"why": [
+"La HSA no produce ojos de mapache.",
+"",
+"La lesión del III da ptosis y midriasis, no hematomas.",
+"El subdural crónico no se presenta así."
+]
+},
+{
+"id": "sn-a29",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Herniación y tercer par",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Mujer de 67 años tras un accidente, somnolienta, con ptosis derecha, pupila derecha dilatada y arrefléxica, y hemiparesia izquierda. ¿Qué región está comprometida?",
+"o": [
+"Mesencéfalo derecho (territorio vertebrobasilar)",
+"Corteza frontal izquierda",
+"Médula cervical",
+"Cerebelo izquierdo"
+],
+"a": 0,
+"pepa": [
+"**III par + hemiparesia contralateral = mesencéfalo** (Weber o herniación uncal)",
+"Mesencéfalo = ramas de la basilar y la cerebral posterior"
+],
+"exp": [
+"La parálisis del **III derecho** (ptosis, midriasis arrefléxica) con **hemiparesia izquierda** indica compromiso del **mesencéfalo derecho** (pedúnculo cerebral), ya sea por herniación uncal o por isquemia. Esa región la irrigan ramas del **sistema vertebrobasilar** (basilar y cerebral posterior)."
+],
+"why": [
+"",
+"Una lesión cortical izquierda no explica el III derecho.",
+"La médula no tiene pares craneales.",
+"El cerebelo no da ptosis ni hemiparesia."
+]
+},
+{
+"id": "sn-a30",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Fondo de ojo",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "En el fondo de ojo, ¿dónde hay un área sin fotorreceptores?",
+"o": [
+"Mácula",
+"Fóvea",
+"Papila óptica (disco óptico)",
+"Retina periférica"
+],
+"a": 2,
+"pepa": [
+"**Papila = punto ciego** (salen los axones, no hay conos ni bastones)",
+"Fóvea = solo conos"
+],
+"exp": [
+"En la **papila óptica** salen los axones de las células ganglionares para formar el nervio óptico y entran los vasos: no hay fotorreceptores. Es el **punto ciego**."
+],
+"why": [
+"La mácula tiene muchos conos.",
+"La fóvea tiene la mayor densidad de conos.",
+"",
+"La periferia tiene sobre todo bastones."
+]
+},
+{
+"id": "sn-a31",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Fondo de ojo",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "En el fondo de ojo, ¿dónde se concentran los fotorreceptores que permiten ver los colores?",
+"o": [
+"En la mácula (fóvea)",
+"En la papila óptica",
+"En la retina periférica",
+"En los vasos de la retina"
+],
+"a": 0,
+"pepa": [
+"**Conos = color y detalle → fóvea**"
+],
+"exp": [
+"Los **conos**, responsables de la visión del color y de la agudeza, se concentran en la **mácula**, sobre todo en la **fóvea**."
+],
+"why": [
+"",
+"La papila no tiene fotorreceptores.",
+"En la periferia predominan los bastones.",
+"Los vasos no tienen fotorreceptores."
+]
+},
+{
+"id": "sn-a32",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "Hormonas y cerebro",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "¿Qué hormona promueve la síntesis de colesterol en neuronas y glía y favorece la sinaptogénesis cortical?",
+"o": [
+"Insulina",
+"Cortisol",
+"BDNF",
+"Colecalciferol"
+],
+"a": 0,
+"pepa": [
+"**Insulina en el cerebro = síntesis de colesterol (SREBP2) y sinapsis**; su resistencia se asocia a deterioro cognitivo"
+],
+"exp": [
+"La **insulina** estimula en neuronas y glía la síntesis de **colesterol** (vía SREBP2), necesario para formar membranas y sinapsis. La resistencia cerebral a la insulina se relaciona con el deterioro cognitivo."
+],
+"why": [
+"",
+"El cortisol en exceso es más bien neurotóxico (hipocampo).",
+"El BDNF es un factor neurotrófico, no una hormona metabólica.",
+"La vitamina D no es la que estimula esta síntesis de colesterol."
+]
+},
+{
+"id": "sn-a33",
+"sis": "nervioso",
+"tema": "Sistema límbico",
+"sub": "Wernicke",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Una mujer con 4 semanas de gestación, náuseas y poco apetito presenta confusión, nistagmo y ataxia, y mejora con vitaminas B. ¿Qué tuvo?",
+"o": [
+"Falla funcional de los cuerpos mamilares por déficit de tiamina (encefalopatía de Wernicke)",
+"Síndrome cerebeloso por insuficiencia vertebrobasilar",
+"Afasia de Wernicke",
+"Atrofia parahipocampal por insuficiencia vascular"
+],
+"a": 0,
+"pepa": [
+"**Wernicke = confusión + oftalmoplejía/nistagmo + ataxia** por déficit de **B1 (tiamina)**",
+"Vómitos del embarazo, alcoholismo, desnutrición"
+],
+"exp": [
+"La tríada **confusión, nistagmo (u oftalmoplejía) y ataxia** con desnutrición (náuseas e hiporexia del embarazo) es la **encefalopatía de Wernicke**, por déficit de **tiamina**. Se afectan sobre todo los **cuerpos mamilares** y la región periventricular."
+],
+"why": [
+"",
+"No hay datos vasculares y mejoró con vitaminas.",
+"La afasia de Wernicke es un trastorno del lenguaje, otra cosa.",
+"No es una atrofia vascular."
+]
+},
+{
+"id": "sn-a34",
+"sis": "nervioso",
+"tema": "Audición y equilibrio",
+"sub": "Órgano de Corti",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "Sobre el órgano de Corti, ¿qué afirmación es correcta?",
+"o": [
+"Está en la rampa vestibular",
+"Está bañado por un líquido con poco K⁺ y mucho Na⁺",
+"Forma parte del aparato vestibular",
+"La lesión de sus células ciliadas produce hipoacusia neurosensorial"
+],
+"a": 3,
+"pepa": [
+"**Corti = rampa media (conducto coclear) con endolinfa (mucho K⁺)**",
+"Células ciliadas dañadas = sordera neurosensorial (ototóxicos, ruido)"
+],
+"exp": [
+"El **órgano de Corti** está en el **conducto coclear (rampa media)**, sobre la membrana basilar, bañado por **endolinfa**, rica en **K⁺**. Sus **células ciliadas** transforman la vibración en señal nerviosa; si se dañan (ruido, ototóxicos), hay **hipoacusia neurosensorial**."
+],
+"why": [
+"Está en la rampa media, no en la vestibular.",
+"La endolinfa es rica en K⁺ y pobre en Na⁺.",
+"Es auditivo, no vestibular.",
+""
+]
+},
+{
+"id": "sn-b01",
+"sis": "nervioso",
+"tema": "Médula, vías y reflejos",
+"sub": "Vía piramidal",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "En la sinapsis entre las dos motoneuronas de la vía piramidal, ¿qué receptor de neurotransmisor es más probable en la membrana postsináptica?",
+"o": [
+"GABA",
+"Glutamato",
+"Adrenalina",
+"Acetilcolina"
+],
+"a": 1,
+"pepa": [
+"**MNS → MNI = glutamato** · **MNI → músculo = acetilcolina**"
+],
+"exp": [
+"La motoneurona superior (corteza) libera **glutamato** sobre la motoneurona inferior del asta anterior. La acetilcolina es la que libera la motoneurona inferior en la placa motora."
+],
+"why": [
+"El GABA es inhibitorio (interneuronas).",
+"",
+"La adrenalina no es el transmisor de la vía piramidal.",
+"La ACh actúa en la placa motora, no entre las dos motoneuronas."
+]
+},
+{
+"id": "sn-b02",
+"sis": "nervioso",
+"tema": "Neurotransmisión y autónomo",
+"sub": "Receptores",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "Un fármaco actúa sobre neuronas periféricas con un inicio lento y un efecto prolongado de varios segundos, produciendo hiperpolarización. ¿Qué receptor es más probable que modifique?",
+"o": [
+"Ionotrópico que moviliza cloro",
+"Ionotrópico que moviliza sodio",
+"Metabotrópico que moviliza calcio",
+"Metabotrópico que moviliza potasio"
+],
+"a": 3,
+"pepa": [
+"**Ionotrópico = rápido (ms)** · **Metabotrópico = lento y prolongado**",
+"Hiperpolarizar = salir K⁺ (o entrar Cl⁻)"
+],
+"exp": [
+"Un efecto **lento y prolongado** indica un receptor **metabotrópico** (acoplado a proteína G). Si además **hiperpolariza**, lo más probable es que abra canales de **K⁺** (como GABA-B o M2), dejando salir el potasio."
+],
+"why": [
+"Los ionotrópicos de cloro hiperpolarizan, pero son rápidos.",
+"El sodio despolarizaría.",
+"El calcio despolarizaría.",
+""
+]
+},
+{
+"id": "sn-b03",
+"sis": "nervioso",
+"tema": "Audición y equilibrio",
+"sub": "Pruebas auditivas",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Una mujer con infecciones de oído desde la niñez tiene un colesteatoma en el oído derecho que daña el oído medio. ¿Qué esperas en la prueba de Rinne?",
+"o": [
+"Conducción aérea mayor que la ósea en el oído derecho",
+"Conducción ósea mayor que la aérea en el oído derecho",
+"Conducción aérea menor que la ósea en el oído izquierdo",
+"Conducción ósea mayor que la aérea en el oído izquierdo"
+],
+"a": 1,
+"pepa": [
+"**Oído medio dañado = hipoacusia de conducción → Rinne negativo** (hueso > aire) en ese oído"
+],
+"exp": [
+"El colesteatoma destruye la cadena de huesecillos del **oído medio**: la vibración aérea no llega bien, pero la ósea sí. En el **oído derecho** el Rinne sale **negativo**: conducción ósea mayor que la aérea."
+],
+"why": [
+"Eso es un Rinne normal.",
+"",
+"El oído izquierdo está sano.",
+"El oído izquierdo está sano."
+]
+},
+{
+"id": "sn-b10",
+"sis": "nervioso",
+"tema": "Audición y equilibrio",
+"sub": "Pruebas auditivas",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Una mujer tiene vértigo y sordera del oído derecho tras tomar azitromicina (ototóxica), con daño solo del lado derecho. ¿Qué signo encontrarás?",
+"o": [
+"Weber lateralizado al oído izquierdo",
+"Rinne: aérea menor que ósea en ambos oídos",
+"Al instilar agua fría en el oído izquierdo, nistagmo con fase rápida a la izquierda",
+"Pérdida de sensibilidad táctil del pabellón derecho"
+],
+"a": 0,
+"pepa": [
+"**Neurosensorial: Weber va al oído SANO**",
+"Calóricas: frío → fase rápida al lado opuesto (COWS)"
+],
+"exp": [
+"El ototóxico daña el **oído interno**: hipoacusia **neurosensorial** derecha. En el Weber, el sonido se oye más en el **oído sano** (izquierdo)."
+],
+"why": [
+"",
+"En la neurosensorial el Rinne sigue siendo aire > hueso.",
+"El agua fría en el oído izquierdo da fase rápida hacia la derecha.",
+"La sensibilidad del pabellón no depende del oído interno."
+]
+},
+{
+"id": "sn-b11",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Pares craneales",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un hombre tiene diplopía solo al mirar a la izquierda, no puede llevar el ojo izquierdo hacia afuera, y el resto del examen neurológico es normal. ¿Qué se lesionó?",
+"o": [
+"Oculomotor izquierdo",
+"Abducens izquierdo",
+"Puente medial izquierdo",
+"Campo ocular derecho"
+],
+"a": 1,
+"pepa": [
+"Lesión aislada sin otros signos = **nervio**, no tronco"
+],
+"exp": [
+"No poder **abducir** el ojo izquierdo indica lesión del **abducens izquierdo**. Como no hay hemiparesia ni otros signos, la lesión está en el nervio y no en la protuberancia."
+],
+"why": [
+"El oculomotor afectaría la aducción, la pupila o el párpado.",
+"",
+"Una lesión pontina medial daría también hemiparesia contralateral.",
+"Una lesión del campo ocular frontal da desviación conjugada, no falla de un solo ojo."
+]
+},
+{
+"id": "sn-b12",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Vía óptica",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un tumor cerebral produce cuadrantanopsia homónima inferior izquierda. ¿Dónde está?",
+"o": [
+"Quiasma óptico",
+"Cintilla óptica derecha",
+"Lóbulo parietal derecho",
+"Asa de Meyer derecha"
+],
+"a": 2,
+"pepa": [
+"**Parietal = campo inferior** · **Temporal (Meyer) = campo superior**"
+],
+"exp": [
+"Las radiaciones ópticas que pasan por el **lóbulo parietal** llevan el **campo visual inferior**. Un tumor parietal **derecho** produce una cuadrantanopsia homónima **inferior izquierda**."
+],
+"why": [
+"El quiasma da hemianopsia bitemporal.",
+"La cintilla da hemianopsia homónima completa.",
+"",
+"El asa de Meyer da el cuadrante superior."
+],
+"ficha": "Vía óptica"
+},
+{
+"id": "sn-b13",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Retina",
+"tipo": "Teoría",
+"ex": "final",
+"real": true,
+"q": "En la retinopatía diabética, ¿qué zona de la retina al lesionarse produce ceguera central con campo periférico conservado?",
+"o": [
+"Fóvea",
+"Disco óptico",
+"Retina cercana a la ora serrata",
+"Papila óptica"
+],
+"a": 0,
+"pepa": [
+"**Fóvea = visión central** · su daño (edema macular) = ceguera central"
+],
+"exp": [
+"La **fóvea**, en el centro de la mácula, da la **visión central** y fina. Si se daña, como en el edema macular diabético, se pierde la visión central y la periferia se conserva."
+],
+"why": [
+"",
+"El disco óptico no tiene fotorreceptores; su daño afecta las fibras del nervio.",
+"La periferia daña el campo periférico.",
+"La papila es el disco óptico."
+]
+},
+{
+"id": "sn-b14",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Parkinson",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "¿En qué corte axial del tronco está el núcleo dopaminérgico que se pierde en el Parkinson y cómo se llama?",
+"o": [
+"Mesencéfalo; sustancia negra",
+"Puente rostral; locus coeruleus",
+"Surco bulboprotuberancial; núcleo rojo",
+"Bulbo; núcleo ambiguo"
+],
+"a": 0,
+"pepa": [
+"**Sustancia negra = mesencéfalo**, entre el pie del pedúnculo y el tegmento"
+],
+"exp": [
+"La **sustancia negra pars compacta**, cuyas neuronas dopaminérgicas se pierden en el **Parkinson**, está en el **mesencéfalo**, entre el pie del pedúnculo cerebral y el tegmento."
+],
+"why": [
+"",
+"El locus coeruleus es noradrenérgico y está en la protuberancia.",
+"El núcleo rojo está en el mesencéfalo, pero no es el del Parkinson.",
+"El núcleo ambiguo es motor de faringe y laringe."
+]
+},
+{
+"id": "sn-b16",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Nervio trigémino",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un niño siente un cuerpo extraño en el ojo derecho. ¿Qué nervio lleva esta sensibilidad al sistema nervioso central?",
+"o": [
+"Óptico",
+"Oftálmico (V1)",
+"Motor ocular común",
+"Ciliar"
+],
+"a": 1,
+"pepa": [
+"**Tacto, dolor de córnea y conjuntiva = V1** · El óptico solo ve"
+],
+"exp": [
+"La sensibilidad general de la **córnea y la conjuntiva** la lleva la rama **oftálmica del trigémino (V1)**. El nervio óptico solo transmite la visión."
+],
+"why": [
+"El óptico transmite visión, no dolor.",
+"",
+"El motor ocular común es motor.",
+"Los nervios ciliares son ramas del V1 y del ganglio ciliar; el nervio que llega al SNC es el oftálmico."
+]
+},
+{
+"id": "sn-b17",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Nervio trigémino",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente tiene una úlcera dolorosa en la mucosa del paladar duro. ¿Qué nervio lleva esta información?",
+"o": [
+"Maxilar (V2)",
+"Mandibular (V3)",
+"Lingual",
+"Glosofaríngeo"
+],
+"a": 0,
+"pepa": [
+"**Paladar duro, dientes superiores, mejilla = V2 (maxilar)**"
+],
+"exp": [
+"La mucosa del **paladar duro** recibe la sensibilidad de los nervios palatinos y nasopalatino, ramas del **maxilar (V2)**."
+],
+"why": [
+"",
+"El V3 inerva la mandíbula y el piso de la boca.",
+"El lingual (V3) es de los dos tercios anteriores de la lengua.",
+"El glosofaríngeo es de la faringe y el tercio posterior de la lengua."
+]
+},
+{
+"id": "sn-b18",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Nervio facial",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "¿Qué nervio inerva el músculo orbicular de los ojos?",
+"o": [
+"Facial (ramas motoras)",
+"Intermedio de Wrisberg (VII bis)",
+"Motor ocular común",
+"Ramas del plexo simpático del ojo"
+],
+"a": 0,
+"pepa": [
+"**Cerrar el ojo = orbicular = VII** · Abrir = elevador del párpado (III) + Müller (simpático)"
+],
+"exp": [
+"El **orbicular de los ojos**, que cierra los párpados, es un músculo de la mímica y lo inervan las **ramas motoras (temporales y cigomáticas) del facial**."
+],
+"why": [
+"",
+"El intermedio lleva gusto y fibras parasimpáticas, no motoras de la mímica.",
+"El III inerva el elevador del párpado (abre el ojo).",
+"El simpático inerva el músculo tarsal de Müller."
+]
+},
+{
+"id": "sn-b19",
+"sis": "nervioso",
+"tema": "Sistema límbico",
+"sub": "Circuito de Papez",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "¿Qué núcleo hipotalámico forma parte del circuito de Papez y se compromete con la carencia de vitaminas B?",
+"o": [
+"Supraquiasmático",
+"Lámina cuadrigémina",
+"Ventromedial",
+"Cuerpos mamilares"
+],
+"a": 3,
+"pepa": [
+"**Papez: hipocampo → fórnix → cuerpos mamilares → tálamo anterior → cíngulo → hipocampo**"
+],
+"exp": [
+"Los **cuerpos mamilares** reciben el fórnix y envían fibras al tálamo anterior dentro del **circuito de Papez** (memoria). Se dañan en el déficit de **tiamina**."
+],
+"why": [
+"El supraquiasmático es el reloj circadiano.",
+"La lámina cuadrigémina está en el mesencéfalo, no en el hipotálamo.",
+"El ventromedial regula la saciedad.",
+""
+]
+},
+{
+"id": "sn-b20",
+"sis": "nervioso",
+"tema": "Sistema límbico",
+"sub": "Wernicke-Korsakoff",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "¿Qué problema agudo aparece ante una carencia importante de tiamina?",
+"o": [
+"Enfermedad de Alzheimer",
+"Enfermedad de Parkinson",
+"Encefalopatía de Wernicke-Korsakoff",
+"Corea de Huntington"
+],
+"a": 2,
+"pepa": [
+"**B1 = Wernicke (agudo: confusión, ojos, ataxia) → Korsakoff (crónico: amnesia y confabulación)**"
+],
+"exp": [
+"El déficit de **tiamina** produce la **encefalopatía de Wernicke** (aguda) y, si no se trata, el **síndrome de Korsakoff** (amnesia con confabulación), con daño de los cuerpos mamilares."
+],
+"why": [
+"El Alzheimer es degenerativo y crónico.",
+"El Parkinson se debe a la pérdida dopaminérgica.",
+"",
+"La corea de Huntington es genética."
+]
+},
+{
+"id": "sn-b21",
+"sis": "nervioso",
+"tema": "Visión y vía óptica",
+"sub": "Vía óptica",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un paciente tiene un defecto en los campos visuales de ambos ojos tras una lesión encefálica. ¿Qué estructura, al dañarse, lo explica?",
+"o": [
+"Núcleo de Edinger-Westphal",
+"Ganglio ciliar",
+"Cuerpo geniculado lateral",
+"Tegmento mesencefálico"
+],
+"a": 2,
+"pepa": [
+"Defecto **de ambos ojos** = lesión **posterior al quiasma** (geniculado, radiaciones, corteza)"
+],
+"exp": [
+"Detrás del quiasma, cada vía lleva información de **ambos ojos**. El **cuerpo geniculado lateral** es el relevo talámico de la vía visual: su lesión da hemianopsia homónima."
+],
+"why": [
+"Edinger-Westphal controla la miosis, no el campo visual.",
+"El ganglio ciliar es parasimpático de la pupila.",
+"",
+"El tegmento no forma parte de la vía visual primaria."
+]
+},
+{
+"id": "sn-b23",
+"sis": "nervioso",
+"tema": "Cerebelo y diencéfalo",
+"sub": "Melatonina",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Un adolescente con insomnio revisa el celular antes de dormir. ¿Por qué vía la luz inhibe la producción de melatonina?",
+"o": [
+"Retina → tálamo → corteza calcarina",
+"Retina → tegmento mesencefálico → ganglio ciliar",
+"Retina → núcleo supraquiasmático → simpático → pineal",
+"Retina → lámina cuadrigémina → médula espinal"
+],
+"a": 2,
+"pepa": [
+"**Luz azul → células con melanopsina → supraquiasmático → simpático cervical → pineal** (frena la melatonina)"
+],
+"exp": [
+"La luz (sobre todo azul) activa las células ganglionares con **melanopsina**, que van al **núcleo supraquiasmático**. Este regula, por una vía **simpática** que baja a la médula y sube por el ganglio cervical superior, a la **glándula pineal**, que reduce la **melatonina**."
+],
+"why": [
+"Esa es la vía de la visión consciente.",
+"Esa es la vía del reflejo pupilar.",
+"",
+"No es la vía que regula la pineal."
+]
+},
+{
+"id": "sn-b24",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Corteza prefrontal",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Tras un TEC con fractura de la fosa anterior hace dos años, una mujer se volvió desinhibida en eventos sociales. ¿Qué área se lesionó?",
+"o": [
+"Áreas corticales prefrontales",
+"Corteza parahipocampal",
+"Corteza perisilviana derecha",
+"Corteza pericalcarina"
+],
+"a": 0,
+"pepa": [
+"**Fosa anterior = lóbulos frontales (orbitofrontal)** → desinhibición"
+],
+"exp": [
+"La fosa craneal anterior aloja los **lóbulos frontales**. El daño de la **corteza prefrontal** (sobre todo orbitofrontal) produce **desinhibición** y cambios de personalidad."
+],
+"why": [
+"",
+"La parahipocampal participa en la memoria.",
+"La perisilviana derecha se relaciona con la prosodia.",
+"La pericalcarina es visual."
+]
+},
+{
+"id": "sn-b25",
+"sis": "nervioso",
+"tema": "Núcleos basales y corteza",
+"sub": "Agnosias",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Una mujer de 78 años con olvidos de eventos recientes que empeoran desde hace dos años no reconoce a su hijo al verlo, sin problemas visuales. ¿Qué tiene y qué corteza está afectada?",
+"o": [
+"Anosognosia; tálamos",
+"Apraxia; corteza prerolándica",
+"Prosopagnosia; corteza temporooccipital",
+"Afasia de Broca; corteza perisilviana izquierda"
+],
+"a": 2,
+"pepa": [
+"**No reconoce caras = prosopagnosia** → giro fusiforme (temporooccipital)"
+],
+"exp": [
+"No reconocer rostros conocidos con la visión conservada es **prosopagnosia**, por lesión de la **corteza temporooccipital** ventral (giro fusiforme). En la demencia puede aparecer por la degeneración de estas áreas."
+],
+"why": [
+"La anosognosia es no reconocer la propia enfermedad.",
+"La apraxia es no ejecutar actos aprendidos.",
+"",
+"La afasia de Broca es un trastorno del lenguaje."
+]
+},
+{
+"id": "sn-b27",
+"sis": "nervioso",
+"tema": "Tronco encefálico y pares craneales",
+"sub": "Síndrome bulbar lateral",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Tras un infarto, un paciente pierde el reflejo nauseoso en los pilares derechos, tiene disfonía, pérdida de dolor y temperatura en el hemicuerpo izquierdo y dismetría derecha. ¿Dónde está la lesión y qué arteria se ocluyó?",
+"o": [
+"Hemisferio cerebeloso izquierdo; cerebelosa superior",
+"Hemisferio cerebeloso y bulbo lateral derechos; cerebelosa posteroinferior (PICA)",
+"Ángulo pontocerebeloso izquierdo; AICA",
+"Bulbo medial derecho; espinal anterior"
+],
+"a": 1,
+"pepa": [
+"**Wallenberg = bulbo lateral (PICA)**: IX-X del mismo lado + dolor y temperatura del cuerpo contralateral + ataxia ipsilateral",
+"Bulbo medial = XII + hemiparesia + lemnisco medial"
+],
+"exp": [
+"IX y X derechos (reflejo nauseoso, disfonía), **espinotalámico** cortado (dolor y temperatura del hemicuerpo **izquierdo**) y dismetría derecha (pedúnculo cerebeloso inferior y cerebelo derechos): es el **síndrome bulbar lateral (Wallenberg)**, por oclusión de la **PICA** (o la vertebral) derecha."
+],
+"why": [
+"La lesión es derecha y la arteria no es la cerebelosa superior.",
+"",
+"El ángulo pontocerebeloso no explica la pérdida termoalgésica contralateral.",
+"El bulbo medial daría hemiparesia y lesión del XII."
+]
+},
+{
+"id": "sn-b29",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Infarto de la cerebral posterior",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "¿Qué arteria, al obstruirse, produce hemianopsia derecha con preservación de la mácula?",
+"o": [
+"Cerebral posterior izquierda",
+"Oftálmica derecha",
+"Cerebral media izquierda",
+"Coroidea anterior izquierda"
+],
+"a": 0,
+"pepa": [
+"**Hemianopsia homónima con respeto macular = ACP contralateral**"
+],
+"exp": [
+"La **cerebral posterior izquierda** irriga la corteza occipital izquierda, que recibe el campo visual derecho. La **mácula se respeta** porque el polo occipital también recibe sangre de la cerebral media."
+],
+"why": [
+"",
+"La oftálmica daría ceguera de un ojo.",
+"La cerebral media daría déficit motor y de lenguaje, y la radiación sin respeto macular.",
+"La coroidea anterior da hemianopsia con hemiplejia (cápsula interna), sin respeto macular."
+]
+},
+{
+"id": "sn-b30",
+"sis": "nervioso",
+"tema": "Vascularización y conciencia",
+"sub": "Irrigación del encéfalo",
+"tipo": "Clínica",
+"ex": "final",
+"real": true,
+"q": "Una mujer de 28 años tiene un meningioma de la hoz del cerebro que podría comprimir las estructuras con las que contacta. ¿Qué arteria irriga principalmente esas estructuras?",
+"o": [
+"Cerebral media",
+"Cerebral anterior",
+"Cerebral posterior",
+"Tronco de la basilar"
+],
+"a": 1,
+"pepa": [
+"**Hoz = línea media → cara medial de los hemisferios = ACA** (pierna)"
+],
+"exp": [
+"La hoz del cerebro está en la **cisura interhemisférica**, junto a la **cara medial** de los hemisferios, que irriga la **arteria cerebral anterior**. Un meningioma parasagital puede dar debilidad de las piernas."
+],
+"why": [
+"La cerebral media irriga la cara lateral.",
+"",
+"La cerebral posterior irriga el occipital y la cara inferior del temporal.",
+"La basilar irriga el tronco."
+]
+}
 ]
