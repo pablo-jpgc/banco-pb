@@ -56,6 +56,7 @@ img{max-width:100%}
 .h1{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
 h2{font-size:clamp(20px,2.4vw,24px);line-height:1.2;margin:0 0 6px;letter-spacing:-.015em}
 h3{margin:0}
+.hdate{margin:8px 0 0;color:var(--mut);font-weight:600;font-size:15px}
 .lead{color:var(--mut);max-width:62ch;margin:0 0 20px}
 .num{font-variant-numeric:tabular-nums}
 
@@ -84,6 +85,8 @@ kbd{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 
 .ibtn:hover{background:var(--surface2)}
 .ibtn svg{width:21px;height:21px}
 .ibtn[aria-pressed=true]{color:var(--bad);background:var(--badbg)}
+.flt{display:none}
+@media(min-width:700px){#flag{width:auto;padding:0 14px 0 12px;display:inline-flex;gap:7px}.flt{display:inline;font-weight:700;font-size:14px}}
 .streak{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;background:var(--pepabg);color:var(--pepa);font-weight:800;font-variant-numeric:tabular-nums;font-size:15px}
 .tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:8;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--line);padding:6px 6px max(6px,env(safe-area-inset-bottom));gap:2px;overflow-x:auto}
 .tabbar button{flex:1 0 64px;display:grid;justify-items:center;gap:3px;min-height:52px;padding:6px 2px;border-radius:12px;font-size:11.5px;font-weight:700;color:var(--mut)}
@@ -121,6 +124,7 @@ body.qmode .main{margin-left:0}
 .chip.real{display:inline-block;height:auto;min-height:0;line-height:1.4;padding-top:5px;padding-bottom:5px;white-space:normal}.chip.real .stars{margin-right:4px;white-space:nowrap}
 .qimg{margin:14px 0 4px;cursor:zoom-in}.qimg img{display:block;max-width:min(100%,420px);max-height:300px;border-radius:12px;border:1px solid var(--line);background:#fff;object-fit:contain}.qimg.big{cursor:zoom-out}.qimg.big img{max-width:100%;max-height:80vh}.qimg figcaption{font-size:12.5px;color:var(--mut);margin-top:6px}
 .stars{color:#e0a400;letter-spacing:1px;font-weight:800;text-shadow:0 1px 0 rgb(0 0 0/.12)}.stars.in{color:#b57f00}.gold{color:#e0a400}
+.chip.tp{background:color-mix(in srgb,var(--c,var(--mut)) 16%,var(--surface));color:var(--ink)}
 .chip.ok{background:var(--okbg);color:var(--ok)}.chip.bad{background:var(--badbg);color:var(--bad)}
 .empty{border:1.5px dashed var(--line2);border-radius:var(--r3);padding:28px 22px;color:var(--mut);text-align:center;display:grid;gap:14px;justify-items:center}
 .empty b{color:var(--ink)}
@@ -331,13 +335,14 @@ button.mini:hover{border-color:var(--line2)}
 .jump .f::after{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--bad)}
 .qcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r4);padding:clamp(18px,2.6vw,30px)}
 .qmeta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.qt{font-size:clamp(19px,1.9vw,23px);line-height:1.45;font-weight:700;margin:0 0 22px;text-wrap:pretty;max-width:68ch;letter-spacing:-.005em}
+.qt{font-size:clamp(18.5px,1.7vw,21px);line-height:1.5;font-weight:600;margin:0 0 22px;text-wrap:pretty;max-width:68ch;letter-spacing:-.005em}
 .opts{display:grid;gap:10px}
 .opt{display:flex;align-items:flex-start;gap:14px;text-align:left;padding:13px 16px 13px 13px;border-radius:var(--r2);border:1.5px solid var(--line);background:var(--surface);font-size:16.5px;line-height:1.45;min-height:58px;width:100%;transition:border-color .15s,background .15s,transform .12s var(--ease)}
 .opt:hover{border-color:var(--line2);background:var(--surface2)}
 .opt:active{transform:scale(.995)}
 .opt .L{width:32px;height:32px;border-radius:9px;background:var(--surface3);color:var(--ink);display:grid;place-items:center;font-weight:800;font-size:14.5px;flex:none;margin-top:-2px;transition:background .15s,color .15s}
 .opt .ot{display:grid;gap:5px;padding-top:2px;flex:1}
+.opt .cfm{font-size:13.5px;font-weight:700;color:var(--pick)}
 .opt .ow{font-size:14.5px;color:var(--mut);line-height:1.5}
 .opt .mk2{margin-left:auto;font-weight:800;font-size:18px;flex:none;padding-top:2px}
 .opt.pick{border-color:var(--pick);background:var(--pickbg)}.opt.pick .L{background:var(--pick);color:#fff}
@@ -513,7 +518,7 @@ mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;b
       <div class="qttl"><b id="qLabel"></b><small id="qSub"></small></div>
       <div class="grow"></div>
       <span class="time" id="time" role="timer" aria-live="off"></span>
-      <button class="ibtn" id="flag" aria-pressed="false" aria-label="Marcar pregunta (M)" title="Marcar (M)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h2v18H5zM8 4h11l-3 4.5 3 4.5H8z"/></svg></button>
+      <button class="ibtn" id="flag" aria-pressed="false" aria-label="Marcar pregunta (M)" title="Marcar (M)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3h2v18H5zM8 4h11l-3 4.5 3 4.5H8z"/></svg><span class="flt" id="flagT">Marcar</span></button>
       <button class="ibtn" id="qHelp" aria-label="Atajos de teclado (?)" title="Atajos (?)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="6" width="19" height="12" rx="3"/><path d="M6.5 10h1M10.5 10h1M14.5 10h1M8 14h8" stroke-linecap="round"/></svg></button>
     </header>
     <div class="qprog" aria-hidden="true"><i id="qbar"></i></div>
@@ -825,7 +830,7 @@ function home(){
   const mx=Math.max(goal,...days.map(d=>d.n));
   const ar={tegumentario:"piel",pm:"pm-hero",nervioso:"cerebro",pb1:"adn"};
   const exH=ups.length?`<section class="card exams-c"><div class="sechead"><h2>Tus exámenes</h2><button class="linkbtn" id="hSet">Editar fechas</button></div>${ups.map(x=>{const qs=A.filter(q=>q.sis===x.sc),pp=perf(qs),left=pp.n-pp.done,per=x.days?Math.ceil(left/x.days):left;return `<button class="er" data-c="${esc(x.sc)}" style="${cvars(x.sc)}"><span class="cd"></span><span><b>${esc(nameOf(x.sc))}</b><br><small>${esc(fdate(x.d))} · ${pp.n?Math.round(pp.dom/pp.n*100):0}% dominado${left?` · ${per}/día para verlo todo`:""}</small></span><span class="dl">${x.days===0?"¡Hoy!":x.days}<small>${x.days===0?"":plural(x.days,"día","días")}</small></span></button>`}).join("")}</section>`:"";
-  $("vHome").innerHTML=`<header class="hello"><div><p class="eyebrow">${esc(fecha)}</p><h1 class="h1">${greet}</h1></div></header>
+  $("vHome").innerHTML=`<header class="hello"><div><h1 class="h1">${greet}</h1><p class="hdate">${esc(fecha.charAt(0).toUpperCase()+fecha.slice(1))}</p></div></header>
   <div class="kpis stag">
     <div class="kpi goal">${ring(hoy/goal)}<div><div class="k">Meta de hoy</div><div class="v">${hoy}<small>/${goal}</small></div><div class="s">${hoy>=goal?"¡Cumplida!":`Te faltan ${goal-hoy}`}</div></div></div>
     <div class="kpi"><div class="k">Racha</div><div class="v">${s} <small>${plural(s,"día","días")}</small></div><div class="s">${st.days.includes(today())?"Hoy ya cuenta":"Responde una para seguir"}</div></div>
@@ -1235,16 +1240,16 @@ function render(first){
   $("ctrBtn").innerHTML=`Pregunta <b>${S.i+1}</b> de ${S.ids.length} <span aria-hidden="true">▾</span>`;
   if(S.mode==="practica"||S.done){let g=0,w=0;for(const id of S.ids){const x=byId(id),an=S.ans[id];if(an!=null&&x){if(an===x.a)g++;else w++}}$("qscore").innerHTML=`<span class="g">✓ ${g}</span> · <span class="w">✕ ${w}</span>`}
   else $("qscore").textContent=`${nAns} de ${S.ids.length} respondidas`;
-  const fl=!!st.flags[q.id];$("flag").setAttribute("aria-pressed",String(fl));$("flag").setAttribute("aria-label",fl?"Quitar marca (M)":"Marcar pregunta (M)");
+  const fl=!!st.flags[q.id];$("flag").setAttribute("aria-pressed",String(fl));$("flag").setAttribute("aria-label",fl?"Quitar marca (M)":"Marcar pregunta (M)");$("flagT").textContent=fl?"Marcada":"Marcar";
   $("qt").textContent=q.q;
   {let im=$("qimg");if(!im){im=document.createElement("figure");im.id="qimg";im.className="qimg";$("qt").after(im)}const src=typeof q.img==="string"&&/^(img\/|data:image\/)/.test(q.img)?q.img:"";im.hidden=!src;im.innerHTML=src?`<img src="${esc(src)}" alt="Imagen de la pregunta" decoding="async"><figcaption>Toca para ampliar</figcaption>`:"";im.onclick=src?()=>im.classList.toggle("big"):null}
   const n=semOf(q);
-  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">🔥 Trampa Ingrid</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip">${esc(q.tipo)}</span>`:""}`;
+  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">🔥 Trampa Ingrid</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip tp">${esc(q.tipo)}</span>`:""}`;
   $("opts").className="opts"+(rv?" lock":"");
-  $("opts").innerHTML=P.map((k,pos)=>{const t=q.o[k];let c="";if(rv){if(k===q.a)c="ok";else if(k===a)c="bad"}else if(k===a)c="pick";
+  $("opts").innerHTML=P.map((k,pos)=>{const t=q.o[k];let c="";if(rv){if(k===q.a)c="ok";else if(k===a)c="bad"}else if(k===a||(S.pend&&S.pend.id===q.id&&S.pend.k===k))c="pick";
     const w=rv&&k!==q.a&&q.why&&q.why[k]?`<span class="ow">${fmt(q.why[k])}</span>`:"";
     const lab=rv?(k===q.a?" (respuesta correcta)":k===a?" (tu respuesta, incorrecta)":""):k===a?" (elegida)":"";
-    return `<button class="opt ${c} ${anim&&(c==="ok"||c==="bad")?"anim":""}" data-k="${k}" ${rv?'aria-disabled="true"':""} aria-label="${L[pos]}: ${esc(t)}${lab}"><span class="L" aria-hidden="true">${L[pos]}</span><span class="ot"><span>${esc(t)}</span>${w}</span><span class="mk2" aria-hidden="true">${c==="ok"?"✓":c==="bad"?"✕":""}</span></button>`}).join("");
+    return `<button class="opt ${c} ${anim&&(c==="ok"||c==="bad")?"anim":""}" data-k="${k}" ${rv?'aria-disabled="true"':""} aria-label="${L[pos]}: ${esc(t)}${lab}"><span class="L" aria-hidden="true">${L[pos]}</span><span class="ot"><span>${esc(t)}</span>${w}${!rv&&c==="pick"&&S.pend&&S.pend.id===q.id?`<span class="cfm">Toca otra vez para confirmar</span>`:""}</span><span class="mk2" aria-hidden="true">${c==="ok"?"✓":c==="bad"?"✕":""}</span></button>`}).join("");
   const s=st.stats[q.id];let fb="";
   const pv=S.prev&&S.prev[q.id]!=null?`<small>La vez anterior marcaste ${LL(S.prev[q.id])}${S.prev[q.id]===q.a?" (bien)":""}</small>`:"";
   const tt=S.rt&&S.rt[q.id]>=1000?` · ${Math.round(S.rt[q.id]/1000)} s`:"";
@@ -1269,6 +1274,8 @@ function render(first){
 function choose(k){
   const q=cur();if(!q||revealed(q))return;
   if(S.mode==="simulacro"){const old=S.ans[q.id];if(old===k)delete S.ans[q.id];else{if(old!=null){S.ch=S.ch||{};S.ch[q.id]=(S.ch[q.id]||0)+1}S.fa=S.fa||{};if(S.fa[q.id]==null)S.fa[q.id]=k;S.ans[q.id]=k}persist();render();return}
+  if(matchMedia("(pointer:coarse)").matches&&!(S.pend&&S.pend.id===q.id&&S.pend.k===k)){S.pend={id:q.id,k};render();return}
+  S.pend=null;
   if(S.cq===q.id&&S.ct){S.rt=S.rt||{};S.rt[q.id]=Date.now()-S.ct}
   S.prev=S.prev||{};const ps=st.stats[q.id];if(ps&&ps.la!=null)S.prev[q.id]=ps.la;
   S.ans[q.id]=k;record(q,k);persist();lastAns=q.id;render();
