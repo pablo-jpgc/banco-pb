@@ -1,0 +1,272 @@
+[
+{
+"embrio": true,
+"sis": "nervioso",
+"map": {
+"Lóbulo frontal": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Ínsula": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Giro del cíngulo": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Claustro": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Núcleo caudado": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Putamen": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Globo pálido externo": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Globo pálido interno": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Cuerpo calloso": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Cuerpo del cuerpo calloso": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Esplenio del cuerpo calloso": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Rodilla del cuerpo calloso": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Pico del cuerpo calloso": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Fórnix": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Septum pellucidum": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Comisura blanca anterior": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Cápsula interna": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Cápsula externa": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Bulbo olfatorio": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Tracto olfatorio": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Asta frontal (cuerno anterior)": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Asta occipital (cuerno posterior)": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Asta temporal (cuerno inferior)": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Cuerpo del ventrículo lateral": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Agujero de Monro": {
+"o": "Telencéfalo",
+"d": "Prosencéfalo → vesículas telencefálicas (hemisferios)."
+},
+"Plexo coroideo": {
+"o": "Telencéfalo",
+"d": "Tela coroidea: epéndimo del techo ventricular + pía madre (neuroepitelio del telencéfalo/diencéfalo)."
+},
+"Tálamo": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Hipotálamo": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Subtálamo": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Cuerpos mamilares": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Glándula pineal": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Hipófisis": {
+"o": "Diencéfalo",
+"d": "Neurohipófisis: divertículo del diencéfalo (infundíbulo). Adenohipófisis: bolsa de Rathke (ectodermo oral)."
+},
+"Quiasma óptico": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Tracto óptico": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Nervio óptico": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Papila óptica": {
+"o": "Diencéfalo",
+"d": "Prosencéfalo → diencéfalo (tálamo, hipotálamo, subtálamo, epitálamo, vesícula óptica)."
+},
+"Retina": {
+"o": "Diencéfalo",
+"d": "Copa óptica = evaginación del diencéfalo (vesícula óptica)."
+},
+"Mesencéfalo": {
+"o": "Mesencéfalo",
+"d": "Mesencéfalo (no se subdivide)."
+},
+"Colículo superior": {
+"o": "Mesencéfalo",
+"d": "Mesencéfalo (no se subdivide)."
+},
+"Colículo inferior": {
+"o": "Mesencéfalo",
+"d": "Mesencéfalo (no se subdivide)."
+},
+"Tectum (colículos)": {
+"o": "Mesencéfalo",
+"d": "Mesencéfalo (no se subdivide)."
+},
+"Pedúnculo cerebral": {
+"o": "Mesencéfalo",
+"d": "Mesencéfalo (no se subdivide)."
+},
+"Fosa interpeduncular": {
+"o": "Mesencéfalo",
+"d": "Mesencéfalo (no se subdivide)."
+},
+"Acueducto de Silvio": {
+"o": "Mesencéfalo",
+"d": "Mesencéfalo (no se subdivide)."
+},
+"Protuberancia": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Puente": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Cerebelo": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Hemisferio cerebeloso": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Amígdala cerebelosa": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Árbol de la vida (cerebelo)": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Cuarto ventrículo": {
+"o": "Metencéfalo",
+"d": "Cavidad del rombencéfalo (metencéfalo + mielencéfalo)."
+},
+"Agujero de Luschka": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Agujero de Magendie": {
+"o": "Metencéfalo",
+"d": "Rombencéfalo → metencéfalo (puente y cerebelo; cavidad: IV ventrículo)."
+},
+"Bulbo raquídeo": {
+"o": "Mielencéfalo",
+"d": "Rombencéfalo → mielencéfalo (bulbo raquídeo)."
+},
+"Oliva bulbar": {
+"o": "Mielencéfalo",
+"d": "Rombencéfalo → mielencéfalo (bulbo raquídeo)."
+},
+"Pirámide bulbar": {
+"o": "Mielencéfalo",
+"d": "Rombencéfalo → mielencéfalo (bulbo raquídeo)."
+},
+"Asta anterior": {
+"o": "Médula espinal",
+"d": "Porción caudal del tubo neural (placa basal = motora, placa alar = sensitiva)."
+},
+"Asta posterior": {
+"o": "Médula espinal",
+"d": "Porción caudal del tubo neural (placa basal = motora, placa alar = sensitiva)."
+},
+"Asta lateral": {
+"o": "Médula espinal",
+"d": "Porción caudal del tubo neural (placa basal = motora, placa alar = sensitiva)."
+},
+"Fascículo grácil": {
+"o": "Médula espinal",
+"d": "Porción caudal del tubo neural (placa basal = motora, placa alar = sensitiva)."
+},
+"Fascículo cuneiforme": {
+"o": "Médula espinal",
+"d": "Porción caudal del tubo neural (placa basal = motora, placa alar = sensitiva)."
+},
+"Raíz anterior": {
+"o": "Médula espinal",
+"d": "Axones de neuronas motoras de la placa basal del tubo neural."
+},
+"Axón": {
+"o": "Médula espinal",
+"d": "Neuronas motoras: neuroblastos de la placa basal del tubo neural."
+},
+"Ganglio de la raíz dorsal": {
+"o": "Cresta neural",
+"d": "Células de la cresta neural (ganglios sensitivos, SNP)."
+},
+"Raíz posterior": {
+"o": "Cresta neural",
+"d": "Fibras de neuronas del ganglio de la raíz dorsal (cresta neural) que entran a la placa alar."
+},
+"Núcleo pulposo": {
+"o": "Notocorda",
+"d": "Remanente de la notocorda."
+}
+}
+}
+]
