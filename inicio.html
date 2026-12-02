@@ -602,7 +602,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
           <li><svg><use href="#i-check"/></svg>Simulacro calibrado, plan día por día y hoja de la noche anterior.</li>
           <li><svg><use href="#i-check"/></svg>En Nervioso, además, las maquetas con retroalimentación.</li>
         </ul>
-        <button class="btn g" type="button" data-pay="Un curso · S/ 15">Pagar con Yape/Plin</button>
+        <button class="btn g" type="button" data-pay="Un curso · S/ 15">Pagar con Plin</button>
       </div>
       <div class="plan-c hi rv" style="--d:.1s">
         <div><h3>Pack Stellar</h3><p class="pk">Los cuatro cursos. Pagas tres, el cuarto va gratis.</p></div>
@@ -614,7 +614,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
           <li><svg><use href="#i-check"/></svg>Las maquetas de Nervioso con retroalimentación.</li>
           <li><svg><use href="#i-check"/></svg>Ahorras S/ 15 frente a comprarlos por separado.</li>
         </ul>
-        <button class="btn p" type="button" data-pay="Pack Stellar · S/ 45">Pagar con Yape/Plin</button>
+        <button class="btn p" type="button" data-pay="Pack Stellar · S/ 45">Pagar con Plin</button>
       </div>
     </div>
   </div>
@@ -629,7 +629,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
       <details><summary>¿Cómo se calculan las estrellas?</summary><p>Por la cantidad de exámenes distintos en los que apareció la pregunta o su tema: una, dos, tres o más. Solo las preguntas de examen real las llevan.</p></details>
       <details><summary>¿Qué cursos están?</summary><p>Tegumentario, Práctica Médica NyT, Nervioso y Procesos Biológicos 1.</p></details>
       <details><summary>¿Dónde se guarda mi progreso?</summary><p>En tu cuenta, que se crea con Google. Entras desde iPad, teléfono o computadora, sin límite de dispositivos.</p></details>
-      <details><summary>¿Cuánto cuesta?</summary><p>Cada curso cuesta S/ 15 e incluye el curso completo. El Pack Stellar, con los cuatro cursos, cuesta S/ 45. Se paga con Yape o Plin.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>Cada curso cuesta S/ 15 e incluye el curso completo. El Pack Stellar, con los cuatro cursos, cuesta S/ 45. Se paga con Plin.</p></details>
       <details><summary>¿Qué pasa con mis cursos cuando termina el ciclo?</summary><p>No se borran. Los conservas, o los regalas gratis a un amigo con su correo.</p></details>
       <details><summary>¿Reemplaza mis clases o mis apuntes?</summary><p>No. Stellar sirve para practicar, detectar tus huecos y repasar a tiempo. El contenido del curso sigue siendo el de tus profesores.</p></details>
     </div>
@@ -660,12 +660,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <dialog class="ydlg" id="yape" aria-labelledby="yt">
   <div class="yb">
-    <h3 id="yt">Paga con Yape/Plin para entrar.</h3>
+    <h3 id="yt">Paga con Plin para entrar.</h3>
     <p id="yplan" class="note" style="margin:0">Un curso: S/ 15 · Pack Stellar, los 4 cursos: S/ 45.</p>
-    <div class="num"><div><span>Yapea o plinea a nombre de</span><br><b>Errol Castillo - Plin</b></div><div style="text-align:right"><span>Número</span><br><b>994 765 787</b></div></div>
-    <img class="yqr" src="img/yape-qr.png" alt="Código QR de Yape/Plin para pagar a Errol Castillo" width="564" height="568">
+    <div class="num"><div><span>Plinea a nombre de</span><br><b>Errol Castillo - Plin</b></div><div style="text-align:right"><span>Número</span><br><b>994 765 787</b></div></div>
+    <img class="yqr" src="img/yape-qr.png" alt="Código QR de Plin para pagar a Errol Castillo" width="564" height="568">
     <ol>
-      <li>Haz el pago por Yape o Plin a ese número.</li>
+      <li>Haz el pago por Plin a ese número.</li>
       <li>Envía la captura del pago al mismo número, 994 765 787.</li>
       <li>Cuando confirmemos tu pago, quedas autorizado y ya puedes usar tu banco de preguntas.</li>
     </ol>
@@ -776,7 +776,7 @@ document.querySelectorAll('h1.rv,h2.rv').forEach(h=>{h.classList.add('sw');
 let tt;document.addEventListener('click',e=>{const b=e.target.closest('[data-soon]');if(!b)return;e.preventDefault();
   const t=$('#toast');t.textContent=b.dataset.soon;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3200)});
 
-/* acceso: si está autorizado y pagó va a la app; si no, a pagar con Yape.
+/* acceso: si está autorizado y pagó va a la app; si no, a pagar con Plin.
    Marcador provisional del lado del cliente (clave nueva 'stellar-access'). No verifica pagos ni identidad. */
 (()=>{const d=$('#yape');if(!d)return;
   const ok=()=>{try{return localStorage.getItem('stellar-access')==='ok'}catch(e){return false}};
