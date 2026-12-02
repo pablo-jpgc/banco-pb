@@ -1094,7 +1094,7 @@ function tabErr(s){
 }
 function tabIng(s){
   const T=trapsOf(s),p=perf(T),a=acc(T),nE=T.filter(isErr).length;
-  const hero=`<section class="ingrid"><div class="ing-h"><span class="ing-f" aria-hidden="true">${FLAME}</span><div><h2>INGRID</h2><p>Preguntas trampa al estilo de la Dra. Ingrid: conceptos que se parecen, palabras como <b>exclusivamente</b> o <b>siempre</b>, y el paso del mecanismo que casi nadie lee. Cada explicación te dice con qué te quiere confundir y trae las pepas de exámenes pasados.</p></div></div>
+  const hero=`<section class="ingrid"><div class="ing-h"><span class="ing-f" aria-hidden="true">${FLAME}</span><div><h2>INGRID</h2><p>Preguntas trampa al estilo de la Dra. Ingrid: conceptos que se parecen, palabras como <b>exclusivamente</b> o <b>siempre</b>, y el paso del mecanismo que casi nadie lee. Cada explicación te dice con qué te quiere confundir y trae las fijas de exámenes pasados.</p></div></div>
   <div class="hchips"><span class="hchip"><b>${T.length}</b> trampas</span><span class="hchip"><b>${p.done}</b> respondidas</span><span class="hchip"><b>${a==null?"—":a+"%"}</b> esquivadas</span>${nE?`<span class="hchip"><b>${nE}</b> te atraparon</span>`:""}</div>
   <div class="row" style="margin-top:16px"><button class="btn" id="ingAll" ${T.length?"":"disabled"}>Practicar todas</button>${nE?`<button class="btn sec" id="ingErr">Las que me atraparon (${nE})</button>`:""}</div></section>`;
   if(!T.length)return hero+`<div class="empty" style="margin-top:16px">Aún no hay trampas cargadas.</div>`;
@@ -1330,7 +1330,7 @@ function render(first){
   const note=st.notes[q.id]||"";$("notes").value=note;$("notDot").classList.toggle("hide",!note);
   if(!rv){$("pExp").innerHTML=`<div class="wait"><b style="color:var(--ink)">${S.mode==="simulacro"?"Las explicaciones salen al terminar el simulacro.":"Elige una respuesta para ver la explicación."}</b><div class="keys"><span><kbd>1</kbd>–<kbd>${q.o.length}</kbd> o <kbd>A</kbd>–<kbd>${L[q.o.length-1]}</kbd> responder</span><span><kbd>→</kbd> siguiente</span><span><kbd>M</kbd> marcar</span><span><kbd>N</kbd> notas</span><span><kbd>?</kbd> ayuda</span></div></div>`}
   else{
-    const pe=(q.pepa||[]).length?`<div class="pepa reveal"><div class="h">${q.trampa?"Pepas de exámenes pasados":"Pepas"}</div><ul>${q.pepa.map(p=>`<li>${fmt(p)}</li>`).join("")}</ul></div>`:"";
+    const pe=(q.pepa||[]).length?`<div class="pepa reveal"><div class="h">${q.trampa?"Fijas de exámenes pasados":"Fijas"}</div><ul>${q.pepa.map(p=>`<li>${fmt(p)}</li>`).join("")}</ul></div>`:"";
     const mf=q.ficha?fichaFor(q.sis,q.ficha):null;
     const ex=(q.exp||[]).length?`<div class="expbox reveal ${q.trampa?"trapbox":""}"><h4>${q.trampa?"Lo que la Dra. Ingrid quiere que confundas":"Explicación"}</h4><div class="exp">${q.exp.map(p=>`<p>${fmt(p)}</p>`).join("")}</div>${mf?fichaCard(mf,true):""}<div class="tags" style="margin-top:18px"><span class="tag t1">${esc(q.tipo||"Teoría")}</span><span class="tag">${esc(q.tema||"General")}</span>${q.sub?`<span class="tag">${esc(q.sub)}</span>`:""}</div></div>`:(mf?fichaCard(mf,true):"");
     $("pExp").innerHTML=pe+ex;
@@ -1706,12 +1706,12 @@ function hojaHTML(s,key){
   const seen=new Set(),pep=[];
   for(const q of qs.filter(q=>starsOf(q)>=2).sort((a,b)=>starsOf(b)-starsOf(a)))for(const p of q.pepa||[]){const k=norm(p);if(!seen.has(k)&&pep.length<14){seen.add(k);pep.push({p,n:starsOf(q)})}}
   if(pep.length<4)for(const q of qs.filter(q=>q.real))for(const p of q.pepa||[]){const k=norm(p);if(!seen.has(k)&&pep.length<8){seen.add(k);pep.push({p,n:starsOf(q)})}}
-  return `<section class="hoja"><h2>${esc(nameOf(s))} · ${esc(key)}</h2>${lines.length?`<h3>Una línea por tema</h3><ul>${lines.join("")}</ul>`:""}${pep.length?`<h3>Pepas que más salen</h3><ul class="hp">${pep.map(x=>`<li><span class="stars">${"★".repeat(x.n)||"·"}</span> ${fmt(x.p)}</li>`).join("")}</ul>`:""}${!lines.length&&!pep.length?`<p class="mut">Aún no hay contenido para esta semana.</p>`:""}</section>`;
+  return `<section class="hoja"><h2>${esc(nameOf(s))} · ${esc(key)}</h2>${lines.length?`<h3>Una línea por tema</h3><ul>${lines.join("")}</ul>`:""}${pep.length?`<h3>Fijas que más salen</h3><ul class="hp">${pep.map(x=>`<li><span class="stars">${"★".repeat(x.n)||"·"}</span> ${fmt(x.p)}</li>`).join("")}</ul>`:""}${!lines.length&&!pep.length?`<p class="mut">Aún no hay contenido para esta semana.</p>`:""}</section>`;
 }
 const hojaKeys=s=>{const ks=new Map();for(const x of fichasOf(s).concat(bankOf(s))){const k=gLabel(x);if(!ks.has(k))ks.set(k,SEMS[s]?semOf(x)||99:0)}return [...ks.entries()].sort((a,b)=>a[1]-b[1]).map(e=>e[0]).filter(k=>!/examen parcial|examen final/i.test(k))};
 function hojaPick(s,ret){
   const ks=hojaKeys(s);
-  openSheet(`<p class="mut" style="margin:0 0 12px">Para la noche antes: una línea por tema y las pepas ★★★. Se puede imprimir.</p><div class="hojal">${ks.map((k,i)=>`<button class="wkrow" data-hk="${i}"><span class="grow"><b>${esc(k)}</b></span><span aria-hidden="true">→</span></button>`).join("")}</div><button class="btn sec" id="hojaAll" style="margin-top:14px">Imprimir todas las semanas</button>`,"Hoja de la última noche",ret);
+  openSheet(`<p class="mut" style="margin:0 0 12px">Para la noche antes: una línea por tema y las fijas ★★★. Se puede imprimir.</p><div class="hojal">${ks.map((k,i)=>`<button class="wkrow" data-hk="${i}"><span class="grow"><b>${esc(k)}</b></span><span aria-hidden="true">→</span></button>`).join("")}</div><button class="btn sec" id="hojaAll" style="margin-top:14px">Imprimir todas las semanas</button>`,"Hoja de la última noche",ret);
   document.querySelectorAll("[data-hk]").forEach(b=>b.onclick=()=>hojaOpen(s,[ks[+b.dataset.hk]]));
   $("hojaAll").onclick=()=>hojaPrint(s,ks);
 }
