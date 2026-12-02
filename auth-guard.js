@@ -16,6 +16,10 @@
       const {data,error}=await sb.from('accesos').select('email,cursos').eq('email',(session.user.email||'').toLowerCase()).maybeSingle();
       if(error)throw error;
       if(!data){try{localStorage.removeItem('stellar-access');localStorage.removeItem('stellar-cursos')}catch(e){}return go()}
+      /* Máximo 3 dispositivos por cuenta (RPC registrar_dispositivo). Si la función no existe o falla, no bloquea. Clave nueva: 'stellar-dev'. */
+      try{let d=localStorage.getItem('stellar-dev');if(!d){d=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2));localStorage.setItem('stellar-dev',d)}
+        const r=await sb.rpc('registrar_dispositivo',{p_device:d,p_ua:navigator.userAgent.slice(0,200)});
+        if(!r.error&&r.data===false){try{localStorage.removeItem('stellar-access');localStorage.removeItem('stellar-cursos')}catch(e){}await sb.auth.signOut();_sr();location.replace('login.html?limite=1');return}}catch(e){}
       window.stellarCursos=parse(data.cursos);try{localStorage.setItem('stellar-access','ok');localStorage.setItem('stellar-cursos',data.cursos||'todos')}catch(e){}
       window.stellarSalir=async()=>{try{localStorage.removeItem('stellar-access')}catch(e){}await sb.auth.signOut();location.href='inicio.html'};
       show();

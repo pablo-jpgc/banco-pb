@@ -150,6 +150,7 @@ $('#dok').onclick=async()=>{if(!$('#d1').checked||!$('#d2').checked)return say('
   $('#cons').hidden=true;revisar(session)};
 $('#dout').onclick=$('#out').onclick=async()=>{await sb.auth.signOut();try{localStorage.removeItem('stellar-access');localStorage.removeItem('stellar-cursos')}catch(e){}location.reload()};
 $('#re').onclick=async()=>{const {data:{session}}=await sb.auth.getSession();if(session)revisar(session)};
+if(/[?&]limite=1/.test(location.search))say('Esta cuenta ya está registrada en 3 dispositivos, que es el máximo. Escríbenos a stellar.medstudy@gmail.com para cambiar uno.');
 if(sb){sb.auth.onAuthStateChange((ev,session)=>{if(ev==='PASSWORD_RECOVERY'){const p=prompt('Escribe tu nueva contraseña (mínimo 6 caracteres):');if(p&&p.length>=6)sb.auth.updateUser({password:p}).then(({error})=>say(error?msgErr(error):'Contraseña cambiada.',!error))}});
   sb.auth.getSession().then(({data:{session}})=>{if(session)revisar(session)})}
 </script>
