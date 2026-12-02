@@ -377,7 +377,12 @@
 "func": "Protegen los axones y mantienen un microambiente controlado.",
 "clin": "La barrera hematoneural dificulta el paso de fármacos y anestésicos.\nEl endoneuro guía la regeneración tras una lesión.",
 "rec": "Epi = fuera; Peri = fascículo y barrera; Endo = dentro.",
-"sem": 1
+"sem": 1,
+"hy": [
+"**Epineuro** = todo el nervio · **perineuro** = cada fascículo · **endoneuro** = cada fibra.",
+"El **perineuro** forma la **barrera hematoneural** (uniones estrechas).",
+"El **endoneuro** guía la **regeneración** tras una lesión."
+]
 },
 {
 "id": "nervi-c02011",

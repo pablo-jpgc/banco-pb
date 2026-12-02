@@ -6,7 +6,7 @@
 <title>Stellar</title>
 <meta name="description" content="Stellar · banco de preguntas de Medicina">
 <meta name="theme-color" content="#f6f6f8" id="themeColor">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2314151a'/%3E%3Cpolygon points='12,4.2 14.2,9 19.4,9.5 15.5,13 16.7,18.1 12,15.4 7.3,18.1 8.5,13 4.6,9.5 9.8,9' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23f5d26b'/%3E%3Cpolygon points='12,4.2 14.2,9 19.4,9.5 15.5,13 16.7,18.1 12,15.4 7.3,18.1 8.5,13 4.6,9.5 9.8,9' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
    Tokens en :root; modo oscuro por sistema o elegido (data-theme). */
 :root{color-scheme:light;
 --bg:#f6f6f8;--surface:#ffffff;--surface2:#f1f2f5;--surface3:#e6e7ed;--ink:#14151a;--ink2:#2c2e36;--mut:#5d6270;--line:#e3e4ea;--line2:#cfd2db;
---accent:#4549d8;--accentInk:#ffffff;--accentSoft:#ecedff;
+--accent:#f5d26b;--accentInk:#2b2100;--accentSoft:#fff4cc;--accentStrong:#946600;
 --btn:#14151a;--btnInk:#ffffff;
 --ok:#14784a;--okbg:#e5f5ec;--okline:#93d4b0;
 --bad:#c0332a;--badbg:#fdecea;--badline:#f0aaa4;
@@ -28,13 +28,13 @@
 --side:252px;--ease:cubic-bezier(.2,.8,.2,1)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
 --bg:#0e0f13;--surface:#16171d;--surface2:#1d1f26;--surface3:#282b34;--ink:#eceef2;--ink2:#cfd2da;--mut:#a0a5b1;--line:#262932;--line2:#363a47;
---accent:#9396ff;--accentInk:#0e0f13;--accentSoft:#22254a;--btn:#eceef2;--btnInk:#0e0f13;
+--accent:#f5d26b;--accentInk:#1a1400;--accentSoft:#2e2712;--accentStrong:#f5d26b;--btn:#eceef2;--btnInk:#0e0f13;
 --ok:#4fcb8f;--okbg:#0f2a1d;--okline:#1f6a45;--bad:#f37c72;--badbg:#341614;--badline:#7d2e27;
 --pick:#8ea9ff;--pickbg:#17203f;--pepa:#f2cf6f;--pepabg:#262012;--pepaline:#5e4b18;--warm:#f0b44c;
 --sh1:0 1px 2px rgb(0 0 0/.4);--sh2:0 1px 2px rgb(0 0 0/.35),0 8px 24px rgb(0 0 0/.35);--sh3:0 24px 60px rgb(0 0 0/.6)}}
 :root[data-theme=dark]{color-scheme:dark;
 --bg:#0e0f13;--surface:#16171d;--surface2:#1d1f26;--surface3:#282b34;--ink:#eceef2;--ink2:#cfd2da;--mut:#a0a5b1;--line:#262932;--line2:#363a47;
---accent:#9396ff;--accentInk:#0e0f13;--accentSoft:#22254a;--btn:#eceef2;--btnInk:#0e0f13;
+--accent:#f5d26b;--accentInk:#1a1400;--accentSoft:#2e2712;--accentStrong:#f5d26b;--btn:#eceef2;--btnInk:#0e0f13;
 --ok:#4fcb8f;--okbg:#0f2a1d;--okline:#1f6a45;--bad:#f37c72;--badbg:#341614;--badline:#7d2e27;
 --pick:#8ea9ff;--pickbg:#17203f;--pepa:#f2cf6f;--pepabg:#262012;--pepaline:#5e4b18;--warm:#f0b44c;
 --sh1:0 1px 2px rgb(0 0 0/.4);--sh2:0 1px 2px rgb(0 0 0/.35),0 8px 24px rgb(0 0 0/.35);--sh3:0 24px 60px rgb(0 0 0/.6)}
@@ -46,7 +46,7 @@ button{cursor:pointer;border:0;background:none;padding:0}
 button:disabled{cursor:default}
 img{max-width:100%}
 :focus{outline:none}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:10px}
+:focus-visible{outline:3px solid var(--accentStrong);outline-offset:2px;border-radius:10px}
 .hide{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:fixed;left:12px;top:-60px;z-index:50;background:var(--btn);color:var(--btnInk);padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}.skip:focus{top:12px}
@@ -56,14 +56,15 @@ img{max-width:100%}
 .h1{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
 h2{font-size:clamp(20px,2.4vw,24px);line-height:1.2;margin:0 0 6px;letter-spacing:-.015em}
 h3{margin:0}
+.hdate{margin:8px 0 0;color:var(--mut);font-weight:600;font-size:15px}
 .lead{color:var(--mut);max-width:62ch;margin:0 0 20px}
 .num{font-variant-numeric:tabular-nums}
 
 /* ---------- marco: barra lateral, barra superior móvil, barra inferior ---------- */
 .side{position:fixed;inset:0 auto 0 0;width:var(--side);display:flex;flex-direction:column;gap:4px;padding:20px 14px;border-right:1px solid var(--line);background:var(--surface);z-index:8}
 .brandrow{display:flex;align-items:center;gap:10px;padding:4px 8px 18px}
-.logo{width:36px;height:36px;border-radius:11px;background:var(--btn);color:var(--btnInk);display:grid;place-items:center;flex:none}
-.logo svg{width:21px;height:21px}
+.logo{width:36px;height:36px;border-radius:11px;background:var(--accent);color:#fff;display:grid;place-items:center;flex:none}
+.logo svg{width:21px;height:21px;filter:drop-shadow(0 1px 1.5px rgb(122 84 0/.45))}
 .brand{font-weight:800;font-size:19px;letter-spacing:-.02em}
 .navlbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--mut);padding:14px 10px 6px;text-transform:uppercase}
 .navit{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 10px;border-radius:12px;font-weight:600;color:var(--ink2);text-align:left;width:100%}
@@ -84,6 +85,8 @@ kbd{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 
 .ibtn:hover{background:var(--surface2)}
 .ibtn svg{width:21px;height:21px}
 .ibtn[aria-pressed=true]{color:var(--bad);background:var(--badbg)}
+.flt{display:none}
+@media(min-width:700px){#flag{width:auto;padding:0 14px 0 12px;display:inline-flex;gap:7px}.flt{display:inline;font-weight:700;font-size:14px}}
 .streak{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;background:var(--pepabg);color:var(--pepa);font-weight:800;font-variant-numeric:tabular-nums;font-size:15px}
 .tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:8;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--line);padding:6px 6px max(6px,env(safe-area-inset-bottom));gap:2px;overflow-x:auto}
 .tabbar button{flex:1 0 64px;display:grid;justify-items:center;gap:3px;min-height:52px;padding:6px 2px;border-radius:12px;font-size:11.5px;font-weight:700;color:var(--mut)}
@@ -105,6 +108,7 @@ body.qmode .main{margin-left:0}
 .btn:disabled{opacity:.35}
 .btn.sec{background:var(--surface2);color:var(--ink)}.btn.sec:hover{background:var(--surface3);opacity:1}
 .btn.acc{background:var(--accent);color:var(--accentInk)}
+#vCurso .btn.acc,#vCurso .mqgo .btn[data-sel=all]:not(.sec){background:var(--cd,var(--accent));color:#fff}
 .btn.sm{min-height:40px;padding:0 16px;font-size:14.5px}
 .btn.wide{width:100%;min-height:54px;font-size:17px;border-radius:16px}
 .seg{display:inline-flex;gap:6px;flex-wrap:wrap}
@@ -120,6 +124,7 @@ body.qmode .main{margin-left:0}
 .chip.real{display:inline-block;height:auto;min-height:0;line-height:1.4;padding-top:5px;padding-bottom:5px;white-space:normal}.chip.real .stars{margin-right:4px;white-space:nowrap}
 .qimg{margin:14px 0 4px;cursor:zoom-in}.qimg img{display:block;max-width:min(100%,420px);max-height:300px;border-radius:12px;border:1px solid var(--line);background:#fff;object-fit:contain}.qimg.big{cursor:zoom-out}.qimg.big img{max-width:100%;max-height:80vh}.qimg figcaption{font-size:12.5px;color:var(--mut);margin-top:6px}
 .stars{color:#e0a400;letter-spacing:1px;font-weight:800;text-shadow:0 1px 0 rgb(0 0 0/.12)}.stars.in{color:#b57f00}.gold{color:#e0a400}
+.chip.tp{background:color-mix(in srgb,var(--c,var(--mut)) 16%,var(--surface));color:var(--ink)}
 .chip.ok{background:var(--okbg);color:var(--ok)}.chip.bad{background:var(--badbg);color:var(--bad)}
 .empty{border:1.5px dashed var(--line2);border-radius:var(--r3);padding:28px 22px;color:var(--mut);text-align:center;display:grid;gap:14px;justify-items:center}
 .empty b{color:var(--ink)}
@@ -158,7 +163,7 @@ body.qmode .main{margin-left:0}
 .todo .it{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px;border-radius:var(--r2);background:var(--surface2);text-align:left;width:100%;transition:background .15s}
 .todo .it:hover{background:var(--surface3)}
 .todo .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:20px;font-weight:800}
-.todo .ic.e{background:var(--badbg);color:var(--bad)}.todo .ic.w{background:var(--pepabg);color:var(--pepa)}.todo .ic.n{background:var(--accentSoft);color:var(--accent)}
+.todo .ic.e{background:var(--badbg);color:var(--bad)}.todo .ic.w{background:var(--pepabg);color:var(--pepa)}.todo .ic.n{background:var(--surface3);color:var(--ink2)}
 .todo b{display:block}.todo small{color:var(--mut);font-weight:600}
 .todo .ar{font-weight:800;color:var(--mut)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:110px;margin-top:6px}
@@ -179,7 +184,7 @@ details.imp{margin-top:44px;border-top:1px solid var(--line);padding-top:12px}
 details.imp summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px;color:var(--mut)}
 details.imp summary:hover{color:var(--ink)}
 textarea,.inp{width:100%;border:1.5px solid var(--line2);border-radius:var(--r2);padding:12px 14px;background:var(--surface);font-size:16px;transition:border-color .15s,box-shadow .15s}
-textarea:focus,.inp:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--accentSoft)}
+textarea:focus,.inp:focus{border-color:var(--accentStrong);box-shadow:0 0 0 4px var(--accentSoft)}
 .inp{min-height:50px}
 pre{overflow-x:auto;background:var(--surface2);border-radius:12px;padding:14px;font-size:13px;line-height:1.5}
 
@@ -217,7 +222,7 @@ pre{overflow-x:auto;background:var(--surface2);border-radius:12px;padding:14px;f
 .tmain h3{font-size:16.5px;line-height:1.25}
 .tmain .st{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);font-weight:700;font-variant-numeric:tabular-nums}
 .exsel{position:absolute;top:10px;right:10px;min-height:34px;padding:0 28px 0 11px;border-radius:999px;border:0;font:700 13px "Plus Jakarta Sans",system-ui,sans-serif;background:rgb(255 255 255/.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%23121316' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center;color:#121316;appearance:none;-webkit-appearance:none;cursor:pointer;box-shadow:0 2px 8px rgb(0 0 0/.2)}
-.wsel{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:7px;min-height:34px;padding:0 12px;border-radius:999px;background:rgb(255 255 255/.92);color:#121316;font:700 13px "Plus Jakarta Sans",system-ui,sans-serif;box-shadow:0 2px 8px rgb(0 0 0/.2);cursor:pointer}.wsel input{width:18px;height:18px;margin:0;accent-color:var(--cd)}.tcard.selw{box-shadow:0 0 0 3px var(--c)}.csel{position:absolute;top:10px;right:10px;z-index:2}.ccwrap{position:relative;display:grid}.ccwrap.selw .ccard{box-shadow:0 0 0 3px var(--c)}
+.wsel{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:7px;min-height:34px;padding:0 13px 0 8px;border-radius:999px;background:rgb(8 10 18/.44);-webkit-backdrop-filter:blur(10px) saturate(1.4);backdrop-filter:blur(10px) saturate(1.4);border:1px solid rgb(255 255 255/.3);color:#fff;font:700 12.5px "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.01em;cursor:pointer;user-select:none;transition:background .15s,color .15s,border-color .15s}.wsel:hover{background:rgb(8 10 18/.56)}.wsel input{appearance:none;-webkit-appearance:none;flex:none;width:18px;height:18px;margin:0;border-radius:50%;border:1.75px solid rgb(255 255 255/.92);display:grid;place-items:center;cursor:pointer;transition:background .15s,border-color .15s}.wsel input::after{content:"";width:8px;height:4.5px;border:2px solid #fff;border-top:0;border-right:0;transform:translateY(-1px) rotate(-45deg) scale(0);transition:transform .18s var(--ease)}.wsel input:checked::after{transform:translateY(-1px) rotate(-45deg) scale(1)}.wsel input:focus-visible{outline:2px solid #fff;outline-offset:2px}.wsel:has(input:checked){background:#fff;color:var(--cd);border-color:#fff}.wsel:has(input:checked) input{background:var(--cd);border-color:var(--cd)}.tcard.selw{box-shadow:0 0 0 3px var(--c)}.csel{position:absolute;top:10px;right:10px;z-index:2}.ccwrap{position:relative;display:grid}.ccwrap.selw .ccard{box-shadow:0 0 0 3px var(--c)}
 .estb{margin-top:10px;padding:12px 14px;border-radius:12px;background:var(--surface2,rgb(127 127 127/.08));border:1px solid var(--line);font-size:14.5px}.estb>b{display:block;margin-bottom:4px}.estb p{margin:4px 0 0}.estb p span{display:block;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}.estb.bad{border-left:4px solid var(--bad)}.estb.ok{border-left:4px solid var(--ok)}.estb ul{margin:4px 0 0;padding-left:18px}.estb li{margin:3px 0}.mqh{margin:12px 0 6px;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
 .fimgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:12px 0}.fimgs figure{margin:0;border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--line)}.fimgs img{width:100%;height:180px;object-fit:contain;display:block;cursor:zoom-in}.fimgs img.big{height:auto;max-height:80vh}.fhy{margin:12px 0;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--c,#d4a017) 12%,transparent);border-left:4px solid var(--c,#d4a017)}.fhy ul{margin:6px 0 0;padding-left:18px}.fhy li{margin:4px 0}
 .exsel.set{background-color:#fff1c7;color:#5c4300}
@@ -247,7 +252,7 @@ button.mini:hover{border-color:var(--line2)}
 .ficha h3{font-size:clamp(22px,2.6vw,28px);margin:4px 0 10px;line-height:1.15;letter-spacing:-.015em}
 .fs{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
 .fs b{font-size:15px}.fs p,.frec p{margin:2px 0 0;line-height:1.65}
-.fi{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--accentSoft);color:var(--accent)}
+.fi{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:18px;background:color-mix(in srgb,var(--c,var(--mut)) 16%,var(--surface));color:var(--ink)}
 .frec{margin-top:12px;background:var(--okbg);border-left:4px solid var(--ok);border-radius:var(--r2);padding:12px 16px}.frec b{color:var(--ok)}
 .ficha.mini2{margin-top:18px;border-style:dashed;border-width:1.5px;border-color:var(--line2);padding:18px 20px}
 .ficha.mini2 h3{font-size:19px}
@@ -315,8 +320,9 @@ button.mini:hover{border-color:var(--line2)}
 .qttl small{color:var(--mut);font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .time{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;background:var(--surface2);color:var(--ink2);font-weight:700;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .time.low{background:var(--badbg);color:var(--bad)}
+#qfb{scroll-margin-top:calc(78px + env(safe-area-inset-top))}
 .qprog{position:sticky;top:calc(61px + env(safe-area-inset-top));z-index:7;height:3px;background:transparent}
-.qprog i{display:block;height:100%;background:var(--accent);transition:width .35s var(--ease)}
+.qprog i{display:block;height:100%;background:var(--c,var(--accentStrong));transition:width .35s var(--ease)}
 .qbody{max-width:1320px;margin:0 auto;padding:clamp(16px,2.6vw,30px) clamp(16px,3vw,36px) 0;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .qnav{position:relative;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .ctrb{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:700;font-size:14.5px;font-variant-numeric:tabular-nums}
@@ -329,13 +335,14 @@ button.mini:hover{border-color:var(--line2)}
 .jump .f::after{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--bad)}
 .qcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r4);padding:clamp(18px,2.6vw,30px)}
 .qmeta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.qt{font-size:clamp(19px,1.9vw,23px);line-height:1.45;font-weight:700;margin:0 0 22px;text-wrap:pretty;max-width:68ch;letter-spacing:-.005em}
+.qt{font-size:clamp(18.5px,1.7vw,21px);line-height:1.5;font-weight:600;margin:0 0 22px;text-wrap:pretty;max-width:68ch;letter-spacing:-.005em}
 .opts{display:grid;gap:10px}
 .opt{display:flex;align-items:flex-start;gap:14px;text-align:left;padding:13px 16px 13px 13px;border-radius:var(--r2);border:1.5px solid var(--line);background:var(--surface);font-size:16.5px;line-height:1.45;min-height:58px;width:100%;transition:border-color .15s,background .15s,transform .12s var(--ease)}
 .opt:hover{border-color:var(--line2);background:var(--surface2)}
 .opt:active{transform:scale(.995)}
 .opt .L{width:32px;height:32px;border-radius:9px;background:var(--surface3);color:var(--ink);display:grid;place-items:center;font-weight:800;font-size:14.5px;flex:none;margin-top:-2px;transition:background .15s,color .15s}
 .opt .ot{display:grid;gap:5px;padding-top:2px;flex:1}
+.opt .cfm{font-size:13.5px;font-weight:700;color:var(--pick)}
 .opt .ow{font-size:14.5px;color:var(--mut);line-height:1.5}
 .opt .mk2{margin-left:auto;font-weight:800;font-size:18px;flex:none;padding-top:2px}
 .opt.pick{border-color:var(--pick);background:var(--pickbg)}.opt.pick .L{background:var(--pick);color:#fff}
@@ -345,7 +352,7 @@ button.mini:hover{border-color:var(--line2)}
 .lock .opt:not(.ok):not(.bad){opacity:.82}.lock .opt:not(.ok):not(.bad):hover{background:var(--surface);border-color:var(--line)}
 .lock .opt.ok:hover{background:var(--okbg)}.lock .opt.bad:hover{background:var(--badbg)}
 .opt.ok.anim{animation:pop .45s var(--ease)}.opt.bad.anim{animation:shake .35s ease}
-.verdict{display:flex;align-items:center;gap:12px;margin-top:16px;padding:14px 16px;border-radius:var(--r2);border-left:5px solid var(--mut);background:var(--surface2);font-weight:800}
+.verdict{display:flex;align-items:center;gap:12px;margin-top:16px;padding:14px 16px;border-radius:var(--r2);border:1.5px solid var(--line2);background:var(--surface2);font-weight:800}
 .verdict .vi{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:17px;color:#fff;background:var(--mut)}
 .verdict small{display:block;color:var(--mut);font-weight:600;font-size:13.5px}
 .verdict.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}.verdict.ok .vi{background:var(--ok)}
@@ -366,12 +373,12 @@ button.mini:hover{border-color:var(--line2)}
 .exp p{margin:0 0 14px;font-size:16.5px;line-height:1.72;max-width:70ch}.exp p:last-child{margin-bottom:0}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tag{padding:5px 12px;border-radius:999px;font-weight:700;font-size:13px;background:var(--surface2);color:var(--ink2)}
-.tag.t1{background:var(--accentSoft);color:var(--accent)}
+.tag.t1{background:color-mix(in srgb,var(--c,var(--mut)) 16%,var(--surface));color:var(--ink)}
 .notesbox summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:48px;font-weight:700}
 .notesbox summary::-webkit-details-marker{display:none}
 .notesbox summary .chev{margin-left:auto;transition:transform .2s}
 .notesbox[open] summary .chev{transform:rotate(180deg)}
-.notesbox .dotn{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.notesbox .dotn{width:8px;height:8px;border-radius:50%;background:var(--accentStrong)}
 .qbot{position:fixed;left:0;right:0;bottom:0;z-index:7;display:flex;align-items:center;gap:10px;padding:10px clamp(12px,3vw,36px);padding-bottom:max(10px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px)}
 .nav{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;border:1.5px solid var(--line2);font-weight:700;white-space:nowrap;background:var(--surface)}
 .nav:hover{background:var(--surface2)}
@@ -412,6 +419,7 @@ button.mini:hover{border-color:var(--line2)}
 .keys2 dd{margin:0;color:var(--ink2)}
 .toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;z-index:40;background:var(--btn);color:var(--btnInk);padding:12px 18px;border-radius:999px;font-weight:700;font-size:14.5px;box-shadow:var(--sh3);pointer-events:none;transition:opacity .2s,transform .25s var(--ease);max-width:calc(100vw - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+.toast.mile{background:var(--accent);color:var(--accentInk);font-size:15px;padding:13px 20px;border-radius:18px;width:max-content;max-width:min(calc(100vw - 32px),420px)}
 .wk{display:inline-grid;place-items:center;min-width:34px;height:24px;padding:0 7px;border-radius:7px;background:var(--surface3);color:var(--ink2);font-size:12.5px;font-weight:800;margin-right:8px;vertical-align:2px;font-variant-numeric:tabular-nums}
 .ingrid{border-radius:var(--r4);padding:clamp(20px,3vw,30px);color:#fff;background:radial-gradient(120% 140% at 100% 0%,#ffb347 0%,#ff5f2e 35%,#b3122e 75%,#5a0b1f 100%)}
 .ingrid h2{font-size:clamp(30px,4.6vw,44px);letter-spacing:.08em;margin:0 0 6px;color:#fff}
@@ -485,7 +493,7 @@ mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;b
   <div id="sideNav"></div>
   <div class="sidefoot">
     <div class="themeseg" role="group" aria-label="Tema de color" id="themeSeg"><button data-th="system">Sistema</button><button data-th="light">Claro</button><button data-th="dark">Oscuro</button></div>
-    <button class="linkbtn" id="setS"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg> Ajustes y respaldo</button>
+    <button class="linkbtn" id="setS"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1" stroke-linecap="round"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg> Ajustes y respaldo</button>
     <button class="linkbtn" id="helpS"><kbd>?</kbd> Atajos de teclado</button>
   </div>
 </nav>
@@ -496,7 +504,7 @@ mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;b
   <div class="grow"></div>
   <span class="streak" id="streakM"></span>
   <button class="ibtn" id="themeM" aria-label="Cambiar tema"></button>
-  <button class="ibtn" id="setM" aria-label="Ajustes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></button>
+  <button class="ibtn" id="setM" aria-label="Ajustes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1" stroke-linecap="round"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></button>
 </header>
 
 <div class="main" id="main">
@@ -510,7 +518,7 @@ mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;b
       <div class="qttl"><b id="qLabel"></b><small id="qSub"></small></div>
       <div class="grow"></div>
       <span class="time" id="time" role="timer" aria-live="off"></span>
-      <button class="ibtn" id="flag" aria-pressed="false" aria-label="Marcar pregunta (M)" title="Marcar (M)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h2v18H5zM8 4h11l-3 4.5 3 4.5H8z"/></svg></button>
+      <button class="ibtn" id="flag" aria-pressed="false" aria-label="Marcar pregunta (M)" title="Marcar (M)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3h2v18H5zM8 4h11l-3 4.5 3 4.5H8z"/></svg><span class="flt" id="flagT">Marcar</span></button>
       <button class="ibtn" id="qHelp" aria-label="Atajos de teclado (?)" title="Atajos (?)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="6" width="19" height="12" rx="3"/><path d="M6.5 10h1M10.5 10h1M14.5 10h1M8 14h8" stroke-linecap="round"/></svg></button>
     </header>
     <div class="qprog" aria-hidden="true"><i id="qbar"></i></div>
@@ -621,17 +629,17 @@ why:["Meissner detecta tacto fino y vibración de baja frecuencia, en las papila
 ];
 const FICHAS=[
 {id:"f1",sis:"nervioso",tema:"Médula, vías y reflejos",titulo:"Cordón posterior",alt:["columna dorsal","cordon dorsal"],que:"Columna de sustancia blanca que lleva **tacto fino, vibración y propiocepción consciente** (vía columna dorsal–lemnisco medial).",ubic:"Entre las dos astas posteriores, a cada lado del surco medio posterior. Tiene dos fascículos: **grácil** (medial, desde los miembros inferiores) y **cuneiforme** (lateral, desde T6 hacia arriba).",func:"Las fibras suben sin cruzar hasta los núcleos grácil y cuneiforme del bulbo; ahí hacen sinapsis, cruzan como **lemnisco medial** y siguen al tálamo (núcleo VPL) y a la corteza somestésica.",clin:"Su daño produce ataxia sensitiva con **Romberg positivo**: déficit de vitamina B12 (degeneración combinada subaguda) y tabes dorsal (sífilis).",rec:"Grácil = piernas, más medial. Cuneiforme = brazos, más lateral. Cruza recién en el bulbo."},
-{id:"f2",sis:"nervioso",tema:"Médula, vías y reflejos",titulo:"Tracto espinotalámico lateral",que:"Vía ascendente de **dolor y temperatura**.",ubic:"Cordón lateral (región anterolateral) de la médula, del lado opuesto a la piel que inerva.",func:"La primera neurona entra por la raíz dorsal y hace sinapsis en el asta posterior; la segunda **cruza por la comisura blanca anterior** uno o dos segmentos más arriba y sube hasta el núcleo VPL del tálamo.",clin:"En la **siringomielia** la cavidad central daña primero las fibras que cruzan: se pierde dolor y temperatura en ambos hombros y brazos (en esclavina), con el tacto conservado.",rec:"Dolor y temperatura cruzan enseguida; por eso en Brown-Séquard se pierden del lado contrario."},
-{id:"f3",sis:"nervioso",tema:"Médula, vías y reflejos",titulo:"Tracto corticoespinal lateral",que:"Principal **vía motora voluntaria** hacia los músculos de las extremidades.",ubic:"Cordón lateral de la médula, por dentro del tracto espinocerebeloso posterior.",func:"Nace en la corteza motora (giro precentral) y baja por el brazo posterior de la cápsula interna, los pedúnculos cerebrales y las pirámides. Cerca del 85–90 % de las fibras **cruza en la decusación piramidal** del bulbo y hace sinapsis con las motoneuronas del asta anterior.",clin:"Su lesión da signos de **motoneurona superior**: debilidad, espasticidad, hiperreflexia y Babinski. Si la lesión está en la médula, del mismo lado.",rec:"Cruza en las pirámides: lesión encima del bulbo = déficit contralateral; en la médula = ipsilateral."},
-{id:"f4",sis:"nervioso",tema:"Neurofisiología y células",titulo:"Oligodendrocito",que:"Célula glial que forma la **mielina del sistema nervioso central**.",ubic:"Abunda en la sustancia blanca del encéfalo, la médula espinal y el nervio óptico.",func:"Cada oligodendrocito envía prolongaciones que mielinizan segmentos de **varios axones a la vez**, lo que permite la conducción saltatoria.",clin:"Es la célula dañada en la **esclerosis múltiple**.",rec:"Oligo = un solo jefe para muchos axones. Schwann = uno por segmento."},
-{id:"f5",sis:"nervioso",tema:"Neurofisiología y células",titulo:"Célula de Schwann",que:"Célula glial que forma la **mielina del sistema nervioso periférico**.",ubic:"Envuelve los axones de los nervios periféricos, desde la raíz hasta la terminación.",func:"Cada célula mieliniza **un solo internodo de un solo axón** y además guía la regeneración del axón después de una lesión.",clin:"Blanco del síndrome de **Guillain-Barré**. Origina el schwannoma, típico del nervio vestibulococlear (VIII).",rec:"Schwann = sistema periférico, que sí regenera; el SNC casi no."},
+{id:"f2",hy:["**Dolor y temperatura** · la 2.ª neurona cruza por la **comisura blanca anterior** 1–2 segmentos más arriba.", "**Siringomielia**: pérdida bilateral **en esclavina**, con el tacto conservado.", "Brown-Séquard: dolor y temperatura se pierden del lado **contralateral**."],sis:"nervioso",tema:"Médula, vías y reflejos",titulo:"Tracto espinotalámico lateral",que:"Vía ascendente de **dolor y temperatura**.",ubic:"Cordón lateral (región anterolateral) de la médula, del lado opuesto a la piel que inerva.",func:"La primera neurona entra por la raíz dorsal y hace sinapsis en el asta posterior; la segunda **cruza por la comisura blanca anterior** uno o dos segmentos más arriba y sube hasta el núcleo VPL del tálamo.",clin:"En la **siringomielia** la cavidad central daña primero las fibras que cruzan: se pierde dolor y temperatura en ambos hombros y brazos (en esclavina), con el tacto conservado.",rec:"Dolor y temperatura cruzan enseguida; por eso en Brown-Séquard se pierden del lado contrario."},
+{id:"f3",hy:["Cruza en la **decusación piramidal** del bulbo (85–90 % de las fibras).", "Lesión encima del bulbo = déficit **contralateral** · en la médula = **ipsilateral**.", "Motoneurona superior: debilidad, **espasticidad, hiperreflexia y Babinski**."],sis:"nervioso",tema:"Médula, vías y reflejos",titulo:"Tracto corticoespinal lateral",que:"Principal **vía motora voluntaria** hacia los músculos de las extremidades.",ubic:"Cordón lateral de la médula, por dentro del tracto espinocerebeloso posterior.",func:"Nace en la corteza motora (giro precentral) y baja por el brazo posterior de la cápsula interna, los pedúnculos cerebrales y las pirámides. Cerca del 85–90 % de las fibras **cruza en la decusación piramidal** del bulbo y hace sinapsis con las motoneuronas del asta anterior.",clin:"Su lesión da signos de **motoneurona superior**: debilidad, espasticidad, hiperreflexia y Babinski. Si la lesión está en la médula, del mismo lado.",rec:"Cruza en las pirámides: lesión encima del bulbo = déficit contralateral; en la médula = ipsilateral."},
+{id:"f4",hy:["Mielina del **SNC**; un oligodendrocito mieliniza **varios axones**.", "Célula dañada en la **esclerosis múltiple**.", "También mieliniza el **nervio óptico**, porque es SNC."],sis:"nervioso",tema:"Neurofisiología y células",titulo:"Oligodendrocito",que:"Célula glial que forma la **mielina del sistema nervioso central**.",ubic:"Abunda en la sustancia blanca del encéfalo, la médula espinal y el nervio óptico.",func:"Cada oligodendrocito envía prolongaciones que mielinizan segmentos de **varios axones a la vez**, lo que permite la conducción saltatoria.",clin:"Es la célula dañada en la **esclerosis múltiple**.",rec:"Oligo = un solo jefe para muchos axones. Schwann = uno por segmento."},
+{id:"f5",hy:["Mielina del **SNP**; una célula = **un internodo de un solo axón**.", "Blanco del **Guillain-Barré** · origina el **schwannoma vestibular** (VIII).", "Guía la **regeneración** periférica; el SNC casi no regenera."],sis:"nervioso",tema:"Neurofisiología y células",titulo:"Célula de Schwann",que:"Célula glial que forma la **mielina del sistema nervioso periférico**.",ubic:"Envuelve los axones de los nervios periféricos, desde la raíz hasta la terminación.",func:"Cada célula mieliniza **un solo internodo de un solo axón** y además guía la regeneración del axón después de una lesión.",clin:"Blanco del síndrome de **Guillain-Barré**. Origina el schwannoma, típico del nervio vestibulococlear (VIII).",rec:"Schwann = sistema periférico, que sí regenera; el SNC casi no."},
 {id:"f6",sis:"nervioso",tema:"Encéfalo y pares craneales",titulo:"Cápsula interna",que:"Haz de sustancia blanca de proyección que conecta la corteza con el tronco encefálico y la médula.",ubic:"Entre el núcleo caudado y el tálamo (por dentro) y el núcleo lenticular (por fuera). Tiene brazo anterior, **rodilla** y **brazo posterior**.",func:"Por la rodilla pasan las fibras **corticobulbares** y por el brazo posterior las **corticoespinales** y las radiaciones sensitivas del tálamo.",clin:"Un infarto lacunar de las arterias lenticuloestriadas (ramas de la cerebral media), a menudo por hipertensión, produce **hemiplejia contralateral pura**.",rec:"Rodilla = cara (corticobulbar). Brazo posterior = cuerpo (corticoespinal)."},
 {id:"f7",sis:"nervioso",tema:"Autónomo",titulo:"Cadena simpática",que:"Cadena de **ganglios paravertebrales** del sistema simpático.",ubic:"A cada lado de la columna vertebral, desde la región cervical hasta la coccígea.",func:"Recibe las fibras preganglionares que salen de **T1 a L2** por los ramos comunicantes blancos y devuelve fibras posganglionares a los nervios espinales por los ramos comunicantes grises.",clin:"Su lesión en el cuello (por ejemplo, por un tumor de Pancoast) produce **síndrome de Horner**: ptosis, miosis y anhidrosis del mismo lado.",rec:"El simpático sale toracolumbar (T1–L2); el parasimpático, craneosacro."},
-{id:"f8",sis:"tegumentario",tema:"Epidermis",titulo:"Estrato basal",que:"Capa más profunda de la epidermis: **una sola fila** de células cúbicas o cilíndricas.",ubic:"Apoyado sobre la membrana basal, a la que se ancla con **hemidesmosomas**; encima está el estrato espinoso.",func:"Contiene las células madre que se dividen y renuevan la epidermis. Ahí también viven los **melanocitos** y las **células de Merkel**.",clin:"Origen del carcinoma basocelular. En el penfigoide ampolloso se pierde su anclaje y la ampolla queda debajo de la epidermis.",rec:"Basal = la fábrica: aquí nacen las células que suben."},
-{id:"f9",sis:"tegumentario",tema:"Epidermis",titulo:"Melanocito",que:"Célula dendrítica que **produce melanina**.",ubic:"Intercalado entre las células del estrato basal; también en el bulbo del pelo. Deriva de la **cresta neural**.",func:"Fabrica melanina en los melanosomas con la enzima **tirosinasa** y la transfiere a los queratinocitos vecinos, que la colocan sobre su núcleo para protegerlo de la radiación UV.",clin:"En el **vitíligo** se destruyen los melanocitos; en el **albinismo** están presentes pero no producen melanina por falla de la tirosinasa. El melanoma nace de ellos.",rec:"Albino tiene melanocitos; vitíligo no."},
-{id:"f10",sis:"tegumentario",tema:"Anexos y funciones",titulo:"Glándula sebácea",que:"Glándula de **secreción holocrina** que produce sebo.",ubic:"En la dermis, desembocando en el folículo piloso (**unidad pilosebácea**). No hay en palmas ni plantas.",func:"El sebo lubrica el pelo y la piel y ayuda a impermeabilizarla. Su actividad aumenta con los **andrógenos** en la pubertad.",clin:"En el **acné** se combinan exceso de sebo, taponamiento del folículo, la bacteria *Cutibacterium acnes* e inflamación.",rec:"Holocrina = toda la célula se convierte en secreción."},
-{id:"f11",sis:"tegumentario",tema:"Anexos y funciones",titulo:"Corpúsculo de Meissner",que:"Mecanorreceptor encapsulado de **tacto fino**.",ubic:"En las **papilas dérmicas** de la piel sin pelo: yemas de los dedos, palmas, plantas y labios.",func:"Detecta el tacto discriminativo y la vibración de baja frecuencia; es de **adaptación rápida**.",clin:"Su número disminuye con la edad, lo que reduce la sensibilidad táctil fina.",rec:"Meissner en las papilas = las yemas que leen braille."},
-{id:"f12",sis:"tegumentario",tema:"Clínica de la piel",titulo:"Quemadura de segundo grado superficial",que:"Quemadura que destruye la epidermis y llega a la **dermis papilar**.",ubic:"Afecta toda la epidermis y la parte superficial de la dermis; respeta los folículos y las glándulas.",func:"Cura sola en unas dos a tres semanas a partir de las células de los anexos, por lo general sin cicatriz.",clin:"**Ampollas**, piel rosada y húmeda que blanquea a la presión, y **dolor intenso**.",rec:"Ampolla + mucho dolor = segundo grado superficial."}
+{id:"f8",hy:["**Una sola fila** de células sobre la membrana basal, anclada con **hemidesmosomas**.", "Aquí están las **células madre**, los **melanocitos** y las células de **Merkel**.", "Origen del **carcinoma basocelular**."],sis:"tegumentario",tema:"Epidermis",titulo:"Estrato basal",que:"Capa más profunda de la epidermis: **una sola fila** de células cúbicas o cilíndricas.",ubic:"Apoyado sobre la membrana basal, a la que se ancla con **hemidesmosomas**; encima está el estrato espinoso.",func:"Contiene las células madre que se dividen y renuevan la epidermis. Ahí también viven los **melanocitos** y las **células de Merkel**.",clin:"Origen del carcinoma basocelular. En el penfigoide ampolloso se pierde su anclaje y la ampolla queda debajo de la epidermis.",rec:"Basal = la fábrica: aquí nacen las células que suben."},
+{id:"f9",hy:["Deriva de la **cresta neural** y vive en el estrato **basal**.", "Hace melanina con la **tirosinasa** y la pasa a los queratinocitos, que la ponen sobre su núcleo.", "**Vitíligo** = sin melanocitos · **albinismo** = melanocitos presentes, sin melanina."],sis:"tegumentario",tema:"Epidermis",titulo:"Melanocito",que:"Célula dendrítica que **produce melanina**.",ubic:"Intercalado entre las células del estrato basal; también en el bulbo del pelo. Deriva de la **cresta neural**.",func:"Fabrica melanina en los melanosomas con la enzima **tirosinasa** y la transfiere a los queratinocitos vecinos, que la colocan sobre su núcleo para protegerlo de la radiación UV.",clin:"En el **vitíligo** se destruyen los melanocitos; en el **albinismo** están presentes pero no producen melanina por falla de la tirosinasa. El melanoma nace de ellos.",rec:"Albino tiene melanocitos; vitíligo no."},
+{id:"f10",hy:["Secreción **holocrina** · forma la **unidad pilosebácea** · no hay en palmas ni plantas.", "Depende de los **andrógenos**: se activa en la pubertad.", "Acné: sebo + tapón folicular + *Cutibacterium acnes* + inflamación."],sis:"tegumentario",tema:"Anexos y funciones",titulo:"Glándula sebácea",que:"Glándula de **secreción holocrina** que produce sebo.",ubic:"En la dermis, desembocando en el folículo piloso (**unidad pilosebácea**). No hay en palmas ni plantas.",func:"El sebo lubrica el pelo y la piel y ayuda a impermeabilizarla. Su actividad aumenta con los **andrógenos** en la pubertad.",clin:"En el **acné** se combinan exceso de sebo, taponamiento del folículo, la bacteria *Cutibacterium acnes* e inflamación.",rec:"Holocrina = toda la célula se convierte en secreción."},
+{id:"f11",hy:["Tacto **fino** discriminativo, de **adaptación rápida**.", "En las **papilas dérmicas** de la piel sin pelo (yemas, palmas, labios).", "Vs **Pacini**: hipodermis, presión y vibración de alta frecuencia."],sis:"tegumentario",tema:"Anexos y funciones",titulo:"Corpúsculo de Meissner",que:"Mecanorreceptor encapsulado de **tacto fino**.",ubic:"En las **papilas dérmicas** de la piel sin pelo: yemas de los dedos, palmas, plantas y labios.",func:"Detecta el tacto discriminativo y la vibración de baja frecuencia; es de **adaptación rápida**.",clin:"Su número disminuye con la edad, lo que reduce la sensibilidad táctil fina.",rec:"Meissner en las papilas = las yemas que leen braille."},
+{id:"f12",hy:["Llega a la **dermis papilar** y respeta los anexos.", "**Ampollas**, piel rosada y húmeda que **blanquea a la presión**, con **dolor intenso**.", "Cura en **2–3 semanas** desde los anexos, por lo general sin cicatriz."],sis:"tegumentario",tema:"Clínica de la piel",titulo:"Quemadura de segundo grado superficial",que:"Quemadura que destruye la epidermis y llega a la **dermis papilar**.",ubic:"Afecta toda la epidermis y la parte superficial de la dermis; respeta los folículos y las glándulas.",func:"Cura sola en unas dos a tres semanas a partir de las células de los anexos, por lo general sin cicatriz.",clin:"**Ampollas**, piel rosada y húmeda que blanquea a la presión, y **dolor intenso**.",rec:"Ampolla + mucho dolor = segundo grado superficial."}
 ];
 const DEMO_SVG=`<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420"><rect width="600" height="420" fill="#fbfaf7"/><path d="M222 70C200 40 170 28 140 26M378 70C400 40 430 28 460 26" stroke="#d8c6a6" stroke-width="12" fill="none" stroke-linecap="round"/><ellipse cx="300" cy="210" rx="222" ry="162" fill="#efe2cc" stroke="#c9b28f" stroke-width="4"/><path d="M300 50V150" stroke="#b49a76" stroke-width="3"/><path d="M285 200C270 170 240 120 222 72L238 66C258 112 290 160 300 188C310 160 342 112 362 66L378 72C360 120 330 170 315 200Z" fill="#b98f6a"/><path d="M300 205C280 200 240 215 225 250C215 282 235 306 265 301C290 297 300 262 300 236C300 262 310 297 335 301C365 306 385 282 375 250C360 215 320 200 300 205Z" fill="#b98f6a"/><rect x="268" y="190" width="64" height="24" rx="11" fill="#b98f6a"/><circle cx="300" cy="202" r="6" fill="#fbfaf7"/><path d="M300 372V312" stroke="#8c7457" stroke-width="5" stroke-linecap="round"/><text x="300" y="404" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#8c7457">anterior</text><text x="300" y="24" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#8c7457">posterior</text></svg>`;
 const DEMO={id:"demo-medula",sis:"nervioso",demo:true,name:"Médula espinal · corte transversal (esquema)",img:"data:image/svg+xml,"+encodeURIComponent(DEMO_SVG),marks:[
@@ -742,7 +750,9 @@ const mmss=ms=>{const s=Math.max(0,Math.floor(ms/1000));return String(Math.floor
 const dfmt=iso=>new Date(iso).toLocaleDateString("es-PE",{day:"numeric",month:"short"}).replace(".","");
 const plural=(n,a,b)=>n===1?a:b;
 let toastT=null;
-function toast(t){const el=$("toast");if(!el)return;el.textContent=t;el.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove("on"),2200)}
+function toast(t,ms,cls){const el=$("toast");if(!el)return;el.textContent=t;el.className="toast on"+(cls?" "+cls:"");clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove("on"),ms||2200)}
+/* cada 20 respuestas en una sesión de práctica: mini resumen */
+function milestone(){if(!S||S.mode==="simulacro")return;const ids=Object.keys(S.ans),n=ids.length;if(!n||n%20)return;const ok=ids.filter(id=>{const x=byId(id);return x&&S.ans[id]===x.a}).length,p=Math.round(ok/n*100);toast(`★ ¡${n} respondidas! ${ok} de ${n} correctas${p>=70?" · vas muy bien":p>=50?" · sigue así":""}`,4200,"mile")}
 
 /* ---------- tema ---------- */
 const SUN=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>`;
@@ -820,7 +830,7 @@ function home(){
   const mx=Math.max(goal,...days.map(d=>d.n));
   const ar={tegumentario:"piel",pm:"pm-hero",nervioso:"cerebro",pb1:"adn"};
   const exH=ups.length?`<section class="card exams-c"><div class="sechead"><h2>Tus exámenes</h2><button class="linkbtn" id="hSet">Editar fechas</button></div>${ups.map(x=>{const qs=A.filter(q=>q.sis===x.sc),pp=perf(qs),left=pp.n-pp.done,per=x.days?Math.ceil(left/x.days):left;return `<button class="er" data-c="${esc(x.sc)}" style="${cvars(x.sc)}"><span class="cd"></span><span><b>${esc(nameOf(x.sc))}</b><br><small>${esc(fdate(x.d))} · ${pp.n?Math.round(pp.dom/pp.n*100):0}% dominado${left?` · ${per}/día para verlo todo`:""}</small></span><span class="dl">${x.days===0?"¡Hoy!":x.days}<small>${x.days===0?"":plural(x.days,"día","días")}</small></span></button>`}).join("")}</section>`:"";
-  $("vHome").innerHTML=`<header class="hello"><div><p class="eyebrow">${esc(fecha)}</p><h1 class="h1">${greet}</h1></div></header>
+  $("vHome").innerHTML=`<header class="hello"><div><h1 class="h1">${greet}</h1><p class="hdate">${esc(fecha.charAt(0).toUpperCase()+fecha.slice(1))}</p></div></header>
   <div class="kpis stag">
     <div class="kpi goal">${ring(hoy/goal)}<div><div class="k">Meta de hoy</div><div class="v">${hoy}<small>/${goal}</small></div><div class="s">${hoy>=goal?"¡Cumplida!":`Te faltan ${goal-hoy}`}</div></div></div>
     <div class="kpi"><div class="k">Racha</div><div class="v">${s} <small>${plural(s,"día","días")}</small></div><div class="s">${st.days.includes(today())?"Hoy ya cuenta":"Responde una para seguir"}</div></div>
@@ -878,7 +888,7 @@ const tabsFor=s=>[["tema","Practicar"],["teo","Teoría"]].concat(s==="nervioso"?
 function curso(){
   const s=view.course;if(!s){home();return}
   const TABS=tabsFor(s);if(!TABS.some(t=>t[0]===view.ctab))view.ctab="tema";
-  show("vCurso");
+  show("vCurso");$("vCurso").style.cssText=cvars(s);
   const TB={tema:tabTema,teo:tabTeo,maq:tabMaq,ing:tabIng,err:tabErr,sim:tabSim,marc:tabMarc};
   if(view.ctab==="maq"&&!maqLoaded)dbReady.then(()=>{maqLoaded=true;if(view.ctab==="maq"&&view.course===s&&!$("vCurso").classList.contains("hide"))curso()});
   const body=(TB[view.ctab]||tabTema)(s);
@@ -1096,7 +1106,7 @@ function tabMaq(s){
     panel=`${hdr}<form id="wform"><label class="lbl2" for="win">¿Qué estructura señala el punto rojo?</label><div class="row" style="flex-wrap:nowrap"><input class="inp" id="win" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" ${mq.ans?"disabled":""} value="${mq.ans?esc(mq.ans.val):""}" placeholder="Escribe el nombre"><button class="btn" type="submit" ${mq.ans?"disabled":""}>Comprobar</button></div><p class="note" style="text-align:left;margin-top:6px">No importan tildes ni mayúsculas; se acepta un error pequeño de tipeo.</p></form><div aria-live="polite">${fb}</div>${nav}`;
   }else{
     dots=m.marks.map((k,j)=>{let c="num";if(mq.ans){if(j===it.j)c+=" ok";else if(j===mq.ans.pick)c+=" bad"}return dot(k,c,String(j+1),j)}).join("");
-    panel=`${hdr}<h2 style="margin-top:10px;font-size:22px">Toca dónde está: <span style="color:var(--accent)">${esc(mk.name)}</span></h2><div aria-live="polite">${mq.ans?`<div class="fb ${mq.ans.ok?"ok":"bad"}">${mq.ans.ok?"✓ ¡Correcto!":`✕ Tocaste <b>${esc(m.marks[mq.ans.pick].name)}</b> (punto ${mq.ans.pick+1}). La correcta está en verde.`}</div>${mq.ans.ok?"":estBox(m.marks[mq.ans.pick],`Lo que elegiste: ${esc(m.marks[mq.ans.pick].name)}`,"bad")+estBox(mk,`La correcta: ${esc(mk.name)}`,"ok")+nearBox(m,it.j)}`:""}</div>${nav}`;
+    panel=`${hdr}<h2 style="margin-top:10px;font-size:22px">Toca dónde está: <span style="color:var(--accentStrong)">${esc(mk.name)}</span></h2><div aria-live="polite">${mq.ans?`<div class="fb ${mq.ans.ok?"ok":"bad"}">${mq.ans.ok?"✓ ¡Correcto!":`✕ Tocaste <b>${esc(m.marks[mq.ans.pick].name)}</b> (punto ${mq.ans.pick+1}). La correcta está en verde.`}</div>${mq.ans.ok?"":estBox(m.marks[mq.ans.pick],`Lo que elegiste: ${esc(m.marks[mq.ans.pick].name)}`,"bad")+estBox(mk,`La correcta: ${esc(mk.name)}`,"ok")+nearBox(m,it.j)}`:""}</div>${nav}`;
   }
   return head+`<div class="mqgrid"><div>${viewer(m,dots)}</div><div class="mqpanel">${panel}</div></div>`;
 }
@@ -1218,7 +1228,7 @@ const cur=()=>byId(S.ids[S.i]);
 const revealed=q=>S.mode==="practica"?S.ans[q.id]!=null:S.done;
 let lastAns=null;
 function render(first){
-  show("vQuiz");FREG=[];
+  show("vQuiz");FREG=[];$("vQuiz").style.cssText=S&&S.sis?cvars(S.sis):"";
   const q=cur();if(!q){home();return}
   const a=S.ans[q.id],rv=revealed(q),anim=lastAns===q.id;lastAns=null;
   tmark();if(!rv&&!S.done){S.cq=q.id;S.ct=Date.now()}
@@ -1230,16 +1240,16 @@ function render(first){
   $("ctrBtn").innerHTML=`Pregunta <b>${S.i+1}</b> de ${S.ids.length} <span aria-hidden="true">▾</span>`;
   if(S.mode==="practica"||S.done){let g=0,w=0;for(const id of S.ids){const x=byId(id),an=S.ans[id];if(an!=null&&x){if(an===x.a)g++;else w++}}$("qscore").innerHTML=`<span class="g">✓ ${g}</span> · <span class="w">✕ ${w}</span>`}
   else $("qscore").textContent=`${nAns} de ${S.ids.length} respondidas`;
-  const fl=!!st.flags[q.id];$("flag").setAttribute("aria-pressed",String(fl));$("flag").setAttribute("aria-label",fl?"Quitar marca (M)":"Marcar pregunta (M)");
+  const fl=!!st.flags[q.id];$("flag").setAttribute("aria-pressed",String(fl));$("flag").setAttribute("aria-label",fl?"Quitar marca (M)":"Marcar pregunta (M)");$("flagT").textContent=fl?"Marcada":"Marcar";
   $("qt").textContent=q.q;
   {let im=$("qimg");if(!im){im=document.createElement("figure");im.id="qimg";im.className="qimg";$("qt").after(im)}const src=typeof q.img==="string"&&/^(img\/|data:image\/)/.test(q.img)?q.img:"";im.hidden=!src;im.innerHTML=src?`<img src="${esc(src)}" alt="Imagen de la pregunta" decoding="async"><figcaption>Toca para ampliar</figcaption>`:"";im.onclick=src?()=>im.classList.toggle("big"):null}
   const n=semOf(q);
-  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">🔥 Trampa Ingrid</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip">${esc(q.tipo)}</span>`:""}`;
+  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">🔥 Trampa Ingrid</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip tp">${esc(q.tipo)}</span>`:""}`;
   $("opts").className="opts"+(rv?" lock":"");
-  $("opts").innerHTML=P.map((k,pos)=>{const t=q.o[k];let c="";if(rv){if(k===q.a)c="ok";else if(k===a)c="bad"}else if(k===a)c="pick";
+  $("opts").innerHTML=P.map((k,pos)=>{const t=q.o[k];let c="";if(rv){if(k===q.a)c="ok";else if(k===a)c="bad"}else if(k===a||(S.pend&&S.pend.id===q.id&&S.pend.k===k))c="pick";
     const w=rv&&k!==q.a&&q.why&&q.why[k]?`<span class="ow">${fmt(q.why[k])}</span>`:"";
     const lab=rv?(k===q.a?" (respuesta correcta)":k===a?" (tu respuesta, incorrecta)":""):k===a?" (elegida)":"";
-    return `<button class="opt ${c} ${anim&&(c==="ok"||c==="bad")?"anim":""}" data-k="${k}" ${rv?'aria-disabled="true"':""} aria-label="${L[pos]}: ${esc(t)}${lab}"><span class="L" aria-hidden="true">${L[pos]}</span><span class="ot"><span>${esc(t)}</span>${w}</span><span class="mk2" aria-hidden="true">${c==="ok"?"✓":c==="bad"?"✕":""}</span></button>`}).join("");
+    return `<button class="opt ${c} ${anim&&(c==="ok"||c==="bad")?"anim":""}" data-k="${k}" ${rv?'aria-disabled="true"':""} aria-label="${L[pos]}: ${esc(t)}${lab}"><span class="L" aria-hidden="true">${L[pos]}</span><span class="ot"><span>${esc(t)}</span>${w}${!rv&&c==="pick"&&S.pend&&S.pend.id===q.id?`<span class="cfm">Toca otra vez para confirmar</span>`:""}</span><span class="mk2" aria-hidden="true">${c==="ok"?"✓":c==="bad"?"✕":""}</span></button>`}).join("");
   const s=st.stats[q.id];let fb="";
   const pv=S.prev&&S.prev[q.id]!=null?`<small>La vez anterior marcaste ${LL(S.prev[q.id])}${S.prev[q.id]===q.a?" (bien)":""}</small>`:"";
   const tt=S.rt&&S.rt[q.id]>=1000?` · ${Math.round(S.rt[q.id]/1000)} s`:"";
@@ -1264,10 +1274,13 @@ function render(first){
 function choose(k){
   const q=cur();if(!q||revealed(q))return;
   if(S.mode==="simulacro"){const old=S.ans[q.id];if(old===k)delete S.ans[q.id];else{if(old!=null){S.ch=S.ch||{};S.ch[q.id]=(S.ch[q.id]||0)+1}S.fa=S.fa||{};if(S.fa[q.id]==null)S.fa[q.id]=k;S.ans[q.id]=k}persist();render();return}
+  if(matchMedia("(pointer:coarse)").matches&&!(S.pend&&S.pend.id===q.id&&S.pend.k===k)){S.pend={id:q.id,k};render();return}
+  S.pend=null;
   if(S.cq===q.id&&S.ct){S.rt=S.rt||{};S.rt[q.id]=Date.now()-S.ct}
   S.prev=S.prev||{};const ps=st.stats[q.id];if(ps&&ps.la!=null)S.prev[q.id]=ps.la;
   S.ans[q.id]=k;record(q,k);persist();lastAns=q.id;render();
-  if(matchMedia("(max-width:1099px)").matches){const fb=$("qfb");if(fb){const r=fb.getBoundingClientRect();if(r.bottom>innerHeight-90)fb.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"center"})}}
+  if(matchMedia("(max-width:1099px)").matches){const fb=$("qfb");if(fb){const r=fb.getBoundingClientRect();if(r.top>innerHeight*.4)fb.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})}}
+  milestone();
 }
 function record(q,k){const s=st.stats[q.id]||{ok:0,n:0};s.n++;if(k===q.a)s.ok++;s.last=k===q.a;s.la=k;st.stats[q.id]=s;srAns(q,k===q.a);const d=today();if(!st.days.includes(d))st.days=st.days.concat(d).slice(-400);st.dayN[d]=(st.dayN[d]||0)+1;const ks=Object.keys(st.dayN);if(ks.length>120)for(const x of ks.sort().slice(0,ks.length-120))delete st.dayN[x];save()}
 /* en la revisión de “solo falladas” se saltan las correctas */

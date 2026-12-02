@@ -4280,6 +4280,11 @@
 "img": [
 "img/fic-pb-00-79-1120.jpg",
 "img/fic-pb-00-79-1119.jpg"
+],
+"hy": [
+"**Piruvato deshidrogenasa** (matriz): piruvato → **acetil-CoA** + CO₂ + NADH.",
+"Por vuelta de Krebs: **3 NADH, 1 FADH₂, 1 GTP/ATP, 2 CO₂** · 2 vueltas por glucosa.",
+"Déficit de piruvato deshidrogenasa → **acidosis láctica**."
 ]
 },
 {
@@ -4330,6 +4335,11 @@
 "img": [
 "img/fic-pb-00-78-1112.jpg",
 "img/fic-pb-00-80-1128.jpg"
+],
+"hy": [
+"Glucólisis (**citosol**): **2 ATP netos** + 2 NADH · es lo único que rinde la fermentación.",
+"Por glucosa: **10 NADH + 2 FADH₂** llegan a la cadena transportadora.",
+"Total aproximado: **30–32 ATP** (textos antiguos: 36–38); casi todo de la **fosforilación oxidativa**."
 ]
 },
 {
@@ -4444,6 +4454,11 @@
 "img": [
 "img/fic-pb-00-84-1180.jpg",
 "img/fic-pb-00-91-1247.jpg"
+],
+"hy": [
+"**Mitosis**: 1 división → **2 células diploides idénticas** (somáticas).",
+"**Meiosis**: 2 divisiones → **4 células haploides distintas** (germinales).",
+"Variabilidad: **entrecruzamiento** (profase I) + **segregación independiente** · la meiosis II se parece a una mitosis."
 ]
 },
 {
@@ -4462,6 +4477,11 @@
 "rec": "Primer arresto = profase I. Segundo arresto = metafase II (la fecundación lo reanuda).",
 "img": [
 "img/fic-pb-00-92-1265.jpg"
+],
+"hy": [
+"Espermatocito primario → **4 espermatozoides** · ovocito primario → **1 óvulo** + cuerpos polares.",
+"Arrestos del ovocito: **profase I** (vida fetal → pubertad) y **metafase II** (ovulación → fecundación).",
+"Más edad materna → más **no disyunción** (síndrome de Down)."
 ]
 },
 {
