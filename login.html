@@ -60,7 +60,7 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
       <button class="btn p" id="go" type="submit">Entrar</button>
       <div class="row"><button class="lnk" type="button" id="sw">¿No tienes cuenta? Crear cuenta</button><button class="lnk" type="button" id="fg">Olvidé mi contraseña</button></div>
       <div class="or">o</div>
-      <button class="btn g" id="gg" type="button"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.9 2.4 30.4 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.7l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>Continuar con Google</button>
+      <button class="btn g" id="gg" type="button"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.9 2.4 30.4 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.7l-7.9-6.1A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>Continuar con Google</button><div id="ggw" style="display:none;justify-content:center;min-height:44px"></div>
       <p class="msg" id="m" role="status" aria-live="polite"></p>
       <p class="fine">Al continuar con Google en una cuenta nueva, te pediremos aceptar estos documentos. <a href="cookies.html" target="_blank" rel="noopener">Cookies</a></p>
     </form>
@@ -88,6 +88,7 @@ input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 </main>
 <script src="auth-config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://accounts.google.com/gsi/client?hl=es" async defer></script>
 <script>
 const $=s=>document.querySelector(s),C=window.STELLAR_AUTH||{};
 let mode='in',sb=null;
@@ -128,6 +129,18 @@ $('#f').onsubmit=async e=>{e.preventDefault();if(!sb)return;
       if(data.session)await revisar(data.session);else say('Te enviamos un correo para confirmar tu cuenta. Ábrelo y vuelve a entrar.',1)}
     else{const {data,error}=await sb.auth.signInWithPassword({email,password});if(error)throw error;await revisar(data.session)}
   }catch(err){say(msgErr(err))}finally{b.disabled=false}};
+const GCID='1036277092444-n0ipr9tmj4g1stu91sh0kbd94utjqh0j.apps.googleusercontent.com';
+async function gisInit(n){
+  if(!sb)return;
+  if(!(window.google&&google.accounts&&google.accounts.id)){if(n<40)setTimeout(()=>gisInit(n+1),250);return}
+  const raw=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16))));
+  const hex=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+  google.accounts.id.initialize({client_id:GCID,nonce:hex,use_fedcm_for_prompt:true,callback:async r=>{
+    const {data,error}=await sb.auth.signInWithIdToken({provider:'google',token:r.credential,nonce:raw});
+    if(error)return say(msgErr(error));await revisar(data.session)}});
+  const w=$('#ggw');google.accounts.id.renderButton(w,{theme:'outline',size:'large',text:'continue_with',locale:'es',width:Math.min(320,$('#gg').offsetWidth||320)});
+  w.style.display="flex";$('#gg').style.display='none'}
+gisInit(0);
 $('#gg').onclick=async()=>{if(!sb)return;const {error}=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.href.split('#')[0].split('?')[0]}});if(error)say(msgErr(error))};
 $('#fg').onclick=async()=>{if(!sb)return;const email=$('#em').value.trim();if(!email)return say('Escribe tu correo arriba y vuelve a tocar "Olvidé mi contraseña".');
   const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:location.href.split('#')[0]});say(error?msgErr(error):'Te enviamos un enlace para cambiar tu contraseña.',!error)};
