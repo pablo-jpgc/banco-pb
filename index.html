@@ -74,6 +74,7 @@ h3{margin:0}
 .navit .cd{width:10px;height:10px;border-radius:4px;background:var(--c);flex:none}
 .navit .pc{margin-left:auto;font-size:13px;color:var(--mut);font-weight:600;font-variant-numeric:tabular-nums}
 .navit svg{width:20px;height:20px;flex:none}
+.navit .cico,.tabbar .cico{color:var(--c)}
 .sidefoot{margin-top:auto;display:grid;gap:10px;padding:10px 4px 0;border-top:1px solid var(--line)}
 .themeseg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:12px;background:var(--surface2)}
 .themeseg button{min-height:34px;border-radius:9px;font-size:13px;font-weight:600;color:var(--mut)}
@@ -830,11 +831,17 @@ $("themeM").onclick=()=>{const o=["system","light","dark"];setTheme(o[(o.indexOf
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",applyTheme);
 
 /* ---------- navegación (con historial para el botón atrás del celular) ---------- */
+const CIC={
+nervioso:'<path d="M9 4.5a3 3 0 0 0-3 3 3 3 0 0 0-2 2.8 3 3 0 0 0 1 2.4 3 3 0 0 0 1.5 4.3A3 3 0 0 0 10 19.5h.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5z"/><path d="M15 4.5a3 3 0 0 1 3 3 3 3 0 0 1 2 2.8 3 3 0 0 1-1 2.4 3 3 0 0 1-1.5 4.3A3 3 0 0 1 14 19.5h-.5a1.5 1.5 0 0 1-1.5-1.5V6a1.5 1.5 0 0 1 1.5-1.5z"/><path d="M9 9h1.5M13.5 9H15M9 13h1.5M13.5 13H15"/>',
+tegumentario:'<rect x="3" y="11" width="18" height="9" rx="1.5"/><path d="M3 14.5h18M8 11V6M12 11V8.5M16 11V4.5"/><path d="M7 17.5h.01M12 17.5h.01M17 17.5h.01"/>',
+pm:'<path d="M6 3v6a4 4 0 0 0 8 0V3M5 3h2M13 3h2M10 13v2.5a4.5 4.5 0 0 0 9 0V13"/><circle cx="19" cy="11" r="2"/>',
+pb1:'<circle cx="12" cy="12" r="9"/><circle cx="10" cy="10.5" r="3"/><circle cx="15.5" cy="15.5" r="1.2"/><circle cx="16" cy="8.5" r=".8"/>'};
+const cico=s=>`<svg class="cico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CIC[s]||'<circle cx="12" cy="12" r="5"/>'}</svg>`;
 const ICH=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>`;
 function navs(){
   const cs=courses(),cur=$("vHome").classList.contains("hide")?view.course:null;
-  $("sideNav").innerHTML=`<button class="navit" data-go="home" ${cur?"":'aria-current="page"'}>${ICH}Inicio</button><div class="navlbl">Cursos</div>${cs.map(s=>{const p=perf(bankOf(s));return `<button class="navit" data-go="${esc(s)}" style="${cvars(s)}" ${cur===s?'aria-current="page"':""}><span class="cd"></span>${esc(nameOf(s))}<span class="pc">${p.n?Math.round(p.done/p.n*100):0}%</span></button>`}).join("")}`;
-  $("tabbar").innerHTML=`<button data-go="home" ${cur?"":'aria-current="page"'}><span class="ti">${ICH}</span>Inicio</button>${cs.map(s=>`<button data-go="${esc(s)}" style="${cvars(s)}" ${cur===s?'aria-current="page"':""}><span class="ti"><i></i></span>${esc(shortOf(s))}</button>`).join("")}`;
+  $("sideNav").innerHTML=`<button class="navit" data-go="home" ${cur?"":'aria-current="page"'}>${ICH}Inicio</button><div class="navlbl">Cursos</div>${cs.map(s=>{const p=perf(bankOf(s));return `<button class="navit" data-go="${esc(s)}" style="${cvars(s)}" ${cur===s?'aria-current="page"':""}>${cico(s)}${esc(nameOf(s))}<span class="pc">${p.n?Math.round(p.done/p.n*100):0}%</span></button>`}).join("")}`;
+  $("tabbar").innerHTML=`<button data-go="home" ${cur?"":'aria-current="page"'}><span class="ti">${ICH}</span>Inicio</button>${cs.map(s=>`<button data-go="${esc(s)}" style="${cvars(s)}" ${cur===s?'aria-current="page"':""}><span class="ti">${cico(s)}</span>${esc(shortOf(s))}</button>`).join("")}`;
   const s=streak(),txt=`${FLAME}${s}`;
   for(const id of["streakS","streakM"]){$(id).innerHTML=txt;$(id).title=`${s} ${plural(s,"día","días")} seguidos practicando`;$(id).setAttribute("aria-label",$(id).title)}
 }
