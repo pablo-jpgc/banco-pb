@@ -114,9 +114,9 @@ async function revisar(session){
     if(window._pend){await aceptar(session.user,'registro');window._pend=0}
     else{$('#f').hidden=true;$('#pend').hidden=true;$('#cons').hidden=false;$('#ce').textContent=session.user.email||'';return}}
   const email=(session.user.email||'').toLowerCase();
-  const {data,error}=await sb.from('accesos').select('email').eq('email',email).maybeSingle();
+  const {data,error}=await sb.from('accesos').select('email,cursos').eq('email',email).maybeSingle();
   if(error){say('No se pudo revisar tu acceso. Intenta de nuevo.',0,$('#m2'));$('#f').hidden=true;$('#pend').hidden=false;$('#pe').textContent=email;return}
-  if(data){try{localStorage.setItem('stellar-access','ok')}catch(e){}location.replace('index.html');return}
+  if(data){try{localStorage.setItem('stellar-access','ok');localStorage.setItem('stellar-cursos',data.cursos||'todos')}catch(e){}location.replace('index.html');return}
   try{localStorage.removeItem('stellar-access')}catch(e){}
   $('#f').hidden=true;$('#pend').hidden=false;$('#pe').textContent=email}
 $('#f').onsubmit=async e=>{e.preventDefault();if(!sb)return;
@@ -135,7 +135,7 @@ $('#dok').onclick=async()=>{if(!$('#d1').checked||!$('#d2').checked)return say('
   const {data:{session}}=await sb.auth.getSession();if(!session)return;
   if(!await aceptar(session.user,'panel'))return say('No se pudo guardar tu aceptación. Intenta de nuevo.',0,$('#m3'));
   $('#cons').hidden=true;revisar(session)};
-$('#dout').onclick=$('#out').onclick=async()=>{await sb.auth.signOut();try{localStorage.removeItem('stellar-access')}catch(e){}location.reload()};
+$('#dout').onclick=$('#out').onclick=async()=>{await sb.auth.signOut();try{localStorage.removeItem('stellar-access');localStorage.removeItem('stellar-cursos')}catch(e){}location.reload()};
 $('#re').onclick=async()=>{const {data:{session}}=await sb.auth.getSession();if(session)revisar(session)};
 if(sb){sb.auth.onAuthStateChange((ev,session)=>{if(ev==='PASSWORD_RECOVERY'){const p=prompt('Escribe tu nueva contraseña (mínimo 6 caracteres):');if(p&&p.length>=6)sb.auth.updateUser({password:p}).then(({error})=>say(error?msgErr(error):'Contraseña cambiada.',!error))}});
   sb.auth.getSession().then(({data:{session}})=>{if(session)revisar(session)})}

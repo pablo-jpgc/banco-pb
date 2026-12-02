@@ -687,10 +687,11 @@ const savePf=()=>{try{localStorage.setItem(PREF,JSON.stringify(pf))}catch(e){}};
 
 /* ---------- datos ---------- */
 let EST={},REP={},REPT={},EXQ=[],EXF=[],EXM=[],SEMS={},loaded=false;
-const dataReady=fetch("data/index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():[]).then(files=>Promise.all((Array.isArray(files)?files:[]).map(f=>{const get=()=>fetch("data/"+encodeURIComponent(f),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});return get().catch(()=>new Promise(res=>setTimeout(res,600)).then(get)).catch(()=>[])}))).then(arrs=>{for(const arr of arrs)if(Array.isArray(arr))for(const x of arr){if(!x||typeof x!=="object")continue;if(x.semanas===true&&x.sis){SEMS[x.sis]=x;continue}if(x.estructuras===true&&x.map){Object.assign(EST,x.map);continue}if(x.repes===true&&x.map){Object.assign(x.tipo==="tema"?REPT:REP,x.map);continue}if(x.maqueta===true&&Array.isArray(x.marks))EXM.push(x);else if(x.ficha===true||(x.titulo&&!x.q))EXF.push(x);else if(typeof x.q==="string"&&Array.isArray(x.o)&&Number.isInteger(x.a))EXQ.push(x)}}).catch(()=>{}).then(()=>{loaded=true;invalidate()});
+const dataReady=(window.stellarReady||Promise.resolve()).then(()=>fetch("data/index.json",{cache:"no-cache"})).then(r=>r.ok?r.json():[]).then(files=>Promise.all((Array.isArray(files)?files:[]).map(f=>{const get=()=>fetch("data/"+encodeURIComponent(f),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});return get().catch(()=>new Promise(res=>setTimeout(res,600)).then(get)).catch(()=>[])}))).then(arrs=>{for(const arr of arrs)if(Array.isArray(arr))for(const x of arr){if(!x||typeof x!=="object")continue;if(x.semanas===true&&x.sis){SEMS[x.sis]=x;continue}if(x.estructuras===true&&x.map){Object.assign(EST,x.map);continue}if(x.repes===true&&x.map){Object.assign(x.tipo==="tema"?REPT:REP,x.map);continue}if(x.maqueta===true&&Array.isArray(x.marks))EXM.push(x);else if(x.ficha===true||(x.titulo&&!x.q))EXF.push(x);else if(typeof x.q==="string"&&Array.isArray(x.o)&&Number.isInteger(x.a))EXQ.push(x)}}).catch(()=>{}).then(()=>{loaded=true;invalidate()});
 let ALL=null,IDX=null;
 const invalidate=()=>{ALL=null;IDX=null};
-const all=()=>ALL||(ALL=BASE.concat(EXQ,st.custom).filter(q=>!fuera(q)));
+const okSis=s=>!window.stellarCursos||window.stellarCursos.includes(s);
+const all=()=>ALL||(ALL=BASE.concat(EXQ,st.custom).filter(q=>!fuera(q)&&okSis(q.sis)));
 const byId=id=>{if(!IDX){IDX=new Map();for(const q of all())if(!IDX.has(q.id))IDX.set(q.id,q)}return IDX.get(id)};
 const nameOf=s=>NAMES[s]||("Sistema "+String(s).charAt(0).toUpperCase()+String(s).slice(1));
 const shortOf=s=>SHORT[s]||String(s).charAt(0).toUpperCase()+String(s).slice(1);
@@ -826,7 +827,7 @@ function home(){
   const h=new Date().getHours(),greet=h<12?"Buenos días.":h<19?"Buenas tardes.":"Buenas noches.";
   const fecha=new Date().toLocaleDateString("es-PE",{weekday:"long",day:"numeric",month:"long"});
   const c=st.cur;
-  const cont=c&&c.ids&&c.ids.length?`<button class="contcard" id="cont"><span class="grow"><small>Continuar donde te quedaste</small><b>${esc(c.label)}</b><small>${c.sis?esc(nameOf(c.sis))+" · ":""}${c.i+1} de ${c.ids.length}${c.mode==="simulacro"?" · simulacro":""}</small></span><span class="go2" aria-hidden="true">→</span></button>`:"";
+  const cont=c&&c.ids&&c.ids.length&&(!c.sis||okSis(c.sis))?`<button class="contcard" id="cont"><span class="grow"><small>Continuar donde te quedaste</small><b>${esc(c.label)}</b><small>${c.sis?esc(nameOf(c.sis))+" · ":""}${c.i+1} de ${c.ids.length}${c.mode==="simulacro"?" · simulacro":""}</small></span><span class="go2" aria-hidden="true">→</span></button>`:"";
   const errs=A.filter(isErr);
   const temas=[];for(const sc of cs)for(const [t,qs] of groupW(A.filter(q=>q.sis===sc))){const p=perf(qs);if(p.done>=2)temas.push({s:sc,t,qs,...p})}
   const weak=temas.filter(x=>x.pct<80).sort((a,b)=>a.pct-b.pct)[0];
