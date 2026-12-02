@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Stellar · Estudia lo que sí sale en el examen</title>
+<meta name="description" content="Stellar es el banco de preguntas de Medicina con preguntas de exámenes reales marcadas con estrellas según cuántas veces salieron, Recaps, maquetas de Nervioso y repaso espaciado.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23f5d26b'/%3E%3Cpolygon points='12,3.6 14.4,9 20.2,9.5 15.8,13.3 17.2,19 12,16 6.8,19 8.2,13.3 3.8,9.5 9.6,9' fill='%2317160f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0c12;--bg2:#10121a;--surf:#171923;--surf2:#1e2130;--ink:#eceef2;--mut:#a3a8b6;--line:rgba(236,238,242,.12);
+  --gold:#f5d26b;--goldInk:#f5d26b;--onGold:#17160f;--glow:rgba(245,210,107,.35);
+  --teg:#e0309a;--pm:#1fc2d8;--ner:#6b95ff;--pb:#2fc06c;--ok:#4fd08a;--bad:#ff7a7a;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(16px,1.05vw + 12px,19px)/1.6 var(--font);overflow-x:hidden}
+::selection{background:var(--gold);color:var(--onGold)}
+html{scrollbar-color:var(--line) var(--bg)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+a{color:inherit}
+img{max-width:100%;display:block}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.narrow{max-width:68ch}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+nav.on{background:color-mix(in srgb,var(--bg) 92%,transparent);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em}
+.logo{width:30px;height:30px;border-radius:9px;background:var(--gold);color:#fff;display:grid;place-items:center}
+.logo svg{width:20px;height:20px}
+.navr{display:flex;align-items:center;gap:22px;font-size:15px;font-weight:600}
+.navr a.l{text-decoration:none;color:var(--mut);transition:color .2s}
+.navr a.l:hover{color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font:700 16px/1 var(--font);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .2s,border-color .2s;color:inherit;background:none}
+.btn.p{background:var(--gold);color:var(--onGold);}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(0,0,0,.55)}
+.btn.p:active{transform:translateY(0)}
+.btn.g{border-color:var(--line)}
+.btn.g:hover{border-color:var(--ink)}
+.btn.sm{min-height:40px;padding:0 18px;font-size:14.5px}
+.btn[disabled],.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed;transform:none!important;box-shadow:none!important}
+.btn svg{width:18px;height:18px}
+
+/* type */
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(44px,9vw,96px)}
+h2{font-size:clamp(34px,6vw,64px)}
+h3{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.02em;line-height:1.15}
+p{margin:0}
+.lead{font-size:clamp(18px,1.6vw + 10px,23px);color:var(--mut);line-height:1.5;max-width:52ch}
+.gold{color:var(--goldInk)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.stars{color:var(--goldInk);letter-spacing:2px;font-weight:800}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:110px 0 70px}
+.hero .wrap{display:grid;gap:34px;justify-items:center;text-align:center}
+.hero h1{max-width:13ch}
+.hero .lead{margin-inline:auto}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.star3d{width:clamp(120px,19vw,184px);aspect-ratio:1;margin-bottom:-6px}
+.sf{width:100%;height:100%;animation:flt 6s ease-in-out infinite}
+.s3{width:100%;height:100%;color:var(--gold);animation:sway 9s ease-in-out infinite;will-change:transform}
+.s3{position:relative}
+.s3 svg{width:100%;height:100%;display:block}
+.s3 .fc{position:absolute;inset:0;overflow:hidden;clip-path:polygon(50% 10.8%,61.3% 35.8%,88.3% 38.3%,67.9% 56.3%,74.2% 82.9%,50% 68.8%,25.8% 82.9%,32.1% 56.3%,11.7% 38.3%,38.8% 35.8%)}
+.s3 .fc:after{content:"";position:absolute;top:0;bottom:0;left:0;width:16%;background:rgba(255,255,255,.55);transform:skewX(-20deg);translate:-200% 0;animation:shine 5.5s var(--ease) 1.6s infinite}
+@keyframes shine{0%{translate:-200% 0}38%,100%{translate:700% 0}}
+@keyframes sway{0%,100%{transform:rotate(-7deg) scale(1)}50%{transform:rotate(7deg) scale(1.06)}}
+@keyframes lit{0%{color:var(--ink)}8%{color:var(--goldInk);transform:translateY(-.06em)}22%,100%{color:var(--ink);transform:none}}
+.hero.go h1.in .w{animation:lit 9s ease-in-out calc(1.8s + var(--wi)*.16s) infinite}
+@keyframes flt{50%{translate:0 -9px}}
+.consts{width:min(300px,80%);height:auto;overflow:visible;margin-top:4px}
+.consts .ln{stroke:var(--c,var(--goldInk));stroke-width:1.6;fill:none;opacity:.8;stroke-dasharray:var(--len,300);stroke-dashoffset:var(--len,300)}
+.consts .nd{color:var(--c,var(--gold));opacity:0;transform-box:fill-box;transform-origin:center}
+.go .consts .ln{animation:draw 2.4s var(--ease) forwards;animation-delay:calc(var(--i)*.16s + .5s)}
+.go .consts .nd{animation:pop .8s var(--ease) forwards;animation-delay:calc(var(--i)*.16s + .4s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.scrollhint{position:absolute;bottom:22px;left:50%;translate:-50% 0;width:22px;height:34px;border:1.5px solid var(--line);border-radius:12px}
+.scrollhint:after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--mut);animation:sc 2s var(--ease) infinite}
+@keyframes sc{0%{opacity:0;translate:0 0}30%{opacity:1}100%{opacity:0;translate:0 11px}}
+
+/* sections */
+section{padding:clamp(90px,14vw,190px) 0}
+.sec-h{display:grid;gap:22px;margin-bottom:clamp(44px,6vw,80px)}
+.sec-h.c{justify-items:center;text-align:center}
+.sec-h.c .lead{margin-inline:auto}
+.full{min-height:100svh;display:grid;align-items:center}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+.js .sw.rv{opacity:1;transform:none}
+.js .sw .w{display:inline-block;opacity:0;transform:translateY(.55em);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--wi)*.07s)}
+.js .sw.in .w{opacity:1;transform:none}
+.sw .dot{margin-left:-.09em}
+/* pin de estrellas */
+#estrellas.pinned{min-height:0;height:300svh;display:block;padding:0}
+#estrellas.pinned>.wrap{position:sticky;top:0;height:100svh;display:grid;align-items:center;padding-top:72px;box-sizing:border-box}
+.pinned .legend li{opacity:.3;transition:opacity .6s var(--ease)}
+.pinned .legend li.on{opacity:1}
+.pinned .qgrid{padding-top:40px}
+.pinned .qcard{max-height:calc(100svh - 150px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+
+/* question demo */
+.qgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,80px);align-items:center}
+.qcard{background:var(--surf);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -40px rgba(0,0,0,.6)}
+.qmeta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:var(--surf2);font-size:13px;font-weight:600;color:var(--mut)}
+.chip.real{background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--ink)}
+.qt{font-size:clamp(17px,1.4vw + 9px,20.5px);font-weight:600;line-height:1.45;margin-bottom:20px}
+.opts{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.opt{width:100%;text-align:left;font:500 16px/1.4 var(--font);color:var(--ink);background:var(--surf2);border:1.5px solid transparent;border-radius:16px;padding:14px 16px;cursor:pointer;display:flex;gap:12px;transition:border-color .2s,background .3s,transform .3s var(--ease)}
+.opt:hover:not([disabled]){border-color:var(--line);transform:translateX(3px)}
+.opt b{width:24px;flex:none;color:var(--mut)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--surf2))}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--surf2))}
+.opt[disabled]{cursor:default}
+.fb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--ease)}
+.fb.open{grid-template-rows:1fr}
+.fb>div{overflow:hidden}
+.fbin{padding-top:20px;display:grid;gap:14px;font-size:15.5px}
+.pepa{border-radius:16px;padding:14px 16px;background:color-mix(in srgb,var(--gold) 16%,transparent)}
+.pepa b{display:block;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--goldInk);margin-bottom:4px}
+.why{color:var(--mut)}
+.chip .cd{width:8px;height:8px;border-radius:50%;background:var(--c,var(--gold))}
+.ctabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.ctabs button{font:600 13px/1 var(--font);padding:8px 12px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;transition:border-color .2s,color .2s}
+.ctabs button[aria-pressed=true]{border-color:var(--c);color:var(--ink)}
+.ctabs button:disabled{opacity:.35;cursor:default}
+.legend li[role=button]{cursor:pointer}
+.legend{display:grid;gap:22px}
+.legend li{list-style:none;display:grid;grid-template-columns:76px 1fr;gap:14px;align-items:baseline;border-top:1px solid var(--line);padding-top:18px}
+.legend ul{margin:0;padding:0;display:grid;gap:18px}
+.legend .stars{font-size:19px}
+.legend p{color:var(--mut)}
+.legend strong{color:var(--ink);display:block}
+
+/* features */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center;padding:clamp(40px,6vw,90px) 0}
+.feat.rev .ft{order:2}
+.ft{display:grid;gap:18px;align-content:center}
+.ft p{color:var(--mut);max-width:48ch}
+.ft ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:var(--mut)}
+.ft li{display:flex;gap:12px}
+.ft li svg{flex:none;width:20px;height:20px;margin-top:3px;color:var(--goldInk)}
+.fv{position:relative;border-radius:28px;background:var(--surf);border:1px solid var(--line);overflow:hidden;min-height:340px;display:grid}
+.fv img{width:100%;height:100%;object-fit:cover}
+.hybox{padding:22px 24px;display:grid;gap:10px;align-content:start}
+.hybox h4{margin:0;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--goldInk)}
+.hybox ul{margin:0;padding-left:18px;font-size:15.5px;display:grid;gap:6px}
+.maqv{position:relative;place-items:start center;align-content:start;padding:28px 14px 14px;isolation:isolate}
+.aura{position:absolute;inset:0;z-index:-1;pointer-events:none;display:grid;place-items:start center;padding-top:28px}
+.aura img{grid-area:1/1;width:min(72%,300px);aspect-ratio:670/662;object-fit:contain;--g:brightness(0) invert(1) sepia(1) saturate(6) hue-rotate(-14deg)}
+.aura img:nth-child(1){filter:var(--g) blur(34px);opacity:.5;scale:1.28;animation:auraP 5s ease-in-out infinite}
+.aura img:nth-child(2){filter:var(--g) blur(16px);opacity:.55;scale:1.12;animation:auraP 5s ease-in-out -1.6s infinite}
+.aura img:nth-child(3){filter:var(--g) blur(6px);opacity:.45;scale:1.04}
+@keyframes auraP{0%,100%{opacity:.35}50%{opacity:.65}}
+@media (prefers-reduced-motion:reduce){.aura img{animation:none!important}}
+.maqv img.cut{width:min(72%,300px);height:auto;aspect-ratio:670/662;object-fit:contain;position:relative}
+.recap{padding:0;align-content:start}
+.recap .rh{padding:24px 24px 6px;display:grid;gap:10px;justify-items:start}
+.recap .rh h4{margin:0;font-size:clamp(19px,2.2vw,23px);letter-spacing:-.02em;line-height:1.2}
+.layers{list-style:none;margin:0;padding:10px 24px 8px;display:grid;gap:8px;counter-reset:l}
+.layers li{counter-increment:l;display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:center;padding:10px 14px;border-radius:14px;background:var(--surf2);font-size:14.5px;line-height:1.35}
+.layers li:before{content:counter(l);width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--onGold);font-weight:800;font-size:13px;display:grid;place-items:center}
+.layers b{display:block;font-size:15px}
+.layers span{color:var(--mut)}
+.sim .chart{width:100%;height:auto;display:block;overflow:visible}
+.sim .grid line{stroke:var(--line);stroke-width:1}
+.sim .ax text{fill:var(--mut);font:600 12px var(--font)}
+.sim .ln{fill:none;stroke:var(--goldInk);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.sim .dot{fill:var(--surf);stroke:var(--goldInk);stroke-width:2.5}
+.sim .vl{fill:var(--ink);font:800 15px var(--font)}
+.sim .guide{stroke:var(--goldInk);stroke-width:1.4;stroke-dasharray:4 5;opacity:.7}
+.sim .mk{color:var(--gold);filter:drop-shadow(0 0 0 transparent)}
+.sim .cur{fill:var(--ink);stroke:var(--bg);stroke-width:1.5;stroke-linejoin:round}
+.sim .big{font-size:clamp(34px,4.4vw,52px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.price b{color:var(--ink)}
+.plan-c .price{color:var(--ink)}
+.plan-c .price small{font-size:15px;font-weight:600;color:var(--mut);letter-spacing:0;margin-left:6px}
+.plan-c ul{color:var(--ink)}
+.plan-c .pk{font-size:13.5px;color:var(--mut);margin:0}
+.ydlg{border:1px solid var(--line);border-radius:28px;background:var(--surf);color:var(--ink);padding:0;width:min(480px,calc(100% - 32px));font-family:var(--font)}
+.ydlg::backdrop{background:rgba(5,6,10,.62)}
+.ydlg .yb{padding:30px 28px 26px;display:grid;gap:16px}
+.ydlg h3{margin:0;font-size:24px;letter-spacing:-.02em;line-height:1.15}
+.ydlg ol{margin:0;padding-left:22px;display:grid;gap:10px;font-size:15.5px}
+.ydlg .num{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 16px;border-radius:16px;background:var(--surf2)}
+.ydlg .num b{font-size:22px;letter-spacing:.02em}
+.ydlg .num span{color:var(--mut);font-size:14px}
+.ydlg .yqr{width:min(200px,60%);height:auto;aspect-ratio:564/568;justify-self:center;background:#fff;padding:10px;border-radius:16px}
+.ydlg .ya{display:flex;gap:10px;flex-wrap:wrap}
+.ydlg .ya .btn{flex:1 1 150px}
+.pin{position:absolute;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--onGold);font:800 12px/22px var(--font);text-align:center;box-shadow:0 0 0 5px color-mix(in srgb,var(--gold) 30%,transparent)}
+.maqfb{position:relative;justify-self:stretch;margin-top:-26px;background:color-mix(in srgb,var(--surf) 96%,transparent);border:1px solid var(--line);border-radius:18px;padding:14px 16px;font-size:14px;display:grid;gap:4px}
+.maqfb b{color:var(--goldInk)}
+.sr{padding:28px;display:grid;gap:14px;align-content:center}
+.srrow{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:16px;background:var(--surf2);font-size:15px}
+.srrow i{width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.srrow i.m{background:var(--mut);opacity:.6}
+.srrow small{color:var(--mut);font-size:13px;font-weight:600}
+.sim{padding:28px;display:grid;gap:18px;align-content:center}
+.simbar{display:flex;gap:6px;height:14px}
+.simbar i{flex:1;border-radius:7px;background:var(--surf2)}
+.simbar i.a{background:var(--gold)}
+.sim .pct{font-size:clamp(46px,6vw,72px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.plan{padding:26px;display:grid;gap:10px;align-content:center}
+.day{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:15px}
+.day:first-child{border:0}
+.day b{color:var(--goldInk)}
+.day span{color:var(--mut)}
+.hoja{padding:28px;display:grid;gap:12px;align-content:center;font-size:15px}
+.hoja h4{margin:0;font-size:20px;letter-spacing:-.02em}
+.hoja ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.hoja li{display:grid;grid-template-columns:62px 1fr;gap:10px}
+.hoja .stars{font-size:13px;letter-spacing:0}
+.note{font-size:13.5px;color:var(--mut)}
+
+/* courses */
+.courses{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.courses{padding-block:26px}
+.course{--c:var(--gold);--r:0deg;--y:0px;position:relative;border-radius:26px;padding:28px 24px;background:var(--surf);border:1px solid var(--line);display:grid;gap:28px;align-content:space-between;min-height:300px;overflow:hidden;rotate:var(--r);translate:0 var(--y);transition:transform 1s var(--ease),opacity 1s var(--ease),rotate .6s var(--ease),translate .6s var(--ease),border-color .3s;transition-delay:var(--d,0s),var(--d,0s),0s,0s,0s}
+.course::before{content:"";position:absolute;top:0;left:24px;width:44px;height:4px;border-radius:0 0 4px 4px;background:var(--c)}
+.course:nth-child(1){--r:-5deg;--y:18px}.course:nth-child(2){--r:-1.8deg;--y:0px}.course:nth-child(3){--r:1.8deg;--y:0px}.course:nth-child(4){--r:5deg;--y:18px}
+.course:hover,.course:focus-within{rotate:0deg;translate:0 -10px;border-color:var(--c);z-index:2}
+.feat .fv{rotate:2deg;transition:transform 1s var(--ease),opacity 1s var(--ease),rotate .7s var(--ease);transition-delay:var(--d,0s),var(--d,0s),0s}
+.feat.rev .fv{rotate:-2deg}
+.feat .fv:hover{rotate:0deg}
+.course svg.cs{width:100%;height:120px;overflow:visible}
+.course svg.cs .l{stroke:var(--c);stroke-width:1.2;fill:none;opacity:.7}
+.course svg.cs circle{fill:var(--c)}
+.course h3{font-size:22px}
+.course p{color:var(--mut);font-size:14.5px;margin-top:6px}
+.exams{margin-top:36px;display:flex;gap:12px 28px;flex-wrap:wrap;justify-content:center;color:var(--mut);font-size:15px}
+.exams b{color:var(--ink)}
+
+/* progress */
+.keep{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.keepcards{display:grid;gap:14px}
+.kc{padding:20px 22px;border-radius:20px;background:var(--surf);border:1px solid var(--line);display:flex;gap:16px;align-items:center}
+.kc svg{width:26px;height:26px;color:var(--goldInk);flex:none}
+.kc p{color:var(--mut);font-size:15px}
+.kc strong{display:block;font-size:16.5px}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;max-width:900px;margin-inline:auto}
+.plan-c{border-radius:28px;padding:34px 30px;background:var(--surf);border:1px solid var(--line);display:grid;gap:22px;align-content:start}
+.plan-c.hi{border-color:var(--gold)}
+.plan-c .price{font-size:clamp(34px,4vw,46px);font-weight:800;letter-spacing:-.03em;color:var(--mut)}
+.plan-c ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:15.5px;color:var(--mut)}
+.plan-c li{display:flex;gap:10px}
+.plan-c li svg{flex:none;width:18px;height:18px;margin-top:4px;color:var(--goldInk)}
+.signin{max-width:900px;margin:34px auto 0;display:flex;gap:18px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:24px 28px;border-radius:24px;border:1px dashed var(--line)}
+.signin p{color:var(--mut);max-width:46ch;font-size:15px}
+.gbtn{background:#fff;color:#1f1f1f;border-color:#dadce0}
+.gbtn svg{width:20px;height:20px}
+.soon{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--surf2);color:var(--mut);letter-spacing:.03em}
+.toast{position:fixed;left:50%;bottom:28px;translate:-50% 30px;opacity:0;pointer-events:none;background:var(--ink);color:var(--bg);padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;z-index:50;transition:opacity .4s var(--ease),translate .5s var(--ease);max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;translate:-50% 0}
+
+/* faq */
+.faq{max-width:820px;margin-inline:auto;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:26px 0;font-weight:700;font-size:clamp(18px,1.4vw + 11px,22px);letter-spacing:-.01em;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:12px;height:12px;border-right:2px solid var(--goldInk);border-bottom:2px solid var(--goldInk);rotate:45deg;translate:0 -3px;transition:rotate .4s var(--ease)}
+details[open] summary:after{rotate:-135deg;translate:0 3px}
+details p{color:var(--mut);padding:0 40px 26px 0;max-width:62ch}
+
+/* final */
+.final{text-align:center}
+.final .wrap{display:grid;gap:34px;justify-items:center}
+footer{border-top:1px solid var(--line);padding:44px 0 56px;color:var(--mut);font-size:14.5px}
+footer .wrap{display:flex;gap:18px 34px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+footer nav{all:unset}
+footer .fl{display:flex;gap:22px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+
+@media (max-width:900px){
+  .qgrid,.feat,.keep{grid-template-columns:1fr}
+  .feat.rev .ft{order:0}
+  .courses{grid-template-columns:1fr 1fr}
+  .course:nth-child(1),.course:nth-child(3){--r:-2deg;--y:0px}.course:nth-child(2),.course:nth-child(4){--r:2deg;--y:0px}
+  .navr a.l{display:none}
+}
+@media (max-width:560px){
+  .wrap{width:min(1180px,100% - 36px)}
+  .courses{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-18px;padding:26px 18px 30px;scrollbar-width:none}
+  .courses::-webkit-scrollbar{display:none}
+  .course{min-height:0;flex:0 0 76%;scroll-snap-align:center}
+  .course:nth-child(n){--r:0deg;--y:0px}
+  .course:nth-child(odd){--r:-2.5deg}.course:nth-child(even){--r:2.5deg;--y:8px}
+  .feat .fv,.feat.rev .fv{rotate:0deg}
+  .btn{width:100%}
+  .cta{width:100%}
+  .navr .btn{width:auto}
+  .legend li{grid-template-columns:62px 1fr}
+  details p{padding-right:0}
+  .signin .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .consts .ln{stroke-dashoffset:0}.consts .nd{opacity:1}
+  .js .sw .w{opacity:1;transform:none}
+  .sf{animation:none}
+  .s3{animation:none}
+  .s3 .fc:after{display:none}
+  .hero.go h1.in .w{animation:none}
+  .scrollhint{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 24 24"><polygon points="12,2.6 14.7,8.6 21.2,9.2 16.3,13.5 17.8,19.9 12,16.5 6.2,19.9 7.7,13.5 2.8,9.2 9.3,8.6" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21M10.5 7.5v6M7.5 10.5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4.5 17v2.5a1.5 1.5 0 001.5 1.5h12a1.5 1.5 0 001.5-1.5V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-devices" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6.500A1.500 1.500 0 014.500 5h11A1.500 1.500 0 0117 6.500V15H3zM1.500 18h17M16 9h4.500A1.500 1.500 0 0122 10.500v8a1.500 1.500 0 01-1.500 1.500H17.500A1.500 1.500 0 0116 18.500z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Stellar, inicio"><span class="logo"><svg><use href="#star"/></svg></span>Stellar</a>
+    <div class="navr">
+      <a class="l" href="#que-sale">Qué incluye</a>
+      <a class="l" href="#precios">Precios</a>
+      <a class="l" href="#faq">Preguntas</a>
+      <a class="btn p sm" href="index.html">Entrar a Stellar</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="star3d" aria-hidden="true"><div class="sf"><div class="s3" id="s3"></div></div></div>
+    <h1 class="rv">Estudia lo que sí sale.</h1>
+    <p class="lead rv" style="--d:.12s">Preguntas de exámenes reales de Medicina, marcadas con estrellas según cuántas veces salieron. Practica, entiende por qué fallas y llega al examen sabiendo qué repasar.</p>
+    <div class="cta rv" style="--d:.24s">
+      <a class="btn p" href="index.html">Entrar a Stellar</a>
+      <a class="btn g" href="#que-sale">Ver cómo funciona</a>
+    </div>
+    <svg class="consts" viewBox="0 0 240 210" role="img" aria-label="Una constelación con forma de estrella, con un color por curso">
+      <g>
+        <polyline class="ln" style="--i:0;--len:72;--c:var(--teg)" points="120.0,8.0 143.5,75.6"/>
+        <polyline class="ln" style="--i:1;--len:72;--c:var(--teg)" points="143.5,75.6 215.1,77.1"/>
+        <polyline class="ln" style="--i:2;--len:72;--c:var(--teg)" points="215.1,77.1 158.0,120.4"/>
+        <polyline class="ln" style="--i:3;--len:72;--c:var(--pm)" points="158.0,120.4 178.8,188.9"/>
+        <polyline class="ln" style="--i:4;--len:36;--c:var(--pm)" points="178.8,188.9 149.4,168.5"/>
+        <polyline class="ln" style="--i:5;--len:36;--c:var(--pm)" points="149.4,168.5 120.0,148.0"/>
+        <polyline class="ln" style="--i:6;--len:36;--c:var(--ner)" points="120.0,148.0 90.6,168.5"/>
+        <polyline class="ln" style="--i:7;--len:36;--c:var(--ner)" points="90.6,168.5 61.2,188.9"/>
+        <polyline class="ln" style="--i:8;--len:72;--c:var(--ner)" points="61.2,188.9 82.0,120.4"/>
+        <polyline class="ln" style="--i:9;--len:72;--c:var(--pb)" points="82.0,120.4 24.9,77.1"/>
+        <polyline class="ln" style="--i:10;--len:72;--c:var(--pb)" points="24.9,77.1 96.5,75.6"/>
+        <polyline class="ln" style="--i:11;--len:72;--c:var(--pb)" points="96.5,75.6 120.0,8.0"/>
+        <g class="nd" style="--i:0;--c:var(--teg)"><circle cx="120.0" cy="8.0" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:1;--c:var(--teg)"><circle cx="143.5" cy="75.6" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:2;--c:var(--teg)"><circle cx="215.1" cy="77.1" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:3;--c:var(--pm)"><circle cx="158.0" cy="120.4" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:4;--c:var(--pm)"><circle cx="178.8" cy="188.9" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:5;--c:var(--pm)"><circle cx="149.4" cy="168.5" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:6;--c:var(--ner)"><circle cx="120.0" cy="148.0" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:7;--c:var(--ner)"><circle cx="90.6" cy="168.5" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:8;--c:var(--ner)"><circle cx="61.2" cy="188.9" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:9;--c:var(--pb)"><circle cx="82.0" cy="120.4" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:10;--c:var(--pb)"><circle cx="24.9" cy="77.1" r="4.2" fill="currentColor"/></g>
+        <g class="nd" style="--i:11;--c:var(--pb)"><circle cx="96.5" cy="75.6" r="4.2" fill="currentColor"/></g>
+      </g>
+    </svg>
+  </div>
+  <span class="scrollhint" aria-hidden="true"></span>
+</header>
+
+<main>
+<!-- La pregunta con estrellas -->
+<section id="estrellas" class="full">
+  <div class="wrap">
+    <div class="qgrid">
+      <div class="qcard rv" aria-live="polite">
+        <div class="qmeta">
+          <span class="chip real"><span class="stars" id="qs" aria-hidden="true">★</span><span id="qn" class="vh">Salió en 1 examen</span></span>
+          <span class="chip" id="qc"></span>
+        </div>
+        <p class="qt" id="qt"></p>
+        <ul class="opts" id="opts"></ul>
+        <div class="fb" id="fb"><div><div class="fbin">
+          <div class="pepa"><b>Lo que no puedes obviar</b><span id="pp"></span></div>
+          <p class="why" id="why"></p>
+        </div></div></div>
+        <div class="ctabs" id="ctabs" role="group" aria-label="Cambiar de curso"><button type="button" data-c="teg" style="--c:var(--teg)">Tegumentario</button><button type="button" data-c="ner" style="--c:var(--ner)">Nervioso</button><button type="button" data-c="pm" style="--c:var(--pm)">Práctica Médica NyT</button><button type="button" data-c="pb" style="--c:var(--pb)">Procesos Biológicos 1</button></div>
+        <p class="note" style="margin-top:16px" id="hint">Toca una opción. Así se ve una pregunta en Stellar.</p>
+      </div>
+      <div class="legend">
+        <div class="sec-h" style="margin:0">
+          <h2 class="rv">Cada estrella es un examen.</h2>
+          <p class="lead rv" style="--d:.1s">Una pregunta de examen real lleva de una a tres estrellas según cuántos exámenes distintos la repitieron, ella o su tema. Empieza por donde más brilla.</p>
+        </div>
+        <ul class="rv" style="--d:.15s">
+          <li><span class="stars">★</span><p><strong>Salió una vez</strong>Cuenta como señal, pero puede no repetirse.</p></li>
+          <li><span class="stars">★★</span><p><strong>Salió en dos exámenes</strong>Ya hay patrón. Entra en tu repaso.</p></li>
+          <li><span class="stars">★★★</span><p><strong>Tres o más</strong>El profesor vuelve a ella. No llegues sin dominarla.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Qué incluye -->
+<section id="que-sale" style="padding-top:clamp(60px,8vw,120px)">
+  <div class="wrap">
+    <div class="sec-h c">
+      <h2 class="rv">Todo lo que haces antes de un examen.</h2>
+      <p class="lead rv" style="--d:.1s">Más de dos mil preguntas, más de ochocientas de exámenes reales y más de doscientos Recaps, en cuatro cursos.</p>
+    </div>
+
+    <!-- Recaps -->
+    <article class="feat">
+      <div class="ft rv">
+        <h3>Recaps con lo que no puedes obviar.</h3>
+        <p>Cada Recap resume un tema de clase y, debajo, deja las pepas que ya salieron en exámenes reales. Este es uno de histología, de los que más confunden.</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>El tema en orden, capa por capa.</li>
+          <li><svg><use href="#i-check"/></svg>Las pepas de exámenes reales, a la vista.</li>
+          <li><svg><use href="#i-check"/></svg>Las preguntas relacionadas, enlazadas.</li>
+        </ul>
+      </div>
+      <div class="fv recap rv" style="--d:.12s" aria-label="Ejemplo de Recap de histología">
+        <div class="rh"><span class="chip">Recap · Histología de la piel</span><h4>Unión dermoepidérmica y membrana basal</h4></div>
+        <ol class="layers">
+          <li><div><b>Hemidesmosoma</b><span>BP230, BP180 (colágeno XVII) e integrina α6β4</span></div></li>
+          <li><div><b>Lámina lúcida</b><span>Laminina 332</span></div></li>
+          <li><div><b>Lámina densa</b><span>Colágeno IV</span></div></li>
+          <li><div><b>Fibrillas de anclaje</b><span>Colágeno VII, hacia la dermis</span></div></li>
+        </ol>
+        <div class="hybox">
+          <h4>Lo que no puedes obviar</h4>
+          <ul>
+            <li>Basal ↔ membrana basal = hemidesmosomas. Entre queratinocitos = desmosomas.</li>
+            <li>Penfigoide: anti-BP180/BP230, ampolla subepidérmica tensa. EA distrófica (colágeno VII) deja cicatriz.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- Maquetas -->
+    <article class="feat rev">
+      <div class="ft rv">
+        <h3>Maquetas de Nervioso que te explican el error.</h3>
+        <p>Ubica la estructura sobre la imagen. Si fallas, Stellar te dice qué función tiene, qué pasa si se lesiona y cuál es su origen real y aparente. Antes y después del parcial, siempre en otro orden.</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Retroalimentación por estructura, no solo “incorrecto”.</li>
+          <li><svg><use href="#i-check"/></svg>Marcas tuyas que se guardan en tu dispositivo.</li>
+        </ul>
+      </div>
+      <div class="fv maqv rv" style="--d:.12s">
+        <div class="aura" aria-hidden="true"><img src="maq/cabeza-cerebro.webp" alt=""><img src="maq/cabeza-cerebro.webp" alt=""><img src="maq/cabeza-cerebro.webp" alt=""></div>
+        <img class="cut" src="maq/cabeza-cerebro.webp" alt="Corte de cabeza con el encéfalo, para ubicar estructuras" loading="lazy" width="670" height="662">
+        <div class="maqfb"><b>Retroalimentación</b><span>Aquí verás la función, la lesión y el origen de la estructura que marcaste.</span></div>
+      </div>
+    </article>
+
+    <!-- Repaso espaciado + por qué fallé -->
+    <article class="feat">
+      <div class="ft rv">
+        <h3>Repasa justo cuando ibas a olvidar.</h3>
+        <p>Lo que fallas vuelve en intervalos cada vez más largos. Y cuando fallas, “¿Por qué fallé?” te deja anotar si fue concepto, confusión o descuido, para ver tu patrón.</p>
+      </div>
+      <div class="fv sr rv" style="--d:.12s" aria-label="Ejemplo de repaso espaciado">
+        <div class="srrow"><i></i><span>Para repasar hoy</span><small>Toca ahora</small></div>
+        <div class="srrow"><i class="m"></i><span>Para repasar mañana</span><small>Intervalo corto</small></div>
+        <div class="srrow"><i class="m"></i><span>Dominadas</span><small>Intervalo largo</small></div>
+        <p class="note">Ilustración del flujo. Los intervalos reales los calcula la app según tus respuestas.</p>
+      </div>
+    </article>
+
+    <!-- Simulacro -->
+    <article class="feat rev">
+      <div class="ft rv">
+        <h3>Un simulacro que se parece a tu examen.</h3>
+        <p>Se arma con el peso real de los temas y de las preguntas que más salen, no al azar. Al terminar ves dónde estás y qué te falta.</p>
+      </div>
+      <div class="fv sim rv" style="--d:.12s" aria-label="Ejemplo: notas de tres simulacros, 15, 17 y 20">
+        <span class="chip" style="justify-self:start">Simulacro calibrado</span>
+        <div class="big"><span id="sv">15</span><span style="color:var(--mut);font-size:.5em;font-weight:700"> / 20</span></div>
+        <svg class="chart" viewBox="0 0 400 230" id="chart" role="img" aria-label="Gráfico con tres puntos: 15, 17 y 20">
+          <g class="grid"><line x1="20" y1="30" x2="380" y2="30"/><line x1="20" y1="90" x2="380" y2="90"/><line x1="20" y1="150" x2="380" y2="150"/></g>
+          <g class="ax"><text x="70" y="214" text-anchor="middle">Simulacro 1</text><text x="200" y="214" text-anchor="middle">Simulacro 2</text><text x="330" y="214" text-anchor="middle">Simulacro 3</text></g>
+          <line class="guide" id="gd" x1="70" x2="70" y1="40" y2="184"/>
+          <path class="ln" id="tr" d="M70 134"/>
+          <circle class="dot" cx="70" cy="134" r="5"/><circle class="dot" cx="200" cy="96" r="5"/><circle class="dot" cx="330" cy="40" r="5"/>
+          <g id="mk" transform="translate(70 134)"><use class="mk" href="#star" x="-15" y="-15" width="30" height="30"/><path class="cur" transform="translate(10 8)" d="M0 0 L0 17 L4.600 12.800 L7.800 20 L10.800 18.700 L7.700 11.700 L13.500 11.500Z"/></g>
+        </svg>
+        <p class="note">Ilustración con notas de ejemplo. Tu resultado se calcula con tus respuestas.</p>
+      </div>
+    </article>
+
+    <!-- Plan y noche anterior -->
+    <article class="feat">
+      <div class="ft rv">
+        <h3>Un plan día por día, y una hoja para la noche anterior.</h3>
+        <p>Pon la fecha de tu examen y Stellar reparte las semanas entre hoy y ese día. La víspera, imprime una hoja con una línea por tema y las pepas que más salen.</p>
+      </div>
+      <div class="fv rv" style="--d:.12s;grid-auto-flow:row;grid-template-rows:1fr 1fr">
+        <div class="plan">
+          <div class="day"><b>Hoy</b><span>Semanas con más estrellas</span></div>
+          <div class="day"><b>Mañana</b><span>Repaso de lo que fallaste</span></div>
+          <div class="day"><b>Víspera</b><span>Simulacro y hoja final</span></div>
+        </div>
+        <div class="hoja" style="border-top:1px solid var(--line)">
+          <h4>Hoja de la noche anterior</h4>
+          <ul>
+            <li><span class="stars">★★★</span><span>Las pepas que más salen, por curso.</span></li>
+            <li><span class="stars">★★</span><span>Una línea por tema.</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Cursos -->
+<section id="cursos" style="background:linear-gradient(var(--bg),var(--bg2) 50%,var(--bg))">
+  <div class="wrap">
+    <div class="sec-h c">
+      <h2 class="rv">Cuatro cursos. Una constelación.</h2>
+      <p class="lead rv" style="--d:.1s">Practica por semana, por tema o por examen. Los exámenes de 2026 ya están en el calendario del plan.</p>
+    </div>
+    <div class="courses">
+      <div class="course rv" style="--c:var(--teg)">
+        <svg class="cs" viewBox="0 0 200 120" aria-hidden="true"><polyline class="l" points="20,90 70,40 130,70 180,25"/><circle cx="20" cy="90" r="4"/><circle cx="70" cy="40" r="5"/><circle cx="130" cy="70" r="4"/><circle cx="180" cy="25" r="4"/></svg>
+        <div><h3>Tegumentario</h3><p>Histología, enfermedades y clínica con diagnóstico diferencial. Examen: 7 de diciembre.</p></div>
+      </div>
+      <div class="course rv" style="--c:var(--pm);--d:.08s">
+        <svg class="cs" viewBox="0 0 200 120" aria-hidden="true"><polyline class="l" points="25,40 80,80 120,30 175,85"/><circle cx="25" cy="40" r="4"/><circle cx="80" cy="80" r="5"/><circle cx="120" cy="30" r="4"/><circle cx="175" cy="85" r="4"/></svg>
+        <div><h3>Práctica Médica NyT</h3><p>Preguntas con cinco opciones, como en el examen, y entrevista. Examen: 10 de diciembre.</p></div>
+      </div>
+      <div class="course rv" style="--c:var(--ner);--d:.16s">
+        <svg class="cs" viewBox="0 0 200 120" aria-hidden="true"><polyline class="l" points="15,70 60,30 110,60 150,20 185,75"/><circle cx="15" cy="70" r="4"/><circle cx="60" cy="30" r="4"/><circle cx="110" cy="60" r="5"/><circle cx="150" cy="20" r="4"/><circle cx="185" cy="75" r="4"/></svg>
+        <div><h3>Nervioso</h3><p>Preguntas, Recaps y maquetas con retroalimentación. Examen: 12 de diciembre.</p></div>
+      </div>
+      <div class="course rv" style="--c:var(--pb);--d:.24s">
+        <svg class="cs" viewBox="0 0 200 120" aria-hidden="true"><polyline class="l" points="30,85 75,35 125,55 170,95"/><circle cx="30" cy="85" r="4"/><circle cx="75" cy="35" r="4"/><circle cx="125" cy="55" r="5"/><circle cx="170" cy="95" r="4"/></svg>
+        <div><h3>Procesos Biológicos 1</h3><p>Recaps y preguntas alineadas a la matriz de logros. Examen: 14 de diciembre.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Progreso -->
+<section>
+  <div class="wrap keep">
+    <div class="sec-h" style="margin:0">
+      <h2 class="rv">Tu progreso es tuyo.</h2>
+      <p class="lead rv" style="--d:.1s">Creas tu cuenta con Google y ahí queda guardado tu avance. Entras desde tu iPad, tu teléfono o tu computadora, sin límite de dispositivos.</p>
+    </div>
+    <div class="keepcards">
+      <div class="kc rv"><svg><use href="#i-devices"/></svg><p><strong>En todos tus dispositivos</strong>iPad, teléfono y computadora a la vez. No hay un máximo de uno.</p></div>
+      <div class="kc rv" style="--d:.08s"><svg><use href="#i-phone"/></svg><p><strong>Cómodo en el celular</strong>Pensado para estudiar en el bus, entre clases.</p></div>
+      <div class="kc rv" style="--d:.16s"><svg><use href="#i-lock"/></svg><p><strong>Sin que lo pierdas</strong>Lo que ya respondiste no se borra cuando Stellar se actualiza.</p></div>
+      <div class="kc rv" style="--d:.24s"><svg><use href="#star"/></svg><p><strong>Tus cursos no se borran</strong>Cuando acaba el ciclo se quedan contigo, o los regalas gratis a un amigo con su correo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Precios -->
+<section id="precios" style="background:linear-gradient(var(--bg),var(--bg2) 50%,var(--bg))">
+  <div class="wrap">
+    <div class="sec-h c">
+      <h2 class="rv">Planes.</h2>
+      <p class="lead rv" style="--d:.1s">Cada curso cuesta S/ 15 e incluye el curso completo. Si llevas los cuatro, el Pack Stellar sale S/ 45.</p>
+    </div>
+    <div class="plans">
+      <div class="plan-c rv">
+        <div><h3>Un curso</h3><p class="pk">Tegumentario, Práctica Médica NyT, Nervioso o Procesos Biológicos 1.</p></div>
+        <div class="price">S/ 15<small>por curso</small></div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Preguntas de exámenes reales con estrellas, y preguntas de práctica.</li>
+          <li><svg><use href="#i-check"/></svg>Recaps con lo que no puedes obviar.</li>
+          <li><svg><use href="#i-check"/></svg>Repaso espaciado y “¿Por qué fallé?”.</li>
+          <li><svg><use href="#i-check"/></svg>Simulacro calibrado, plan día por día y hoja de la noche anterior.</li>
+          <li><svg><use href="#i-check"/></svg>En Nervioso, además, las maquetas con retroalimentación.</li>
+        </ul>
+        <button class="btn g" type="button" data-pay="Un curso · S/ 15">Pagar con Yape/Plin</button>
+      </div>
+      <div class="plan-c hi rv" style="--d:.1s">
+        <div><h3>Pack Stellar</h3><p class="pk">Los cuatro cursos. Pagas tres, el cuarto va gratis.</p></div>
+        <div class="price">S/ 45<small>los 4 cursos</small></div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Tegumentario, Práctica Médica NyT, Nervioso y Procesos Biológicos 1.</li>
+          <li><svg><use href="#i-check"/></svg>Todo lo de cada curso: preguntas reales con estrellas, práctica y Recaps.</li>
+          <li><svg><use href="#i-check"/></svg>Repaso espaciado, “¿Por qué fallé?”, simulacro, plan y hoja final.</li>
+          <li><svg><use href="#i-check"/></svg>Las maquetas de Nervioso con retroalimentación.</li>
+          <li><svg><use href="#i-check"/></svg>Ahorras S/ 15 frente a comprarlos por separado.</li>
+        </ul>
+        <button class="btn p" type="button" data-pay="Pack Stellar · S/ 45">Pagar con Yape/Plin</button>
+      </div>
+    </div>
+    <div class="signin rv">
+      <p>Tu cuenta se crea con Google. Ahí se guardan tu progreso y tus cursos, en cualquier dispositivo.</p>
+      <button class="btn gbtn" type="button" id="gbtn" data-provider="google" data-soon="Iniciar sesión con Google estará disponible pronto." aria-disabled="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 01-2.2 3.3v2.7h3.5c2.1-1.9 3.3-4.700 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.500-1 7.300-2.700l-3.500-2.700c-1 .7-2.300 1.100-3.800 1.100-2.900 0-5.400-2-6.300-4.600H2.100v2.800A11 11 0 0012 23z"/><path fill="#FBBC05" d="M5.700 14.100a6.600 6.600 0 010-4.200V7.100H2.100a11 11 0 000 9.800z"/><path fill="#EA4335" d="M12 5.400c1.600 0 3.100.6 4.200 1.600l3.100-3.100A11 11 0 002.100 7.100l3.600 2.800C6.600 7.400 9.100 5.400 12 5.400z"/></svg>
+        Continuar con Google <span class="soon">Próximamente</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-h c"><h2 class="rv">Preguntas frecuentes</h2></div>
+    <div class="faq rv">
+      <details><summary>¿De dónde salen las preguntas?</summary><p>Hay preguntas de exámenes reales de años anteriores, que llevan estrellas, y preguntas de práctica escritas para reforzar cada tema. Se distinguen a simple vista.</p></details>
+      <details><summary>¿Cómo se calculan las estrellas?</summary><p>Por la cantidad de exámenes distintos en los que apareció la pregunta o su tema: una, dos, tres o más. Solo las preguntas de examen real las llevan.</p></details>
+      <details><summary>¿Qué cursos están?</summary><p>Tegumentario, Práctica Médica NyT, Nervioso y Procesos Biológicos 1.</p></details>
+      <details><summary>¿Dónde se guarda mi progreso?</summary><p>En tu cuenta, que se crea con Google. Entras desde iPad, teléfono o computadora, sin límite de dispositivos.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>Cada curso cuesta S/ 15 e incluye el curso completo. El Pack Stellar, con los cuatro cursos, cuesta S/ 45. Se paga con Yape o Plin.</p></details>
+      <details><summary>¿Qué pasa con mis cursos cuando termina el ciclo?</summary><p>No se borran. Los conservas, o los regalas gratis a un amigo con su correo.</p></details>
+      <details><summary>¿Reemplaza mis clases o mis apuntes?</summary><p>No. Stellar sirve para practicar, detectar tus huecos y repasar a tiempo. El contenido del curso sigue siendo el de tus profesores.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Cierre -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="rv">Empieza por la estrella más brillante.</h2>
+    <div class="cta rv" style="--d:.12s"><a class="btn p" href="index.html">Entrar a Stellar</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo"><svg><use href="#star"/></svg></span>Stellar</a>
+    <div class="fl">
+      <a href="#" data-soon="Los Términos estarán disponibles pronto.">Términos <span class="soon">Pendiente</span></a>
+      <a href="#" data-soon="La Política de privacidad estará disponible pronto.">Privacidad <span class="soon">Pendiente</span></a>
+      <a href="index.html">Entrar a Stellar</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="ydlg" id="yape" aria-labelledby="yt">
+  <div class="yb">
+    <h3 id="yt">Paga con Yape/Plin para entrar.</h3>
+    <p id="yplan" class="note" style="margin:0">Un curso: S/ 15 · Pack Stellar, los 4 cursos: S/ 45.</p>
+    <div class="num"><div><span>Yapea o plinea a nombre de</span><br><b>Errol Castillo - Plin</b></div><div style="text-align:right"><span>Número</span><br><b>994 765 787</b></div></div>
+    <img class="yqr" src="img/yape-qr.png" alt="Código QR de Yape/Plin para pagar a Errol Castillo" width="564" height="568">
+    <ol>
+      <li>Haz el pago por Yape o Plin a ese número.</li>
+      <li>Envía la captura del pago al mismo número, 994 765 787.</li>
+      <li>Cuando confirmemos tu pago, quedas autorizado y ya puedes usar tu banco de preguntas.</li>
+    </ol>
+    <div class="ya"><button class="btn p" type="button" id="ycopy">Copiar número</button><form method="dialog" style="display:contents"><button class="btn g">Cerrar</button></form></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+document.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=s=>document.querySelector(s);
+
+/* sky */
+(()=>{
+  const c=$('#sky'),x=c.getContext('2d');let W,H,S=[],dpr=Math.min(devicePixelRatio||1,2),t0=performance.now();
+  const col=()=>'245,225,160';
+  function size(){W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(W*H/9000);S=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+.3,p:Math.random()*6.28,s:.4+Math.random()*1.2,d:Math.random()*.6+.2}));draw(0)}
+  function draw(t){x.clearRect(0,0,W,H);const k=col(),sy=scrollY;
+    const light=false;
+    for(const s of S){const a=(light?.10:.18)+(light?.22:.55)*(.5+.5*Math.sin(s.p+t*s.s*.001))*s.d;
+      const yy=((s.y+t*s.d*.006+sy*s.d*.25)%H+H)%H,xx=s.x+Math.sin(s.p+t*.0002)*6;
+      x.fillStyle=`rgba(${k},${a})`;x.beginPath();x.arc(xx,yy,s.r,0,6.283);x.fill()}}
+  function loop(t){draw(t);requestAnimationFrame(loop)}
+  addEventListener('resize',size);size();
+  if(!reduce)requestAnimationFrame(loop);
+})();
+
+/* nav + reveal */
+const nav=$('#nav');
+addEventListener('scroll',()=>nav.classList.toggle('on',scrollY>20),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px 12% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+requestAnimationFrame(()=>document.querySelector('.hero').classList.add('go'));
+
+/* titulares palabra por palabra */
+document.querySelectorAll('h1.rv,h2.rv').forEach(h=>{h.classList.add('sw');
+  h.innerHTML=h.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w" style="--wi:${i}">${w.replace(/\.$/,'<span class="dot">.</span>')}</span>`).join(' ')});
+
+/* estrella plana facetada */
+(()=>{const s=$('#s3');if(!s)return;
+  const V=[[50,10.8],[61.3,35.8],[88.3,38.3],[67.9,56.3],[74.2,82.9],[50,68.8],[25.8,82.9],[32.1,56.3],[11.7,38.3],[38.8,35.8]];
+  let h='<svg viewBox="0 0 100 100">';
+  V.forEach((v,j)=>{const w=V[(j+1)%10],a=Math.atan2((v[1]+w[1])/2-50,(v[0]+w[0])/2-50),
+    lit=Math.cos(a+2.36)*.5+.5,t=Math.round(Math.max(8,Math.min(90,lit*55+(j%2?-6:8)+28)));
+    h+=`<polygon points="50,50 ${v[0]},${v[1]} ${w[0]},${w[1]}" fill="color-mix(in srgb,#fff ${t}%,#e0b84e)" stroke="color-mix(in srgb,#fff ${t}%,#e0b84e)" stroke-width=".35" stroke-linejoin="round"/>`});
+  s.innerHTML=h+'</svg><div class="fc"></div>'})();
+
+/* pregunta de ejemplo: cambia con el nivel de estrellas y con el curso */
+(()=>{
+  const CN={teg:'Tegumentario',pm:'Práctica Médica NyT',ner:'Nervioso',pb:'Procesos Biológicos 1'},
+  Q={
+  teg:[
+   {q:'En un control ocupacional, un paciente sin síntomas sale con serología positiva para sífilis y el médico concluye que está en fase latente. ¿Qué describe mejor esa etapa?',o:['Solo hay compromiso cardiovascular, sin lesiones mucocutáneas','El treponema queda confinado a los ganglios linfáticos regionales','Hay infección demostrada por serología, pero sin manifestaciones clínicas','Hay intensa replicación cutánea con úlceras genitales recurrentes'],a:2,p:'Latente = serología + y paciente sin nada (ni chancro, ni roséola, ni gomas).',w:['El compromiso cardiovascular (aortitis) es de la sífilis terciaria, no de la latente.','El treponema se disemina por la sangre desde la fase secundaria; no queda confinado a los ganglios.','','Las lesiones activas son de las fases primaria y secundaria; en la latente no hay lesiones.']},
+   {q:'Muchas enfermedades que afectan al sistema tegumentario son generadas por reacciones inmunitarias de hipersensibilidad. ¿Cuál de los siguientes grupos de enfermedades representan reacciones de hipersensibilidad retardada?',o:['Necrólisis epidérmica tóxica / escabiosis / pénfigo vulgar','Dermatitis de contacto irritativa / escabiosis / vitíligo generalizado','Artritis asociada a psoriasis en placas / liquen plano / dermatitis de contacto alérgica','Síndrome de Stevens-Johnson / reacción dermatofítica / dermatitis de contacto alérgica'],a:3,p:'Hipersensibilidad retardada clásica en piel: DCA, reacción de id y SSJ/NET.',w:['Pénfigo vulgar es tipo II (autoanticuerpos contra desmosomas). La NET sí es tipo IV, pero el grupo falla.','La dermatitis de contacto irritativa no es inmunológica (es daño directo a la barrera).','Mezcla enfermedades autoinmunes o de interfase con la DCA; no son hipersensibilidad retardada clásica.','']},
+   {q:'Varón de 58 años con diagnóstico de melanoma de extensión superficial en espalda, que apareció sobre una lesión pigmentada preexistente. No tiene metástasis linfática ni hemática al momento. ¿Cuál de los siguientes es el MEJOR predictor pronóstico en este paciente?',o:['Edad del paciente','Índice de Breslow','Localización en tórax','Desarrollo sobre un nevus previo'],a:1,p:'Melanoma localizado: el mejor predictor es el Breslow.',w:['La edad influye, pero menos que el espesor tumoral.','','La localización modifica el pronóstico, pero no es el mejor predictor.','Los melanomas sobre nevus tienen mejor pronóstico que los de novo, pero el espesor sigue siendo el predictor principal.']}],
+  ner:[
+   {q:'Un tumor de la glándula pineal que comprime las estructuras vecinas produce un cuadro compatible con:',o:['Parálisis de la mirada horizontal e hidrocefalia por obstrucción del foramen de Monro','Parálisis de la mirada conjugada vertical e hidrocefalia no comunicante con dilatación del III ventrículo','Paraparesia espástica con Babinski bilateral','Hidrocefalia con dilatación del III ventrículo y ausencia del reflejo corneal'],a:1,p:'Pinealoma → Parinaud (no mira hacia arriba) + comprime el acueducto → hidrocefalia no comunicante.',w:['La mirada que se pierde es la vertical, y la obstrucción es en el acueducto, no en el foramen de Monro.','','No es lo típico: la pineal no comprime la vía piramidal.','El reflejo corneal depende del puente (V y VII), lejos de la pineal.']},
+   {q:'Un paciente tiene atrofia y fasciculaciones en la hemilengua derecha. La resonancia muestra engrosamiento meníngeo que obstruye el agujero de salida del hipogloso derecho. ¿Qué agujero es?',o:['Rasgado posterior','Magno','Condíleo (conducto del hipogloso)','Yugular'],a:2,p:'XII sale por el conducto del hipogloso. Yugular (rasgado posterior) = IX, X, XI.',w:['Por el rasgado posterior (agujero yugular) salen el IX, el X y el XI.','Por el agujero magno pasan el bulbo, las arterias vertebrales y la raíz espinal del XI.','','Agujero yugular es lo mismo que rasgado posterior: IX, X y XI.']},
+   {q:'Tras usar estreptomicina por mucho tiempo, un paciente tiene hipoacusia neurosensorial por lesión del nervio coclear derecho. ¿Qué es verdad?',o:['El Weber se lateraliza a la izquierda','En el oído sano la conducción ósea es mayor que la aérea','En el oído izquierdo la conducción ósea es mayor que la aérea','El Weber se lateraliza a la derecha'],a:0,p:'Weber: neurosensorial → al oído SANO · conductiva → al oído ENFERMO.',w:['','En el oído sano el Rinne es normal: la aérea es mayor que la ósea.','El oído izquierdo es el sano: la aérea es mayor.','Se lateralizaría a la derecha si fuera una hipoacusia de conducción derecha.']}],
+  pm:[
+   {q:'Un hombre de 70 años «está olvidando algunas cosas» según su hija; tiene alteración de la memoria a corto plazo y un Minimental de 17 puntos. ¿Qué decides?',o:['Diagnosticar demencia senil porque el Minimental indica deterioro grave','El Minimental indica deterioro cognitivo moderado y se necesitan estudios adicionales','Iniciar vitamina B12 porque es lo más probable','Pedir resonancia porque el Minimental indica deterioro grave','Derivar a psiquiatría e internarlo en una casa de reposo'],a:1,p:'Minimental: 24–30 normal · 18–23 leve · 10–17 moderado · < 10 grave.',w:['17 no es grave, y un solo puntaje no basta para diagnosticar.','','La B12 se mide; no se asume como causa.','17 no indica deterioro grave (eso es menos de 10).','Es apresurado y no corresponde sin estudio.']},
+   {q:'Un paciente de 68 años tiene un ACV hemorrágico con hemorragia intraparenquimatosa. ¿Cuál de estas condiciones es un factor de riesgo?',o:['Diabetes controlada','Colesterol bajo','Actividad física regular','Dieta balanceada','Hipertensión arterial no controlada'],a:4,p:'Hemorragia intraparenquimatosa = HIPERTENSIÓN. En ancianos normotensos: angiopatía amiloide (lobar).',w:['Una diabetes controlada no es el factor principal.','El colesterol bajo se asocia un poco, pero no es el factor clave entre estas opciones.','La actividad física es protectora.','Una dieta balanceada es protectora.','']},
+   {q:'Una paciente de 60 años tiene cefalea intensa y súbita, fotofobia, vómitos y rigidez de nuca marcada. Se plantea una hemorragia subaracnoidea. ¿Qué hallazgos apoyarían el diagnóstico?',o:['Tomografía con edema difuso y fondo de ojo con exudados blancos','Tomografía con hematoma intraparenquimatoso y fondo de ojo normal','Tomografía con hiperdensidad en la cisura interhemisférica y fondo de ojo con papiledema','Tomografía normal y fondo de ojo con neuritis óptica','Tomografía con hipodensidad focal y fondo de ojo con hemorragias en llama'],a:2,p:'HSA en TC sin contraste: sangre HIPERDENSA en cisternas basales, cisura de Silvio e interhemisférica.',w:['El edema difuso y los exudados no son lo típico de la HSA.','Un hematoma intraparenquimatoso es una hemorragia cerebral, no subaracnoidea.','','La neuritis óptica no se relaciona con la HSA.','La hipodensidad focal sugiere un infarto isquémico.']}],
+  pb:[
+   {q:'Las células de la corteza suprarrenal sintetizan hormonas esteroideas. ¿Qué organela estará más desarrollada?',o:['Peroxisoma','Lisosoma','Retículo endoplasmático liso','Aparato de Golgi'],a:2,p:'REL = lípidos y esteroides (y detoxificación en el hígado, Ca²⁺ en el músculo).',w:['El peroxisoma oxida ácidos grasos de cadena muy larga y degrada H₂O₂.','El lisosoma digiere material con hidrolasas ácidas.','','El Golgi modifica y empaca proteínas; no es el sitio principal de síntesis de esteroides.']}]},
+  ORD=['teg','ner','pm','pb'],
+  L=['Salió en 1 examen','Salió en 2 exámenes','Salió en 3 o más exámenes'],MAP=['teg','ner','pb'],
+  ul=$('#opts'),card=$('.qcard'),tabs=$('#ctabs');
+  let c='teg',n=0,cur=null;
+  function pick(){return Q[c][0]}
+  function render(){cur=pick();const q=cur;
+    card.style.setProperty('--c','var(--'+c+')');
+    $('#qs').textContent='★'.repeat(n+1);$('#qn').textContent=L[n];
+    $('#qc').innerHTML='<i class="cd"></i>'+CN[c];
+    $('#qt').textContent=q.q;$('#pp').textContent=q.p;
+    ul.innerHTML='';
+    q.o.forEach((t,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.className='opt';
+      b.innerHTML=`<b>${'ABCDE'[i]}</b><span>${t}</span>`;
+      b.onclick=()=>{ul.querySelectorAll('.opt').forEach((o,j)=>{o.disabled=true;if(j===q.a)o.classList.add('ok')});
+        if(i!==q.a)b.classList.add('bad');
+        $('#why').textContent=i===q.a?'Correcto.':(q.w[i]||'');
+        $('#fb').classList.add('open');$('#hint').innerHTML='<button class="btn g sm" type="button" id="again">Otra pregunta</button>';
+        $('#again').onclick=()=>{c=ORD[(ORD.indexOf(c)+1)%4];render()}};
+      li.appendChild(b);ul.appendChild(li)});
+    $('#fb').classList.remove('open');$('#hint').textContent='Toca una opción. Así se ve una pregunta en Stellar.';
+    tabs.querySelectorAll('button').forEach(b=>{const k=b.dataset.c;b.setAttribute('aria-pressed',k===c);b.disabled=false});
+    s.classList.toggle('lv1',n===1);}
+  const s=$('#estrellas'),lis=[...s.querySelectorAll('.legend li')],
+  mq=matchMedia('(min-width:901px) and (min-height:560px)');
+  let on=false;
+  function setN(k){if(k===n&&cur)return;n=k;c=MAP[n];lis.forEach((l,i)=>l.classList.toggle('on',on&&i===n));render()}
+  function upd(){const ok=mq.matches&&!reduce;
+    if(ok!==on){on=ok;s.classList.toggle('pinned',ok);
+      if(!ok)lis.forEach(l=>l.classList.remove('on'))}
+    if(!on)return;const r=s.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+    setN(p<.34?0:p<.67?1:2)}
+  tabs.querySelectorAll('button').forEach(b=>b.onclick=()=>{c=b.dataset.c;render()});
+  lis.forEach((l,i)=>{l.tabIndex=0;l.setAttribute('role','button');
+    const go=()=>{if(on){const h=s.offsetHeight-innerHeight;scrollTo({top:s.getBoundingClientRect().top+scrollY+h*[.05,.5,.9][i],behavior:reduce?'auto':'smooth'})}else{lis.forEach((x,j)=>x.classList.toggle('on',j===i));setN(i)}};
+    l.onclick=go;l.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
+  addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);render();upd()})();
+
+/* toasts for placeholders */
+let tt;document.addEventListener('click',e=>{const b=e.target.closest('[data-soon]');if(!b)return;e.preventDefault();
+  const t=$('#toast');t.textContent=b.dataset.soon;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3200)});
+
+/* acceso: si está autorizado y pagó va a la app; si no, a pagar con Yape.
+   Marcador provisional del lado del cliente (clave nueva 'stellar-access'). No verifica pagos ni identidad. */
+(()=>{const d=$('#yape');if(!d)return;
+  const ok=()=>{try{return localStorage.getItem('stellar-access')==='ok'}catch(e){return false}};
+  const open=(plan)=>{if(plan)$('#yplan').textContent=plan;else $('#yplan').textContent='Un curso: S/ 15 · Pack Stellar, los 4 cursos: S/ 45.';d.showModal()};
+  document.addEventListener('click',e=>{
+    const g=e.target.closest('[data-gate]');if(g){e.preventDefault();if(ok())location.href='index.html';else open();return}
+    const p=e.target.closest('[data-pay]');if(p){e.preventDefault();open(p.dataset.pay)}});
+  d.addEventListener('click',e=>{if(e.target===d)d.close()});
+  $('#ycopy').onclick=()=>{const t=$('#toast');const done=m=>{t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
+    (navigator.clipboard?navigator.clipboard.writeText('994765787'):Promise.reject()).then(()=>done('Número copiado: 994 765 787'),()=>done('Número: 994 765 787'))}})();
+
+/* simulacro: estrella y cursor recorren 15, 17 y 20 */
+(()=>{const mk=$('#mk');if(!mk)return;
+  const P=[[70,134,15],[200,96,17],[330,40,20]],tr=$('#tr'),gd=$('#gd'),sv=$('#sv'),svg=$('#chart');
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const put=(x,y,v,upto)=>{mk.setAttribute('transform','translate('+x.toFixed(1)+' '+y.toFixed(1)+')');gd.setAttribute('x1',x);gd.setAttribute('x2',x);
+    let d='M'+P[0][0]+' '+P[0][1];for(let i=1;i<=upto;i++)d+=' L'+P[i][0]+' '+P[i][1];if(x>P[upto][0])d+=' L'+x.toFixed(1)+' '+y.toFixed(1);tr.setAttribute('d',d);sv.textContent=v};
+  if(reduce){put(330,40,20,2);return}
+  const hold=700,mv=1100,seg=[hold,mv,hold,mv,1500,900];let T=seg.reduce((a,b)=>a+b,0),vis=false,t0=0;
+  const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+  const frame=n=>{if(!vis)return;if(!t0)t0=n;let t=(n-t0)%T,i=0;
+    if(t<hold){put(...P[0].slice(0,2),P[0][2],0)}
+    else if((t-=hold)<mv){const k=ease(t/mv);put(P[0][0]+(P[1][0]-P[0][0])*k,P[0][1]+(P[1][1]-P[0][1])*k,k>.5?P[1][2]:P[0][2],0)}
+    else if((t-=mv)<hold){put(P[1][0],P[1][1],17,1)}
+    else if((t-=hold)<mv){const k=ease(t/mv);put(P[1][0]+(P[2][0]-P[1][0])*k,P[1][1]+(P[2][1]-P[1][1])*k,k>.5?20:17,1)}
+    else if((t-=mv)<1500){put(P[2][0],P[2][1],20,2)}
+    else{const k=ease((t-1500)/900);put(P[2][0]+(P[0][0]-P[2][0])*k,P[2][1]+(P[0][1]-P[2][1])*k,15,k>.0?0:2)}
+    requestAnimationFrame(frame)};
+  put(70,134,15,0);
+  new IntersectionObserver(es=>{es.forEach(e=>{const was=vis;vis=e.isIntersecting;if(vis&&!was){t0=0;requestAnimationFrame(frame)}})},{threshold:.3}).observe(svg)})();
+</script>
+</body>
+</html>
