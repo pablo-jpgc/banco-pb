@@ -912,8 +912,8 @@ function home(){
   ${exT}${midrow}
   <div class="sechead" id="hcursos"><h2>Tus cursos</h2></div>
   <div class="ccards stag">${cs.map(sc=>{const qs=A.filter(q=>q.sis===sc),p=perf(qs),a=acc(qs),ne=qs.filter(isErr).length,nf=fichasOf(sc).length,nm=sc==="nervioso"?maqsOf(sc).reduce((a,m)=>a+m.marks.length,0):0,nt=trapsOf(sc).length,pr=p.done-p.dom,w=v=>p.n?v/p.n*100:0;return `<div class="ccwrap" style="${cvars(sc)}"><button class="ccard" data-c="${esc(sc)}" style="${cvars(sc)}"><span class="art">${art(ar[sc]||"x",sc)}</span><span class="tb"><h3>${esc(nameOf(sc))}${ne?`<span class="cnt" aria-label="${ne} errores">${ne}</span>`:""}</h3><span class="meta">${p.n} preguntas${nf?` · ${nf} recaps`:""}${nm?` · ${nm} estructuras de maqueta`:""}${nt?` · ${nt} trampas`:""}</span><span class="stack" role="img" aria-label="${p.dom} dominadas, ${pr} por reforzar, ${p.n-p.done} sin ver"><i class="s1" style="width:${w(p.dom)}%"></i><i class="s2" style="width:${w(pr)}%"></i></span><span class="lg"><span><i class="s1"></i><b>${p.dom}</b> dominadas</span><span><i class="s2"></i><b>${pr}</b> por reforzar</span><span><i class="s3"></i><b>${p.n-p.done}</b> sin ver</span></span><span class="acc2">${a==null?"Sin empezar":a+"% de aciertos"}</span></span></button></div>`}).join("")}</div>
-  <details class="imp"><summary>＋ Agregar mis preguntas o fichas</summary>
-  <p>Pega una lista en este formato. Sirve para preguntas y para recaps. Opcionales: "ex" ("parcial" o "final"), "sem" (número de semana), "real": true para la etiqueta "Salió en examen", y "ficha" con el título de una ficha para mostrarla como mini-ficha.</p>
+  <details class="imp"><summary>＋ Agregar mis preguntas o recaps</summary>
+  <p>Pega una lista en este formato. Sirve para preguntas y para recaps. Opcionales: "ex" ("parcial" o "final"), "sem" (número de semana), "real": true para la etiqueta "Salió en examen", y "ficha" con el título de un recap para mostrarlo como mini-recap.</p>
 <pre id="fmt">[{"sis":"nervioso","tema":"Médula, vías y reflejos","sub":"Síndromes medulares",
   "tipo":"Clínica","ex":"final","sem":5,
   "q":"Texto de la pregunta",
@@ -1037,14 +1037,14 @@ const nameExact=(ans,name,alt)=>{const A=norm(ans);return !!A&&[name].concat(alt
 const fichaFor=(s,name)=>{const n=norm(name);return n?fichasOf(s).find(f=>norm(f.titulo)===n||(f.alt||[]).some(a=>norm(a)===n)):null};
 let FREG=[];
 function fichaCard(f,mini){
-  if(mini){const k=FREG.push(f)-1;return `<article class="ficha mini2"><div class="fk">Mini-ficha · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${f.que?`<p class="fq">${fmt(f.que)}</p>`:""}${f.rec?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}<div class="row" style="margin-top:12px"><button class="btn sec sm" data-ficha="${k}">Ver la ficha completa</button></div></article>`}
+  if(mini){const k=FREG.push(f)-1;return `<article class="ficha mini2"><div class="fk">Mini-recap · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${f.que?`<p class="fq">${fmt(f.que)}</p>`:""}${f.rec?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}<div class="row" style="margin-top:12px"><button class="btn sec sm" data-ficha="${k}">Ver el recap completo</button></div></article>`}
   const an=f.sis==="nervioso"||f.sis==="pb1";const secs=[["que","Qué es","?"],["ubic",an?"Ubicación y relaciones":"Dónde y cómo se ve","⌖"],["func",an?"Función":"Mecanismo","↻"],["clin",an?"Importancia clínica":"Clínica y claves","✚"]].filter(([k])=>f[k]);
   const nts=[f.titulo].concat(f.alt||[]).map(norm),rel=all().filter(q=>q.sis===f.sis&&!q.trampa&&(nts.includes(norm(q.ficha))||nts.includes(norm(q.sub))));
   const ims=[].concat(f.img||[]).concat(rel.map(q=>q.img)).filter(x=>typeof x==="string"&&/^(img\/|maq\/|data:image\/)/.test(x)).filter((x,i,a)=>a.indexOf(x)===i).slice(0,3);
   const rr=rel.filter(q=>q.real).sort((a,b)=>starsOf(b)-starsOf(a)),pp=[...new Set(rr.flatMap(q=>q.pepa||[]))].slice(0,4),hy=[].concat(f.hy||[]);
   const imH=ims.length?`<div class="fimgs">${ims.map(x=>`<figure><img src="${esc(x)}" alt="Imagen de ${esc(f.titulo)}" loading="lazy" decoding="async"></figure>`).join("")}</div>`:"";
   const hyH=hy.length||pp.length?`<div class="fhy"><b>Lo que no puedes obviar${rr.length?` · salió en ${rr.length} ${plural(rr.length,"pregunta","preguntas")} de examen`:""}</b><ul>${hy.concat(pp).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul></div>`:"";
-  return `<article class="ficha"><div class="fk">Ficha de teoría · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${imH}${hyH}${secs.map(([k,t,ic])=>`<div class="fs"><span class="fi" aria-hidden="true">${ic}</span><div><b>${t}</b><p>${fmt(f[k])}</p></div></div>`).join("")}${f.histo&&f.histo.length?`<div class="fhis"><b>Histología</b><ul>${[].concat(f.histo).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul></div>`:""}${f.rec?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}</article>`;
+  return `<article class="ficha"><div class="fk">Recap de teoría · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${imH}${hyH}${secs.map(([k,t,ic])=>`<div class="fs"><span class="fi" aria-hidden="true">${ic}</span><div><b>${t}</b><p>${fmt(f[k])}</p></div></div>`).join("")}${f.histo&&f.histo.length?`<div class="fhis"><b>Histología</b><ul>${[].concat(f.histo).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul></div>`:""}${f.rec?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}</article>`;
 }
 function lightbox(img){
   const ims=[...img.closest(".fimgs").querySelectorAll("img")];let i=ims.indexOf(img);const ret=document.activeElement;
@@ -1059,10 +1059,10 @@ function lightbox(img){
   lb.onclick=e=>{if(e.target.closest(".lbc")||e.target===lb)close();else if(e.target.closest(".lbp"))go(-1);else if(e.target.closest(".lbs"))go(1);else if(e.target===im){z=!z;im.classList.toggle("zm",z)}};
   document.body.appendChild(lb);show();lb.querySelector(".lbc").focus();
 }
-document.addEventListener("click",e=>{const im=e.target.closest(".fimgs img");if(im){lightbox(im);return}const b=e.target.closest("[data-ficha]");if(!b)return;const f=FREG[+b.dataset.ficha];if(f)openSheet(fichaCard(f),"Ficha",b)});
+document.addEventListener("click",e=>{const im=e.target.closest(".fimgs img");if(im){lightbox(im);return}const b=e.target.closest("[data-ficha]");if(!b)return;const f=FREG[+b.dataset.ficha];if(f)openSheet(fichaCard(f),"Recap",b)});
 function tabTeo(s){
   const fs=fichasOf(s),gs=groupW(fs);
-  if(!fs.length)return `<div class="empty" style="max-width:640px"><span>Este curso aún no tiene recaps.</span><span>Agrégalas desde <b>Inicio → Agregar mis preguntas o fichas</b>.</span></div>`;
+  if(!fs.length)return `<div class="empty" style="max-width:640px"><span>Este curso aún no tiene recaps.</span><span>Agrégalas desde <b>Inicio → Agregar mis preguntas o recaps</b>.</span></div>`;
   const g=view.teoT!=null?gs.find(x=>x[0]===view.teoT):null;
   if(!g){view.teoT=null;
     return `<p class="lead">Recaps cortos por ${SEMS[s]?"semana":"tema"}: qué es, dónde está, qué hace, por qué importa en la clínica y un truco para recordarlo.</p><div class="tlist stag">${gs.map(([t,list,n],i)=>{const v=list.filter(f=>st.seen[fid(f)]).length;return `<div class="tcard"><button class="tmain" data-tg="${i}"><span class="art">${art(t,s)}</span><span class="tb"><h3>${n?`<span class="wk">S${n}</span>`:""}${esc(n?wkName(s,n):t)}</h3><span class="bar"><i style="width:${v/list.length*100}%"></i></span><span class="st"><span>${list.length} recaps</span><span>${v===list.length?"✓ Vistas":v+" vistas"}</span></span></span></button></div>`}).join("")}</div>`}
@@ -1073,7 +1073,7 @@ function tabTeo(s){
   <div class="tprog"><div class="bar c"><i style="width:${(i+1)/list.length*100}%"></i></div></div>
   <div class="reveal">${fichaCard(f)}</div>
   <div class="row" style="margin-top:16px"><button class="nav" id="teoPrev" ${i===0?"disabled":""}>← Anterior</button><div class="grow"></div>${i===list.length-1?(hasQ?`<button class="nav pri" id="teoQ">Practicar esta semana →</button>`:""):`<button class="nav pri" id="teoNext">Siguiente →</button>`}</div>
-  <p class="note" style="text-align:left">Usa las flechas ← → del teclado para pasar de ficha.</p></div>`;
+  <p class="note" style="text-align:left">Usa las flechas ← → del teclado para pasar de recap.</p></div>`;
 }
 function bindTeo(s){
   const v=$("vCurso"),gs=groupW(fichasOf(s));
@@ -1154,7 +1154,7 @@ function tabMaq(s){
     const inc=!!m.demo,ov=OV[m.id]||{};
     const dots=m.marks.map((k,j)=>dot(k,"num",String(j+1))).join("")+(mq.pend?dot(mq.pend,"pend"):"");
     return head+`<div class="mqgrid"><div>${viewer(m,dots)}</div><div class="panel"><h3>${mq.pend?"Nombre de la estructura":"Toca la foto para poner un punto"}</h3>
-    ${mq.pend?`<form id="pform"><input class="inp" id="pname" placeholder="Ej.: Cuerpo calloso" autocomplete="off" required aria-label="Nombre de la estructura"><textarea id="pnota" rows="2" placeholder="Nota opcional (lo que quieras recordar)" style="margin-top:8px" aria-label="Nota"></textarea><div class="row" style="margin-top:10px"><button class="btn" type="submit">Guardar</button><button class="btn sec" type="button" id="pcancel">Cancelar</button></div></form>`:`<p class="mut" style="margin-top:0">${inc?`Estás en <b>${esc(m.name)}</b>. Elige otra lámina arriba. Los puntos que agregues se suman a los que ya trae y entran en Identifica y Nómbrala.`:"Cada punto es una estructura para practicar. Si su nombre coincide con una ficha de teoría, la ficha aparece en Aprende."}</p>`}
+    ${mq.pend?`<form id="pform"><input class="inp" id="pname" placeholder="Ej.: Cuerpo calloso" autocomplete="off" required aria-label="Nombre de la estructura"><textarea id="pnota" rows="2" placeholder="Nota opcional (lo que quieras recordar)" style="margin-top:8px" aria-label="Nota"></textarea><div class="row" style="margin-top:10px"><button class="btn" type="submit">Guardar</button><button class="btn sec" type="button" id="pcancel">Cancelar</button></div></form>`:`<p class="mut" style="margin-top:0">${inc?`Estás en <b>${esc(m.name)}</b>. Elige otra lámina arriba. Los puntos que agregues se suman a los que ya trae y entran en Identifica y Nómbrala.`:"Cada punto es una estructura para practicar. Si su nombre coincide con un recap de teoría, el recap aparece en Aprende."}</p>`}
     <ol class="mklist">${m.marks.map((k,j)=>`<li><span><b>${j+1}.</b> ${esc(k.name)}${inc&&k._ui!=null?' <small class="mut">(tuyo)</small>':""}</span><button class="xbtn" data-del="${j}" aria-label="${inc&&k._ui==null?"Ocultar":"Borrar"} ${esc(k.name)}">✕</button></li>`).join("")||`<li class="mut">Aún no hay puntos.</li>`}</ol>
     ${inc?((ov.h||[]).length?`<button class="btn sec sm" id="mrest" style="margin-top:10px">Mostrar de nuevo los ${ov.h.length} puntos ocultos</button>`:""):`<label class="lbl2" for="mname">Nombre de la foto</label><input class="inp" id="mname" value="${esc(m.name)}">
     <button class="btn sec sm" id="mdel" style="margin-top:14px;color:var(--bad)">${mq.del?"¿Seguro? Toca otra vez para borrar la foto":"Borrar esta foto"}</button>`}</div></div>`;
@@ -1461,7 +1461,7 @@ function openSheet(html,title,ret){
   $("shX").focus();
 }
 function closeSheet(silent){const b=$("sheetbg");if(!b)return;b.remove();if(!silent&&sheetRet&&sheetRet.focus)sheetRet.focus({preventScroll:true});sheetRet=null}
-const KEYS=`<dl class="keys2"><dt><kbd>1</kbd>–<kbd>6</kbd> <kbd>A</kbd>–<kbd>F</kbd></dt><dd>Elegir una opción</dd><dt><kbd>Enter</kbd> <kbd>→</kbd></dt><dd>Siguiente pregunta</dd><dt><kbd>←</kbd></dt><dd>Pregunta anterior</dd><dt><kbd>M</kbd></dt><dd>Marcar o desmarcar</dd><dt><kbd>N</kbd></dt><dd>Abrir mis notas</dd><dt><kbd>G</kbd></dt><dd>Ir a una pregunta</dd><dt><kbd>Esc</kbd></dt><dd>Cerrar ventanas</dd><dt><kbd>?</kbd></dt><dd>Esta ayuda</dd></dl><p class="note" style="text-align:left;margin-top:16px">En Teoría, las flechas ← → pasan de ficha.</p>`;
+const KEYS=`<dl class="keys2"><dt><kbd>1</kbd>–<kbd>6</kbd> <kbd>A</kbd>–<kbd>F</kbd></dt><dd>Elegir una opción</dd><dt><kbd>Enter</kbd> <kbd>→</kbd></dt><dd>Siguiente pregunta</dd><dt><kbd>←</kbd></dt><dd>Pregunta anterior</dd><dt><kbd>M</kbd></dt><dd>Marcar o desmarcar</dd><dt><kbd>N</kbd></dt><dd>Abrir mis notas</dd><dt><kbd>G</kbd></dt><dd>Ir a una pregunta</dd><dt><kbd>Esc</kbd></dt><dd>Cerrar ventanas</dd><dt><kbd>?</kbd></dt><dd>Esta ayuda</dd></dl><p class="note" style="text-align:left;margin-top:16px">En Teoría, las flechas ← → pasan de recap.</p>`;
 const help=e=>openSheet(KEYS,"Atajos de teclado",e&&e.currentTarget);
 $("helpS").onclick=help;$("qHelp").onclick=help;
 $("setS").onclick=e=>openSettings(e.currentTarget);$("setM").onclick=e=>openSettings(e.currentTarget);
@@ -1481,7 +1481,7 @@ function bindImport(){
       good.push({id:"c"+Date.now().toString(36)+i,sis:String(x.sis||"nervioso").toLowerCase().trim(),tema:String(x.tema||"General"),sub:x.sub?String(x.sub):"",tipo:String(x.tipo||"Teoría"),ex:x.ex==="parcial"||x.ex==="final"?x.ex:"",real:x.real===true,ficha:typeof x.ficha==="string"?x.ficha:"",q:x.q,o:x.o,a:x.a,pepa:arrS(x.pepa),exp:arrS(x.exp),why:arrS(x.why)});
     });
     st.custom=st.custom.concat(good);save();invalidate();
-    const txt=`Se agregaron ${good.length} preguntas${nf?` y ${nf} fichas`:""}.${bad?` ${bad} no tenían el formato correcto.`:""}`;
+    const txt=`Se agregaron ${good.length} preguntas${nf?` y ${nf} recaps`:""}.${bad?` ${bad} no tenían el formato correcto.`:""}`;
     home();$("imsg").textContent=txt;$("imsg").closest("details").open=true;
   };
   $("copyFmt").onclick=async()=>{try{await navigator.clipboard.writeText($("fmt").textContent);$("imsg").textContent="Formato copiado."}catch(e){$("imsg").textContent="No se pudo copiar; selecciónalo a mano."}};
@@ -1679,7 +1679,7 @@ function plansAll(){const r=courses().map(planOf).filter(p=>p&&p.days<=30).sort(
 function planCard(){
   const P=plansAll();if(!P.length)return "";
   const dtxt=p=>p.days===0?"examen hoy":`examen en ${p.days} ${plural(p.days,"día","días")}`;
-  const task=p=>{const t=p.sched[0];return t.exam?"Hoy es el examen: lee tu hoja de la última noche.":t.eve?"Último día: repaso general, tus errores y la hoja de la última noche.":`${t.nq?`${t.nq} nuevas${t.lb?" ("+esc(t.lb)+")":""}`:"Banco completo"}${t.nf?` · ${t.nf} fichas`:""}${p.rep?` · ${p.rep} repasos`:""}`};
+  const task=p=>{const t=p.sched[0];return t.exam?"Hoy es el examen: lee tu hoja de la última noche.":t.eve?"Último día: repaso general, tus errores y la hoja de la última noche.":`${t.nq?`${t.nq} nuevas${t.lb?" ("+esc(t.lb)+")":""}`:"Banco completo"}${t.nf?` · ${t.nf} recaps`:""}${p.rep?` · ${p.rep} repasos`:""}`};
   const late=p=>p.late?`<small class="late">Te atrasaste: pasó de ${p.q0} a ${p.perQ} nuevas por día</small>`:"";
   const act=(p,lead)=>{const t=p.sched[0];return t.exam||t.eve?`<button class="btn ${lead?"":"sec sm"}" data-hoja="${esc(p.s)}">${lead?"Abrir la hoja":"Hoja"}</button>`:t.nq?`<button class="btn ${lead?"":"sec sm"}" data-plgo="${esc(p.s)}">Empezar</button>`:""};
   const [L,...R]=P;
@@ -1689,7 +1689,7 @@ function planCard(){
 }
 function planSheet(ret){
   const P=plansAll();
-  openSheet(P.length?P.map(p=>`<div class="setsec" style="${cvars(p.s)}"><h3>${esc(nameOf(p.s))} · ${esc(fdate(p.ed))}</h3><p class="mut" style="margin:0 0 8px;font-size:14px">${p.nuevas} preguntas sin ver y ${p.fich} fichas sin leer → ${p.perQ} preguntas${p.perF?` y ${p.perF} fichas`:""} por día.</p><ol class="pldays">${p.sched.map((x,i)=>`<li class="${i===0?"hoy":""}"><span class="dd">${i===0?"Hoy":esc(fdate(x.d))}</span><span>${x.exam?"<b>Examen</b>":x.eve?"Repaso general · errores · hoja de la última noche":`${x.nq?`${x.nq} preguntas${x.lb?" · "+esc(x.lb):""}`:"Repaso"}${x.nf?` · ${x.nf} fichas`:""}`}</span></li>`).join("")}</ol></div>`).join(""):`<p>Pon tus fechas de examen en Ajustes para armar el plan.</p>`,"Plan día a día",ret);
+  openSheet(P.length?P.map(p=>`<div class="setsec" style="${cvars(p.s)}"><h3>${esc(nameOf(p.s))} · ${esc(fdate(p.ed))}</h3><p class="mut" style="margin:0 0 8px;font-size:14px">${p.nuevas} preguntas sin ver y ${p.fich} recaps sin leer → ${p.perQ} preguntas${p.perF?` y ${p.perF} recaps`:""} por día.</p><ol class="pldays">${p.sched.map((x,i)=>`<li class="${i===0?"hoy":""}"><span class="dd">${i===0?"Hoy":esc(fdate(x.d))}</span><span>${x.exam?"<b>Examen</b>":x.eve?"Repaso general · errores · hoja de la última noche":`${x.nq?`${x.nq} preguntas${x.lb?" · "+esc(x.lb):""}`:"Repaso"}${x.nf?` · ${x.nf} recaps`:""}`}</span></li>`).join("")}</ol></div>`).join(""):`<p>Pon tus fechas de examen en Ajustes para armar el plan.</p>`,"Plan día a día",ret);
 }
 function bindPlan(v){
   const a=v.querySelector("#plAll");if(a)a.onclick=e=>planSheet(e.currentTarget);
