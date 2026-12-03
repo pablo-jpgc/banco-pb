@@ -316,8 +316,10 @@ button.mini:hover{border-color:var(--line2)}
 .mqpanel .bar{margin:6px 0 4px}
 
 /* simulacro */
-.nubes{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-top:14px;padding:18px;border-radius:var(--r3);background:var(--surface);border:1px solid var(--line)}
-.nube{font-weight:800;line-height:1.25;color:var(--ink)}.nube sup{font-size:.55em;color:var(--mut);margin-left:2px;font-weight:700}.nube.hot{color:#ffc83d}
+.nubes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.nube{display:inline-flex;align-items:center;gap:8px;padding:7px 8px 7px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600;line-height:1.2;color:var(--ink)}
+.nube sup{position:static;font-size:11px;font-weight:700;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:999px;background:var(--line);color:var(--mut)}
+.nube.hot{border-color:var(--c,#d9a400);box-shadow:inset 0 0 0 1px var(--c,#d9a400)}.nube.hot sup{background:var(--c,#d9a400);color:#fff}.nube i{font-style:normal;color:#d9a400}
 .misiones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
 .misiones button{display:grid;gap:2px;text-align:left;padding:12px 14px;border-radius:var(--r2);background:var(--surface2);border:1.5px solid transparent;transition:border-color .15s,transform .15s var(--ease)}
 .misiones button:hover{transform:translateY(-1px)}.misiones button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--surface))}
@@ -1040,7 +1042,7 @@ function tabSim(s){
   const cnt=new Map();for(const q of base){const k=q.sub||q.tema||"General";const o=cnt.get(k)||{n:0,tema:q.tema||"",sem:semOf(q)};o.n++;cnt.set(k,o)}
   const rows=[...cnt.entries()].sort((a,b)=>b[1].n-a[1].n);
   const tot=base.length||1,max=rows[0]?rows[0][1].n:1;
-  const cloud=rows.slice(0,24).map(([k,o],i)=>{const f=o.n/max,sz=(13+f*17).toFixed(1),hot=hasReal&&i<3&&o.n>1;return `<span class="nube ${hot?"hot":""}" style="font-size:${sz}px;opacity:${(.55+f*.45).toFixed(2)}" title="${esc(o.tema)}${o.sem?" · S"+o.sem:""} · ${o.n}× · ${Math.round(o.n/tot*100)}%">${hot?"★ ":""}${esc(k)}<sup>${o.n}</sup></span>`}).join("");
+  const cloud=rows.slice(0,24).map(([k,o],i)=>{const f=o.n/max,sz=(13+f*17).toFixed(1),hot=hasReal&&i<3&&o.n>1;return `<span class="nube ${hot?"hot":""}" title="${esc(o.tema)}${o.sem?" · S"+o.sem:""} · ${o.n}× · ${Math.round(o.n/tot*100)}%">${hot?"<i>★</i>":""}${esc(k.replace(/^S\d+ · /,""))}<sup>${o.n}</sup></span>`}).join("");
   const ex=exList(s);const lastE=ex.slice(-1)[0],prevE=ex.slice(-2)[0];
   const avg=ex.length?(ex.reduce((a,e)=>a+e.nota,0)/ex.length).toFixed(1):"—";
   let bdg="";if(ex.length>1){const dd=lastE.nota-prevE.nota;bdg=dd>0?`<span class="badge up">↑ sube</span>`:dd<0?`<span class="badge down">↓ baja</span>`:`<span class="badge">=</span>`}
@@ -1049,7 +1051,7 @@ function tabSim(s){
   const tOpts=[[0,"Sin límite"],[15,"15 min"],[30,"30 min"],[45,"45 min"],[60,"60 min"]];
   const histL=ex.length?`<div class="secblk"><h3 style="font-size:15px;margin:0 0 4px">Historial</h3>${ex.slice(-6).reverse().map(e=>`<div class="exrow"><span class="nt" style="color:${e.nota>=PASS?"var(--ok)":"var(--bad)"}">${e.nota}</span><span>${e.ok}/${e.n} correctas${e.nb?` · ${e.nb} en blanco`:""}${e.t?` · ⏱ ${mmss(e.t)}`:""}</span><span class="mut">${esc(dfmt(e.d))}</span></div>`).join("")}</div>`:"";
   return `<div class="row" style="margin-bottom:16px">${segEx()}</div><div class="layout"><div><h2>${hasReal?"Los temas que más caen":"Lo que más pesa en tu banco"}${view.exf!=="todo"?` · ${EXN[view.exf]}`:""}</h2><p class="lead">${hasReal?"Contado solo con preguntas que salieron en exámenes reales. Los primeros llevan ★: sí o sí entran.":"Subtemas con más preguntas en tu banco."}</p>
-  ${rows.length?`<div class="nubes">${cloud}</div><p class="mut" style="font-size:13px;margin-top:14px">Más grande = cae más seguido. Pasa el cursor o mantén pulsado para ver la semana y el porcentaje.</p>`:`<div class="empty">Sin preguntas en este filtro.</div>`}</div>
+  ${rows.length?`<div class="nubes">${cloud}</div><p class="mut" style="font-size:13px;margin-top:14px">El número es cuántas veces cayó. Pasa el cursor o mantén pulsado para ver la semana y el porcentaje.</p>`:`<div class="empty">Sin preguntas en este filtro.</div>`}</div>
   <aside style="display:grid;gap:16px;align-content:start">${calPanel(s)}<div class="panel"><h3>${ICON.sim.replace("<svg",'<svg width="20" height="20" aria-hidden="true"')}Misión de examen</h3>
   <h2 style="font-size:22px">Simula ${view.exf==="parcial"?"el parcial":view.exf==="final"?"el final":"un examen"}</h2><p class="mut" style="margin:4px 0 0">Respondes de corrido, sin ver la clave. Al final: nota sobre 20, mapa del examen, tu tiempo por pregunta y un plan de repaso.</p>
   <div class="stats3"><div><div class="k">Último</div><div class="v">${lastE?`${lastE.nota}<small>/20</small>${bdg}`:"—"}</div></div><div><div class="k">Promedio</div><div class="v">${avg}</div></div><div><div class="k">Rendidos</div><div class="v">${ex.length}</div></div></div>
