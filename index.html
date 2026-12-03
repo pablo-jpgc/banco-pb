@@ -102,6 +102,7 @@ kbd{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 
 .main{margin-left:var(--side);min-height:100vh}
 .page{max-width:1180px;margin:0 auto;padding:clamp(22px,3.5vw,44px) clamp(16px,3.5vw,44px) 120px}
 @media (max-width:1023px){.side{display:none}.mtop{display:flex}.tabbar{display:flex}.main{margin-left:0}.page{padding-bottom:calc(110px + env(safe-area-inset-bottom))}}
+@media (max-width:1023px){body.incurso .mtop{display:none}}
 body.qmode .side,body.qmode .mtop,body.qmode .tabbar{display:none!important}
 body.qmode .main{margin-left:0}
 
@@ -145,6 +146,13 @@ body.qmode .main{margin-left:0}
  @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
  @keyframes pulse{0%{box-shadow:0 0 0 0 rgb(245 197 24/.6)}100%{box-shadow:0 0 0 14px rgb(245 197 24/0)}}
 }
+
+/* entrada de curso: el héroe se despliega con un resplandor y el contenido sube en cascada */
+#vCurso.ent>*{animation:cin .62s cubic-bezier(.16,1,.3,1) both}
+#vCurso.ent>*:nth-child(2){animation-delay:.07s}#vCurso.ent>*:nth-child(3){animation-delay:.13s}#vCurso.ent>*:nth-child(4){animation-delay:.19s}#vCurso.ent>*:nth-child(n+5){animation-delay:.25s}
+#vCurso.ent>*:first-child{animation-name:chero;animation-duration:.75s}
+@keyframes cin{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes chero{0%{opacity:0;transform:translateY(14px) scale(.94);filter:brightness(1.5) saturate(1.3)}60%{filter:brightness(1.12)}100%{opacity:1;transform:none;filter:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 /* ---------- inicio ---------- */
@@ -244,14 +252,14 @@ pre{overflow-x:auto;background:var(--surface2);border-radius:12px;padding:14px;f
 .conste .cs .pt{stroke-width:1.5;stroke-linejoin:round;transition:transform .25s var(--ease),fill .25s;transform-box:fill-box;transform-origin:center}
 .conste .cs:hover .pt,.conste .cs:focus-visible .pt{transform:scale(1.25)}
 .conste text{opacity:.8;font-size:8px;font-weight:800;fill:var(--mut);text-anchor:middle}
-.conste .d0 .pt{fill:none;stroke:var(--mut);opacity:.5}
-.conste .d1 .pt{fill:color-mix(in srgb,var(--c,#7aa2ff) 55%,transparent);stroke:var(--c,#7aa2ff)}
-.conste .d2 .pt{fill:#ffc83d;stroke:#ffc83d;filter:drop-shadow(0 0 6px #ffc83d)}
-.conste .d3 .pt{fill:color-mix(in srgb,var(--bad) 40%,transparent);stroke:var(--bad);animation:cspulse 2.4s ease-in-out infinite}
+.conste .d0 .pt{fill:none;stroke:var(--mut);opacity:.4}
+.conste .d1 .pt{fill:color-mix(in srgb,var(--c,#7aa2ff) 55%,transparent);stroke:var(--c,#7aa2ff);filter:drop-shadow(0 0 3px color-mix(in srgb,var(--c,#7aa2ff) 55%,transparent))}
+.conste .d2 .pt{fill:#ffc83d;stroke:#ffc83d;filter:drop-shadow(0 0 3px #ffc83dcc) drop-shadow(0 0 9px #ffc83d88)}
+.conste .d3 .pt{fill:color-mix(in srgb,var(--bad) 40%,transparent);stroke:var(--bad);filter:drop-shadow(0 0 5px color-mix(in srgb,var(--bad) 70%,transparent));animation:cspulse 2.4s ease-in-out infinite}
 @keyframes cspulse{50%{opacity:.55}}
 @media(prefers-reduced-motion:reduce){.conste .d3 .pt{animation:none}.conste .cs .pt{transition:none}}
 .clg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;font-weight:700;color:var(--mut);margin:6px 0 8px}.clg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
-.clg .d0{border:1.5px solid var(--mut)}.clg .d1{background:var(--c,#7aa2ff)}.clg .d2{background:#ffc83d}.clg .d3{background:var(--bad)}
+.clg .d0{border:1.5px solid var(--mut)}.clg .d1{background:var(--c,#7aa2ff);box-shadow:0 0 4px color-mix(in srgb,var(--c,#7aa2ff) 55%,transparent)}.clg .d2{background:#ffc83d;box-shadow:0 0 8px #ffc83d99}.clg .d3{background:var(--bad);box-shadow:0 0 6px color-mix(in srgb,var(--bad) 70%,transparent)}
 .cl4{font-size:13px;margin:14px 0 0;color:var(--mut);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
 .rrow{margin:14px 0}.rrow .t{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 12px;font-weight:700;font-size:14.5px;margin-bottom:6px}.rrow .t span:last-child{color:var(--mut);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 .rrow .bar i.lo{background:var(--bad)}.rrow .bar i.mid{background:var(--warm)}
@@ -1013,12 +1021,14 @@ window.addEventListener("popstate",e=>{
   if(s.v==="curso"&&s.course&&courses().includes(s.course)){if(view.course!==s.course){view.ctab="tema";view.teoT=null}view.course=s.course;curso()}else home();
 });
 function goHome(){push({v:"home"});home()}
-function openCourse(s){view.course=s;view.ctab="tema";view.teoT=null;mq.sel="all";mq.key="";mq.mode="aprende";push({v:"curso",course:s});curso()}
+function enterCourse(){const v=$("vCurso");v.classList.remove("ent");void v.offsetWidth;v.classList.add("ent");clearTimeout(enterCourse.t);enterCourse.t=setTimeout(()=>v.classList.remove("ent"),1400)}
+function openCourse(s){view.course=s;view.ctab="tema";view.teoT=null;mq.sel="all";mq.key="";mq.mode="aprende";push({v:"curso",course:s});curso();enterCourse()}
 
 let curV=null,curK=null;
 function show(v){
   for(const id of["vHome","vCurso","vQuiz","vRes"])$(id).classList.toggle("hide",id!==v);
   document.body.classList.toggle("qmode",v==="vQuiz"||v==="vRes");
+  document.body.classList.toggle("incurso",v==="vCurso");
   navs();
   const k=v==="vCurso"?view.course+"|"+view.ctab:v==="vQuiz"?"q":v;
   if(v!==curV||k!==curK)window.scrollTo(0,0);curV=v;curK=k;
