@@ -1074,14 +1074,14 @@ const nameExact=(ans,name,alt)=>{const A=norm(ans);return !!A&&[name].concat(alt
 const fichaFor=(s,name)=>{const n=norm(name);return n?fichasOf(s).find(f=>norm(f.titulo)===n||(f.alt||[]).some(a=>norm(a)===n)):null};
 let FREG=[];
 function fichaCard(f,mini){
-  if(mini){const k=FREG.push(f)-1;return `<article class="ficha mini2"><div class="fk">Mini-recap · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${f.que?`<p class="fq">${fmt(f.que)}</p>`:""}${f.rec?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}<div class="row" style="margin-top:12px"><button class="btn sec sm" data-ficha="${k}">Ver el recap completo</button></div></article>`}
+  if(mini){const k=FREG.push(f)-1;return `<article class="ficha mini2"><div class="fk">Mini-recap · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${f.que?`<p class="fq">${fmt(f.que)}</p>`:""}${f.rec?`<div class="frec"><b>Grábatelo</b><p>${fmt(f.rec)}</p></div>`:""}<div class="row" style="margin-top:12px"><button class="btn sec sm" data-ficha="${k}">Ver el recap completo</button></div></article>`}
   const an=f.sis==="nervioso"||f.sis==="pb1";const secs=[["que","Qué es","✦"],["ubic",an?"Ubicación y relaciones":"Dónde y cómo se ve","✦"],["func",an?"Función":"Mecanismo","✦"],["clin",an?"Importancia clínica":"Clínica y claves","✦"]].filter(([k])=>f[k]);
   const nts=[f.titulo].concat(f.alt||[]).map(norm),rel=all().filter(q=>q.sis===f.sis&&!q.trampa&&(nts.includes(norm(q.ficha))||nts.includes(norm(q.sub))));
   const ims=[].concat(f.img||[]).concat(rel.map(q=>q.img)).filter(x=>typeof x==="string"&&/^(img\/|maq\/|data:image\/)/.test(x)).filter((x,i,a)=>a.indexOf(x)===i).slice(0,3);
   const rr=rel.filter(q=>q.real).sort((a,b)=>starsOf(b)-starsOf(a)),pp=[...new Set(rr.flatMap(q=>q.pepa||[]))].slice(0,4),hy=[].concat(f.hy||[]);
   const imH=ims.length?`<div class="fimgs">${ims.map(x=>`<figure><img src="${esc(x)}" alt="Imagen de ${esc(f.titulo)}" loading="lazy" decoding="async"></figure>`).join("")}</div>`:"";
   const hyH=hy.length||pp.length?`<div class="fhy"><b>Lo que no puedes obviar${rr.length?` · salió en ${rr.length} ${plural(rr.length,"pregunta","preguntas")} de examen`:""}</b><ul>${hy.concat(pp).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul></div>`:"";
-  return `<article class="ficha"><div class="fk">Recap de teoría · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${imH}${hyH}${secs.map(([k,t,ic])=>`<div class="fs"><span class="fi" aria-hidden="true">${ic}</span><div><b>${t}</b><p>${fmt(f[k])}</p></div></div>`).join("")}${f.histo&&f.histo.length?`<div class="fhis"><b>Histología</b><ul>${[].concat(f.histo).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul></div>`:""}${f.rec?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}</article>`;
+  return `<article class="ficha"><div class="fk">Recap de teoría · ${esc(f.tema||"")}</div><h3>${esc(f.titulo)}</h3>${imH}${hyH}${secs.map(([k,t,ic])=>`<div class="fs"><span class="fi" aria-hidden="true">${ic}</span><div><b>${t}</b><p>${fmt(f[k])}</p></div></div>`).join("")}${f.histo&&f.histo.length?`<div class="fhis"><b>Histología</b><ul>${[].concat(f.histo).map(x=>`<li>${fmt(x)}</li>`).join("")}</ul></div>`:""}${f.rec?`<div class="frec"><b>Grábatelo</b><p>${fmt(f.rec)}</p></div>`:""}</article>`;
 }
 function lightbox(img){
   const ims=[...img.closest(".fimgs").querySelectorAll("img")];let i=ims.indexOf(img);const ret=document.activeElement;
@@ -1363,7 +1363,7 @@ function render(first){
   const s=st.stats[q.id];let fb="";
   const pv=S.prev&&S.prev[q.id]!=null?`<small>La vez anterior marcaste ${LL(S.prev[q.id])}${S.prev[q.id]===q.a?" (bien)":""}</small>`:"";
   const tt=S.rt&&S.rt[q.id]>=1000?` · ${Math.round(S.rt[q.id]/1000)} s`:"";
-  if(rv){const okk=a===q.a;fb=a==null?`<div class="verdict neu reveal"><span class="vi" aria-hidden="true">–</span><span>Sin responder · la clave es ${LL(q.a)}</span></div>`:okk?`<div class="verdict ok reveal"><span class="vi" aria-hidden="true">✓</span><span>Correcta${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>`:`<div class="verdict bad reveal"><span class="vi" aria-hidden="true">✕</span><span>Incorrecta · la clave es ${LL(q.a)}${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>${whyBox(q,a,LL)}`}
+  if(rv){const okk=a===q.a;fb=a==null?`<div class="verdict neu reveal"><span class="vi" aria-hidden="true">–</span><span>Sin responder · la respuesta es ${LL(q.a)}</span></div>`:okk?`<div class="verdict ok reveal"><span class="vi" aria-hidden="true">✓</span><span>Correcta${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>`:`<div class="verdict bad reveal"><span class="vi" aria-hidden="true">✕</span><span>No era esa · la respuesta es ${LL(q.a)}${s?`<small>Tu historial: ${s.ok} de ${s.n} aciertos${tt}</small>`:""}${pv}</span></div>${whyBox(q,a,LL)}`}
   else if(S.mode==="simulacro")fb=`<p class="note" style="text-align:left;margin-top:14px">${a!=null?"Puedes cambiar tu respuesta hasta terminar. Tócala otra vez para dejarla en blanco.":"Elige una opción. Verás la clave al terminar el simulacro."}</p>`;
   $("qfb").innerHTML=fb;$("qfb2").innerHTML=rv?fb:"";
   const note=st.notes[q.id]||"";$("notes").value=note;$("notDot").classList.toggle("hide",!note);
@@ -1605,7 +1605,7 @@ function clozeText(f){
   const c=cz[((r&&r.n)||0)%cz.length],t=String(f[c.k]);let i=0;
   const front=esc(t).replace(/\*\*(.+?)\*\*/g,(m,x)=>i++===c.i?`<span class="cz" aria-label="hueco">[ … ]</span>`:`<b>${x}</b>`).replace(/\n/g,"<br>");i=0;
   const back=esc(t).replace(/\*\*(.+?)\*\*/g,(m,x)=>i++===c.i?`<mark class="czok">${x}</mark>`:`<b>${x}</b>`).replace(/\n/g,"<br>");
-  return {front:`<p class="fcq">${front}</p>`,back:`<p class="fcq">${back}</p>${f.rec&&c.k!=="rec"?`<div class="frec"><b>Para recordar</b><p>${fmt(f.rec)}</p></div>`:""}`};
+  return {front:`<p class="fcq">${front}</p>`,back:`<p class="fcq">${back}</p>${f.rec&&c.k!=="rec"?`<div class="frec"><b>Grábatelo</b><p>${fmt(f.rec)}</p></div>`:""}`};
 }
 function fcRender(){
   const box=$("fcBox");if(!box||!FC)return;
