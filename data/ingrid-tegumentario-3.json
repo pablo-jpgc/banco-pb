@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "ing-201",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 1,
+  "tema": "Ingrid 🔥",
+  "sub": "Merkel vs Meissner",
+  "tipo": "Trampa",
+  "q": "¿Qué mecanorreceptor de la epidermis es de adaptación LENTA y detecta bordes y texturas sostenidas?",
+  "o": [
+   "Corpúsculo de Meissner",
+   "Corpúsculo de Pacini",
+   "Terminaciones nerviosas libres",
+   "Disco de Merkel"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "La trampa es confundir **Merkel con Meissner**: los dos son de tacto fino. La diferencia es la **adaptación**: Merkel es **lenta** (sigue sintiendo mientras sigues apoyando) y Meissner es **rápida** (solo avisa al empezar o al mover).",
+   "Para leer Braille hace falta Merkel: bordes y formas sostenidas. Meissner te avisa cuando algo se mueve en la yema."
+  ],
+  "why": [
+   "Se adapta rápido: detecta el tacto dinámico y la vibración de baja frecuencia.",
+   "Detecta presión profunda y vibración de alta frecuencia, y se adapta rápido.",
+   "Llevan dolor y temperatura, no la discriminación fina de texturas.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-202",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 1,
+  "tema": "Ingrid 🔥",
+  "sub": "Origen de las células de la epidermis",
+  "tipo": "Trampa",
+  "q": "Un estudiante afirma que TODAS las células de la epidermis derivan del ectodermo superficial. ¿Cuáles son las excepciones principales?",
+  "o": [
+   "Melanocitos (cresta neural) y células de Langerhans (médula ósea)",
+   "Melanocitos y queratinocitos",
+   "Células de Langerhans y queratinocitos",
+   "Solo los melanocitos"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "En la epidermis conviven células de **tres orígenes**: queratinocitos (ectodermo superficial), melanocitos (**cresta neural**) y Langerhans (**médula ósea**, mesodermo).",
+   "Si la pregunta dice «todas», ya sospecha: busca la excepción. Y no te quedes con una sola: son dos."
+  ],
+  "why": [
+   "",
+   "Los queratinocitos sí derivan del ectodermo superficial.",
+   "Los queratinocitos no son una excepción.",
+   "Las células de Langerhans también vienen de otro lado: la médula ósea."
+  ]
+ },
+ {
+  "id": "ing-203",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 1,
+  "tema": "Ingrid 🔥",
+  "sub": "Vitamina D: dónde se activa",
+  "tipo": "Trampa",
+  "q": "Una persona con enfermedad renal crónica avanzada tiene piel y hígado normales y recibe sol suficiente. ¿Qué paso de la vitamina D queda afectado?",
+  "o": [
+   "La conversión de 7-deshidrocolesterol a previtamina D3",
+   "La 1α-hidroxilación renal que da calcitriol",
+   "La 25-hidroxilación hepática",
+   "El transporte por la proteína fijadora de vitamina D"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "La piel **no fabrica la vitamina D activa**. Solo hace el primer paso con UVB. La forma activa (**calcitriol**) se completa en el **riñón**.",
+   "Secuencia: piel (UVB) → hígado (25-OH) → riñón (1α-OH). Si el riñón falla, el sol no te salva."
+  ],
+  "why": [
+   "Ocurre en la piel con UVB y aquí la piel está normal.",
+   "",
+   "El hígado está normal, así que este paso se conserva.",
+   "No es el paso que depende del riñón."
+  ]
+ },
+ {
+  "id": "ing-204",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 2,
+  "tema": "Ingrid 🔥",
+  "sub": "Fases del ciclo piloso",
+  "tipo": "Trampa",
+  "q": "¿Qué fase del ciclo del pelo es corta (unas 2-3 semanas) y se caracteriza por apoptosis y regresión del folículo inferior?",
+  "o": [
+   "Anágena",
+   "Telógena",
+   "Catágena",
+   "Exógena"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "Ojo con los nombres: **anágena crece**, **catágena regresa** (apoptosis), **telógena descansa** y **exógena** es la caída del pelo.",
+   "La catágena es cortísima y por eso casi nunca ves un folículo en ese momento."
+  ],
+  "why": [
+   "Es la fase de crecimiento y la más larga, de años.",
+   "Es la fase de reposo de unos 3 meses, no de regresión.",
+   "",
+   "Es la caída del tallo ya desprendido, no la regresión del folículo."
+  ]
+ },
+ {
+  "id": "ing-205",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 2,
+  "tema": "Ingrid 🔥",
+  "sub": "Alopecia areata",
+  "tipo": "Trampa",
+  "q": "Un paciente tiene placas de alopecia redondas y lisas, con pelos «en signo de exclamación» en los bordes y pequeños hoyuelos en las uñas. ¿Cuál es el mecanismo?",
+  "o": [
+   "Miniaturización del folículo por DHT",
+   "Infección por dermatofito del folículo",
+   "Destrucción cicatricial del bulge",
+   "Ataque autoinmune de linfocitos T al bulbo anágeno por pérdida del privilegio inmune"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "La areata es **no cicatricial** y autoinmune: los linfocitos T atacan el bulbo anágeno cuando se **cae el privilegio inmune**. Por eso el folículo sigue vivo y puede recuperarse.",
+   "Las pistas son los **pelos en signo de exclamación** y el **pitting ungueal**."
+  ],
+  "why": [
+   "Es la alopecia androgenética: pérdida patrón, sin placas lisas ni hoyuelos.",
+   "Sería una tiña, con descamación y pelos rotos.",
+   "Eso da alopecia cicatricial, donde el folículo no vuelve a crecer; en areata sí puede volver.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-206",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 2,
+  "tema": "Ingrid 🔥",
+  "sub": "Matriz ungueal",
+  "tipo": "Trampa",
+  "q": "¿Qué estructura de la uña produce la lámina ungueal, de modo que su daño deja una deformidad permanente?",
+  "o": [
+   "Lecho ungueal",
+   "Hiponiquio",
+   "Matriz ungueal",
+   "Eponiquio"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "La **matriz** es la fábrica de la uña. Si la dañas (trauma, cirugía, tumor), la lámina sale deforme o no sale.",
+   "La **lúnula** es la parte visible de la matriz. No la confundas con el lecho, que está debajo de la lámina ya formada."
+  ],
+  "why": [
+   "Aporta adhesión y algo de grosor, pero no origina la lámina.",
+   "Es el sello bajo el borde libre de la uña.",
+   "",
+   "Es la cutícula proximal que protege la matriz."
+  ]
+ },
+ {
+  "id": "ing-207",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 3,
+  "tema": "Ingrid 🔥",
+  "sub": "Tipo de secreción de las glándulas",
+  "tipo": "Trampa",
+  "q": "¿Qué tipo de secreción tiene la glándula sebácea?",
+  "o": [
+   "Holocrina: la célula completa se rompe y se convierte en sebo",
+   "Merocrina: exocitosis sin pérdida de la célula",
+   "Apocrina: se pierde solo el polo apical",
+   "Endocrina: se libera a la sangre"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "**Holocrina** viene de «todo»: la célula entera se desintegra y su contenido es el sebo. Es la única glándula cutánea que **muere para secretar**.",
+   "Ecrina = merocrina (exocitosis). Apocrina = pierde un pedazo de la célula."
+  ],
+  "why": [
+   "",
+   "Es la secreción de la glándula sudorípara ecrina.",
+   "Se atribuye a la mama y a parte de la glándula apocrina.",
+   "La sebácea vierte al folículo por un conducto, no a la sangre."
+  ]
+ },
+ {
+  "id": "ing-208",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 3,
+  "tema": "Ingrid 🔥",
+  "sub": "Comedón abierto",
+  "tipo": "Trampa",
+  "q": "¿A qué se debe el color negro del comedón abierto (punto negro)?",
+  "o": [
+   "Suciedad acumulada en la piel",
+   "Infección por Cutibacterium acnes",
+   "Oxidación de lípidos y melanina",
+   "Sangrado del folículo"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "El punto negro **no es suciedad**: el contenido del folículo está en contacto con el aire y se **oxida** (lípidos y melanina).",
+   "Comedón cerrado = punto blanco. Comedón abierto = punto negro. Los dos son lesiones **no inflamatorias**."
+  ],
+  "why": [
+   "Es el mito: no se limpia con más lavado.",
+   "La bacteria participa en la inflamación, no pigmenta el comedón.",
+   "",
+   "No hay sangre en un comedón no inflamatorio."
+  ]
+ },
+ {
+  "id": "ing-209",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 3,
+  "tema": "Ingrid 🔥",
+  "sub": "Hidradenitis supurativa",
+  "tipo": "Trampa",
+  "q": "¿Cuál es el evento primario de la hidradenitis supurativa?",
+  "o": [
+   "Oclusión folicular con ruptura del folículo e inflamación",
+   "Infección bacteriana de la glándula apocrina",
+   "Obstrucción del conducto ecrino por miliaria",
+   "Hiperplasia sebácea por andrógenos"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "El nombre engaña: «hidradenitis» suena a glándula sudorípara, pero la enfermedad empieza en el **folículo piloso** (oclusión → ruptura → inflamación).",
+   "Afecta axilas, ingles y submamario porque ahí hay muchos folículos con glándulas apocrinas, no porque la glándula sea la causa."
+  ],
+  "why": [
+   "",
+   "Es la creencia clásica, pero la bacteria es secundaria.",
+   "Eso es miliaria, un cuadro distinto y superficial.",
+   "Se asocia al acné, no a esta enfermedad."
+  ]
+ },
+ {
+  "id": "ing-210",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 4,
+  "tema": "Ingrid 🔥",
+  "sub": "Células de la inflamación en la herida",
+  "tipo": "Trampa",
+  "q": "En la fase inflamatoria de una herida, ¿qué célula predomina primero y cuál la reemplaza hacia los 3-4 días?",
+  "o": [
+   "Macrófagos primero; luego neutrófilos",
+   "Neutrófilos primero; luego macrófagos",
+   "Linfocitos primero; luego fibroblastos",
+   "Eosinófilos primero; luego neutrófilos"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "La secuencia es **neutrófilos (24-48 h) → macrófagos (día 3-4)**. Los macrófagos son los directores: limpian y liberan factores que reclutan fibroblastos.",
+   "Sin macrófagos la cicatrización se detiene: son más importantes que los neutrófilos para pasar a la fase proliferativa."
+  ],
+  "why": [
+   "Está al revés: los neutrófilos llegan antes.",
+   "",
+   "Los linfocitos no dominan la inflamación aguda de una herida.",
+   "Los eosinófilos no son la primera línea en cicatrización."
+  ]
+ },
+ {
+  "id": "ing-211",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 4,
+  "tema": "Ingrid 🔥",
+  "sub": "Tipos de colágeno en la cicatriz",
+  "tipo": "Trampa",
+  "q": "¿Qué tipo de colágeno predomina en el tejido de granulación temprano y cuál lo reemplaza en la remodelación?",
+  "o": [
+   "Colágeno I, reemplazado por colágeno III",
+   "Colágeno IV, reemplazado por colágeno I",
+   "Colágeno III, reemplazado por colágeno I",
+   "Colágeno II, reemplazado por colágeno III"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "Primero se pone colágeno **III** (rápido, flexible, débil). Después se cambia a **I** (más fuerte) en la remodelación.",
+   "Aun así, la cicatriz madura solo recupera cerca del 70-80 % de la fuerza de la piel sana."
+  ],
+  "why": [
+   "Está al revés: la piel adulta normal es sobre todo colágeno I.",
+   "El IV es de la membrana basal, no del tejido de granulación.",
+   "",
+   "El II es del cartílago hialino."
+  ]
+ },
+ {
+  "id": "ing-212",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 4,
+  "tema": "Ingrid 🔥",
+  "sub": "Profundidad de la quemadura",
+  "tipo": "Trampa",
+  "q": "Una quemadura con ampollas, base rosada, muy dolorosa y que palidece a la presión es de espesor:",
+  "o": [
+   "Epidérmico (1.º grado)",
+   "Dérmico profundo (2.º grado profundo)",
+   "Espesor total (3.º grado)",
+   "Dérmico superficial (2.º grado superficial)"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "El truco está en **ampollas + dolor + palidece**: la dermis superficial conserva buena irrigación y sensibilidad.",
+   "Cuanto más profunda, **menos dolor** (se destruyen los nervios) y **menos palidez** (se destruyen los capilares)."
+  ],
+  "why": [
+   "No forma ampollas: es solo eritema, como la quemadura solar.",
+   "Es más pálida, menos dolorosa y no palidece bien.",
+   "Es seca, blanca o carbonizada, dura e indolora.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-213",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 5,
+  "tema": "Ingrid 🔥",
+  "sub": "MC1R y tipo de melanina",
+  "tipo": "Trampa",
+  "q": "¿Qué gen explica el pelo rojo, la piel clara y la mayor proporción de feomelanina?",
+  "o": [
+   "Tirosinasa (TYR)",
+   "MC1R",
+   "MITF",
+   "KIT"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "**MC1R** decide qué melanina fabrica el melanocito: con variantes de pérdida de función sale más **feomelanina** (amarilla-roja) y menos **eumelanina** (marrón-negra, protectora).",
+   "Por eso los pelirrojos tienen **más riesgo de melanoma y cáncer de piel**."
+  ],
+  "why": [
+   "Su pérdida produce albinismo oculocutáneo tipo 1.",
+   "",
+   "Regula la transcripción melanocítica; su mutación se asocia a Waardenburg tipo 2.",
+   "Su mutación produce piebaldismo."
+  ]
+ },
+ {
+  "id": "ing-214",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 5,
+  "tema": "Ingrid 🔥",
+  "sub": "Melasma",
+  "tipo": "Trampa",
+  "q": "Una embarazada desarrolla manchas marrones simétricas en mejillas y frente que empeoran con el sol. ¿Qué diagnóstico es más probable?",
+  "o": [
+   "Vitíligo",
+   "Efélides",
+   "Léntigo solar",
+   "Melasma"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "El melasma se activa por **estrógenos y progesterona** (embarazo, anticonceptivos) más **luz solar**. Por eso se le llama la «máscara del embarazo».",
+   "La clave es **simétrica + cara + hormonas**. Una efélide es chica y no depende del embarazo."
+  ],
+  "why": [
+   "Da manchas blancas por ausencia de melanocitos, no marrones.",
+   "Son pecas pequeñas, no placas simétricas que aparecen en el embarazo.",
+   "Es una mancha circunscrita por daño solar crónico, no simétrica ni hormonal.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-215",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 6,
+  "tema": "Ingrid 🔥",
+  "sub": "Molusco contagioso",
+  "tipo": "Trampa",
+  "q": "Un niño de 5 años tiene pápulas pequeñas, lisas, perladas, con umbilicación central. ¿Qué agente las produce?",
+  "o": [
+   "Virus del papiloma humano",
+   "Herpes simple tipo 1",
+   "Poxvirus (virus del molusco contagioso)",
+   "Virus Coxsackie"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "Pápula **perlada con ombligo** = **molusco contagioso**, un poxvirus. Es **autolimitado** en niños sanos.",
+   "No lo mezcles con una verruga (VPH): la verruga es áspera y sin umbilicación."
+  ],
+  "why": [
+   "Da verrugas rugosas, sin el centro umbilicado.",
+   "Da vesículas agrupadas sobre base eritematosa.",
+   "",
+   "Da el síndrome mano-pie-boca, con lesiones distintas."
+  ]
+ },
+ {
+  "id": "ing-216",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 6,
+  "tema": "Ingrid 🔥",
+  "sub": "Latencia del herpes simple",
+  "tipo": "Trampa",
+  "q": "¿Dónde permanece latente el virus del herpes simple entre las recurrencias?",
+  "o": [
+   "En los queratinocitos basales",
+   "En las células de Langerhans",
+   "En neuronas de los ganglios sensitivos",
+   "En el folículo piloso"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "El herpes simple **sube por el nervio** y se esconde en el **ganglio sensitivo** (trigémino para el labial, sacro para el genital). De ahí baja cuando se reactiva.",
+   "Lo mismo ocurre con el zóster, que queda en el ganglio de la raíz dorsal."
+  ],
+  "why": [
+   "El virus infecta ahí, pero la latencia no es en la piel.",
+   "No son el reservorio de latencia.",
+   "",
+   "No es el sitio de latencia del herpes simple."
+  ]
+ },
+ {
+  "id": "ing-217",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 6,
+  "tema": "Ingrid 🔥",
+  "sub": "Varicela vs zóster",
+  "tipo": "Trampa",
+  "q": "¿Qué hallazgo es típico de la varicela y NO del herpes zóster?",
+  "o": [
+   "Dolor neurálgico intenso previo a las lesiones",
+   "Distribución dermatomal unilateral",
+   "Aparición en un paciente inmunosuprimido",
+   "Lesiones vesiculares en distintos estadios en todo el cuerpo"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "Varicela = infección **primaria generalizada** con lesiones en **distintos estadios** (mácula, pápula, vesícula, costra) a la vez.",
+   "Zóster = **reactivación** en un solo dermatoma. No te dejes llevar por «inmunosuprimido»: afecta a ambas."
+  ],
+  "why": [
+   "Es característico del zóster, no de la varicela.",
+   "Es la firma del zóster.",
+   "Puede pasar en ambas, no distingue.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-218",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 7,
+  "tema": "Ingrid 🔥",
+  "sub": "Toxina exfoliativa",
+  "tipo": "Trampa",
+  "q": "¿Qué molécula de adhesión rompe la toxina exfoliativa de Staphylococcus aureus en el impétigo ampolloso?",
+  "o": [
+   "Desmogleína 3",
+   "Desmogleína 1",
+   "BP180 (colágeno XVII)",
+   "Colágeno VII"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "Esta es una trampa de **mecanismo**: la toxina actúa como una proteasa que corta la **desmogleína 1**, igual que el pénfigo foliáceo, pero sin anticuerpos.",
+   "Por eso la ampolla es **subcórnea** y muy superficial."
+  ],
+  "why": [
+   "Es la diana del pénfigo vulgar y es suprabasal.",
+   "",
+   "Es la diana del penfigoide ampolloso en los hemidesmosomas.",
+   "Es la diana de la epidermólisis ampollosa adquirida."
+  ]
+ },
+ {
+  "id": "ing-219",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 7,
+  "tema": "Ingrid 🔥",
+  "sub": "Erisipela vs celulitis",
+  "tipo": "Trampa",
+  "q": "¿Qué hallazgo diferencia la erisipela de la celulitis?",
+  "o": [
+   "Compromiso del tejido subcutáneo con borde mal definido",
+   "Compromiso de la dermis superficial con borde elevado y bien delimitado",
+   "Compromiso de la fascia con necrosis",
+   "Ampollas intraepidérmicas con signo de Nikolsky"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "**Erisipela** = dermis superficial + linfáticos, borde **elevado y nítido**, típico por *S. pyogenes*. **Celulitis** = más profunda, borde **difuso**.",
+   "La pregunta pide el criterio de **profundidad**, no la bacteria."
+  ],
+  "why": [
+   "Es la celulitis.",
+   "",
+   "Es la fascitis necrotizante.",
+   "Es un cuadro ampollar autoinmune, no una infección por estreptococo."
+  ]
+ },
+ {
+  "id": "ing-220",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 7,
+  "tema": "Ingrid 🔥",
+  "sub": "Pitiriasis versicolor",
+  "tipo": "Trampa",
+  "q": "Una joven tiene máculas hipocrómicas finamente descamativas en el tronco, y el KOH muestra «espagueti con albóndigas». ¿Qué agente las produce?",
+  "o": [
+   "Trichophyton rubrum",
+   "Candida albicans",
+   "Malassezia",
+   "Microsporum canis"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "**Espagueti** (hifas) **y albóndigas** (levaduras) = **Malassezia**. La hipopigmentación se debe a ácido azelaico, que inhibe la tirosinasa.",
+   "No pica mucho y se ve más con calor y sudor."
+  ],
+  "why": [
+   "Da tiñas de piel y uñas, con hifas pero sin ese patrón.",
+   "Da levaduras con pseudohifas, no ese aspecto.",
+   "",
+   "Produce tiña del cuero cabelludo en niños, sobre todo."
+  ]
+ },
+ {
+  "id": "ing-221",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 9,
+  "tema": "Ingrid 🔥",
+  "sub": "Psoriasis: estrato granuloso",
+  "tipo": "Trampa",
+  "q": "¿Qué estrato epidérmico falta típicamente en la psoriasis en placa?",
+  "o": [
+   "Estrato granuloso",
+   "Estrato basal",
+   "Estrato espinoso",
+   "Estrato córneo"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "En psoriasis la epidermis se recambia tan rápido que **no alcanza a formar el granuloso**. El córneo queda con núcleos retenidos (**paraqueratosis**).",
+   "Recuerda el trío: **paraqueratosis + sin granuloso + acantosis con crestas largas**."
+  ],
+  "why": [
+   "",
+   "Está presente y con muchas mitosis.",
+   "Está engrosado (acantosis).",
+   "Está presente, grueso y con paraqueratosis."
+  ]
+ },
+ {
+  "id": "ing-222",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 9,
+  "tema": "Ingrid 🔥",
+  "sub": "Signo de Auspitz",
+  "tipo": "Trampa",
+  "q": "Al raspar una placa de psoriasis, primero sale una descamación plateada y luego puntos sangrantes. ¿Por qué sangra?",
+  "o": [
+   "Por ruptura de la membrana basal",
+   "Papilas dérmicas elongadas con capilares dilatados bajo una epidermis suprapapilar adelgazada",
+   "Por una úlcera por pérdida del córneo",
+   "Por una vasculitis leucocitoclástica"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "Auspitz = **capilares tortuosos y superficiales** dentro de **papilas muy alargadas**, cubiertos por solo unas capas de epidermis.",
+   "Al quitar la escama se abren y salen **puntos sangrantes**."
+  ],
+  "why": [
+   "Esta no se rompe en psoriasis.",
+   "",
+   "No es una úlcera: el sangrado sale por los capilares de las papilas.",
+   "No es el mecanismo de este signo."
+  ]
+ },
+ {
+  "id": "ing-223",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 9,
+  "tema": "Ingrid 🔥",
+  "sub": "Pitiriasis rosada",
+  "tipo": "Trampa",
+  "q": "Una joven tiene una placa ovalada escamosa de 3 cm en el tronco y, una semana después, múltiples lesiones pequeñas en «árbol de Navidad». ¿Cómo se llama la lesión inicial?",
+  "o": [
+   "Chancro sifilítico",
+   "Mancha café con leche",
+   "Placa heráldica",
+   "Pápula de Gottron"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "**Placa heráldica** + brote a los 7-14 días siguiendo las **líneas de Langer** = pitiriasis rosada.",
+   "Se parece a la sífilis secundaria, por eso en casos dudosos se pide VDRL."
+  ],
+  "why": [
+   "Es una úlcera indolora genital, no una placa escamosa.",
+   "Es una mácula pigmentada congénita, sin descamación.",
+   "",
+   "Es un signo de dermatomiositis sobre las articulaciones."
+  ]
+ },
+ {
+  "id": "ing-224",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 10,
+  "tema": "Ingrid 🔥",
+  "sub": "Dermatitis seborreica del lactante",
+  "tipo": "Trampa",
+  "q": "Un lactante de 2 meses tiene escamas grasosas amarillentas en el cuero cabelludo sin prurito. ¿Qué diagnóstico es más probable?",
+  "o": [
+   "Dermatitis atópica",
+   "Psoriasis",
+   "Tiña capitis",
+   "Dermatitis seborreica (costra láctea)"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "**Escama grasosa + sin picazón + lactante pequeño** = seborreica. Se ve donde hay muchas sebáceas y se asocia a *Malassezia*.",
+   "La atópica **pica muchísimo** y respeta las zonas de pañal."
+  ],
+  "why": [
+   "Da prurito intenso y empieza más tarde, sobre todo en mejillas.",
+   "Da placas eritematosas bien delimitadas con escama plateada.",
+   "Da alopecia con pelos rotos, rara a esta edad.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-225",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 10,
+  "tema": "Ingrid 🔥",
+  "sub": "Citocinas de la atopia",
+  "tipo": "Trampa",
+  "q": "En la dermatitis atópica, ¿qué citocinas Th2 se relacionan con el prurito y con IgE elevada?",
+  "o": [
+   "IFN-γ e IL-12",
+   "IL-17 e IL-23",
+   "IL-4 e IL-13",
+   "IL-1 e IL-6"
+  ],
+  "a": 2,
+  "pepa": [],
+  "exp": [
+   "La atopia es **Th2**: **IL-4 e IL-13** (cambio a IgE) e **IL-31** (prurito). Por eso se usan anticuerpos contra IL-4/IL-13.",
+   "Si lees «IL-17/23», es **psoriasis**."
+  ],
+  "why": [
+   "Son de la vía Th1, que domina en la fase crónica.",
+   "Son el eje clave de la psoriasis.",
+   "",
+   "Son inflamatorias generales, no específicas de Th2."
+  ]
+ },
+ {
+  "id": "ing-226",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 11,
+  "tema": "Ingrid 🔥",
+  "sub": "Epidermólisis ampollosa",
+  "tipo": "Trampa",
+  "q": "¿Qué proteína es la diana en la epidermólisis ampollosa adquirida y en la distrófica hereditaria?",
+  "o": [
+   "Colágeno XVII (BP180)",
+   "Laminina 332",
+   "Queratinas 5 y 14",
+   "Colágeno VII (fibrillas de anclaje)"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "La ampolla depende de **dónde** esté la falla: **K5/K14** (simple, intraepidérmica), **laminina 332** (juntural) y **colágeno VII** (distrófica, bajo la lámina densa).",
+   "El colágeno VII forma las **fibrillas de anclaje** que fijan la membrana basal a la dermis."
+  ],
+  "why": [
+   "Es la diana del penfigoide ampolloso.",
+   "Se afecta en la epidermólisis ampollosa juntural.",
+   "Se afectan en la epidermólisis ampollosa simple.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-227",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 11,
+  "tema": "Ingrid 🔥",
+  "sub": "Pénfigo foliáceo",
+  "tipo": "Trampa",
+  "q": "¿A qué nivel se forma la ampolla del pénfigo foliáceo?",
+  "o": [
+   "Subcórneo, a nivel del granuloso",
+   "Suprabasal",
+   "Subepidérmico",
+   "Basal, sobre la membrana basal"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "**Foliáceo = Dsg1 = alto (granuloso)** y sin mucosas. **Vulgar = Dsg3 = bajo (suprabasal)** y con mucosas.",
+   "Cuanto más superficial la ampolla, **menos duran**: se rompe rápido y queda una erosión con costra."
+  ],
+  "why": [
+   "",
+   "Es el nivel del pénfigo vulgar.",
+   "Es el de los penfigoides y la epidermólisis ampollosa.",
+   "No es un nivel típico de pénfigo."
+  ]
+ },
+ {
+  "id": "ing-228",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 11,
+  "tema": "Ingrid 🔥",
+  "sub": "IFD del penfigoide",
+  "tipo": "Trampa",
+  "q": "Un anciano tiene ampollas tensas y pruriginosas, con mucosas respetadas. ¿Qué hallazgo esperas en la inmunofluorescencia directa?",
+  "o": [
+   "Depósito intercelular de IgG en «panal de abeja»",
+   "Depósitos granulares de IgA en las papilas dérmicas",
+   "Depósitos granulares de IgM en la unión dermoepidérmica",
+   "Depósito lineal de IgG y C3 en la membrana basal"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "**Ampolla tensa en anciano con picazón** = **penfigoide ampolloso**: anticuerpos contra **BP180/BP230** en el hemidesmosoma → banda **lineal** en la membrana basal.",
+   "**Panal de abeja = pénfigo. Lineal = penfigoide. Granular = dermatitis herpetiforme.**"
+  ],
+  "why": [
+   "Es el patrón de los pénfigos.",
+   "Es la dermatitis herpetiforme.",
+   "No es el patrón del penfigoide ampolloso.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-229",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 12,
+  "tema": "Ingrid 🔥",
+  "sub": "Queratosis seborreica",
+  "tipo": "Trampa",
+  "q": "Una lesión pigmentada «pegada como una galleta» muestra en la biopsia pseudoquistes córneos y acantosis. ¿Qué es?",
+  "o": [
+   "Queratosis seborreica",
+   "Nevo compuesto",
+   "Melanoma de extensión superficial",
+   "Léntigo solar"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "Lo clave de la **queratosis seborreica** es que es una lesión **epidérmica benigna**, con aspecto **adherido** y **pseudoquistes córneos**.",
+   "No es premaligna y no hace falta tratarla salvo que moleste o dé dudas."
+  ],
+  "why": [
+   "",
+   "Tiene nidos de células névicas, no pseudoquistes córneos.",
+   "Tiene atipia celular y diseminación pagetoide.",
+   "Es una mácula plana sin quistes córneos."
+  ]
+ },
+ {
+  "id": "ing-230",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 13,
+  "tema": "Ingrid 🔥",
+  "sub": "Melanoma nodular",
+  "tipo": "Trampa",
+  "q": "¿Qué subtipo de melanoma tiene fase de crecimiento vertical desde el inicio y peor pronóstico?",
+  "o": [
+   "Melanoma de extensión superficial",
+   "Melanoma nodular",
+   "Lentigo maligno",
+   "Melanoma in situ"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "El **nodular** salta la fase de crecimiento radial: **invade en profundidad desde el principio** y suele tener Breslow alto al diagnóstico.",
+   "Superficial = el más común. Nodular = el más agresivo."
+  ],
+  "why": [
+   "Es el más frecuente y tiene una fase radial larga antes de invadir.",
+   "",
+   "Crece lento, sobre todo en la cara de ancianos.",
+   "No invade la dermis, por lo que su pronóstico es excelente."
+  ]
+ },
+ {
+  "id": "ing-231",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 13,
+  "tema": "Ingrid 🔥",
+  "sub": "TP53 en CEC",
+  "tipo": "Trampa",
+  "q": "¿Qué gen supresor, dañado por los dímeros de pirimidina de UVB, está mutado en la mayoría de las queratosis actínicas y carcinomas espinocelulares?",
+  "o": [
+   "PTCH1",
+   "TP53",
+   "BRAF V600E",
+   "KIT"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "**UVB → dímeros de pirimidina → mutación de TP53** en queratinocitos. Esa es la base de la queratosis actínica y del CEC.",
+   "Basocelular = **PTCH1**. CEC = **TP53**. Melanoma = **BRAF**."
+  ],
+  "why": [
+   "Es el gen del carcinoma basocelular (vía Hedgehog).",
+   "",
+   "Es frecuente en nevos y melanomas, no en CEC.",
+   "Se asocia a melanomas acrales y de mucosas."
+  ]
+ },
+ {
+  "id": "ing-232",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 14,
+  "tema": "Ingrid 🔥",
+  "sub": "DRESS",
+  "tipo": "Trampa",
+  "q": "Una paciente que inició alopurinol hace 4 semanas tiene fiebre, exantema extenso, eosinofilia y hepatitis. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "DRESS",
+   "Síndrome de Stevens-Johnson",
+   "Urticaria aguda",
+   "Eritema multiforme"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "**DRESS** = *Drug Reaction with Eosinophilia and Systemic Symptoms*. Aparece **2-8 semanas** después del fármaco (alopurinol, anticonvulsivantes, sulfas).",
+   "Si la reacción es **tardía + eosinofilia + órgano comprometido**, piensa en DRESS, no en SSJ."
+  ],
+  "why": [
+   "",
+   "Da desprendimiento epidérmico y mucositis, sin eosinofilia marcada ni hepatitis típica.",
+   "Da habones fugaces, no fiebre ni hepatitis.",
+   "Da lesiones en diana, con causa infecciosa habitual."
+  ]
+ },
+ {
+  "id": "ing-233",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 14,
+  "tema": "Ingrid 🔥",
+  "sub": "Fascitis necrotizante",
+  "tipo": "Trampa",
+  "q": "Un paciente con «celulitis» tiene dolor desproporcionado a los hallazgos, ampollas hemorrágicas y crepitación. ¿Cuál es la conducta inicial?",
+  "o": [
+   "Desbridamiento quirúrgico urgente más antibióticos de amplio espectro",
+   "Antibiótico oral y observación en casa",
+   "Biopsia y esperar el resultado",
+   "Curaciones húmedas y analgesia"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "**Dolor desproporcionado** es la alarma: la infección está por debajo de la piel, en la fascia. La piel puede verse casi normal al inicio.",
+   "Es una **emergencia quirúrgica**: no se espera a la confirmación."
+  ],
+  "why": [
+   "",
+   "Es muy peligroso: la mortalidad aumenta con cada hora de retraso.",
+   "El diagnóstico es clínico y no se debe esperar.",
+   "No trata la infección profunda."
+  ]
+ },
+ {
+  "id": "ing-234",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 15,
+  "tema": "Ingrid 🔥",
+  "sub": "Dermopatía tiroidea",
+  "tipo": "Trampa",
+  "q": "Una paciente con enfermedad de Graves tiene placas induradas en «cáscara de naranja» en la cara anterior de las piernas. ¿Qué las produce?",
+  "o": [
+   "Edema por insuficiencia cardíaca",
+   "Depósito de amiloide",
+   "Infiltración por linfocitos T CD8",
+   "Depósito de glicosaminoglicanos por estimulación de fibroblastos con anticuerpos anti-TSHR"
+  ],
+  "a": 3,
+  "pepa": [],
+  "exp": [
+   "El **mixedema pretibial** es de Graves, aunque se llame «mixedema». Los anticuerpos **anti-TSHR** estimulan fibroblastos que depositan **glicosaminoglicanos**.",
+   "Aparece en la cara **anterior** de las piernas y puede coexistir con la oftalmopatía."
+  ],
+  "why": [
+   "No explica placas induradas ni la relación con Graves.",
+   "No es el mecanismo del mixedema pretibial.",
+   "No es el mecanismo principal de este hallazgo.",
+   ""
+  ]
+ },
+ {
+  "id": "ing-235",
+  "trampa": true,
+  "dif": 2,
+  "sis": "tegumentario",
+  "sem": 15,
+  "tema": "Ingrid 🔥",
+  "sub": "Estrías del Cushing",
+  "tipo": "Trampa",
+  "q": "¿Qué hallazgo distingue las estrías del síndrome de Cushing de las del embarazo?",
+  "o": [
+   "Color blanco nacarado desde el inicio",
+   "Color violáceo y ancho mayor de 1 cm",
+   "Localización solo en el abdomen",
+   "Aparición solo en jóvenes"
+  ],
+  "a": 1,
+  "pepa": [],
+  "exp": [
+   "Cushing = exceso de cortisol → **adelgazamiento de la piel y del colágeno**: estrías **violáceas y anchas (>1 cm)** en abdomen, axilas y muslos.",
+   "Las del embarazo suelen ser más finas y rosadas."
+  ],
+  "why": [
+   "Es el aspecto de las estrías antiguas.",
+   "",
+   "Pueden aparecer en otras zonas.",
+   "No distingue."
+  ]
+ },
+ {
+  "id": "ing-236",
+  "trampa": true,
+  "dif": 3,
+  "sis": "tegumentario",
+  "sem": 15,
+  "tema": "Ingrid 🔥",
+  "sub": "Eritema malar del LES",
+  "tipo": "Trampa",
+  "q": "¿Qué dato diferencia el eritema malar del lupus de la rosácea?",
+  "o": [
+   "Respeta los pliegues nasolabiales y no tiene pústulas",
+   "Incluye pápulas y pústulas",
+   "Empeora con alcohol y calor",
+   "Es siempre pruriginoso"
+  ],
+  "a": 0,
+  "pepa": [],
+  "exp": [
+   "El **eritema en alas de mariposa** del LES **respeta los pliegues nasolabiales** y no tiene pústulas. Es fotosensible.",
+   "La rosácea afecta toda la zona central con **pústulas y telangiectasias**."
+  ],
+  "why": [
+   "",
+   "Eso es la rosácea.",
+   "Es el patrón de la rosácea.",
+   "No distingue y no es un dato típico."
+  ]
+ }
+]
