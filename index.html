@@ -2013,9 +2013,11 @@ applyTheme();
       const {data:row,error}=await sb.from("progreso").select("data,updated_at").eq("user_id",uid).maybeSingle();
       if(error){if(/relation|does not exist|42P01|PGRST205/i.test(error.message||error.code||""))bad=true;throw error}
       let changed=false;
-      if(row&&!force&&row.updated_at!==m.at){
+      /* se compara el instante, no el texto: Supabase devuelve "+00:00" y aquí se guarda "Z" */
+      if(row&&!force&&Date.parse(row.updated_at)!==Date.parse(m.at||0)){
         const other=m.uid&&m.uid!==uid;           /* otra cuenta en este navegador: no mezclar */
-        applyRemote(row.data,!!other);changed=true}
+        const before=JSON.stringify(st);
+        applyRemote(row.data,!!other);changed=other||before!==JSON.stringify(st)}
       const body=snap(),now=new Date().toISOString();
       const up=await sb.from("progreso").upsert({user_id:uid,data:body,updated_at:now},{onConflict:"user_id"});
       if(up.error)throw up.error;
