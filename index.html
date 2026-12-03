@@ -153,6 +153,29 @@ body.qmode .main{margin-left:0}
 #vCurso.ent>*:first-child{animation-name:chero;animation-duration:.75s}
 @keyframes cin{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
 @keyframes chero{0%{opacity:0;transform:translateY(14px) scale(.94);filter:brightness(1.5) saturate(1.3)}60%{filter:brightness(1.12)}100%{opacity:1;transform:none;filter:none}}
+
+#vCurso.quiet .stag>*{animation:none}
+.tcard{transition:box-shadow .3s var(--ease),transform .22s var(--ease)}
+.tcard.selpop{animation:selpop .5s cubic-bezier(.34,1.56,.64,1)}
+.tcard.selout{animation:selout .3s var(--ease)}
+.tcard.selpop .wsel{animation:wselpop .45s cubic-bezier(.34,1.56,.64,1)}
+@keyframes selpop{0%{transform:scale(.985);box-shadow:0 0 0 0 var(--c)}55%{transform:scale(1.012);box-shadow:0 0 0 5px var(--c),0 12px 34px -10px var(--c)}100%{transform:none;box-shadow:0 0 0 3px var(--c)}}
+@keyframes selout{0%{box-shadow:0 0 0 3px var(--c)}100%{box-shadow:0 0 0 0 transparent}}
+@keyframes wselpop{0%{transform:scale(.88)}100%{transform:none}}
+
+@media (min-width:1024px){
+.main{margin-left:0}.page{padding-top:76px}
+.side{transform:translateX(-102%);transition:transform .38s cubic-bezier(.16,1,.3,1);box-shadow:none;padding-top:72px;visibility:hidden;transition:transform .38s cubic-bezier(.16,1,.3,1),visibility 0s .38s}
+.side .brandrow{display:none}
+body.sideopen .side{transform:none;visibility:visible;box-shadow:24px 0 60px -20px #000a;transition:transform .38s cubic-bezier(.16,1,.3,1)}
+.sidefab{position:fixed;top:14px;left:16px;z-index:12;display:flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 78%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--text,inherit);font:inherit;font-weight:800;font-size:17px;letter-spacing:-.02em;cursor:pointer;transition:transform .2s var(--ease),background .2s}
+.sidefab:hover{transform:translateY(-1px)}.sidefab:active{transform:scale(.97)}
+.sidefab .logo{width:34px;height:34px}
+.sidescrim{position:fixed;inset:0;z-index:7;background:#0006;opacity:0;pointer-events:none;transition:opacity .3s}
+body.sideopen .sidescrim{opacity:1;pointer-events:auto}
+body.qmode .sidefab,body.qmode .sidescrim{display:none}
+}
+@media (max-width:1023px){.sidefab,.sidescrim{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 /* ---------- inicio ---------- */
@@ -691,6 +714,8 @@ html.nite{caret-color:#f5d26b;scrollbar-color:#2a2d44 transparent}
 <canvas id="sky" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Saltar al contenido</a>
 
+<button class="sidefab" id="sideFab" aria-label="Abrir menú" aria-expanded="false"><div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="12,2.6 14.7,8.6 21.2,9.2 16.3,13.5 17.8,19.9 12,16.5 6.2,19.9 7.7,13.5 2.8,9.2 9.3,8.6" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><span>Stellar</span></button><div class="sidescrim" id="sideScrim"></div>
+
 <nav class="side" id="side" aria-label="Navegación principal">
   <div class="brandrow"><div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="12,2.6 14.7,8.6 21.2,9.2 16.3,13.5 17.8,19.9 12,16.5 6.2,19.9 7.7,13.5 2.8,9.2 9.3,8.6" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><span class="brand">Stellar</span><div class="grow"></div><span class="streak" id="streakS"></span></div>
   <div id="sideNav"></div>
@@ -1021,7 +1046,7 @@ window.addEventListener("popstate",e=>{
   if(s.v==="curso"&&s.course&&courses().includes(s.course)){if(view.course!==s.course){view.ctab="tema";view.teoT=null}view.course=s.course;curso()}else home();
 });
 function goHome(){push({v:"home"});home()}
-function enterCourse(){const v=$("vCurso");v.classList.remove("ent");void v.offsetWidth;v.classList.add("ent");clearTimeout(enterCourse.t);enterCourse.t=setTimeout(()=>v.classList.remove("ent"),1400)}
+function enterCourse(){const v=$("vCurso");v.classList.remove("quiet");v.classList.remove("ent");void v.offsetWidth;v.classList.add("ent");clearTimeout(enterCourse.t);enterCourse.t=setTimeout(()=>v.classList.remove("ent"),1400)}
 function openCourse(s){view.course=s;view.ctab="tema";view.teoT=null;mq.sel="all";mq.key="";mq.mode="aprende";push({v:"curso",course:s});curso();enterCourse()}
 
 let curV=null,curK=null;
@@ -1431,7 +1456,7 @@ function bindCurso(s){
     v.querySelector("#segF").onclick=e=>{const b=e.target.closest("button");if(b){view.tfilt=b.dataset.k;curso()}};
     v.querySelectorAll(".exsel").forEach(sl=>sl.onchange=()=>{const t=gs[+sl.dataset.g][0];st.temaEx[s]=st.temaEx[s]||{};if(sl.value)st.temaEx[s][t]=sl.value;else delete st.temaEx[s][t];save();toast(sl.value?`${t} → ${sl.value==="parcial"?"Parcial":"Final"}`:`${t}: sin examen`);curso()});
     const rg=v.querySelector("#rondaGo");if(rg)rg.onclick=()=>{const sel=gs.filter(g=>WS().has(g[0]));if(sel.length){const ids=shuffle(sel.flatMap(g=>g[1]).filter(tfOk).map(q=>q.id));if(ids.length)start(ids,"practica",sel.map(g=>g[2]?"S"+g[2]:g[0]).join(" + "),s);return}const ids=smart(qsOf(s).filter(tfOk));if(ids.length)start(ids,"practica",(view.exf==="todo"?"Todo ":EXN[view.exf]+" · ")+shortOf(s),s)};
-    v.querySelectorAll("[data-ws]").forEach(c=>{c.onclick=e=>e.stopPropagation();c.onchange=()=>{const w=WS();if(c.checked)w.add(c.dataset.ws);else w.delete(c.dataset.ws);curso()}});
+    v.querySelectorAll("[data-ws]").forEach(c=>{c.onclick=e=>e.stopPropagation();c.onchange=()=>{const w=WS();if(c.checked)w.add(c.dataset.ws);else w.delete(c.dataset.ws);const y=scrollY,k=c.dataset.ws;$("vCurso").classList.add("quiet");curso();scrollTo(0,y);const n=[...$("vCurso").querySelectorAll("[data-ws]")].find(x=>x.dataset.ws===k);if(n){const t=n.closest(".tcard");if(t){t.classList.remove("selpop","selout");void t.offsetWidth;t.classList.add(n.checked?"selpop":"selout")}}}});
     const wc=v.querySelector("#wsClr");if(wc)wc.onclick=()=>{WS().clear();curso()};
     v.querySelectorAll(".tmain[data-g]").forEach(b=>b.onclick=()=>{
       const [t,qs]=gs[+b.dataset.g];
@@ -1993,5 +2018,6 @@ dataReady.then(()=>{
 });
 }
 </script>
+<script>(function(){const b=document.body,f=document.getElementById("sideFab"),sd=document.getElementById("side");function set(o){b.classList.toggle("sideopen",o);f.setAttribute("aria-expanded",o)}f.onclick=()=>set(!b.classList.contains("sideopen"));document.getElementById("sideScrim").onclick=()=>set(false);sd.addEventListener("click",e=>{if(e.target.closest(".navit,#sideNav a,#sideNav button"))setTimeout(()=>set(false),120)});addEventListener("keydown",e=>{if(e.key==="Escape")set(false)})})()</script>
 </body>
 </html>
