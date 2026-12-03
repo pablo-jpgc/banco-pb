@@ -652,6 +652,19 @@ textarea:focus,.inp:focus{box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 2
 ::selection{background:var(--accent);color:var(--accentInk)}
 html.nite{scrollbar-color:var(--line2) transparent}
 @media(prefers-reduced-motion:reduce){#sky{display:none!important}.navit:hover,.opt:hover,.btn:hover,.ccard:hover,.tcard:hover{transform:none}}
+
+/* Stellar noche · maquetas */
+.stage{border:1px solid var(--line);box-shadow:inset 0 0 40px rgb(0 0 0/.35)}
+html.nite .stage{background:radial-gradient(120% 90% at 50% 0%,#14172a,#07080d)}
+.zoom button{background:rgb(21 23 34/.82);color:#f5d26b;border:1px solid rgb(245 210 107/.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .15s var(--ease),background .15s,border-color .15s}
+.zoom button:hover{background:rgb(245 210 107/.16);border-color:#f5d26b}.zoom button:active{transform:scale(.94)}
+.zlbl{background:rgb(21 23 34/.82);border:1px solid rgb(245 210 107/.3);color:#f5d26b}
+.mk{border-color:#fff8dc;box-shadow:0 0 0 3px rgb(245 197 24/.25),0 2px 10px rgb(0 0 0/.6)}
+.mqbar .th{transition:border-color .15s,background .15s,transform .15s var(--ease)}
+.mqbar .th:hover{transform:translateY(-1px);border-color:rgb(245 210 107/.55)}
+.mqbar .th[aria-pressed=true]{border-color:#f5d26b;box-shadow:inset 0 0 0 1px #f5d26b,0 0 18px rgb(245 210 107/.18)}
+.mqbar .th img{background:#0b0c0e}
+html.nite .mqpanel .fb{border:1px solid currentColor}
 </style>
 </head>
 <body>
