@@ -982,7 +982,7 @@ function curso(){
     <div class="hchips"><span class="hchip"><b>${p.done}</b>/ ${p.n} respondidas</span><span class="hchip"><b>${a==null?"—":a+"%"}</b> precisión</span><span class="hchip"><b>${p.dom}</b> dominadas</span>${nErr?`<span class="hchip"><b>${nErr}</b> ${plural(nErr,"error","errores")}</span>`:""}${exP.map(x=>`<span class="hchip">${x.k==="parcial"?"Parcial":"Final"} <b>${x.n?Math.round(x.done/x.n*100):0}%</b></span>`).join("")}</div>
     <div class="hbar" aria-hidden="true"><i style="width:${p.n?p.done/p.n*100:0}%"></i></div></div>
     <div class="hring">${ring(p.n?p.dom/p.n:0,"ring",42)}<div class="lbl">${p.n?Math.round(p.dom/p.n*100):0}% dominado</div></div></section>
-  ${c&&view.ctab==="tema"?`<button class="contcard" id="cont"><span class="grow"><small>Sigue tu órbita</small><b>${esc(c.label)}</b><small>${c.i+1} de ${c.ids.length}</small></span><span class="go2" aria-hidden="true">→</span></button>`:""}
+  ${c&&view.ctab==="tema"?`<button class="contcard" id="cont"><span class="grow"><small>Sigue tu plan</small><b>${esc(c.label)}</b><small>${c.i+1} de ${c.ids.length}</small></span><span class="go2" aria-hidden="true">→</span></button>`:""}
   <div class="ctabs" role="tablist" aria-label="Secciones del curso">${TABS.map(([k,t])=>`<button data-t="${k}" role="tab" id="tab-${k}" aria-selected="${view.ctab===k}" tabindex="${view.ctab===k?0:-1}">${ICON[k]||""}${t}${k==="err"&&nErr?`<span class="cnt">${nErr}</span>`:""}</button>`).join("")}</div>
   <div role="tabpanel" aria-labelledby="tab-${view.ctab}" class="reveal">${body}</div>`;
   const tl=$("vCurso").querySelector(".ctabs");
