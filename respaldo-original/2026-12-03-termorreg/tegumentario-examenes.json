@@ -1,0 +1,5987 @@
+[
+ {
+  "id": "tg-x0002",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Queratinización",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2021-1",
+   "Parcial 2023-2",
+   "Parcial 2025-0"
+  ],
+  "q": "El proceso de diferenciación de los queratinocitos se caracteriza por:",
+  "o": [
+   "El cambio en la forma y tamaño de estas células",
+   "El incremento del pH en el estrato córneo",
+   "La presencia de uniones estrechas a partir del estrato espinoso",
+   "La formación de la barrera de permeabilidad en el estrato granuloso"
+  ],
+  "a": 0,
+  "pepa": [
+   "Diferenciar = **cambiar de forma**: cúbico en basal → poligonal en espinoso → aplanado en granuloso → escama anucleada en córneo",
+   "El pH del córneo **baja** (manto ácido ≈ 5)"
+  ],
+  "exp": [
+   "Al subir, el queratinocito pasa de cilíndrico/cúbico a poligonal, luego aplanado y al final pierde núcleo: el cambio de forma y tamaño es lo que define la diferenciación (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "Es al revés: el pH baja hacia la superficie (manto ácido).",
+   "Las uniones estrechas están en el estrato granuloso, no desde el espinoso.",
+   "Los cuerpos lamelares se forman en el granuloso, pero la barrera funcional queda en el córneo; la profe lo usa de distractor."
+  ]
+ },
+ {
+  "id": "tg-x0003",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Fases",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-0",
+   "Parcial 2025-1"
+  ],
+  "q": "Un paciente con deficiencia de vitamina C de larga evolución es operado para retirarle un tumor cutáneo benigno. La herida cicatrizó muy lentamente el mes siguiente. ¿Qué aspecto de la cicatrización es más probable que esté fallando?",
+  "o": [
+   "Síntesis de colágeno",
+   "Contracción miofibroblástica",
+   "Acción de las metaloproteinasas",
+   "Formación del coágulo plaquetario"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Vitamina C = cofactor de la prolil y lisil hidroxilasa** → colágeno débil (escorbuto)",
+   "Otros que retrasan: corticoides (inflamación), diabetes, déficit de zinc"
+  ],
+  "exp": [
+   "Sin vitamina C no se hidroxilan prolina y lisina, el colágeno no forma triple hélice estable y la herida no gana fuerza."
+  ],
+  "why": [
+   "",
+   "La contracción depende de miofibroblastos, no de la vitamina C.",
+   "Las MMP remodelan; no necesitan vitamina C.",
+   "La hemostasia depende de plaquetas y coagulación, no del ascorbato."
+  ]
+ },
+ {
+  "id": "tg-x0004",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Pérdida de calor",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2021-1",
+   "Parcial 2023-2"
+  ],
+  "q": "Caminas por una ciudad a 35 °C y sudas profusamente: tu piel está húmeda, pegajosa y muy caliente. ¿Qué puedes afirmar de la humedad atmosférica?",
+  "o": [
+   "Debe estar muy elevada, de modo que impide la evaporación del sudor",
+   "Debe ser muy baja, porque la evaporación funciona bien",
+   "No importa; el problema es solo la temperatura ambiental",
+   "Debe ser muy elevada porque impide que las glándulas sudoríparas funcionen"
+  ],
+  "a": 0,
+  "pepa": [
+   "Con el ambiente ≥ temperatura corporal, **la evaporación es la única vía** de perder calor",
+   "**Humedad alta = el sudor no se evapora** → piel mojada y caliente"
+  ],
+  "exp": [
+   "Sudor que se queda en la piel = no se evapora. Eso pasa cuando el aire ya está saturado de vapor (humedad alta)."
+  ],
+  "why": [
+   "",
+   "Si la humedad fuera baja, el sudor se evaporaría y la piel estaría seca y fresca.",
+   "Con 35 °C la humedad es justo lo que decide si puedes perder calor.",
+   "Las glándulas sí funcionan (estás sudando); lo que falla es la evaporación."
+  ]
+ },
+ {
+  "id": "tg-x0005",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Sebáceas",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2021-1",
+   "Parcial 2023-2"
+  ],
+  "q": "La capacidad bacteriostática y fungistática de la piel depende principalmente de:",
+  "o": [
+   "La secreción de las glándulas sudoríparas apocrinas",
+   "La secreción de las glándulas sebáceas",
+   "El pH alto de la epidermis",
+   "La síntesis de vitamina D"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Sebo** (ácidos grasos libres) = antibacteriano y antifúngico",
+   "Manto ácido = pH **bajo**, no alto"
+  ],
+  "exp": [
+   "Los ácidos grasos libres del sebo limitan bacterias y hongos (clave oficial 2021-1)."
+  ],
+  "why": [
+   "El sudor apocrino es más bien sustrato para bacterias (olor).",
+   "",
+   "El pH protector es ácido (bajo).",
+   "La vitamina D no tiene ese papel en la superficie."
+  ]
+ },
+ {
+  "id": "tg-x0006",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Neonato",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2023-2",
+   "Parcial 2025-0"
+  ],
+  "q": "En el recién nacido hay que limitar la pérdida de calor. ¿Qué medida evita sobre todo las pérdidas por evaporación?",
+  "o": [
+   "Mantener la piel del neonato seca",
+   "Bañarlo por inmersión a temperatura controlada",
+   "Precalentar la incubadora antes de introducirlo",
+   "Precalentar los objetos que estarán en contacto con él"
+  ],
+  "a": 0,
+  "pepa": [
+   "Secar al RN = evita **evaporación**",
+   "Precalentar objetos = **conducción** · incubadora caliente = **convección/radiación**"
+  ],
+  "exp": [
+   "La evaporación ocurre cuando hay agua sobre la piel; secarlo es lo que la corta."
+  ],
+  "why": [
+   "",
+   "El baño moja la piel y aumenta la evaporación.",
+   "Esto actúa sobre convección y radiación.",
+   "Esto evita la conducción (estetoscopio, balanza)."
+  ]
+ },
+ {
+  "id": "tg-x0007",
+  "sis": "tegumentario",
+  "tema": "Inmunidad cutánea",
+  "sub": "Hipersensibilidad",
+  "sem": 6,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "exs": [
+   "Final 2024-1",
+   "Final 2025-2"
+  ],
+  "q": "¿Qué grupo de enfermedades son ejemplos de hipersensibilidad retardada (tipo IV)?",
+  "o": [
+   "Stevens-Johnson / reacción dermatofítica / dermatitis de contacto irritativa",
+   "Reacción dermatofítica / necrólisis epidérmica tóxica / dermatitis de contacto alérgica",
+   "Sarna clásica / urticaria-angioedema / pénfigo vulgar",
+   "SSJ-NET / pénfigo foliáceo / dermatitis seborreica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Tipo IV (linfocitos T)**: dermatitis de contacto **alérgica**, SSJ/NET, reacción id/dermatofítide, PPD",
+   "La dermatitis **irritativa NO es inmune** · urticaria = tipo I · pénfigo = tipo II"
+  ],
+  "exp": [
+   "Las tres de la opción B están mediadas por linfocitos T: reacción id, NET y DCA."
+  ],
+  "why": [
+   "La dermatitis de contacto irritativa es daño directo, no inmune: arruina toda la opción.",
+   "",
+   "La urticaria es tipo I y el pénfigo es tipo II (anticuerpos).",
+   "El pénfigo foliáceo es tipo II y la dermatitis seborreica no es una hipersensibilidad."
+  ]
+ },
+ {
+  "id": "tg-x0008",
+  "sis": "tegumentario",
+  "tema": "Embriología de la piel",
+  "sub": "Origen de capas",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "Un recién nacido a término tiene varias zonas sin piel. En la biopsia solo hay dermis profunda con colágeno desordenado y un subcutáneo más delgado. El componente epitelial ausente deriva de:",
+  "o": [
+   "Cresta neural",
+   "Ectodermo de superficie",
+   "Mesodermo lateral somático",
+   "Mesodermo paraxial"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Epidermis y anexos = ectodermo de superficie** · melanocitos y Merkel/nervios = cresta neural",
+   "Dermis: dorso = **paraxial** (dermatomo) · extremidades y ventral = **lateral somático**"
+  ],
+  "exp": [
+   "Falta la epidermis (aplasia cutis), que viene del ectodermo de superficie."
+  ],
+  "why": [
+   "De la cresta neural salen los melanocitos, no el epitelio.",
+   "",
+   "El mesodermo lateral somático forma dermis de extremidades y pared ventral.",
+   "El paraxial forma la dermis del dorso."
+  ]
+ },
+ {
+  "id": "tg-x0009",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Neonato",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "En un neonato, ¿qué mecanismo de transferencia de calor ocurre entre su piel y el estetoscopio frío durante la auscultación?",
+  "o": [
+   "Conducción",
+   "Convección",
+   "Radiación",
+   "Evaporación"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Contacto directo = conducción** (estetoscopio, balanza, colchón frío)"
+  ],
+  "exp": [
+   "El calor pasa por contacto directo de la piel al metal frío (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "Convección requiere aire o líquido en movimiento.",
+   "Radiación es entre superficies sin contacto (paredes frías).",
+   "Evaporación necesita agua en la piel."
+  ]
+ },
+ {
+  "id": "tg-x0010",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Queratinas",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "Un marcador de inmunohistoquímica reacciona con la citoqueratina 10. En una biopsia de piel, ¿qué queratinocitos se teñirán de marrón?",
+  "o": [
+   "Los del estrato basal",
+   "Los del estrato córneo",
+   "Los del estrato espinoso",
+   "Los del estrato granuloso"
+  ],
+  "a": 2,
+  "pepa": [
+   "**K5/K14 = basal** · **K1/K10 = suprabasal, empieza en el espinoso**"
+  ],
+  "exp": [
+   "K1/K10 aparecen cuando el queratinocito deja la capa basal: el estrato espinoso es donde se expresan primero y más (clave oficial 2021-1)."
+  ],
+  "why": [
+   "El basal expresa K5 y K14.",
+   "El córneo ya está queratinizado y se tiñe mal.",
+   "",
+   "El granuloso también tiene K10, pero el marcador típico es el espinoso."
+  ]
+ },
+ {
+  "id": "tg-x0011",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "SSJ/NET",
+  "sem": 14,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "Tras 2 semanas de carbamazepina, un paciente presenta fiebre y exantema maculopapular no pruriginoso con Nikolsky positivo. Luego aparecen vesículas confluentes y desprendimiento que comprometen el 30 % de la superficie corporal. ¿Diagnóstico?",
+  "o": [
+   "Síndrome de Stevens-Johnson",
+   "Necrólisis epidérmica tóxica",
+   "Sobreposición SSJ/NET",
+   "Necrosis epidérmica"
+  ],
+  "a": 2,
+  "pepa": [
+   "Superficie desprendida: **SSJ < 10 %** · **sobreposición 10–30 %** · **NET > 30 %**",
+   "Fármacos típicos: carbamazepina, alopurinol, sulfas, lamotrigina"
+  ],
+  "exp": [
+   "30 % está todavía dentro del rango de sobreposición (10–30 %); NET es más de 30 % (clave oficial 2021-1)."
+  ],
+  "why": [
+   "SSJ es menos del 10 %.",
+   "NET necesita más del 30 %: trampa de borde.",
+   "",
+   "No es una categoría diagnóstica."
+  ]
+ },
+ {
+  "id": "tg-x0012",
+  "sis": "tegumentario",
+  "tema": "Embriología de la piel",
+  "sub": "Melanocitos",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "En una inmunohistoquímica de piel se tiñen de marrón oscuro células dendríticas de la capa basal (melanocitos). ¿Cuál es su origen embrionario?",
+  "o": [
+   "Ectodermo de superficie",
+   "Mesodermo",
+   "Cresta neural",
+   "Neuroectodermo del tubo neural"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Melanocitos = cresta neural** (migran a la epidermis hacia la semana 8–10)"
+  ],
+  "exp": [
+   "Los melanocitos vienen de la cresta neural (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Del ectodermo de superficie vienen los queratinocitos.",
+   "El mesodermo da la dermis.",
+   "",
+   "El tubo neural da SNC; la cresta es otra estructura."
+  ]
+ },
+ {
+  "id": "tg-x0013",
+  "sis": "tegumentario",
+  "tema": "Uñas",
+  "sub": "Alteraciones",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "Varón de 70 años, fumador de 30 años, con aumento de la curvatura transversal y longitudinal de las uñas de manos y pies. ¿Cómo se llama esta alteración?",
+  "o": [
+   "Coiloniquia",
+   "Acropaquia",
+   "Onicocriptosis",
+   "Onicogrifosis"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Acropaquia (dedos en palillo de tambor)**: ángulo de Lovibond > 180°, hipoxia crónica (EPOC, cáncer de pulmón, cardiopatías)",
+   "Coiloniquia = uña en cuchara (ferropenia)"
+  ],
+  "exp": [
+   "Aumento de la curvatura en ambos ejes de todas las uñas en un fumador = acropaquia (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Es lo opuesto: curvatura invertida.",
+   "",
+   "Es uña encarnada.",
+   "Es uña engrosada y curva tipo cuerno, en ancianos o por calzado."
+  ]
+ },
+ {
+  "id": "tg-x0014",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Efluvios",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "Una mujer consulta por caída de cabello. Hace 3 semanas estuvo hospitalizada por un absceso mamario de la lactancia. ¿Cómo se llama esta pérdida de cabello?",
+  "o": [
+   "Efluvio anágeno",
+   "Efluvio catágeno",
+   "Efluvio telógeno",
+   "Alopecia androgénica"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Efluvio telógeno**: estrés (fiebre, cirugía, parto, dieta) → muchos pelos pasan a telógeno → caen **2–3 meses** después",
+   "**Efluvio anágeno** = quimioterapia, caída en días-semanas"
+  ],
+  "exp": [
+   "Estrés fisiológico fuerte (infección, posparto) empuja pelos a telógeno; caen después (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Es por quimioterapia o radiación.",
+   "No existe como cuadro clínico.",
+   "",
+   "Es progresiva, por andrógenos, sin desencadenante agudo."
+  ]
+ },
+ {
+  "id": "tg-x0015",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Producción de calor",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "¿Cuál es el principal mecanismo generador de calor que se pierde en un adulto sedado?",
+  "o": [
+   "Piloerección",
+   "Lipólisis de la grasa",
+   "Escalofríos",
+   "Hormonas tiroideas"
+  ],
+  "a": 2,
+  "pepa": [
+   "Adulto: **escalofrío (tiritona)** es el gran generador · RN: **grasa parda** (termogénesis sin escalofrío)",
+   "Sedación y relajantes musculares anulan la tiritona"
+  ],
+  "exp": [
+   "Los sedantes y relajantes musculares abolen el escalofrío, que es la principal fuente de calor del adulto (clave oficial 2021-1)."
+  ],
+  "why": [
+   "En humanos la piloerección casi no produce calor.",
+   "La lipólisis de grasa parda es lo importante en el neonato.",
+   "",
+   "Las hormonas tiroideas actúan lento y no dependen de la sedación."
+  ]
+ },
+ {
+  "id": "tg-x0016",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Barrera",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "En un paciente con mutación del gen de la loricrina, ¿qué componente de la barrera contra la deshidratación está alterado?",
+  "o": [
+   "Lípidos multilaminares",
+   "Cubierta cornificada",
+   "Uniones estrechas",
+   "Desmosomas"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Envoltura cornificada** = loricrina + involucrina, unidas por **transglutaminasa** (TGM1: ictiosis lamelar)",
+   "Lípidos = cuerpos lamelares (ceramidas)"
+  ],
+  "exp": [
+   "La loricrina es la proteína principal de la envoltura cornificada (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Los lípidos vienen de los cuerpos lamelares.",
+   "",
+   "Las uniones estrechas son claudinas y ocludinas.",
+   "Los desmosomas son desmogleínas y desmocolinas."
+  ]
+ },
+ {
+  "id": "tg-x0017",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Clasificación",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2020-0",
+   "Parcial 2021-1"
+  ],
+  "q": "Una mujer queda atrapada en un incendio. Al rescatarla tiene dificultad respiratoria, lengua y fosas nasales negruzcas, ampollas en el tórax anterior, quemadura de 1er grado en abdomen y muslo izquierdo, y de 3er grado en el pie derecho y la cara anterior del muslo derecho. ¿Cómo se clasifica?",
+  "o": [
+   "Quemada leve",
+   "Quemada moderada",
+   "Quemada grave",
+   "Quemada crítica"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Lesión inhalatoria = criterio de quemado crítico**, sin importar la extensión",
+   "Las de 1er grado **no se suman** a la superficie quemada"
+  ],
+  "exp": [
+   "El hollín en la vía aérea con dificultad respiratoria es lesión inhalatoria: por sí sola la vuelve crítica (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Hay lesión inhalatoria y 3er grado: no puede ser leve.",
+   "La lesión inhalatoria sube la categoría directamente a crítica.",
+   "Grave se queda corto: la vía aérea comprometida es criterio de crítica.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0023",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Primarias",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Mujer de 74 años con una lesión asintomática en el dorso del dedo medio que crece lentamente desde hace un año. Es eritematosa, bien delimitada, levemente elevada y mide 1,2 cm. ¿Qué lesión elemental es?",
+  "o": [
+   "Parche",
+   "Placa",
+   "Costra",
+   "Pápula"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Elevada > 1 cm = placa** · elevada < 1 cm = pápula",
+   "**Plana**: < 1 cm mácula · > 1 cm parche"
+  ],
+  "exp": [
+   "Es elevada y mide más de 1 cm: placa."
+  ],
+  "why": [
+   "El parche es plano.",
+   "",
+   "La costra es secundaria (exudado seco).",
+   "La pápula mide menos de 1 cm."
+  ]
+ },
+ {
+  "id": "tg-x0024",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Células",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Sobre las células de la epidermis, elige la afirmación correcta:",
+  "o": [
+   "Los melanocitos están en el estrato basal y carecen de desmosomas",
+   "Las células más abundantes son queratinocitos con gránulos de tricohialina",
+   "La célula de Langerhans presenta antígenos y su origen es el endodermo",
+   "Los queratinocitos basales son mitóticos y se unen a la membrana basal por desmosomas"
+  ],
+  "a": 0,
+  "pepa": [
+   "Melanocito: basal, **sin desmosomas** con los queratinocitos (se fija por hemidesmosomas a la lámina basal)",
+   "Langerhans = **médula ósea** (mesodermo) · basal ↔ membrana basal = **hemidesmosomas**"
+  ],
+  "exp": [
+   "El melanocito no forma desmosomas con los queratinocitos vecinos; está en la capa basal."
+  ],
+  "why": [
+   "",
+   "La tricohialina está en la vaina radicular interna del pelo; la epidermis tiene queratohialina.",
+   "Langerhans viene de la médula ósea, no del endodermo.",
+   "La unión a la membrana basal es por hemidesmosomas: la trampa está en una sola palabra."
+  ]
+ },
+ {
+  "id": "tg-x0025",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Tipos",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Un niño de 10 años se cae de la bicicleta y tiene erosiones en la palma y la rodilla derecha. Se lavan con agua y jabón. ¿Qué término describe mejor su curación?",
+  "o": [
+   "Fibrosis",
+   "Reepitelización",
+   "Cicatrización por primera intención",
+   "Cicatrización por segunda intención"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Erosión (solo epidermis) → reepitelización sin cicatriz**",
+   "Primera/segunda intención son para heridas que llegan a dermis"
+  ],
+  "exp": [
+   "La erosión no pasa la epidermis: la cubren queratinocitos de los bordes y anexos, sin cicatriz."
+  ],
+  "why": [
+   "La fibrosis implica daño dérmico.",
+   "",
+   "No hay bordes suturados.",
+   "No hay pérdida de dermis que rellenar con granulación."
+  ]
+ },
+ {
+  "id": "tg-x0026",
+  "sis": "tegumentario",
+  "tema": "Uñas",
+  "sub": "Alteraciones",
+  "sem": 2,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "¿Qué evento fisiopatológico se asocia comúnmente con la inversión de la curvatura normal de la uña?",
+  "o": [
+   "Deficiencia de hierro",
+   "Proliferación fibrovascular",
+   "Depósito de pigmentos",
+   "Queratinización anómala"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Coiloniquia (uña en cuchara) = ferropenia** · fisiológica en lactantes"
+  ],
+  "exp": [
+   "La curvatura invertida es la coiloniquia; la causa clásica es la ferropenia."
+  ],
+  "why": [
+   "",
+   "Eso es la acropaquia (curvatura aumentada).",
+   "Da cromoniquias.",
+   "Da paquioniquia o hiperqueratosis subungueal."
+  ]
+ },
+ {
+  "id": "tg-x0027",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Ciclo",
+  "sem": 2,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Los quimioterápicos producen caída del cabello. ¿Qué fase del ciclo del pelo afectan?",
+  "o": [
+   "Anágena",
+   "Catágena",
+   "Telógena tardía",
+   "Telógena temprana"
+  ],
+  "a": 0,
+  "pepa": [
+   "Quimio ataca células que se dividen → **matriz en anágeno** → efluvio anágeno en días-semanas"
+  ],
+  "exp": [
+   "La matriz del pelo en anágeno tiene alta mitosis; es el blanco de la quimioterapia."
+  ],
+  "why": [
+   "",
+   "Catágena es involución, sin mitosis activa.",
+   "Ya no hay mitosis.",
+   "Ya no hay mitosis."
+  ]
+ },
+ {
+  "id": "tg-x0028",
+  "sis": "tegumentario",
+  "tema": "Embriología de la piel",
+  "sub": "Anexos",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Durante el desarrollo embrionario, ¿qué estructura se origina como una yema epitelial del folículo piloso?",
+  "o": [
+   "Músculo erector del pelo",
+   "Glándulas sebáceas de la cara",
+   "Glándulas sebáceas de Tyson",
+   "Glándulas sudoríparas ecrinas de la frente"
+  ],
+  "a": 1,
+  "pepa": [
+   "Del folículo brotan: **glándula sebácea** (yema media) y **apocrina** (yema superior)",
+   "Ecrinas y sebáceas libres (Tyson, Meibomio, Montgomery) **no** salen del folículo"
+  ],
+  "exp": [
+   "Las sebáceas foliculares (como las de la cara) nacen como yema lateral del folículo."
+  ],
+  "why": [
+   "El erector es mesodérmico.",
+   "",
+   "Las de Tyson son sebáceas libres, sin folículo: trampa clásica.",
+   "Las ecrinas brotan directo de la epidermis."
+  ]
+ },
+ {
+  "id": "tg-x0029",
+  "sis": "tegumentario",
+  "tema": "Acné",
+  "sub": "Fisiopatología",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "¿Cuál es la lesión más precoz en el acné?",
+  "o": [
+   "La hiperqueratosis del infundíbulo",
+   "El comedón abierto y cerrado",
+   "La fibrosis y la inflamación",
+   "La colonización bacteriana"
+  ],
+  "a": 0,
+  "pepa": [
+   "Orden: **hiperqueratinización infundibular (microcomedón)** → seborrea → *C. acnes* → inflamación"
+  ],
+  "exp": [
+   "Todo empieza con el tapón de queratina en el infundíbulo (microcomedón), antes de verse comedones."
+  ],
+  "why": [
+   "",
+   "El comedón visible viene después.",
+   "Son fases tardías.",
+   "La colonización necesita el tapón previo."
+  ]
+ },
+ {
+  "id": "tg-x0030",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Apocrinas",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "¿Qué componente del sudor apocrino lo diferencia del ecrino?",
+  "o": [
+   "Lípidos",
+   "Cloruro de sodio",
+   "Ácido úrico",
+   "Agua"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Apocrino**: viscoso, con lípidos y proteínas, inodoro hasta que lo degradan bacterias",
+   "**Ecrino**: agua + NaCl, hipotónico"
+  ],
+  "exp": [
+   "El sudor apocrino tiene lípidos y proteínas; el ecrino es casi solo agua y electrolitos."
+  ],
+  "why": [
+   "",
+   "Está en ambos, sobre todo en el ecrino.",
+   "Está en el ecrino en poca cantidad.",
+   "Está en ambos."
+  ]
+ },
+ {
+  "id": "tg-x0031",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Contracción",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "A un varón de 40 años se le hace cirugía abdominal; la herida se infecta y se abre. Seis semanas después mide solo el 10 % del diámetro inicial. ¿Qué proceso explica mejor esa disminución?",
+  "o": [
+   "Gran síntesis de colágeno",
+   "Menor edema subcutáneo",
+   "Contracción por miofibroblastos",
+   "Inhibición de las metaloproteinasas"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Segunda intención = contracción por miofibroblastos** (actina de músculo liso)"
+  ],
+  "exp": [
+   "Una herida abierta que se achica tanto lo hace por contracción de los miofibroblastos."
+  ],
+  "why": [
+   "El colágeno da resistencia, no reduce el tamaño.",
+   "El edema no explica una reducción del 90 %.",
+   "",
+   "Eso alteraría la remodelación, no el tamaño."
+  ]
+ },
+ {
+  "id": "tg-x0032",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Queratinas",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Parcial 2023-2",
+   "Final 2024-2"
+  ],
+  "q": "¿Dónde se encuentran los filamentos intermedios de queratina?",
+  "o": [
+   "En los gránulos de Birbeck",
+   "En los cuerpos lamelares",
+   "En los gránulos de queratohialina",
+   "En el citoplasma de los queratinocitos"
+  ],
+  "a": 3,
+  "pepa": [
+   "Queratinas = **filamentos intermedios del citoesqueleto**, anclados a desmosomas y hemidesmosomas",
+   "Queratohialina = **filagrina**, que los agrega"
+  ],
+  "exp": [
+   "Los filamentos de queratina forman el citoesqueleto del queratinocito."
+  ],
+  "why": [
+   "Los gránulos de Birbeck son de las células de Langerhans.",
+   "Los cuerpos lamelares tienen lípidos.",
+   "La queratohialina tiene profilagrina, que agrega los filamentos pero no los contiene.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0035",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Estratos",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Un paciente tiene una fístula entre un ganglio linfático cervical y la piel, que drena pus. ¿En qué orden recorre el pus los estratos de la epidermis?",
+  "o": [
+   "Basal → espinoso → granuloso → córneo",
+   "Córneo → granuloso → espinoso → basal",
+   "Basal → espinoso → granuloso → lúcido → córneo",
+   "Córneo → lúcido → granuloso → espinoso → basal"
+  ],
+  "a": 0,
+  "pepa": [
+   "Va **de adentro hacia afuera** · el **lúcido solo está en piel gruesa** (palmas y plantas)"
+  ],
+  "exp": [
+   "Sale desde la profundidad hacia la superficie, y el cuello es piel delgada, sin estrato lúcido."
+  ],
+  "why": [
+   "",
+   "Dirección al revés.",
+   "El cuello no tiene estrato lúcido: es la trampa.",
+   "Dirección y lúcido incorrectos."
+  ]
+ },
+ {
+  "id": "tg-x0036",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Grados",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "¿Qué describe una quemadura de tercer grado?",
+  "o": [
+   "Quemadura periorificial en la cara",
+   "Quemadura que llega al tejido celular subcutáneo",
+   "Compromiso del 10 al 20 % de la superficie corporal",
+   "Quemadura de espesor total en más del 5 % de la superficie"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Grado = profundidad**, no extensión ni localización",
+   "3er grado: espesor total, blanca/acartonada, **indolora**, necesita injerto"
+  ],
+  "exp": [
+   "El grado habla de profundidad: el tercero destruye toda la dermis y llega al subcutáneo."
+  ],
+  "why": [
+   "La localización define gravedad, no grado.",
+   "",
+   "La extensión es otra cosa.",
+   "Mezcla grado con extensión."
+  ]
+ },
+ {
+  "id": "tg-x0038",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Secundarias",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Un niño de 10 años se cae en la escuela y se lesiona las palmas. Se limpian y cubren con gasa; semanas después no hay cicatriz. ¿Qué lesión tuvo?",
+  "o": [
+   "Fisura",
+   "Úlcera",
+   "Fístula",
+   "Excoriación"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Excoriación**: pérdida traumática superficial, **sin cicatriz**",
+   "**Úlcera** llega a dermis → **deja cicatriz**"
+  ],
+  "exp": [
+   "Lesión traumática superficial que cura sin cicatriz: excoriación."
+  ],
+  "why": [
+   "La fisura es una grieta lineal, típica de piel seca o pliegues.",
+   "La úlcera deja cicatriz.",
+   "La fístula comunica dos espacios.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0039",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Tipos",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Un carpintero de 29 años sufre una laceración en el brazo izquierdo. ¿Cuál es el factor más importante para saber si sanará por primera o por segunda intención?",
+  "o": [
+   "Estado metabólico",
+   "Aposición de los bordes",
+   "Sitio de la piel afectado",
+   "Profundidad de la herida"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Primera intención = bordes afrontados** (sutura) · **segunda = bordes separados** → granulación y contracción"
+  ],
+  "exp": [
+   "Lo que separa primera de segunda intención es si los bordes quedan juntos."
+  ],
+  "why": [
+   "Influye en la velocidad, no en el tipo.",
+   "",
+   "Influye en el resultado estético.",
+   "Una herida profunda puede suturarse y cerrar por primera intención."
+  ]
+ },
+ {
+  "id": "tg-x0040",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Fases",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "¿Qué describe la última fase de la curación de heridas, desde la cuarta semana?",
+  "o": [
+   "Menos fibroblastos y menos capilares neoformados; predominan las fibras colágenas y la sustancia fundamental",
+   "Más fibroblastos y capilares neoformados; aún no hay colágeno",
+   "Redes de fibrina con muchos polimorfonucleares y mononucleares",
+   "Hipervascularización con capilares neoformados y menos fibroblastos"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Remodelación**: colágeno III → I, menos células y vasos, la cicatriz se aclara",
+   "Fuerza máxima ≈ **80 %** de la piel sana"
+  ],
+  "exp": [
+   "En la remodelación la cicatriz se vuelve pobre en células y vasos y rica en colágeno."
+  ],
+  "why": [
+   "",
+   "Eso es tejido de granulación (proliferativa).",
+   "Eso es la fase inflamatoria temprana.",
+   "Es una mezcla incoherente: con mucha vascularización hay muchos fibroblastos."
+  ]
+ },
+ {
+  "id": "tg-x0041",
+  "sis": "tegumentario",
+  "tema": "Embriología de la piel",
+  "sub": "Displasias",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Un niño de 10 años tiene desde el nacimiento piel seca y arrugada (sobre todo alrededor de los ojos), pelo escaso y fino, cejas escasas y un test de sudor con volumen bajo. ¿Qué capa embrionaria se desarrolló mal?",
+  "o": [
+   "Mesodermo paraxial",
+   "Ectodermo de superficie",
+   "Células de la cresta neural",
+   "Mesodermo lateral somático"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Displasia ectodérmica hipohidrótica**: pelo + glándulas + dientes → todo **ectodermo de superficie**"
+  ],
+  "exp": [
+   "Pelo, glándulas sudoríparas y epidermis fallan juntos: todos salen del ectodermo de superficie."
+  ],
+  "why": [
+   "Da la dermis del dorso.",
+   "",
+   "Da melanocitos; el cuadro no tiene alteración pigmentaria.",
+   "Da dermis de extremidades y pared ventral."
+  ]
+ },
+ {
+  "id": "tg-x0042",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Apocrinas",
+  "sem": 3,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2023-2",
+  "exs": [
+   "Parcial 2023-2"
+  ],
+  "q": "Una mujer de 25 años tiene una tumoración axilar que deriva de glándulas sudoríparas asociadas al folículo piloso. ¿Qué afirmación es correcta sobre esta glándula?",
+  "o": [
+   "Su secreción depende de la aldosterona",
+   "Empieza a funcionar en la adolescencia",
+   "Secreta de forma holocrina",
+   "Es la que se afecta en el acné vulgar"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Apocrina**: axila, areola, perineo · desemboca **en el folículo** · se activa en la **pubertad** · control **adrenérgico**"
+  ],
+  "exp": [
+   "Las apocrinas se vuelven funcionales con los andrógenos de la pubertad."
+  ],
+  "why": [
+   "La aldosterona actúa sobre el conducto ecrino (reabsorción de sodio).",
+   "",
+   "Holocrina es la sebácea.",
+   "El acné afecta la unidad pilosebácea."
+  ]
+ },
+ {
+  "id": "tg-x0047",
+  "sis": "tegumentario",
+  "tema": "Uñas",
+  "sub": "Embriología",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Una paciente de 15 años tiene ausencia congénita de uñas (anoniquia) en varios dedos de manos y pies. ¿Qué tejido embrionario se desarrolló mal?",
+  "o": [
+   "Neuroectodermo",
+   "Ectodermo de superficie",
+   "Células de la cresta neural",
+   "Mesodermo lateral somático"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Uña = ectodermo de superficie** (campo ungueal primario, semana 9–10)"
+  ],
+  "exp": [
+   "La lámina ungueal y la matriz derivan del ectodermo de superficie."
+  ],
+  "why": [
+   "Da el sistema nervioso.",
+   "",
+   "Da melanocitos.",
+   "Da dermis y hueso de las extremidades."
+  ]
+ },
+ {
+  "id": "tg-x0048",
+  "sis": "tegumentario",
+  "tema": "Uñas",
+  "sub": "Tumores",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Un varón de 50 años tiene desde hace 5 años un tumor subungueal muy doloroso (sobre todo con el frío y la presión). ¿Qué componente del aparato ungueal altera?",
+  "o": [
+   "Eponiquio",
+   "Hiponiquio",
+   "Borde libre",
+   "Lecho ungueal"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Tumor glómico**: tríada **dolor, sensibilidad al frío y a la presión** · nace en el **lecho ungueal** (cuerpos glómicos)"
+  ],
+  "exp": [
+   "El dolor intenso y crónico bajo la uña es típico del tumor glómico, que nace de los cuerpos glómicos del lecho."
+  ],
+  "why": [
+   "Es el pliegue proximal que cubre la lúnula.",
+   "Está bajo el borde libre; no tiene cuerpos glómicos.",
+   "No tiene vasos.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0049",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Hipertricosis",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Una mujer de 29 años nota hace 5 meses más pelo de tipo velloso. Hace 7–8 meses le diagnosticaron alopecia androgénica y se aplica minoxidil en loción en la zona frontotemporal. ¿Qué tiene ahora?",
+  "o": [
+   "Hirsutismo",
+   "Hipertricosis",
+   "Efluvio telógeno",
+   "Alopecia androgénica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Hipertricosis**: exceso de pelo **en cualquier zona**, no andrógeno-dependiente (minoxidil, ciclosporina, fenitoína)",
+   "**Hirsutismo**: pelo **terminal** en zonas **andrógeno-dependientes** de la mujer"
+  ],
+  "exp": [
+   "El minoxidil aumenta el pelo sin depender de andrógenos: es hipertricosis por fármaco."
+  ],
+  "why": [
+   "El hirsutismo es pelo terminal con patrón masculino por andrógenos.",
+   "",
+   "Es caída, no aumento de pelo.",
+   "Es su diagnóstico previo, no lo que consulta ahora."
+  ]
+ },
+ {
+  "id": "tg-x0051",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Andrógenos",
+  "sem": 2,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "En la pubertad, el pelo velloso se convierte en terminal en las zonas andrógeno-dependientes. ¿Qué hormona media principalmente este cambio?",
+  "o": [
+   "Testosterona",
+   "Androstenediona",
+   "Dihidrotestosterona",
+   "Dehidroepiandrosterona"
+  ],
+  "a": 2,
+  "pepa": [
+   "En el folículo, la **5α-reductasa** convierte testosterona en **DHT**, el andrógeno activo"
+  ],
+  "exp": [
+   "La DHT es la que actúa en el folículo para volver terminal el pelo (barba, vello púbico)."
+  ],
+  "why": [
+   "Es el precursor; en el folículo se convierte en DHT.",
+   "Andrógeno débil, sobre todo suprarrenal y ovárico.",
+   "",
+   "Andrógeno débil suprarrenal."
+  ]
+ },
+ {
+  "id": "tg-x0052",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Calor",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "De vacaciones en una ciudad a 35 °C con 93 % de humedad, un varón de 70 años siente mareo, cefalea, vómitos y zumbido de oídos. Tiene 37,8 °C oral y signos vitales normales. Tras una hora tomando líquidos se va a su casa. ¿Qué tiene?",
+  "o": [
+   "Calambre por calor",
+   "Agotamiento por calor",
+   "Golpe de calor activo",
+   "Golpe de calor pasivo"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Agotamiento por calor**: T < 40 °C, síntomas inespecíficos, **sin alteración neurológica**, mejora con líquidos",
+   "**Golpe de calor**: T > 40 °C + **alteración del SNC**"
+  ],
+  "exp": [
+   "Síntomas generales, temperatura casi normal y recuperación con hidratación: agotamiento por calor."
+  ],
+  "why": [
+   "Solo da espasmos musculares.",
+   "",
+   "Requiere más de 40 °C y alteración neurológica (jóvenes con esfuerzo).",
+   "También requiere más de 40 °C y alteración neurológica (ancianos, sin esfuerzo)."
+  ]
+ },
+ {
+  "id": "tg-x0053",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Pérdida de calor",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Con temperatura ambiental elevada y 75 % de humedad, una persona sentada en su cuarto sin corriente de aire se quita el polo para exponer más superficie y pasar calor al ambiente. ¿Qué mecanismo usa?",
+  "o": [
+   "Radiación",
+   "Convección",
+   "Evaporación",
+   "Contracorriente"
+  ],
+  "a": 0,
+  "pepa": [
+   "Sin contacto, sin aire en movimiento y sin sudor que se evapore → **radiación** (ondas infrarrojas)"
+  ],
+  "exp": [
+   "Exponer piel sin corriente de aire ni contacto aumenta la pérdida por radiación."
+  ],
+  "why": [
+   "",
+   "La pista «sin corriente de aire» descarta la convección.",
+   "Con humedad alta y sin sudoración descrita, no es la vía principal.",
+   "Es un intercambio de calor dentro de los vasos, no hacia el ambiente."
+  ]
+ },
+ {
+  "id": "tg-x0054",
+  "sis": "tegumentario",
+  "tema": "Inmunidad cutánea",
+  "sub": "Células",
+  "sem": 6,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2021-1",
+   "Parcial 2024-1"
+  ],
+  "q": "Un estudiante de medicina juega béisbol y su piel toca hiedra venenosa. ¿Qué célula capta y procesa los antígenos de la planta para iniciar la respuesta inmune?",
+  "o": [
+   "Linfocitos T intraepidérmicos",
+   "Linfocitos B",
+   "Células de Langerhans",
+   "Macrófagos"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Langerhans** = presentadora de antígeno de la epidermis (gránulos de **Birbeck**, CD1a) → dermatitis de contacto alérgica"
+  ],
+  "exp": [
+   "La célula de Langerhans capta el hapteno (urushiol), migra al ganglio y lo presenta a los linfocitos T."
+  ],
+  "why": [
+   "Son efectores, no captan el antígeno.",
+   "No participan en la dermatitis de contacto (tipo IV).",
+   "",
+   "Están en la dermis; la primera en captar es la de Langerhans."
+  ]
+ },
+ {
+  "id": "tg-x0055",
+  "sis": "tegumentario",
+  "tema": "Acné",
+  "sub": "Cicatrices",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "¿Qué tipo de cicatriz patológica es la más común después de un acné vulgar grado IV?",
+  "o": [
+   "Atrófica",
+   "Eutrófica",
+   "Queloide",
+   "Hipertrófica"
+  ],
+  "a": 0,
+  "pepa": [
+   "El acné destruye colágeno → **cicatrices atróficas** (en picahielo, en caja, ondulantes)"
+  ],
+  "exp": [
+   "La inflamación del acné destruye dermis y deja depresiones: cicatrices atróficas."
+  ],
+  "why": [
+   "",
+   "Eutrófica es una cicatriz normal, no patológica.",
+   "Puede pasar (tronco), pero es mucho menos común.",
+   "Menos común que la atrófica."
+  ]
+ },
+ {
+  "id": "tg-x0056",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Zonas de Jackson",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Una mujer de 52 años tiene una quemadura de 2.º grado en el dorso de la mano por agua hirviendo. Una parte de la piel no se recuperará porque hubo muerte celular. ¿Qué zona es?",
+  "o": [
+   "Estasis",
+   "Hiperemia",
+   "Hipertermia",
+   "Coagulación"
+  ],
+  "a": 3,
+  "pepa": [
+   "Jackson: **coagulación** (necrosis irreversible, centro) → **estasis** (rescatable) → **hiperemia** (se recupera)"
+  ],
+  "exp": [
+   "La zona de coagulación es la de necrosis irreversible."
+  ],
+  "why": [
+   "Puede salvarse si se reanima bien.",
+   "Siempre se recupera.",
+   "No es una zona de Jackson.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0057",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Ecrinas",
+  "sem": 3,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "En una investigación, un estudiante deportista tiene sodio en sudor de 144 mEq/L (normal 10–70). ¿Qué célula de la glándula ecrina está alterada?",
+  "o": [
+   "Luminal ductal",
+   "Oscura acinar",
+   "Basal ductal",
+   "Mioepitelial"
+  ],
+  "a": 2,
+  "pepa": [
+   "Acino: **células claras** (agua y electrolitos) y **oscuras** (glucoproteínas)",
+   "Conducto: **reabsorbe Na⁺**; las basales ductales tienen muchas mitocondrias y Na⁺/K⁺-ATPasa"
+  ],
+  "exp": [
+   "El sudor sale del acino isotónico y el conducto reabsorbe sodio; si el sodio sale alto, falla la reabsorción ductal (célula basal ductal)."
+  ],
+  "why": [
+   "Ayuda, pero la bomba que impulsa la reabsorción está en la basal ductal.",
+   "Secreta glucoproteínas, no regula el sodio.",
+   "",
+   "Solo contrae para expulsar el sudor."
+  ]
+ },
+ {
+  "id": "tg-x0059",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Fases",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Una mujer de 60 años con una úlcera por presión sacra recibe curaciones interdiarias. A las 5 semanas el diámetro bajó 40 %. ¿En qué fase de cicatrización está?",
+  "o": [
+   "Inflamatoria",
+   "Hemostasia",
+   "Remodelado",
+   "Proliferación"
+  ],
+  "a": 3,
+  "pepa": [
+   "Herida abierta que **se achica** = granulación + contracción = **proliferación**"
+  ],
+  "exp": [
+   "Una úlcera que todavía se está cerrando está en fase proliferativa (granulación y contracción)."
+  ],
+  "why": [
+   "Dura los primeros días.",
+   "Dura minutos a horas.",
+   "Empieza cuando la herida ya está cerrada.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0060",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Fases",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "A una niña de 7 años se le extirpa un quiste dérmico; la incisión se sutura y a los 7 días se retiran los puntos. ¿Qué característica tiene la herida en ese momento?",
+  "o": [
+   "Ya empezó la degeneración vascular",
+   "Todavía hay tejido de granulación",
+   "La fuerza tensil es del 70–80 % del tejido normal",
+   "Ya predomina el colágeno tipo I maduro"
+  ],
+  "a": 1,
+  "pepa": [
+   "Al retirar puntos (≈ 1 semana) la fuerza es solo **≈ 10 %** · llega a **70–80 %** a los 3 meses"
+  ],
+  "exp": [
+   "A la semana la herida sigue en proliferación, con tejido de granulación."
+  ],
+  "why": [
+   "La regresión vascular es de la remodelación.",
+   "",
+   "Eso se alcanza a los 3 meses.",
+   "A la semana predomina colágeno tipo III."
+  ]
+ },
+ {
+  "id": "tg-x0061",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Regeneración",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Una niña de 6 años se cae del scooter y tiene erosiones. Curarán por reepitelización porque la epidermis tiene gran capacidad regenerativa al ser un tejido:",
+  "o": [
+   "Lábil",
+   "Estable",
+   "Constante",
+   "Permanente"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Lábil**: se divide siempre (epidermis, mucosas, médula ósea) · **Estable**: hígado, riñón · **Permanente**: neuronas, miocardio"
+  ],
+  "exp": [
+   "La epidermis se renueva todo el tiempo: es un tejido lábil."
+  ],
+  "why": [
+   "",
+   "Los estables se dividen solo si se los estimula.",
+   "No es una categoría.",
+   "No se divide."
+  ]
+ },
+ {
+  "id": "tg-x0062",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Grados",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "Un varón de 18 años quemado con fuego directo tiene en el tórax anterior una quemadura pálida y moteada, con restos de ampollas rotas y exudado; además eritema y edema en la cara anterior de los muslos. Todo duele. ¿De qué grado es la del tórax?",
+  "o": [
+   "Primer grado",
+   "Tercer grado",
+   "Segundo grado profundo",
+   "Segundo grado superficial"
+  ],
+  "a": 2,
+  "pepa": [
+   "**2.º superficial**: rosada, húmeda, ampollas, blanquea a la presión, muy dolorosa",
+   "**2.º profundo**: **pálida, moteada**, menos llenado capilar"
+  ],
+  "exp": [
+   "Pálida, moteada y con ampollas rotas = espesor parcial profundo."
+  ],
+  "why": [
+   "Primer grado es solo eritema (como los muslos).",
+   "El tercer grado no tiene ampollas y no duele.",
+   "",
+   "La superficial es rosada y blanquea a la presión."
+  ]
+ },
+ {
+  "id": "tg-x0063",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Clasificación",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2024-1",
+  "exs": [
+   "Parcial 2024-1"
+  ],
+  "q": "En ese mismo paciente (2.º profundo en tórax anterior y 1.er grado en la cara anterior de los muslos), según profundidad, extensión y localización, ¿cómo se clasifica?",
+  "o": [
+   "Menor",
+   "Moderado",
+   "Mayor",
+   "Crítico"
+  ],
+  "a": 0,
+  "pepa": [
+   "**El 1.er grado no se suma** · tórax anterior = **9 %** de 2.º grado",
+   "ABA adulto: **menor < 15 %** · moderado 15–25 % · mayor > 25 %"
+  ],
+  "exp": [
+   "Solo cuenta el 9 % de 2.º grado del tórax, sin zonas especiales: quemado menor."
+  ],
+  "why": [
+   "",
+   "Hace falta 15–25 % de 2.º grado.",
+   "Hace falta más de 25 % o zonas especiales.",
+   "No hay inhalación ni otros criterios."
+  ]
+ },
+ {
+  "id": "tg-x0066",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Cicatrices patológicas",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "Una niña quedó con cicatrices deprimidas residuales después de un exantema viral (varicela). ¿Qué mecanismo explica este tipo de cicatriz?",
+  "o": [
+   "Producción de colágeno tipo I muy débil",
+   "Menor acción de las colagenasas",
+   "Hiperactividad de genes de apoptosis",
+   "Destrucción del colágeno por la inflamación"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Atrófica = se pierde colágeno** por la inflamación (varicela, acné)",
+   "**Hipertrófica/queloide = sobra colágeno** (TGF-β alto, colagenasas bajas)"
+  ],
+  "exp": [
+   "La inflamación destruye colágeno dérmico y queda una depresión: cicatriz atrófica."
+  ],
+  "why": [
+   "No es el mecanismo de la atrófica.",
+   "Eso da cicatriz hipertrófica o queloide.",
+   "No es el mecanismo principal.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0067",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Alopecia areata",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "Un varón de 18 años empieza a perder cabello tras la muerte de su madre. Tiene placas alopécicas bien definidas en varias zonas del cuero cabelludo, sin inflamación. ¿Qué participa en la patogenia?",
+  "o": [
+   "Fenómenos autoinmunes",
+   "Hormonas androgénicas",
+   "Procesos infecciosos",
+   "Agentes tóxicos"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Alopecia areata**: placas redondas lisas, **pelos en signo de exclamación**, autoinmune (T CD8 contra el bulbo en anágeno), el estrés la dispara"
+  ],
+  "exp": [
+   "Placas bien definidas sin inflamación tras estrés: alopecia areata, autoinmune."
+  ],
+  "why": [
+   "",
+   "Los andrógenos dan alopecia difusa con patrón.",
+   "Una tiña tendría descamación o inflamación.",
+   "No hay exposición."
+  ]
+ },
+ {
+  "id": "tg-x0068",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Ecrinas",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "Las glándulas sudoríparas ecrinas están inervadas principalmente por fibras:",
+  "o": [
+   "De terminación nerviosa encapsulada",
+   "De terminación nerviosa libre",
+   "Simpáticas adrenérgicas",
+   "Simpáticas colinérgicas"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Ecrina: simpático colinérgico (acetilcolina)** · **Apocrina: simpático adrenérgico**"
+  ],
+  "exp": [
+   "La ecrina es la excepción: simpático, pero con acetilcolina."
+  ],
+  "why": [
+   "Son receptores sensitivos (Meissner, Pacini).",
+   "Son receptores de dolor y temperatura.",
+   "Eso inerva a la apocrina.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x1068",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Apocrinas",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "En el embrión las glándulas apocrinas aparecen en casi toda la piel, pero la mayoría desaparecen por apoptosis. ¿En qué región desaparecen?",
+  "o": [
+   "Perineal",
+   "Areolar",
+   "Palmar",
+   "Axilar"
+  ],
+  "a": 2,
+  "pepa": [
+   "Las apocrinas persisten en **axila, areola, perineo/anogenital**, conducto auditivo (ceruminosas) y párpado (Moll)"
+  ],
+  "exp": [
+   "En las palmas no quedan apocrinas; solo hay ecrinas."
+  ],
+  "why": [
+   "Ahí persisten.",
+   "Ahí persisten.",
+   "",
+   "Es el sitio típico."
+  ]
+ },
+ {
+  "id": "tg-x1069",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Hipotermia",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "Un niño de 2 años con gastroenteritis febril recibe una dosis de ibuprofeno. A las 10 horas su temperatura baja a 34,5 °C rectal. ¿Qué tipo de hipotermia tiene?",
+  "o": [
+   "Primaria leve",
+   "Accidental leve",
+   "Secundaria leve",
+   "Farmacológica moderada"
+  ],
+  "a": 2,
+  "pepa": [
+   "Leve **32–35 °C** · moderada 28–32 °C · grave < 28 °C",
+   "**Primaria/accidental** = frío ambiental · **secundaria** = otra causa (fármacos, sepsis, hipotiroidismo)"
+  ],
+  "exp": [
+   "Está entre 32 y 35 °C (leve) y la causa es un fármaco, no el frío: secundaria."
+  ],
+  "why": [
+   "Primaria implica exposición al frío.",
+   "Accidental es lo mismo que primaria.",
+   "",
+   "Moderada es por debajo de 32 °C."
+  ]
+ },
+ {
+  "id": "tg-x0070",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Manejo",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "El primer paso con una quemadura incluye detenerla, enfriarla, aliviar el dolor y cubrirla. Al enfriarla sumergiéndola en agua templada unos minutos, ¿por qué mecanismo se elimina el calor?",
+  "o": [
+   "Evaporación",
+   "Convección",
+   "Conducción",
+   "Radiación"
+  ],
+  "a": 2,
+  "pepa": [
+   "Piel en **contacto directo** con agua quieta = **conducción** · el agua conduce el calor ~25 veces más que el aire"
+  ],
+  "exp": [
+   "La piel quemada cede calor al agua por contacto directo."
+  ],
+  "why": [
+   "No hay agua evaporándose de la piel.",
+   "Requiere un fluido en movimiento; aquí es inmersión.",
+   "",
+   "No hay transferencia por ondas."
+  ]
+ },
+ {
+  "id": "tg-x0071",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Clasificación",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "Evalúas a un quemado por fuego directo y debes definir si es menor, moderado o mayor según la American Burn Association. ¿Qué parámetro NO se usa?",
+  "o": [
+   "Duración",
+   "Extensión",
+   "Profundidad",
+   "Localización"
+  ],
+  "a": 0,
+  "pepa": [
+   "ABA: **profundidad + extensión + localización** (+ edad, inhalación, comorbilidad)"
+  ],
+  "exp": [
+   "El tiempo de exposición no entra en la clasificación."
+  ],
+  "why": [
+   "",
+   "Se usa (regla de los 9).",
+   "Se usa (grado).",
+   "Se usa (cara, manos, pies, genitales, articulaciones)."
+  ]
+ },
+ {
+  "id": "tg-x0073",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Barreras",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "En un quemado crítico por fuego directo, ¿qué barrera perdida explica la principal causa de muerte inmediata?",
+  "o": [
+   "Contra la radiación ultravioleta",
+   "Contra la deshidratación",
+   "Inmunitaria",
+   "Mecánica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Primeras 48 h: muerte por shock hipovolémico** (pérdida de agua y plasma) · después: **sepsis**"
+  ],
+  "exp": [
+   "Lo que mata primero es la pérdida masiva de líquidos (shock hipovolémico)."
+  ],
+  "why": [
+   "No es amenaza inmediata.",
+   "",
+   "La infección mata días después.",
+   "No es lo que mata al inicio."
+  ]
+ },
+ {
+  "id": "tg-x0074",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Alopecia androgénica",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Un varón de 28 años pierde densidad de pelo de forma progresiva, sin inflamación ni cicatriz. La histología muestra miniaturización folicular. ¿Qué cambia en el ciclo folicular?",
+  "o": [
+   "Se suprime la fase catágena",
+   "Se acorta la fase anágena",
+   "Aumentan los folículos en telógeno",
+   "Los folículos pasan antes de anágeno a telógeno"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Alopecia androgénica**: DHT → **anágeno más corto** + miniaturización (terminal → velloso)"
+  ],
+  "exp": [
+   "La DHT acorta el anágeno en cada ciclo: el pelo sale cada vez más corto y fino."
+  ],
+  "why": [
+   "No se suprime.",
+   "",
+   "Es consecuencia, no el cambio principal.",
+   "Eso describe el efluvio telógeno."
+  ]
+ },
+ {
+  "id": "tg-x0075",
+  "sis": "tegumentario",
+  "tema": "Infecciones virales",
+  "sub": "VPH",
+  "sem": 6,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "En la biopsia de una lesión elevada y verrugosa del glande de un paciente de 35 años, el médico ve coilocitos (queratinocitos con halo claro perinuclear y núcleo arrugado). ¿Qué infección indican?",
+  "o": [
+   "Herpes virus tipo 1",
+   "Herpes virus tipo 2",
+   "Virus varicela zóster",
+   "Virus del papiloma humano"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Coilocito = VPH** · células gigantes multinucleadas (Tzanck) = **herpes/VVZ**"
+  ],
+  "exp": [
+   "El coilocito es la célula típica del VPH (condiloma acuminado)."
+  ],
+  "why": [
+   "Los herpes dan células gigantes multinucleadas.",
+   "Igual: Tzanck con multinucleadas.",
+   "Igual que los herpes.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0076",
+  "sis": "tegumentario",
+  "tema": "Úlceras",
+  "sub": "Úlceras por presión",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Un varón de 80 años en UCI tiene una úlcera por presión en el trocánter mayor que compromete el tejido adiposo superficial, sin músculo visible. ¿En qué estadio está?",
+  "o": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "a": 2,
+  "pepa": [
+   "I: eritema que no blanquea · II: dermis (ampolla, erosión) · **III: grasa visible** · IV: músculo, tendón o hueso"
+  ],
+  "exp": [
+   "Si se ve grasa pero no músculo, es estadio III."
+  ],
+  "why": [
+   "La piel está íntegra.",
+   "Llega solo a dermis.",
+   "",
+   "Expone músculo o hueso."
+  ]
+ },
+ {
+  "id": "tg-x1076",
+  "sis": "tegumentario",
+  "tema": "Acné",
+  "sub": "Fisiopatología",
+  "sem": 3,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Una mujer de 20 años tiene comedones cerrados, pápulas y pústulas en la zona malar y el mentón. ¿Cuál es el mecanismo fisiopatológico inicial?",
+  "o": [
+   "Hipersecreción de sebo",
+   "Colonización por C. acnes",
+   "Hiperqueratinización folicular",
+   "Respuesta inflamatoria"
+  ],
+  "a": 2,
+  "pepa": [
+   "Los 4 factores: **hiperqueratinización** · seborrea · *C. acnes* · inflamación · el primero visible es el **microcomedón**"
+  ],
+  "exp": [
+   "Todo empieza con el taponamiento del infundíbulo."
+  ],
+  "why": [
+   "Es necesaria, pero el tapón inicial es la queratinización.",
+   "Prolifera después, dentro del comedón.",
+   "",
+   "Es lo último."
+  ]
+ },
+ {
+  "id": "tg-x0077",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Ecrinas",
+  "sem": 3,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Un varón de 20 años tiene mal olor de pies tras muchas horas con zapatillas, con maceración interdigital. ¿Qué factor se relaciona más con el olor?",
+  "o": [
+   "Sudoración ecrina excesiva con proliferación bacteriana",
+   "Descomposición bacteriana del sudor apocrino",
+   "Más lípidos en la secreción sebácea",
+   "Exceso de tejido adiposo subcutáneo"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Planta = solo ecrinas** → el olor de pies viene de sudor ecrino + bacterias (queratólisis punctata)"
+  ],
+  "exp": [
+   "En los pies no hay apocrinas: el olor sale de bacterias que degradan queratina macerada por sudor ecrino."
+  ],
+  "why": [
+   "",
+   "No hay apocrinas en la planta: trampa clásica.",
+   "No hay sebáceas en la planta.",
+   "No tiene relación."
+  ]
+ },
+ {
+  "id": "tg-x0078",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Barreras",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Un paciente de 35 años tiene una quemadura de espesor parcial profundo del 20 %. A los pocos días tiene deshidratación severa. ¿Qué función de la piel se alteró principalmente?",
+  "o": [
+   "Sensitiva",
+   "Inmunológica",
+   "Termorreguladora",
+   "Barrera de permeabilidad"
+  ],
+  "a": 3,
+  "pepa": [
+   "Deshidratación = falla de la **barrera de permeabilidad** (córneo + lípidos)"
+  ],
+  "exp": [
+   "La pérdida de agua transepidérmica se dispara sin la barrera de permeabilidad."
+  ],
+  "why": [
+   "No causa deshidratación.",
+   "Causa infección.",
+   "Causa hipotermia.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0079",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Piel gruesa y delgada",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "¿Qué característica es la MEJOR para diferenciar la piel delgada de la gruesa?",
+  "o": [
+   "El grosor de la dermis papilar y reticular",
+   "La presencia de glándulas sudoríparas ecrinas",
+   "El número de estratos epidérmicos",
+   "La presencia de receptores sensitivos"
+  ],
+  "a": 2,
+  "pepa": [
+   "Piel gruesa vs delgada se define por la **epidermis**: gruesa tiene **estrato lúcido** y córneo muy grueso",
+   "La espalda tiene dermis gruesa, pero es piel **delgada**"
+  ],
+  "exp": [
+   "La diferencia está en la epidermis: la gruesa tiene 5 estratos (con lúcido) y la delgada 4."
+  ],
+  "why": [
+   "La dermis no define la clasificación (la espalda tiene dermis gruesa).",
+   "Están en ambas.",
+   "",
+   "Están en ambas."
+  ]
+ },
+ {
+  "id": "tg-x0080",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Privilegio inmune",
+  "sem": 2,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "¿De qué depende el privilegio inmunológico del folículo piloso en anágeno?",
+  "o": [
+   "De menos citoquinas inmunosupresoras",
+   "De la ausencia de vasos linfáticos en la papila dérmica",
+   "De sobreexpresión del MHC II",
+   "De más células de Langerhans en el segmento superior"
+  ],
+  "a": 1,
+  "pepa": [
+   "Privilegio inmune del bulbo: **MHC I bajo**, inmunosupresores locales (**TGF-β, α-MSH**), **sin linfáticos**",
+   "Si se pierde → **alopecia areata**"
+  ],
+  "exp": [
+   "El bulbo en anágeno no tiene drenaje linfático, lo que ayuda a esconderlo del sistema inmune."
+  ],
+  "why": [
+   "Es al revés: hay más citoquinas inmunosupresoras.",
+   "",
+   "Es al revés: el MHC está disminuido.",
+   "Hay menos células presentadoras, no más."
+  ]
+ },
+ {
+  "id": "tg-x0082",
+  "sis": "tegumentario",
+  "tema": "Sífilis",
+  "sub": "Estadios",
+  "sem": 7,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Relaciona el tipo de sífilis con su lesión: 1 primaria, 2 secundaria, 3 terciaria, 4 latente · A goma, B úlcera, C sin lesiones, D máculo-pápulas.",
+  "o": [
+   "1B, 2D, 3A, 4C",
+   "1A, 2D, 3B, 4C",
+   "1C, 2A, 3B, 4D",
+   "1B, 2A, 3C, 4D"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Primaria: chancro** (úlcera indolora) · **secundaria: roséola, máculo-pápulas palmoplantares** · **terciaria: goma** · **latente: sin lesiones**"
+  ],
+  "exp": [
+   "Chancro, exantema máculo-papular, goma y sin lesiones."
+  ],
+  "why": [
+   "",
+   "La goma es terciaria, no primaria.",
+   "La latente no tiene lesiones.",
+   "La goma es terciaria."
+  ]
+ },
+ {
+  "id": "tg-x0083",
+  "sis": "tegumentario",
+  "tema": "Infecciones micóticas",
+  "sub": "Tiñas",
+  "sem": 7,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Un varón tiene lesiones descamativas y pruriginosas interdigitales en ambos pies, con hiperhidrosis plantar y calzado cerrado. Hace 2 semanas tiene lesiones similares en la palma derecha con KOH al 10 % positivo. ¿Qué tiene en la mano?",
+  "o": [
+   "Reacción dermatofítica (id)",
+   "Querion de Celso",
+   "Tiña de la mano",
+   "Tiña del cuerpo"
+  ],
+  "a": 2,
+  "pepa": [
+   "**KOH positivo = hay hongo en la lesión** → tiña · la **reacción id** es **KOH negativa** (es inmunológica, a distancia)",
+   "Clásico: **«dos pies y una mano»**"
+  ],
+  "exp": [
+   "El KOH positivo en la palma confirma hongo ahí mismo: tiña de la mano."
+  ],
+  "why": [
+   "La reacción id tiene KOH negativo: es la trampa del caso.",
+   "Es una tiña inflamatoria del cuero cabelludo.",
+   "",
+   "La tiña del cuerpo es en piel lampiña del tronco y extremidades, no palma."
+  ]
+ },
+ {
+  "id": "tg-x0084",
+  "sis": "tegumentario",
+  "tema": "Infecciones bacterianas",
+  "sub": "Impétigo",
+  "sem": 7,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Un niño de 6 años tiene lesiones en la cara desde hace 3 días: pápulas con eritema que pasan a vesículas y pústulas, se rompen y dejan costras melicéricas. No tiene fiebre. ¿Qué complicación sistémica es relevante considerar?",
+  "o": [
+   "Síndrome estafilocócico de la piel escaldada",
+   "Glomerulonefritis postestreptocócica",
+   "Herpes zóster en la adolescencia",
+   "Abscesos cutáneos y pulmonares"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Impétigo no ampolloso** (costras melicéricas, *S. aureus* o *S. pyogenes*) → **GN postestreptocócica** (no previene la fiebre reumática)"
+  ],
+  "exp": [
+   "La complicación sistémica clásica del impétigo estreptocócico es la glomerulonefritis."
+  ],
+  "why": [
+   "Se relaciona con toxinas exfoliativas de S. aureus, no con este cuadro.",
+   "",
+   "No tiene relación con el impétigo.",
+   "No es la complicación típica."
+  ]
+ },
+ {
+  "id": "tg-x0085",
+  "sis": "tegumentario",
+  "tema": "Alteraciones pigmentarias",
+  "sub": "Vitiligo",
+  "sem": 5,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-2",
+  "exs": [
+   "Parcial 2025-2"
+  ],
+  "q": "Una mujer de 28 años tiene manchas blancas en manos y cara desde hace un año, que aumentan en número y tamaño. Tras un rasguño en el antebrazo, dos semanas después apareció una mancha blanca en ese lugar. ¿Qué explica este último hecho?",
+  "o": [
+   "Hipótesis neural",
+   "Hipótesis genética",
+   "Fenómeno de Koebner",
+   "Melanocitorragia"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Koebner**: lesiones nuevas sobre trauma → **vitiligo, psoriasis, liquen plano**",
+   "Melanocitorragia = los melanocitos se desprenden por fricción (teoría del vitiligo)"
+  ],
+  "exp": [
+   "La aparición de lesiones sobre zonas de trauma es el fenómeno de Koebner."
+  ],
+  "why": [
+   "Explica la distribución segmentaria.",
+   "Explica la predisposición familiar.",
+   "",
+   "Explica por qué se pierden melanocitos con la fricción, pero el nombre de este fenómeno es Koebner."
+  ]
+ },
+ {
+  "id": "tg-x0087",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Factores",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "exs": [
+   "Parcial 2026-0"
+  ],
+  "q": "Un paciente diabético mal controlado tiene una herida quirúrgica con infección persistente y cierre retardado. ¿Qué alteración contribuye más directamente al retraso?",
+  "o": [
+   "Menor migración epitelial por exceso de fibrina",
+   "Más síntesis de colágeno III desorganizado",
+   "Alteración de la quimiotaxis y fagocitosis de los neutrófilos",
+   "Hiperplasia exagerada del tejido de granulación"
+  ],
+  "a": 2,
+  "pepa": [
+   "Diabetes: **neutrófilos torpes** (quimiotaxis y fagocitosis) + microangiopatía + neuropatía → infección y fase inflamatoria prolongada"
+  ],
+  "exp": [
+   "La hiperglucemia deteriora la función de los neutrófilos; la herida se infecta y se queda en la fase inflamatoria."
+  ],
+  "why": [
+   "No es el mecanismo principal de la diabetes.",
+   "La diabetes reduce la síntesis de colágeno, no la aumenta.",
+   "",
+   "La diabetes da granulación pobre, no exagerada."
+  ]
+ },
+ {
+  "id": "tg-x0088",
+  "sis": "tegumentario",
+  "tema": "Sistema pigmentario",
+  "sub": "Bronceado",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "exs": [
+   "Parcial 2026-0"
+  ],
+  "q": "Una mujer de 38 años tiene áreas hiperpigmentadas tras exponerse al sol. ¿Cuál es el mecanismo determinante?",
+  "o": [
+   "Degradación más lenta de los melanosomas en los queratinocitos",
+   "Más síntesis de melanina por activación de la tirosinasa",
+   "Más migración de melanoblastos desde la cresta neural",
+   "Activación de la vía ventral de migración"
+  ],
+  "a": 1,
+  "pepa": [
+   "UV → p53 → **α-MSH** → MC1R → AMPc → **MITF** → **tirosinasa** ↑ → más melanina",
+   "El número de melanocitos casi no cambia"
+  ],
+  "exp": [
+   "El sol aumenta la actividad de la tirosinasa y la producción de melanina, no el número de melanocitos."
+  ],
+  "why": [
+   "Es lo que explica el fototipo, no la respuesta al sol.",
+   "",
+   "La migración ocurre solo en el embrión.",
+   "Es embriológica."
+  ]
+ },
+ {
+  "id": "tg-x0098",
+  "sis": "tegumentario",
+  "tema": "Sistema pigmentario",
+  "sub": "Melanocitogénesis",
+  "sem": 5,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "exs": [
+   "Parcial 2026-0"
+  ],
+  "q": "Un paciente con hipopigmentación en parches (mechón blanco frontal) tiene una mutación del receptor c-Kit en los melanoblastos. ¿En qué etapa del desarrollo melanocítico está el defecto?",
+  "o": [
+   "Determinación de la cresta neural al linaje melanocítico",
+   "Migración y proliferación de los melanoblastos",
+   "Transferencia de melanosomas a los queratinocitos",
+   "Muerte programada de los melanocitos maduros"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Piebaldismo = KIT** (receptor del SCF) → melanoblastos no migran ni proliferan → **mechón blanco** congénito, estable",
+   "Vitiligo = destrucción autoinmune, adquirido y progresivo"
+  ],
+  "exp": [
+   "El SCF y su receptor c-Kit guían la migración y supervivencia de los melanoblastos; sin c-Kit no llegan a ciertas zonas."
+  ],
+  "why": [
+   "La determinación depende de otras señales (Wnt, MITF).",
+   "",
+   "Se altera en otras enfermedades (Griscelli, Chédiak).",
+   "No es el mecanismo del piebaldismo."
+  ]
+ },
+ {
+  "id": "tg-x0109",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Factores",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "exs": [
+   "Parcial 2026-1"
+  ],
+  "q": "Un varón de 58 años con artritis reumatoide recibe prednisona 20 mg/día y tiene dehiscencia de una herniorrafia. No es diabético ni hipertenso. ¿Por qué mecanismo el fármaco afecta su cicatrización?",
+  "o": [
+   "Menos acción del FGF sobre los vasos",
+   "Menos proliferación de fibroblastos",
+   "Inhibición de la activación plaquetaria",
+   "Inhibición de la síntesis de colagenasa"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Corticoides**: frenan inflamación (macrófagos) → menos factores de crecimiento → **menos fibroblastos y colágeno**",
+   "Vitamina A revierte en parte su efecto"
+  ],
+  "exp": [
+   "Los corticoides reducen la proliferación de fibroblastos y la síntesis de colágeno: la herida pierde fuerza y se abre."
+  ],
+  "why": [
+   "No es el mecanismo principal.",
+   "",
+   "No es el efecto de los corticoides (sí de la aspirina).",
+   "Eso causaría exceso de colágeno, no dehiscencia."
+  ]
+ },
+ {
+  "id": "tg-x0110",
+  "sis": "tegumentario",
+  "tema": "Alteraciones pigmentarias",
+  "sub": "Vitiligo",
+  "sem": 5,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-1",
+  "exs": [
+   "Parcial 2026-1"
+  ],
+  "q": "Un niño de 14 años tiene desde hace años manchas más claras que su piel en tronco y brazos, y lesiones despigmentadas en manos, pies y alrededor de la boca. Crecen lentamente y no pican, no duelen ni se enrojecen. ¿Cuál es la causa más probable?",
+  "o": [
+   "Destrucción autoinmune de los melanocitos",
+   "Mutación del gen del receptor c-Kit",
+   "Infección por dermatofitos",
+   "Mutación del gen de la tirosinasa"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Vitiligo**: acral y periorificial, progresivo, adquirido → autoinmune (T CD8)",
+   "**Piebaldismo**: congénito, estable, mechón blanco frontal"
+  ],
+  "exp": [
+   "Manchas acrales y periorales que crecen con los años: vitiligo, por destrucción autoinmune."
+  ],
+  "why": [
+   "",
+   "Eso es piebaldismo: congénito y estable, no progresivo.",
+   "Una tiña descama y pica.",
+   "Eso es albinismo: hipopigmentación generalizada desde el nacimiento."
+  ]
+ },
+ {
+  "id": "tg-x0128",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Secundarias",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Un diabético mal controlado tiene desde hace 2 meses una úlcera de 4,5 cm en el talón izquierdo cubierta por una placa necrótica negruzca y acartonada. ¿Qué es esa placa?",
+  "o": [
+   "Costra",
+   "Escara",
+   "Escama",
+   "Esfacelo"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Escara** = necrosis **negra, seca, adherida** · **esfacelo** = tejido necrótico **amarillo, blando**",
+   "Costra = exudado seco"
+  ],
+  "exp": [
+   "La placa negra, dura y acartonada es tejido necrótico: escara."
+  ],
+  "why": [
+   "La costra es exudado o sangre seca sobre una erosión.",
+   "",
+   "La escama es queratina que se desprende.",
+   "El esfacelo es necrosis húmeda amarillenta."
+  ]
+ },
+ {
+  "id": "tg-x0129",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Efluvios",
+  "sem": 2,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Una mujer de 48 años tiene caída lenta y progresiva de cabello desde hace 2 semanas. Tuvo COVID-19 hace un mes. ¿Diagnóstico?",
+  "o": [
+   "Alopecia areata",
+   "Efluvio anágeno",
+   "Efluvio telógeno",
+   "Alopecia androgénica"
+  ],
+  "a": 2,
+  "pepa": [
+   "Estrés agudo (fiebre, COVID, parto, cirugía) → **efluvio telógeno** a los **1–3 meses** · difuso, autolimitado"
+  ],
+  "exp": [
+   "La infección febril empujó folículos a telógeno; caen semanas después."
+  ],
+  "why": [
+   "La areata da placas definidas.",
+   "El anágeno es por quimioterapia.",
+   "",
+   "La androgénica no tiene desencadenante agudo."
+  ]
+ },
+ {
+  "id": "tg-x0130",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "SSJ/NET",
+  "sem": 14,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "El espectro SSJ-NET es una reacción adversa a fármacos de mecanismo idiosincrático. Esto quiere decir que:",
+  "o": [
+   "Está mediado por hipersensibilidad inmunitaria",
+   "Se da solo en pacientes con enfermedades autoinmunes",
+   "Están involucrados la hipersensibilidad y la predisposición genética",
+   "Depende de una dosis excesiva en personas genéticamente susceptibles"
+  ],
+  "a": 2,
+  "pepa": [
+   "Idiosincrático = **no depende de la dosis**, impredecible: **HLA** (HLA-B*15:02 con carbamazepina) + **linfocitos T citotóxicos** (granulisina)"
+  ],
+  "exp": [
+   "Idiosincrático suma dos cosas: susceptibilidad genética (HLA) y una respuesta inmune tipo IV."
+  ],
+  "why": [
+   "Es incompleta: falta la predisposición genética.",
+   "No es requisito.",
+   "",
+   "No depende de la dosis: la palabra «excesiva» es la trampa."
+  ]
+ },
+ {
+  "id": "tg-x1130",
+  "sis": "tegumentario",
+  "tema": "Psoriasis",
+  "sub": "Raspado de Brocq",
+  "sem": 9,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "En el raspado metódico de Brocq de una placa de psoriasis, el signo de la «bujía de cera» corresponde a:",
+  "o": [
+   "La aparición de una superficie húmeda y brillante",
+   "Escamas blanquecinas que se desprenden como al raspar una vela",
+   "Puntos de sangrado tras retirar la membrana",
+   "Lesiones nuevas en la zona raspada"
+  ],
+  "a": 1,
+  "pepa": [
+   "Brocq en orden: **1 bujía de cera** (escamas) → **2 membrana de Duncan-Buckley** (húmeda) → **3 rocío sangrante de Auspitz**"
+  ],
+  "exp": [
+   "El primer signo al raspar es el desprendimiento de escamas blancas, como raspar cera."
+  ],
+  "why": [
+   "Es la membrana de Duncan-Buckley (segundo paso).",
+   "",
+   "Es el signo de Auspitz (último paso).",
+   "Es el fenómeno de Koebner, no parte del raspado."
+  ]
+ },
+ {
+  "id": "tg-x0131",
+  "sis": "tegumentario",
+  "tema": "Melanoma",
+  "sub": "Tipos",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Un varón de 32 años tiene una lesión pigmentada nodular que no duele pero ha sangrado y se ha ulcerado varias veces. Sobre su tipo clínico-patológico de melanoma, se puede afirmar que:",
+  "o": [
+   "Es el más asociado a daño actínico",
+   "Es el tipo más infrecuente",
+   "Es el más agresivo porque no tiene fase de crecimiento radial",
+   "Es el más común en asiáticos y afroamericanos"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Nodular**: solo fase **vertical** → el más agresivo · **extensión superficial**: el más común · **lentigo maligno**: daño solar crónico, ancianos · **acral lentiginoso**: más común en piel oscura y asiáticos"
+  ],
+  "exp": [
+   "Nódulo que sangra y se ulcera en un joven: melanoma nodular, que crece en vertical desde el inicio."
+  ],
+  "why": [
+   "Ese es el lentigo maligno melanoma.",
+   "No es el más raro.",
+   "",
+   "Ese es el acral lentiginoso."
+  ]
+ },
+ {
+  "id": "tg-x0132",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Alopecia areata",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Un varón de 16 años tiene pérdida de cabello desde hace un mes. Años atrás tuvo lo mismo en la zona frontal y se resolvió solo. No toma fármacos. Su madre tiene tiroiditis de Hashimoto y un tío diabetes tipo 1. ¿Diagnóstico más probable?",
+  "o": [
+   "Tiña capitis",
+   "Alopecia areata",
+   "Efluvio telógeno",
+   "Alopecia androgénica"
+  ],
+  "a": 1,
+  "pepa": [
+   "Areata: **recurrente**, remite sola, asociada a **autoinmunidad** personal o familiar (tiroides, DM1, vitiligo)"
+  ],
+  "exp": [
+   "Episodios que se resuelven y vuelven, con familia autoinmune: alopecia areata."
+  ],
+  "why": [
+   "Daría descamación e inflamación, y es rara a esta edad.",
+   "",
+   "Es difusa y tiene desencadenante.",
+   "No se resuelve sola."
+  ]
+ },
+ {
+  "id": "tg-x0133",
+  "sis": "tegumentario",
+  "tema": "Liquen plano",
+  "sub": "Clínica",
+  "sem": 9,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Una mujer de 47 años tiene prurito en la cara ventral de ambas muñecas con pápulas violáceas pequeñas en cordón y líneas blancas finas en la superficie; en la boca tiene un reticulado blanquecino. ¿Qué otra zona es más probable que esté afectada?",
+  "o": [
+   "La vulva",
+   "La espalda",
+   "Los pulmones",
+   "Las articulaciones"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Liquen plano = 6 P**: pápulas planas, poligonales, purpúricas, pruriginosas · **estrías de Wickham** · mucosa oral y **genital**"
+  ],
+  "exp": [
+   "El liquen plano afecta mucosas: oral y genital (vulva)."
+  ],
+  "why": [
+   "",
+   "No es una zona característica.",
+   "No afecta pulmón.",
+   "Eso sería psoriasis."
+  ]
+ },
+ {
+  "id": "tg-x0134",
+  "sis": "tegumentario",
+  "tema": "Eccemas",
+  "sub": "Dermatitis de contacto",
+  "sem": 10,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Un varón de 41 años usa un reloj nuevo y a los pocos días tiene pápulas eritematosas con vesículas muy pruriginosas en la zona de contacto. ¿Cuáles son las 2 fases de su patogenia?",
+  "o": [
+   "Aguda y crónica",
+   "Inflamación y memoria",
+   "Inducción y sensibilización",
+   "Sensibilización y elicitación"
+  ],
+  "a": 3,
+  "pepa": [
+   "**DCA (níquel)**: **sensibilización** (Langerhans presenta → T de memoria) y **elicitación** (nuevo contacto → reacción en 24–72 h)"
+  ],
+  "exp": [
+   "La dermatitis de contacto alérgica tiene fase de sensibilización y fase de elicitación."
+  ],
+  "why": [
+   "Son formas clínicas, no fases de la patogenia.",
+   "No son los nombres.",
+   "Inducción y sensibilización son lo mismo.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0136",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Hipotermia",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Para diagnosticar hipotermia se necesita una temperatura exacta. ¿Qué vía es la MENOS adecuada?",
+  "o": [
+   "Timpánica",
+   "Esofágica",
+   "Rectal",
+   "Oral"
+  ],
+  "a": 3,
+  "pepa": [
+   "Hipotermia: medir **temperatura central** (esofágica, rectal, vesical) · la oral se altera por respiración y bebidas, y muchos termómetros no bajan de 35 °C"
+  ],
+  "exp": [
+   "La oral es la menos fiable para temperatura central."
+  ],
+  "why": [
+   "Es aceptable.",
+   "Es la más exacta.",
+   "Es estándar.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0137",
+  "sis": "tegumentario",
+  "tema": "Úlceras",
+  "sub": "Úlceras por presión",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Una paciente de 84 años postrada tiene una úlcera sacra. Además de la piel, ¿qué estructura debe estar dañada para que sea grado III?",
+  "o": [
+   "El hueso sacro",
+   "El tejido celular subcutáneo",
+   "El ligamento supraespinoso",
+   "La fascia del glúteo mayor"
+  ],
+  "a": 1,
+  "pepa": [
+   "**III = grasa subcutánea** · IV = músculo, fascia, tendón o hueso"
+  ],
+  "exp": [
+   "Grado III es pérdida de todo el espesor de la piel hasta el tejido subcutáneo."
+  ],
+  "why": [
+   "Eso es grado IV.",
+   "",
+   "Eso es grado IV.",
+   "Eso es grado IV."
+  ]
+ },
+ {
+  "id": "tg-x0138",
+  "sis": "tegumentario",
+  "tema": "Alteraciones pigmentarias",
+  "sub": "Melasma",
+  "sem": 5,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Una mujer de 30 años en el tercer trimestre de gestación tiene manchas hiperpigmentadas en la cara. En su fisiopatología, los fibroblastos producen una sustancia que estimula a los melanocitos. ¿Cuál?",
+  "o": [
+   "Factor de células madre (SCF) dérmico",
+   "Factor de crecimiento endotelial vascular",
+   "Hormona estimulante de melanocitos α",
+   "Factor de crecimiento básico de fibroblastos"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Melasma**: estrógenos + sol + **fibroblastos dérmicos que liberan SCF** (y otros) → melanocitos hiperactivos"
+  ],
+  "exp": [
+   "El SCF de los fibroblastos se une a c-Kit del melanocito y lo activa."
+  ],
+  "why": [
+   "",
+   "Aumenta los vasos (melasma vascular), no estimula directamente la melanogénesis.",
+   "La α-MSH viene de queratinocitos e hipófisis, no de fibroblastos.",
+   "No es el mediador clave."
+  ]
+ },
+ {
+  "id": "tg-x0139",
+  "sis": "tegumentario",
+  "tema": "Alteraciones pigmentarias",
+  "sub": "Albinismo",
+  "sem": 5,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Dos gemelas africanas tienen la forma más común en el mundo de albinismo oculocutáneo (autosómico recesivo). ¿Qué está implicado en su patogenia?",
+  "o": [
+   "Menos melanocitos",
+   "Menos melanosomas",
+   "Ausencia de conversión de tirosina en melanina",
+   "Alteración en la maduración de los melanosomas"
+  ],
+  "a": 3,
+  "pepa": [
+   "**OCA2 (gen P/OCA2)**: el más común (África) → falla el **pH y la maduración del melanosoma**",
+   "**OCA1A**: tirosinasa ausente → nada de melanina"
+  ],
+  "exp": [
+   "En el albinismo el número de melanocitos es normal; en OCA2 lo que falla es la maduración del melanosoma."
+  ],
+  "why": [
+   "En el albinismo el número de melanocitos es normal: trampa clásica.",
+   "Tampoco disminuyen en número.",
+   "Eso es OCA1A, que no es la forma más común.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0140",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Nevus",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "Un niño de 8 años tiene desde el nacimiento una placa alopécica ovalada de 6 × 3 cm en el cuero cabelludo, de superficie irregular y amarillenta, que se ha aplanado un poco con los años. ¿Diagnóstico?",
+  "o": [
+   "Alopecia areata",
+   "Nevus organoide (sebáceo)",
+   "Querion de Celso",
+   "Nevus epidérmico"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Nevus sebáceo de Jadassohn**: placa **amarillenta, alopécica**, cuero cabelludo, congénita · crece en la pubertad (puede dar tumores)"
+  ],
+  "exp": [
+   "Placa amarilla congénita sin pelo en el cuero cabelludo: nevus sebáceo (organoide)."
+  ],
+  "why": [
+   "No es amarilla ni congénita.",
+   "",
+   "Es inflamatoria y dolorosa.",
+   "Es verrugoso y lineal, sin el color amarillo."
+  ]
+ },
+ {
+  "id": "tg-x0141",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Alopecia androgénica",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "Un varón de 53 años pierde cabello: adelgazamiento difuso más marcado en ambas sienes. Tras 6 meses de finasteride la caída disminuyó. ¿Qué tiene?",
+  "o": [
+   "Alopecia androgénica",
+   "Efluvio catágeno",
+   "Efluvio telógeno",
+   "Alopecia areata"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Finasteride** bloquea la **5α-reductasa tipo 2** → menos DHT → frena la alopecia androgénica"
+  ],
+  "exp": [
+   "Patrón temporal y respuesta al finasteride: alopecia androgénica."
+  ],
+  "why": [
+   "",
+   "No es una entidad clínica.",
+   "No responde al finasteride.",
+   "Da placas."
+  ]
+ },
+ {
+  "id": "tg-x0142",
+  "sis": "tegumentario",
+  "tema": "Carcinoma escamoso",
+  "sub": "Clínica",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "Un varón de 86 años que trabajó al aire libre tiene en el cuero cabelludo un nódulo ulcerado de 2 cm, doloroso y sangrante, que crece hace 4 meses. Cerca tiene parches eritematosos con costras y hay una adenopatía cervical posterior. ¿Diagnóstico más probable?",
+  "o": [
+   "Carcinoma escamoso infiltrante",
+   "Carcinoma basocelular nódulo-ulcerativo",
+   "Linfoma cutáneo",
+   "Melanoma amelanótico"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Escamoso**: sobre **queratosis actínicas**, crece rápido, duele, **da metástasis ganglionar**",
+   "**Basocelular**: crecimiento lento, borde perlado, casi nunca metastatiza"
+  ],
+  "exp": [
+   "Queratosis actínicas alrededor, crecimiento rápido y adenopatía: carcinoma escamoso."
+  ],
+  "why": [
+   "",
+   "El basocelular casi nunca da adenopatías.",
+   "No encaja con el fondo actínico.",
+   "Es posible, pero menos probable con este fondo actínico."
+  ],
+  "img": "img/tegu-c2097.jpg"
+ },
+ {
+  "id": "tg-x0143",
+  "sis": "tegumentario",
+  "tema": "Uñas",
+  "sub": "Alteraciones",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "Una mujer de 30 años que trabaja en una fábrica de celulares no puede recoger objetos pequeños porque sus uñas están separadas del lecho ungueal. ¿Qué tiene?",
+  "o": [
+   "Onicólisis",
+   "Onicorrexis",
+   "Onicomicosis",
+   "Onicomadesis"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Onicólisis**: se despega **desde distal** · **onicomadesis**: se despega **desde proximal** (matriz)"
+  ],
+  "exp": [
+   "Uña separada del lecho, desde el borde libre: onicólisis (trauma, químicos, psoriasis)."
+  ],
+  "why": [
+   "",
+   "Son estrías longitudinales con fisuras.",
+   "Es una infección; no se describe.",
+   "Empieza en la parte proximal."
+  ]
+ },
+ {
+  "id": "tg-x0144",
+  "sis": "tegumentario",
+  "tema": "Alteraciones pigmentarias",
+  "sub": "Albinismo",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "El aspecto clínico de los pacientes con albinismo oculocutáneo tipo 1A (OCA1A) se debe a:",
+  "o": [
+   "Ausencia de melanocitos por falta de migración",
+   "Menor síntesis de tirosinasa por mutación del gen TYR",
+   "Menos melanosomas maduros",
+   "Ausencia de conversión de tirosina a melanina"
+  ],
+  "a": 3,
+  "pepa": [
+   "**OCA1A**: tirosinasa **sin actividad** → **cero melanina** de por vida · OCA1B: algo de actividad"
+  ],
+  "exp": [
+   "En OCA1A no hay actividad de tirosinasa: no se convierte tirosina en melanina."
+  ],
+  "why": [
+   "Los melanocitos están presentes.",
+   "En 1A no hay menos: hay cero actividad. «Disminución» describe 1B.",
+   "Eso es OCA2.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0145",
+  "sis": "tegumentario",
+  "tema": "Infecciones virales",
+  "sub": "Herpes",
+  "sem": 6,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Un niño de 3 años tiene hace 4 días fiebre de 38–39 °C, dolor al tragar, rechazo del alimento y mal olor bucal, con úlceras en encías, lengua y mucosa que sangran fácil y adenopatías. En el raspado hay células gigantes multinucleadas. ¿Diagnóstico?",
+  "o": [
+   "Pénfigo vulgar mucoso",
+   "Gingivoestomatitis herpética",
+   "Impétigo ampolloso oral",
+   "Liquen plano oral"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Primoinfección por VHS-1** en niños = gingivoestomatitis · **Tzanck**: células gigantes multinucleadas"
+  ],
+  "exp": [
+   "Niño febril con úlceras orales sangrantes y células multinucleadas: gingivoestomatitis herpética."
+  ],
+  "why": [
+   "El pénfigo muestra células acantolíticas y es de adultos.",
+   "",
+   "El impétigo no es oral.",
+   "No es agudo ni febril."
+  ],
+  "img": "img/tegu-c2041.jpg"
+ },
+ {
+  "id": "tg-x0146",
+  "sis": "tegumentario",
+  "tema": "Psoriasis",
+  "sub": "Uñas",
+  "sem": 9,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Una mujer de 36 años tiene deformidad ungueal hace 15 meses y placas eritematoescamosas en brazos, piernas, cuero cabelludo y retroauriculares. Las uñas tienen engrosamiento, múltiples depresiones de 1 mm, onicólisis y color amarillento. ¿Diagnóstico ungueal más probable?",
+  "o": [
+   "Coiloniquia",
+   "Onicomicosis",
+   "Psoriasis ungueal",
+   "Liquen plano ungueal"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Psoriasis ungueal**: **pitting** (matriz) + **mancha de aceite** y onicólisis (lecho) + hiperqueratosis"
+  ],
+  "exp": [
+   "Pitting más placas psoriásicas típicas: psoriasis ungueal."
+  ],
+  "why": [
+   "Es uña en cuchara.",
+   "Puede parecerse, pero no da pitting y hay placas de psoriasis.",
+   "",
+   "Da pterigión y adelgazamiento."
+  ]
+ },
+ {
+  "id": "tg-x0147",
+  "sis": "tegumentario",
+  "tema": "Carcinoma escamoso",
+  "sub": "In situ",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Una mujer de 50 años tiene hace 10 años una placa en el brazo izquierdo que a veces sangra y pica. Antes la trataron como psoriasis por otra lesión. La biopsia muestra atipia en todo el espesor epidérmico sin invasión. ¿Diagnóstico?",
+  "o": [
+   "Carcinoma escamoso invasor",
+   "Carcinoma basocelular",
+   "Enfermedad de Bowen",
+   "Eritroplasia de Queyrat"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Bowen = escamoso in situ**: placa eritematoescamosa lenta, **confundida con psoriasis o eccema** · en glande = **eritroplasia de Queyrat**"
+  ],
+  "exp": [
+   "Atipia de todo el espesor sin invasión, en piel (brazo): Bowen."
+  ],
+  "why": [
+   "No hay invasión.",
+   "No hay nidos basaloides.",
+   "",
+   "Es Bowen del glande (mucosa)."
+  ],
+  "img": "img/tegu-c2106.jpg"
+ },
+ {
+  "id": "tg-x0148",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Embriología",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "¿Cuál es el origen embrionario de las células que reabsorben cloro y sodio en las glándulas ecrinas de las palmas?",
+  "o": [
+   "Mesodermo lateral somático",
+   "Ectodermo de superficie",
+   "Mesodermo paraxial",
+   "Cresta neural"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Todas las glándulas de la piel (ecrinas, apocrinas, sebáceas) = ectodermo de superficie**"
+  ],
+  "exp": [
+   "Las células del conducto ecrino son epiteliales: ectodermo de superficie."
+  ],
+  "why": [
+   "Da dermis.",
+   "",
+   "Da dermis del dorso.",
+   "Da melanocitos y nervios."
+  ]
+ },
+ {
+  "id": "tg-x0149",
+  "sis": "tegumentario",
+  "tema": "Ampollares",
+  "sub": "Diagnóstico",
+  "sem": 11,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "En el pénfigo vulgar, ¿qué técnica demuestra autoanticuerpos fijados a los desmosomas?",
+  "o": [
+   "Hematoxilina-eosina y PAS",
+   "Pruebas epicutáneas",
+   "Inmunofluorescencia",
+   "Dermatoscopía"
+  ],
+  "a": 2,
+  "pepa": [
+   "**IFD**: pénfigo = IgG **intercelular en red de pescar** · penfigoide = IgG/C3 **lineal en la membrana basal**"
+  ],
+  "exp": [
+   "La inmunofluorescencia directa muestra la IgG unida entre queratinocitos."
+  ],
+  "why": [
+   "Muestra acantólisis, pero no anticuerpos.",
+   "Son para dermatitis de contacto.",
+   "",
+   "Es para lesiones pigmentadas."
+  ]
+ },
+ {
+  "id": "tg-x1149",
+  "sis": "tegumentario",
+  "tema": "Úlceras",
+  "sub": "Pie diabético",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "Un paciente de 63 años con diabetes tipo 2 mal controlada y amputaciones digitales previas tiene una úlcera plantar hace un mes. ¿Qué fase de la cicatrización afecta principalmente el mal control glucémico?",
+  "o": [
+   "Inflamatoria",
+   "Proliferativa",
+   "De contracción",
+   "De remodelación"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hiperglucemia → **neutrófilos y macrófagos disfuncionales** → herida «atascada» en fase inflamatoria"
+  ],
+  "exp": [
+   "El mal control glucémico afecta sobre todo a los neutrófilos y macrófagos: la fase inflamatoria no se resuelve."
+  ],
+  "why": [
+   "",
+   "Se afecta como consecuencia, pero el bloqueo empieza en la inflamación.",
+   "No es una fase aparte en este modelo.",
+   "Es secundaria."
+  ]
+ },
+ {
+  "id": "tg-x0150",
+  "sis": "tegumentario",
+  "tema": "Linfoma cutáneo",
+  "sub": "Micosis fungoide",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "Una mujer de 75 años tiene desde hace 10 años lesiones planas, eritematosas y pruriginosas tratadas con corticoides. Ahora crecieron y se engrosaron: placas infiltradas en tronco y raíz de miembros inferiores, con alopecia de cejas. Para el diagnóstico se pide inmunohistoquímica. ¿Qué antígeno se busca?",
+  "o": [
+   "CD3",
+   "CD20",
+   "Melan-A",
+   "Citoqueratina 15"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Micosis fungoide = linfoma T** (CD3+, CD4+) · parche → placa → tumor · epidermotropismo, **microabscesos de Pautrier**"
+  ],
+  "exp": [
+   "La micosis fungoide es un linfoma de células T: se marca con CD3."
+  ],
+  "why": [
+   "",
+   "CD20 es de linfocitos B.",
+   "Es de melanocitos.",
+   "Es de queratinocitos del promontorio."
+  ]
+ },
+ {
+  "id": "tg-x0153",
+  "sis": "tegumentario",
+  "tema": "Infecciones bacterianas",
+  "sub": "Impétigo ampolloso",
+  "sem": 7,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-2",
+  "exs": [
+   "Final 2024-2"
+  ],
+  "q": "Un neonato tiene desde hace 5 días ampollas flácidas dolorosas y zonas denudadas con fondo eritematoso en espalda y región lumbosacra, sin lesiones en mucosas. Solo recibió ibuprofeno. ¿Qué complicación puede presentar?",
+  "o": [
+   "Pénfigo vulgar mucocutáneo",
+   "Glomerulonefritis postestreptocócica",
+   "Síndrome estafilocócico de la piel escaldada",
+   "Sobreposición SSJ/NET"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Impétigo ampolloso** = *S. aureus* con **toxina exfoliativa** (corta **desmogleína 1**) local → si la toxina se disemina = **SSSS**"
+  ],
+  "exp": [
+   "Si la toxina exfoliativa pasa a la sangre, la ampolla deja de ser local y aparece el síndrome de piel escaldada."
+  ],
+  "why": [
+   "No es una complicación infecciosa.",
+   "Se asocia a estreptococo, no al impétigo ampolloso estafilocócico.",
+   "",
+   "No hay fármaco causal ni mucosas."
+  ]
+ },
+ {
+  "id": "tg-x0155",
+  "sis": "tegumentario",
+  "tema": "Sistema pigmentario",
+  "sub": "Melanocitogénesis",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Durante la melanocitogénesis, ¿cómo se llama la etapa en que las células de la cresta neural se transforman en melanoblastos?",
+  "o": [
+   "Determinación",
+   "Diferenciación",
+   "Proliferación",
+   "Migración"
+  ],
+  "a": 0,
+  "pepa": [
+   "Orden: **determinación** (cresta → melanoblasto) → migración → proliferación → **diferenciación** (melanoblasto → melanocito)"
+  ],
+  "exp": [
+   "El compromiso de la célula de la cresta hacia el linaje melanocítico es la determinación."
+  ],
+  "why": [
+   "",
+   "Es el paso final de melanoblasto a melanocito.",
+   "",
+   "Es el viaje hacia la epidermis."
+  ]
+ },
+ {
+  "id": "tg-x0156",
+  "sis": "tegumentario",
+  "tema": "Linfoma cutáneo",
+  "sub": "Micosis fungoide",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Un adulto mayor tiene hace muchos años múltiples lesiones maculopapulares eritematosas, finamente descamativas y circinadas. La biopsia muestra linfocitos atípicos CD3+ que invaden la epidermis. ¿Diagnóstico?",
+  "o": [
+   "Micosis fungoide",
+   "Psoriasis vulgar",
+   "Tiña del cuerpo",
+   "Liquen plano"
+  ],
+  "a": 0,
+  "pepa": [
+   "Linfocitos **atípicos** CD3+ con **epidermotropismo** = micosis fungoide"
+  ],
+  "exp": [
+   "Linfocitos T atípicos dentro de la epidermis: micosis fungoide."
+  ],
+  "why": [
+   "",
+   "No tiene linfocitos atípicos.",
+   "Tendría hifas.",
+   "Tiene infiltrado en banda, sin atipia."
+  ]
+ },
+ {
+  "id": "tg-x1156",
+  "sis": "tegumentario",
+  "tema": "Carcinoma escamoso",
+  "sub": "Factores de riesgo",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "¿Qué neoplasia maligna compromete mucosas y se relaciona con una infección viral?",
+  "o": [
+   "Carcinoma basocelular",
+   "Carcinoma escamoso",
+   "Melanoma",
+   "Micosis fungoide"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Escamoso**: mucosas (labio, genitales, ano) + **VPH 16/18** · el basocelular **no** afecta mucosas"
+  ],
+  "exp": [
+   "El escamoso aparece en mucosas y se asocia al VPH."
+  ],
+  "why": [
+   "No afecta mucosas.",
+   "",
+   "Puede ser mucoso, pero no por virus.",
+   "No se relaciona con mucosas ni virus."
+  ]
+ },
+ {
+  "id": "tg-x0159",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Grados",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "A un paciente se le derrama agua hirviendo en la parte baja de las piernas. Tiene dolor intenso, piel eritematosa, ampollas y edema en ambos pies. ¿Qué profundidad debe documentarse?",
+  "o": [
+   "Espesor parcial superficial",
+   "Espesor parcial profundo",
+   "Espesor total",
+   "Superficial (epidérmica)"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Ampollas + muy doloroso + rosado = 2.º grado superficial (parcial superficial)**"
+  ],
+  "exp": [
+   "Ampollas con dolor intenso y eritema: espesor parcial superficial."
+  ],
+  "why": [
+   "",
+   "Sería pálido y moteado, menos doloroso.",
+   "No duele y no hace ampollas.",
+   "No hace ampollas."
+  ]
+ },
+ {
+  "id": "tg-x1159",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Injertos",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "Un paciente tiene programado un heteroinjerto (xenoinjerto) por una quemadura en la pierna. ¿De dónde viene la piel?",
+  "o": [
+   "De un material sintético",
+   "De un donante humano",
+   "Del mismo paciente",
+   "De un animal"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Autoinjerto**: el mismo paciente · **homo/aloinjerto**: otro humano · **hetero/xenoinjerto**: animal (cerdo)"
+  ],
+  "exp": [
+   "Hetero = otra especie."
+  ],
+  "why": [
+   "Es un sustituto cutáneo.",
+   "Es un aloinjerto.",
+   "Es un autoinjerto.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0160",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Alopecia androgénica",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "Una mujer de 47 años tiene desde hace 10 años caída de cabello con menos densidad difusa en la parte superior central del cuero cabelludo. ¿Qué hay en la patogenia?",
+  "o": [
+   "Inducción telogénica autoinmune",
+   "Paso prematuro de los folículos de anágeno a telógeno",
+   "Regresión de los folículos de pelo terminal a velloso por efecto androgénico",
+   "Daño de la mitosis folicular con caída en anágeno"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Alopecia androgénica femenina (Ludwig)**: patrón central, conserva la línea frontal · **miniaturización** terminal → velloso"
+  ],
+  "exp": [
+   "La caída crónica central en una mujer es androgénica: los folículos se miniaturizan."
+  ],
+  "why": [
+   "Describe la areata.",
+   "Describe el efluvio telógeno.",
+   "",
+   "Describe el efluvio anágeno."
+  ]
+ },
+ {
+  "id": "tg-x0162",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Barrera",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "En la ictiosis lamelar, la mutación de la transglutaminasa-1 altera la envoltura cornificada. ¿Dónde está esa envoltura?",
+  "o": [
+   "Recubriendo al corneocito por fuera de su membrana",
+   "Engrosando la membrana plasmática del corneocito por dentro",
+   "Formando un complejo con la filagrina en el citoplasma",
+   "Entre los corneocitos, como lípidos"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Envoltura cornificada**: proteínas (loricrina, involucrina) **por dentro** de la membrana · **envoltura lipídica**: ceramidas unidas **por fuera**"
+  ],
+  "exp": [
+   "La envoltura proteica se deposita en la cara interna de la membrana plasmática y la reemplaza."
+  ],
+  "why": [
+   "Por fuera está la envoltura lipídica.",
+   "",
+   "La filagrina agrega queratinas en el citoplasma.",
+   "Eso es el cemento lipídico de los cuerpos lamelares."
+  ]
+ },
+ {
+  "id": "tg-x0163",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Sebáceas",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "¿Qué glándulas de la piel tienen un funcionamiento controlado únicamente por hormonas?",
+  "o": [
+   "Ecrinas",
+   "Apocrinas",
+   "Sebáceas",
+   "Apocrinas modificadas"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Sebácea: solo hormonal (andrógenos)**, sin inervación · ecrina: colinérgica · apocrina: adrenérgica + hormonas"
+  ],
+  "exp": [
+   "La sebácea no tiene inervación; la controlan los andrógenos."
+  ],
+  "why": [
+   "Tienen control nervioso colinérgico.",
+   "Tienen control adrenérgico además del hormonal.",
+   "",
+   "También tienen control nervioso."
+  ]
+ },
+ {
+  "id": "tg-x0164",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Secreción",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "¿Cuál es el mecanismo de secreción de las glándulas de la región areolar?",
+  "o": [
+   "Apocrino y holocrino",
+   "Merocrino y apocrino",
+   "Autocrino y holocrino",
+   "Holocrino y merocrino"
+  ],
+  "a": 0,
+  "pepa": [
+   "Areola: glándulas **apocrinas** + glándulas **sebáceas de Montgomery** (holocrinas)"
+  ],
+  "exp": [
+   "En la areola hay apocrinas y sebáceas libres (holocrinas)."
+  ],
+  "why": [
+   "",
+   "No hay ecrinas especiales que justifiquen merocrino como principal.",
+   "Autocrino no es un tipo de secreción glandular exocrina.",
+   "Merocrino es de las ecrinas, que no son lo típico de la areola."
+  ]
+ },
+ {
+  "id": "tg-x0165",
+  "sis": "tegumentario",
+  "tema": "Liquen plano",
+  "sub": "Koebner",
+  "sem": 9,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "¿En cuál de estas enfermedades aparecen lesiones típicas inducidas por un traumatismo y siguiendo su trayecto?",
+  "o": [
+   "Albinismo",
+   "Liquen plano",
+   "Pénfigo vulgar",
+   "Dermatitis de contacto alérgica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Koebner**: psoriasis, **liquen plano**, vitiligo, verrugas planas"
+  ],
+  "exp": [
+   "El liquen plano tiene fenómeno de Koebner."
+  ],
+  "why": [
+   "No tiene Koebner.",
+   "",
+   "Tiene Nikolsky, no Koebner.",
+   "La distribución sigue el contacto con el alérgeno, no un trauma."
+  ]
+ },
+ {
+  "id": "tg-x0166",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Células madre",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Las células madre verdaderas están en el promontorio (bulge) del folículo, donde se inserta el músculo erector. Pueden regenerar todo lo siguiente EXCEPTO:",
+  "o": [
+   "Epidermis",
+   "Folículo piloso",
+   "Músculo erector del pelo",
+   "Glándulas sebáceas"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Bulge** → epidermis, folículo, glándula sebácea · el **erector es mesodérmico**"
+  ],
+  "exp": [
+   "El músculo erector es mesodérmico; las células madre epiteliales no lo forman."
+  ],
+  "why": [
+   "Sí la regeneran tras heridas.",
+   "Lo regeneran en cada ciclo.",
+   "",
+   "Sí las regeneran."
+  ]
+ },
+ {
+  "id": "tg-x0167",
+  "sis": "tegumentario",
+  "tema": "Inmunidad cutánea",
+  "sub": "Langerhans",
+  "sem": 6,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Se publica un caso de sarcoma de células de Langerhans. ¿Qué marcador de inmunohistoquímica demuestra que las células tumorales derivan de células de Langerhans?",
+  "o": [
+   "CD1a",
+   "Melan-A",
+   "Sinaptofisina",
+   "Citoqueratina"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Langerhans: CD1a, langerina (CD207), S100** · gránulos de Birbeck",
+   "Melan-A/HMB-45 = melanocito · sinaptofisina/CK20 = Merkel"
+  ],
+  "exp": [
+   "CD1a es el marcador clásico de la célula de Langerhans."
+  ],
+  "why": [
+   "",
+   "Es de melanocitos.",
+   "Es neuroendocrino (Merkel).",
+   "Marca epitelios (queratinocitos)."
+  ]
+ },
+ {
+  "id": "tg-x0169",
+  "sis": "tegumentario",
+  "tema": "Infecciones micóticas",
+  "sub": "Tiñas",
+  "sem": 7,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Varón de 38 años con sobrepeso tiene placas eritematoescamosas de varios centímetros en ambos pliegues inguinocrurales; en la periferia hay pústulas y vesículas. Pican poco y no mejoraron con corticoides tópicos. ¿Diagnóstico más probable?",
+  "o": [
+   "Tiña inguinal (crural)",
+   "Psoriasis invertida",
+   "Dermatitis de contacto alérgica",
+   "Micosis fungoide en placas"
+  ],
+  "a": 0,
+  "pepa": [
+   "Tiña: **borde activo** con vesículas/pústulas y **centro más claro** · los corticoides la **empeoran** (tiña incógnito)"
+  ],
+  "exp": [
+   "Borde activo con pústulas en pliegue y falla del corticoide: tiña crural."
+  ],
+  "why": [
+   "",
+   "La psoriasis invertida es lisa, brillante, sin borde activo con pústulas.",
+   "No hay contacto y se esperaría mejoría con corticoides.",
+   "Es improbable a esta edad y sin borde activo."
+  ]
+ },
+ {
+  "id": "tg-x0170",
+  "sis": "tegumentario",
+  "tema": "Infecciones bacterianas",
+  "sub": "Impétigo",
+  "sem": 7,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Un niño de 4 años con dermatitis atópica leve tiene desde hace una semana lesiones en cara y glúteos: máculas eritematosas que en días pasan a vesículas y erosiones cubiertas por costras amarillentas, que crecen y se extienden. Hay casos parecidos en su guardería. ¿Diagnóstico más probable?",
+  "o": [
+   "Herpes simple",
+   "Impétigo contagioso",
+   "Varicela",
+   "Eccema herpético"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Costras melicéricas (color miel)** + niño + contagio en guardería = **impétigo** (*S. aureus* > *S. pyogenes*)"
+  ],
+  "exp": [
+   "Costras amarillas que se extienden y contagian en niños: impétigo."
+  ],
+  "why": [
+   "Da vesículas agrupadas sobre base eritematosa, no costras melicéricas.",
+   "",
+   "Da fiebre y lesiones en distintos estadios generalizadas.",
+   "Da erosiones en sacabocado dolorosas y fiebre en atópicos."
+  ]
+ },
+ {
+  "id": "tg-x0171",
+  "sis": "tegumentario",
+  "tema": "Linfoma cutáneo",
+  "sub": "Micosis fungoide",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Un varón de 60 años con placas eritematosas en el tronco es diagnosticado de micosis fungoide. Eso significa que tiene:",
+  "o": [
+   "Una variante de psoriasis",
+   "Una infección micótica",
+   "Un linfoma de células T",
+   "Un linfoma de células B"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Micosis fungoide = linfoma cutáneo de células T** (el más frecuente) · el nombre engaña: **no es un hongo**"
+  ],
+  "exp": [
+   "Es el linfoma T cutáneo más común."
+  ],
+  "why": [
+   "Puede parecerse clínicamente, pero no lo es.",
+   "El nombre es histórico: no hay hongo.",
+   "",
+   "Es de células T, no B."
+  ]
+ },
+ {
+  "id": "tg-x0172",
+  "sis": "tegumentario",
+  "tema": "Infecciones micóticas",
+  "sub": "Reacción id",
+  "sem": 7,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Un varón con pie de atleta hace 3 semanas, sin tratamiento, presenta hace 2 días lesiones eritematosas y vesiculares en las palmas. El KOH al 10 % de las palmas es negativo. ¿Diagnóstico de las manos?",
+  "o": [
+   "Reacción dermatofítica (id)",
+   "Querion de Celso",
+   "Tiña de la mano",
+   "Tiña del cuerpo"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Reacción id**: lesiones **a distancia** del foco, **estériles (KOH negativo)**, hipersensibilidad tipo IV · mejora al tratar el foco"
+  ],
+  "exp": [
+   "Vesículas palmares a distancia de una tiña activa con KOH negativo: reacción dermatofítica."
+  ],
+  "why": [
+   "",
+   "Es una tiña inflamatoria del cuero cabelludo.",
+   "Tendría KOH positivo: compárala con la versión «dos pies una mano».",
+   "No es palmar y tendría KOH positivo."
+  ]
+ },
+ {
+  "id": "tg-x0175",
+  "sis": "tegumentario",
+  "tema": "Sarna",
+  "sub": "Diagnóstico",
+  "sem": 6,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2024-1",
+  "exs": [
+   "Final 2024-1"
+  ],
+  "q": "Al microscopio, tras colocar aceite mineral sobre el raspado de una lesión de sarna, se ve el ácaro. ¿De qué lesión es más probable que se haya hecho el raspado?",
+  "o": [
+   "Surco",
+   "Costra",
+   "Excoriación",
+   "Liquenificación"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Surco acarino** = túnel de la hembra (espacios interdigitales, muñecas) → ahí se encuentra el ácaro, huevos y heces"
+  ],
+  "exp": [
+   "El ácaro vive al final del surco; es el mejor lugar para raspar."
+  ],
+  "why": [
+   "",
+   "Solo en sarna costrosa (noruega) hay muchos ácaros en costras.",
+   "Es por rascado; no tiene ácaros.",
+   "Es crónica por rascado; no tiene ácaros."
+  ]
+ },
+ {
+  "id": "tg-x0178",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Hipotermia",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Un varón de 14 años tuvo un traumatismo encefalocraneano hace una semana. Sus padres notan que está frío: temperatura rectal de 30 °C. ¿Qué hipotermia tiene?",
+  "o": [
+   "Secundaria leve",
+   "Farmacológica leve",
+   "Accidental moderada",
+   "Secundaria moderada"
+  ],
+  "a": 3,
+  "pepa": [
+   "Leve 32–35 · **moderada 28–32** · grave < 28 °C · TEC → **hipotálamo** dañado = causa **secundaria**"
+  ],
+  "exp": [
+   "30 °C es moderada y la causa es una lesión hipotalámica, no el frío: secundaria moderada."
+  ],
+  "why": [
+   "30 °C no es leve.",
+   "No hay fármaco y no es leve.",
+   "No hubo exposición al frío.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0179",
+  "sis": "tegumentario",
+  "tema": "Alteraciones pigmentarias",
+  "sub": "Melasma",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "¿Cuál es el MENOS relacionado con la etiopatogenia del melasma?",
+  "o": [
+   "Alimentos",
+   "Fármacos",
+   "Hormonas",
+   "Radiación ultravioleta"
+  ],
+  "a": 0,
+  "pepa": [
+   "Melasma: **UV + hormonas (embarazo, anticonceptivos) + genética + fármacos fotosensibilizantes**"
+  ],
+  "exp": [
+   "La dieta no participa en el melasma."
+  ],
+  "why": [
+   "",
+   "Anticonceptivos y fotosensibilizantes lo favorecen.",
+   "Es la «máscara del embarazo».",
+   "Es el desencadenante principal."
+  ]
+ },
+ {
+  "id": "tg-x0180",
+  "sis": "tegumentario",
+  "tema": "Neoplasias malignas",
+  "sub": "Pronóstico",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "¿Cuál de estas lesiones tiene peor pronóstico?",
+  "o": [
+   "Queratosis seborreica inflamada",
+   "Enfermedad de Bowen",
+   "Carcinoma basocelular",
+   "Carcinoma escamoso"
+  ],
+  "a": 3,
+  "pepa": [
+   "Agresividad: **melanoma > escamoso invasor > basocelular** · Bowen es in situ · la seborreica es benigna"
+  ],
+  "exp": [
+   "Entre estas, el escamoso invasor es el único que metastatiza con frecuencia."
+  ],
+  "why": [
+   "Es benigna.",
+   "Es in situ.",
+   "Casi nunca metastatiza.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0181",
+  "sis": "tegumentario",
+  "tema": "Liquen plano",
+  "sub": "Fisiopatología",
+  "sem": 9,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-0",
+  "exs": [
+   "Final 2025-0"
+  ],
+  "q": "Una mujer de 50 años con hepatitis C tiene lesiones blanquecinas en la mucosa oral y pápulas purpúricas pruriginosas en el dorso de los pies. La biopsia muestra cuerpos eosinófilos redondos (Civatte) y muchos linfocitos en la unión dermoepidérmica. ¿Qué mecanismo está involucrado?",
+  "o": [
+   "Diferenciación de linfocitos Th1, Th17 y Th22",
+   "Transformación neoplásica de linfocitos CD4 dérmicos",
+   "Apoptosis de queratinocitos mediada por linfocitos CD8",
+   "Daño de desmosomas por autoanticuerpos"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Liquen plano**: **CD8 citotóxicos** matan queratinocitos basales → **cuerpos de Civatte** (apoptóticos) · infiltrado en banda · asociado a **hepatitis C**"
+  ],
+  "exp": [
+   "Los cuerpos de Civatte son queratinocitos apoptóticos matados por linfocitos T CD8."
+  ],
+  "why": [
+   "Ese eje es el de la psoriasis.",
+   "Eso es micosis fungoide.",
+   "",
+   "Eso es pénfigo."
+  ]
+ },
+ {
+  "id": "tg-x0186",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Primarias",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2026-0",
+  "exs": [
+   "Parcial 2026-0"
+  ],
+  "q": "Una mujer de 15 años con acné severo tiene comedones, pápulas, pústulas y nódulos en la cara. ¿Qué diferencia un nódulo de una pápula?",
+  "o": [
+   "El origen exclusivamente epidérmico de la pápula",
+   "El origen exclusivamente dérmico del nódulo",
+   "El menor tamaño de la pápula",
+   "El carácter siempre maligno del nódulo"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Pápula < 1 cm** (superficial) · **nódulo > 1 cm**, más profundo (dermis o hipodermis), se palpa más que se ve"
+  ],
+  "exp": [
+   "La diferencia operativa es el tamaño (y la profundidad): la pápula mide menos de 1 cm."
+  ],
+  "why": [
+   "La pápula puede ser epidérmica, dérmica o mixta.",
+   "El nódulo puede incluir epidermis; «exclusivamente» es la trampa.",
+   "",
+   "La mayoría son benignos."
+  ]
+ },
+ {
+  "id": "tg-x0191",
+  "sis": "tegumentario",
+  "tema": "Psoriasis",
+  "sub": "Fisiopatología",
+  "sem": 9,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un varón de 27 años con VIH hace 6 años tiene hace 4 meses múltiples placas secas y escamosas en los codos que crecen, pican y sangran al rascarlas. ¿Causa más probable?",
+  "o": [
+   "Más proliferación de queratinocitos",
+   "Infección por VPH",
+   "Infiltración neoplásica por células T",
+   "Citotoxicidad por linfocitos T CD8"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Psoriasis**: Th17/IL-23 → **hiperproliferación** (recambio en 3–5 días) · el VIH puede desencadenarla o empeorarla"
+  ],
+  "exp": [
+   "Placas descamativas en codos que sangran al raspar (Auspitz): psoriasis, por hiperproliferación epidérmica."
+  ],
+  "why": [
+   "",
+   "Daría verrugas.",
+   "Sería micosis fungoide, sin esta clínica.",
+   "Es el mecanismo del liquen plano."
+  ],
+  "img": "img/tegu-c2002.jpg"
+ },
+ {
+  "id": "tg-x0192",
+  "sis": "tegumentario",
+  "tema": "Piel y enfermedades sistémicas",
+  "sub": "Lupus",
+  "sem": 11,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Una mujer de 24 años con lupus eritematoso sistémico tiene eritema facial de 48 horas tras estar mucho tiempo en la playa sin protector. Episodios parecidos se resuelven solos en 2–3 semanas. ¿Qué mecanismo explica el eritema malar tras el sol?",
+  "o": [
+   "Degranulación inmediata de mastocitos",
+   "Depósito dérmico de mucina por fibroblastos",
+   "Apoptosis de queratinocitos y depósito de inmunocomplejos",
+   "Necrosis epidérmica por quemadura"
+  ],
+  "a": 2,
+  "pepa": [
+   "**UV → apoptosis de queratinocitos → expone autoantígenos (Ro/SSA) → inmunocomplejos** en la unión dermoepidérmica (banda lúpica)"
+  ],
+  "exp": [
+   "El sol induce apoptosis y expone autoantígenos; se forman y depositan inmunocomplejos."
+  ],
+  "why": [
+   "Eso es urticaria.",
+   "Hay mucina en el lupus, pero no explica el brote por sol.",
+   "",
+   "No es una quemadura simple."
+  ]
+ },
+ {
+  "id": "tg-x0194",
+  "sis": "tegumentario",
+  "tema": "Melanoma",
+  "sub": "Pronóstico",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "¿Qué interpretación es correcta ante un melanoma con índice de Breslow de 0,8 mm sin ulceración?",
+  "o": [
+   "Bajo riesgo de metástasis por invasión dérmica superficial",
+   "Alta probabilidad de metástasis visceral inmediata",
+   "Tumor limitado a la epidermis",
+   "Crecimiento exclusivamente en fase radial"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Breslow** = profundidad en mm desde el granuloso · **≤ 1 mm sin ulceración = T1a, bajo riesgo**"
+  ],
+  "exp": [
+   "Si tiene Breslow, ya invadió dermis; con 0,8 mm y sin úlcera el riesgo es bajo."
+  ],
+  "why": [
+   "",
+   "Es falso con esa profundidad.",
+   "Si estuviera solo en la epidermis sería in situ y no tendría Breslow.",
+   "El Breslow mide invasión vertical; no lo garantiza."
+  ]
+ },
+ {
+  "id": "tg-x0195",
+  "sis": "tegumentario",
+  "tema": "Melanoma",
+  "sub": "Fases",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Una mujer de 72 años tiene una mácula pigmentada irregular en la mejilla que creció lentamente por años y ahora tiene una zona elevada. ¿Qué evento marca el paso a mayor potencial metastásico?",
+  "o": [
+   "Activación de queratinocitos suprabasales con hiperqueratosis",
+   "Infiltración dérmica con inicio de la fase de crecimiento vertical",
+   "Expansión clonal limitada a la unión dermoepidérmica",
+   "Diseminación intraepidérmica sin invasión"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Lentigo maligno → lentigo maligno melanoma**: la **elevación** marca la **fase vertical** (invasión dérmica)"
+  ],
+  "exp": [
+   "Cuando la lesión se eleva, el melanoma invade la dermis en vertical y puede metastatizar."
+  ],
+  "why": [
+   "No tiene que ver.",
+   "",
+   "Eso es la fase radial.",
+   "Eso también es fase radial (in situ)."
+  ]
+ },
+ {
+  "id": "tg-x0196",
+  "sis": "tegumentario",
+  "tema": "Linfoma cutáneo",
+  "sub": "Micosis fungoide",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un paciente de 58 años tiene placas eritematodescamativas crónicas en «distribución de traje de baño». La biopsia muestra linfocitos con núcleos atípicos cerebriformes y epidermotropismo. ¿Origen celular?",
+  "o": [
+   "Linfocitos B productores de IgG",
+   "Queratinocitos suprabasales displásicos",
+   "Melanocitos dérmicos con mutación KIT",
+   "Linfocitos T CD4 con tropismo cutáneo"
+  ],
+  "a": 3,
+  "pepa": [
+   "MF: **T CD4+** de memoria cutánea · núcleos **cerebriformes** (Sézary) · zonas no expuestas al sol"
+  ],
+  "exp": [
+   "Los linfocitos cerebriformes con epidermotropismo son T CD4."
+  ],
+  "why": [
+   "Serían linfomas B.",
+   "Serían carcinoma.",
+   "Serían melanoma.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0197",
+  "sis": "tegumentario",
+  "tema": "Carcinoma escamoso",
+  "sub": "Histología",
+  "sem": 13,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "En un carcinoma escamoso invasor bien diferenciado, ¿qué hallazgo histológico sustenta que es «bien diferenciado»?",
+  "o": [
+   "Empalizada periférica",
+   "Hendiduras peritumorales",
+   "Queratinización concéntrica (perlas córneas)",
+   "Ausencia total de citoplasma"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Escamoso**: **perlas córneas** + puentes intercelulares · **basocelular**: **empalizada** + **retracción** (hendiduras)"
+  ],
+  "exp": [
+   "Cuanto más queratina forma (perlas córneas), más diferenciado es."
+  ],
+  "why": [
+   "Es del basocelular: trampa clásica.",
+   "También es del basocelular.",
+   "",
+   "No es un criterio."
+  ]
+ },
+ {
+  "id": "tg-x0198",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Nevus congénito",
+  "sem": 12,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un recién nacido tiene una lesión pigmentada de más de 5 cm en la espalda. Histológicamente, ¿qué la diferencia de un nevus melanocítico adquirido?",
+  "o": [
+   "Extensión profunda hacia dermis y anexos",
+   "Melanocitos basales sueltos y uniformes",
+   "Nidos solo en la unión dermoepidérmica",
+   "Ausencia completa de melanina"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Congénito**: células névicas **profundas**, entre fibras de colágeno y **alrededor de anexos** (folículos, glándulas, vasos)",
+   "Riesgo de melanoma ∝ **tamaño** (gigante > 20 cm)"
+  ],
+  "exp": [
+   "El nevus congénito se extiende profundo y rodea anexos; el adquirido es más superficial."
+  ],
+  "why": [
+   "",
+   "Eso es un lentigo.",
+   "Eso es un nevus de unión (adquirido).",
+   "Sí produce melanina."
+  ]
+ },
+ {
+  "id": "tg-x0199",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Nevus adquirido",
+  "sem": 12,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un adolescente tiene una mácula marrón, simétrica y homogénea de 5–6 mm, diagnosticada como nevus melanocítico adquirido. ¿Dónde es más probable que estén los nidos de células névicas?",
+  "o": [
+   "En la unión dermoepidérmica",
+   "En el tejido celular subcutáneo",
+   "En la dermis papilar y reticular",
+   "En la epidermis suprabasal"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Mácula = nevus de unión** · **pápula marrón = compuesto** · **pápula color piel/blanda = intradérmico** (adultos)"
+  ],
+  "exp": [
+   "Si es plano (mácula), los nidos están en la unión dermoepidérmica."
+  ],
+  "why": [
+   "",
+   "Las células névicas no llegan al subcutáneo en un nevus adquirido.",
+   "Eso es un nevus intradérmico, que se eleva.",
+   "Los melanocitos suprabasales sugieren melanoma (pagetoide)."
+  ]
+ },
+ {
+  "id": "tg-x0200",
+  "sis": "tegumentario",
+  "tema": "Neoplasias malignas",
+  "sub": "Merkel",
+  "sem": 13,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un varón de 76 años tiene un nódulo eritematovioláceo firme de 2,3 cm en la mejilla, que creció rápido en 2 meses, sin dolor. La inmunohistoquímica es positiva para sinaptofisina (neuroendocrino). ¿De qué célula deriva?",
+  "o": [
+   "Melanocitos",
+   "Queratinocitos",
+   "Células de Merkel",
+   "Células de Langerhans"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Carcinoma de Merkel**: AEIOU (asintomático, expansión rápida, inmunosupresión, > 50 años, zona UV) · **CK20 en punto** + sinaptofisina · poliomavirus"
+  ],
+  "exp": [
+   "Sinaptofisina positiva = neuroendocrino: célula de Merkel."
+  ],
+  "why": [
+   "Serían Melan-A y S100.",
+   "Serían citoqueratinas sin marcadores neuroendocrinos.",
+   "",
+   "Serían CD1a."
+  ]
+ },
+ {
+  "id": "tg-x0201",
+  "sis": "tegumentario",
+  "tema": "Ampollares",
+  "sub": "Penfigoide",
+  "sem": 11,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Una mujer de 74 años tiene hace 3 semanas placas muy pruriginosas que pasaron a ampollas tensas en abdomen inferior y muslos, sin lesiones mucosas. La IFD muestra IgG contra el colágeno XVII (BP180) de los hemidesmosomas. ¿Dónde estará la separación en la biopsia?",
+  "o": [
+   "Entre el estrato basal y la dermis (subepidérmica)",
+   "Entre el estrato espinoso y el basal (suprabasal)",
+   "Entre el granuloso y el córneo (subcorneal)",
+   "Dentro de la dermis papilar, bajo la lámina densa"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Penfigoide ampolloso**: ampolla **tensa, subepidérmica** (lámina lúcida) · BP180/BP230 · ancianos · Nikolsky negativo"
+  ],
+  "exp": [
+   "Los anticuerpos atacan el hemidesmosoma: la epidermis entera se despega de la dermis."
+  ],
+  "why": [
+   "",
+   "Eso es pénfigo vulgar (flácidas, mucosas).",
+   "Eso es pénfigo foliáceo.",
+   "Eso es epidermólisis ampollosa adquirida (colágeno VII)."
+  ]
+ },
+ {
+  "id": "tg-x0202",
+  "sis": "tegumentario",
+  "tema": "Ampollares",
+  "sub": "Epidermólisis ampollosa",
+  "sem": 11,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un recién nacido tiene ampollas tensas en zonas de fricción desde los primeros días, sin compromiso mucoso ni ungueal; su padre tuvo lo mismo de niño. ¿Qué NO es consecuencia de su mutación?",
+  "o": [
+   "Fragilidad estructural de los queratinocitos basales",
+   "Curación deficiente con cicatrices",
+   "Ruptura celular ante estrés mecánico mínimo",
+   "Ampollas intraepidérmicas"
+  ],
+  "a": 1,
+  "pepa": [
+   "**EA simple**: **K5/K14** (dominante) → se rompe el **queratinocito basal** → ampolla intraepidérmica que **cura sin cicatriz**",
+   "EA distrófica (colágeno VII) sí cicatriza"
+  ],
+  "exp": [
+   "En la EA simple la ruptura es en la capa basal: cura sin cicatriz."
+  ],
+  "why": [
+   "Sí: falla el citoesqueleto K5/K14.",
+   "",
+   "Sí: es la esencia de la enfermedad.",
+   "Sí: el plano es dentro de la célula basal."
+  ]
+ },
+ {
+  "id": "tg-x0203",
+  "sis": "tegumentario",
+  "tema": "Acné",
+  "sub": "Fisiopatología",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "El microcomedón, lesión inicial del acné, se origina principalmente por:",
+  "o": [
+   "Hiperqueratinización del infundíbulo folicular",
+   "Colonización por Cutibacterium acnes",
+   "Exceso aislado de sebo",
+   "Inflamación dérmica profunda"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Microcomedón = tapón de queratina** en el infundíbulo (andrógenos, IL-1α, ácido linoleico bajo)"
+  ],
+  "exp": [
+   "El microcomedón nace de la queratinización anómala del infundíbulo."
+  ],
+  "why": [
+   "",
+   "Viene después.",
+   "Contribuye, pero no basta.",
+   "Es tardía."
+  ]
+ },
+ {
+  "id": "tg-x0204",
+  "sis": "tegumentario",
+  "tema": "Acné",
+  "sub": "Cicatrices",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "¿Qué factor aumenta el riesgo de cicatrices en el acné?",
+  "o": [
+   "Fototipo de Fitzpatrick I a III",
+   "Inicio tardío de la enfermedad",
+   "Tener solo comedones cerrados",
+   "Lesiones inflamatorias profundas"
+  ],
+  "a": 3,
+  "pepa": [
+   "Cicatriz ∝ **profundidad e inflamación** (nódulos, quistes) y **demora del tratamiento**"
+  ],
+  "exp": [
+   "Las lesiones profundas destruyen dermis y dejan cicatriz."
+  ],
+  "why": [
+   "El fototipo oscuro tiende más a hiperpigmentación y queloides.",
+   "No es el factor clave.",
+   "Los comedones no inflamados no suelen cicatrizar.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0205",
+  "sis": "tegumentario",
+  "tema": "Sífilis",
+  "sub": "Secundaria",
+  "sem": 7,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Una mujer tiene exantema maculopapular palmoplantar y adenopatías generalizadas; el VDRL es positivo. ¿Qué explica la distribución cutánea?",
+  "o": [
+   "Diseminación hematógena sistémica",
+   "Respuesta inmune limitada al sitio primario",
+   "Exotoxinas bacterianas locales",
+   "Activación exclusiva de la inmunidad humoral"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Secundaria = treponemas en la sangre** → exantema generalizado con **palmas y plantas**, condiloma plano, adenopatías"
+  ],
+  "exp": [
+   "El treponema se disemina por la sangre: la erupción es generalizada."
+  ],
+  "why": [
+   "",
+   "Eso es la sífilis primaria.",
+   "El treponema no produce exotoxinas.",
+   "Participan ambas inmunidades."
+  ]
+ },
+ {
+  "id": "tg-x0206",
+  "sis": "tegumentario",
+  "tema": "Sífilis",
+  "sub": "Terciaria",
+  "sem": 7,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un paciente sin tratamiento progresa a sífilis terciaria con gomas cutáneas. ¿Qué mecanismo las explica?",
+  "o": [
+   "Respuesta inflamatoria granulomatosa crónica",
+   "Destrucción directa por el treponema",
+   "Proliferación bacteriana superficial masiva",
+   "Hipersensibilidad inmediata"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Goma** = granuloma con necrosis central, **pocos treponemas** · reacción de hipersensibilidad tardía"
+  ],
+  "exp": [
+   "La goma es una reacción granulomatosa con muy pocos treponemas."
+  ],
+  "why": [
+   "",
+   "Hay muy pocos treponemas en la goma.",
+   "Es lo contrario.",
+   "Es una respuesta tardía."
+  ]
+ },
+ {
+  "id": "tg-x0207",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Cicatrices patológicas",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Una herida quirúrgica sometida a movimiento constante termina en cicatriz hipertrófica. ¿Qué mecanismo explica esta asociación?",
+  "o": [
+   "Inhibición de la fase inflamatoria",
+   "Déficit de contracción miofibroblástica",
+   "Disminución completa de la angiogénesis",
+   "Estimulación mecánica persistente de los fibroblastos"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Tensión** (articulaciones, tórax, hombros) → mecanotransducción → fibroblastos activos y **TGF-β** → hipertrófica"
+  ],
+  "exp": [
+   "La tensión mantiene a los fibroblastos produciendo colágeno."
+  ],
+  "why": [
+   "Al revés: la inflamación prolongada favorece la hipertrófica.",
+   "Hay más miofibroblastos, no menos.",
+   "No es el mecanismo.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0208",
+  "sis": "tegumentario",
+  "tema": "Úlceras",
+  "sub": "Úlceras por presión",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un varón de 53 años con paraplejia y diabetes tipo 2 tiene una úlcera en la región glútea, sin compromiso dérmico profundo (erosión superficial con dermis expuesta). ¿Estadio?",
+  "o": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "a": 1,
+  "pepa": [
+   "**II**: pérdida parcial (epidermis ± dermis superficial), lecho rosado, sin esfacelo · **I**: piel íntegra"
+  ],
+  "exp": [
+   "Pérdida parcial sin llegar a grasa: estadio II."
+  ],
+  "why": [
+   "La piel está íntegra en el I.",
+   "",
+   "Requiere grasa visible.",
+   "Requiere músculo o hueso."
+  ]
+ },
+ {
+  "id": "tg-x0209",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Alopecia androgénica",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un varón de 33 años nota hace 5 años retroceso frontal de la línea de implantación y luego adelgazamiento en la coronilla. No toma fármacos. ¿Tratamiento más adecuado?",
+  "o": [
+   "Inmunosupresores",
+   "Champú antimicótico",
+   "Inhibidor de la 5α-reductasa",
+   "Hormona tiroidea"
+  ],
+  "a": 2,
+  "pepa": [
+   "Androgénica: **minoxidil** (tópico/oral) + **finasteride/dutasteride**"
+  ],
+  "exp": [
+   "Es alopecia androgénica: se frena bloqueando la conversión a DHT."
+  ],
+  "why": [
+   "Serían para alopecia areata.",
+   "Es para tiña o dermatitis seborreica.",
+   "",
+   "Solo sirve si hay hipotiroidismo."
+  ]
+ },
+ {
+  "id": "tg-x0210",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Quiste epidérmico",
+  "sem": 12,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un varón de 50 años tiene hace 2 meses una lesión en la nuca elevada, firme, móvil e indolora de 2,5 cm, que se extirpa. La histología muestra cápsula, epitelio plano estratificado queratinizado y queratina acumulada. ¿Qué lesión elemental es?",
+  "o": [
+   "Primaria tipo pápula",
+   "Primaria tipo ampolla",
+   "Especial tipo quiste",
+   "Secundaria reparativa tipo cicatriz"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Quiste = cavidad con pared epitelial** · **quiste epidérmico (infundibular)**: queratina laminada, **punto central**"
+  ],
+  "exp": [
+   "Cavidad revestida de epitelio con queratina: quiste."
+  ],
+  "why": [
+   "Mide más de 1 cm y es una cavidad.",
+   "No tiene líquido seroso intraepidérmico.",
+   "",
+   "No hubo herida previa."
+  ]
+ },
+ {
+  "id": "tg-x0211",
+  "sis": "tegumentario",
+  "tema": "Infecciones virales",
+  "sub": "VPH",
+  "sem": 6,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2026-0",
+  "exs": [
+   "Final 2026-0"
+  ],
+  "q": "Un varón de 16 años tiene hace un mes una lesión dolorosa de 1 cm en la planta del pie que crece y le dificulta caminar. ¿Qué genotipos de VPH se asocian más a este tipo de verruga?",
+  "o": [
+   "1 y 2",
+   "6 y 11",
+   "16 y 18",
+   "31 y 52"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Plantar: VPH 1** (y 2, 4) · **vulgar: 2 y 4** · **plana: 3 y 10** · **condiloma: 6 y 11** · **cáncer: 16 y 18**"
+  ],
+  "exp": [
+   "La verruga plantar se asocia sobre todo a VPH 1 (y 2)."
+  ],
+  "why": [
+   "",
+   "Son del condiloma acuminado.",
+   "Son oncogénicos de alto riesgo (cérvix, ano).",
+   "Son de alto riesgo, no cutáneos."
+  ]
+ },
+ {
+  "id": "tg-x0215",
+  "sis": "tegumentario",
+  "tema": "Sistema pigmentario",
+  "sub": "Fototipos",
+  "sem": 5,
+  "tipo": "Teoría",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-1",
+  "exs": [
+   "Final 2025-1"
+  ],
+  "q": "¿Qué característica tiene la piel de fototipo I de Fitzpatrick comparada con un fototipo VI?",
+  "o": [
+   "Melanosomas agrupados y de menor tamaño",
+   "Menos melanocitos por mm²",
+   "Degradación más lenta de los melanosomas",
+   "Más melanosomas por queratinocito"
+  ],
+  "a": 0,
+  "pepa": [
+   "**El número de melanocitos es igual** en todos los fototipos · piel clara: melanosomas **pequeños, agrupados**, más feomelanina, se degradan rápido · piel oscura: **grandes, sueltos**, eumelanina"
+  ],
+  "exp": [
+   "En la piel clara los melanosomas son pequeños y van en grupos; en la oscura son grandes y dispersos."
+  ],
+  "why": [
+   "",
+   "El número de melanocitos no cambia: trampa favorita.",
+   "En la piel clara se degradan más rápido.",
+   "Tiene menos."
+  ]
+ },
+ {
+  "id": "tg-x0216",
+  "sis": "tegumentario",
+  "tema": "Eccemas",
+  "sub": "Dermatitis irritativa",
+  "sem": 10,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "exs": [
+   "Final 2025-2"
+  ],
+  "q": "Una técnica de enfermería tiene enrojecimiento, ardor intenso y prurito leve en ambas manos pocas horas después de limpiar con desinfectantes de cloro y alcohol. No hay fiebre. ¿Qué mecanismo está involucrado?",
+  "o": [
+   "Deficiencia de filagrina por mutación de FLG",
+   "Alteración de la barrera epidérmica y pérdida de lípidos",
+   "Sensibilización previa por el uso frecuente",
+   "Hipersensibilidad tipo I"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Irritativa**: daño **directo** a la barrera, sin memoria inmune, **arde más que pica**, aparece en horas",
+   "**Alérgica**: tipo IV, necesita sensibilización, **pica**, 24–72 h"
+  ],
+  "exp": [
+   "Ardor a las pocas horas tras químicos: dermatitis irritativa por daño directo de la barrera."
+  ],
+  "why": [
+   "Es el defecto de la dermatitis atópica.",
+   "",
+   "Eso describe la dermatitis alérgica.",
+   "Sería urticaria de contacto."
+  ]
+ },
+ {
+  "id": "tg-x0217",
+  "sis": "tegumentario",
+  "tema": "Urticaria",
+  "sub": "Clínica",
+  "sem": 10,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "exs": [
+   "Final 2025-2"
+  ],
+  "q": "Una paciente de 14 años tiene hace 4 días una erupción generalizada muy pruriginosa de placas eritematoedematosas de 2–5 cm, sin descamación, que desaparecen individualmente en menos de 24 h. Las mucosas están respetadas. ¿Impresión diagnóstica?",
+  "o": [
+   "Urticaria",
+   "Angioedema",
+   "Toxicodermia",
+   "Dermatitis de contacto alérgica"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Habón = lesión evanescente < 24 h** sin dejar marca · angioedema = dermis profunda, dura 72 h, más dolor que picor"
+  ],
+  "exp": [
+   "Habones que se van en menos de 24 h: urticaria."
+  ],
+  "why": [
+   "",
+   "Es más profundo, no evanescente y afecta labios y párpados.",
+   "Duraría días y podría descamar.",
+   "Sería localizada y eccematosa."
+  ]
+ },
+ {
+  "id": "tg-x0218",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Queratosis seborreica",
+  "sem": 12,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "exs": [
+   "Final 2025-2"
+  ],
+  "q": "Un varón de 71 años tiene hace 2 años una lesión marrón oscura de 5 cm en la ingle con una zona nodular. La biopsia muestra acantosis, hiperqueratosis leve y pseudoquistes de queratina. ¿Diagnóstico?",
+  "o": [
+   "Queratosis actínica",
+   "Queratosis seborreica",
+   "Nevus melanocítico adquirido",
+   "Melanoma de extensión superficial"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Seborreica**: «pegada», verrugosa · histo: **acantosis + pseudoquistes córneos** · signo de **Leser-Trélat** (muchas de golpe = neoplasia interna)"
+  ],
+  "exp": [
+   "Los pseudoquistes de queratina son típicos de la queratosis seborreica."
+  ],
+  "why": [
+   "Tendría atipia basal y zona expuesta al sol.",
+   "",
+   "Tendría nidos de células névicas.",
+   "Tendría melanocitos atípicos."
+  ],
+  "img": "img/tegu-c2074.jpg"
+ },
+ {
+  "id": "tg-x0219",
+  "sis": "tegumentario",
+  "tema": "Neoplasias benignas",
+  "sub": "Hemangioma",
+  "sem": 12,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "exs": [
+   "Final 2025-2"
+  ],
+  "q": "Un lactante de 5 semanas tiene en la mejilla una mácula eritematosa tenue desde el nacimiento. La última semana empezó a elevarse y a ponerse más roja. ¿Diagnóstico más probable?",
+  "o": [
+   "Hemangioma segmentario mandibular",
+   "Malformación capilar en vino de Oporto",
+   "Hemangioma infantil en fase proliferativa",
+   "Telangiectasias neonatales transitorias"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Hemangioma infantil**: precursor al nacer → **prolifera rápido las primeras semanas-meses** → involuciona · **GLUT-1+**",
+   "**Malformación**: presente al nacer y **crece proporcional** al niño, no involuciona"
+  ],
+  "exp": [
+   "Mancha tenue al nacer que en semanas se eleva y enrojece: hemangioma en fase proliferativa."
+  ],
+  "why": [
+   "Sería extenso, en «barba» (riesgo PHACE).",
+   "No se eleva en semanas: crece proporcional.",
+   "",
+   "Desaparecen, no crecen."
+  ],
+  "img": "img/tegu-c2067.jpg"
+ },
+ {
+  "id": "tg-x0222",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Efluvios",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "real": true,
+  "exn": "Final 2025-2",
+  "exs": [
+   "Final 2025-2"
+  ],
+  "q": "Una paciente pierde casi todo el cabello desde su segundo ciclo de quimioterapia con cisplatino y 5-fluorouracilo. ¿Cómo se llama esta alteración?",
+  "o": [
+   "Hirsutismo",
+   "Efluvio anágeno",
+   "Efluvio telógeno",
+   "Alopecia androgénica"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Quimioterapia → efluvio anágeno** (días a semanas, masivo, reversible)"
+  ],
+  "exp": [
+   "La quimio detiene la mitosis de la matriz en anágeno: efluvio anágeno."
+  ],
+  "why": [
+   "Es exceso de pelo.",
+   "",
+   "Tarda meses y es parcial.",
+   "No tiene relación con fármacos."
+  ]
+ },
+ {
+  "id": "tg-x0224",
+  "sis": "tegumentario",
+  "tema": "Embriología de la piel",
+  "sub": "Cronología",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-1",
+  "exs": [
+   "Parcial 2025-1"
+  ],
+  "q": "En la biopsia de piel de un feto se ven estrato basal, espinoso, granuloso y peridermo, sin estrato córneo. ¿Qué edad gestacional se estima?",
+  "o": [
+   "Menos de 4 semanas",
+   "Más de 26 semanas",
+   "Menos de 24 semanas",
+   "Más de 37 semanas"
+  ],
+  "a": 2,
+  "pepa": [
+   "Peridermo: sem 4 → se desprende ≈ **sem 20–24** (vérnix) · **córneo** completo ≈ **sem 24–26**"
+  ],
+  "exp": [
+   "Todavía hay peridermo y no hay córneo: es menor de 24 semanas."
+  ],
+  "why": [
+   "A las 4 semanas solo hay una capa de ectodermo.",
+   "Ya habría córneo y no peridermo.",
+   "",
+   "Sería piel madura."
+  ]
+ },
+ {
+  "id": "tg-x0226",
+  "sis": "tegumentario",
+  "tema": "Ampollares",
+  "sub": "Pénfigo",
+  "sem": 11,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "En el pénfigo vulgar, la biopsia muestra el nivel de la ampolla dentro de la epidermis. ¿Dónde se localiza?",
+  "o": [
+   "Suprabasal",
+   "Subcorneal",
+   "Intradérmica",
+   "Subepidérmica"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Pénfigo vulgar = suprabasal** (Dsg3) · células basales en **«hilera de lápidas»** · **foliáceo = subcorneal** (Dsg1)"
+  ],
+  "exp": [
+   "La IgG contra desmogleína 3 separa las células justo por encima de la capa basal."
+  ],
+  "why": [
+   "",
+   "Eso es pénfigo foliáceo.",
+   "La ampolla del pénfigo no está en la dermis.",
+   "Eso es penfigoide."
+  ]
+ },
+ {
+  "id": "tg-x0227",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Primarias",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "Una ecografía de una lesión del brazo informa: piel continua; en el subcutáneo superficial, imagen elipsoide sólida de 20,3 mm de largo, sin calcificaciones ni vasos. ¿Cómo se considera esta lesión?",
+  "o": [
+   "Nódulo",
+   "Pápula",
+   "Goma",
+   "Tubérculo"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Nódulo**: sólido, profundo (dermis/hipodermis), > 1 cm · **goma**: nódulo que se **reblandece y ulcera**"
+  ],
+  "exp": [
+   "Lesión sólida en el subcutáneo de 2 cm: nódulo."
+  ],
+  "why": [
+   "",
+   "Es superficial y menor de 1 cm.",
+   "Requiere reblandecimiento y ulceración.",
+   "Es dérmico, pequeño y deja cicatriz (TBC, lepra)."
+  ]
+ },
+ {
+  "id": "tg-x0228",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "SSJ/NET",
+  "sem": 14,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "En la patogenia del espectro Stevens-Johnson / NET se consideran los siguientes mecanismos EXCEPTO:",
+  "o": [
+   "Vía extrínseca (Fas-FasL)",
+   "Granzima B y perforina",
+   "Granulisina y perforina",
+   "Vía mitocondrial"
+  ],
+  "a": 3,
+  "pepa": [
+   "Apoptosis masiva en SSJ/NET: **Fas-FasL**, **perforina/granzima B** y **granulisina** (la más importante)"
+  ],
+  "exp": [
+   "Los mecanismos clásicos son la vía Fas y las moléculas de los linfocitos T citotóxicos; la vía mitocondrial no se cita (clave del examen)."
+  ],
+  "why": [
+   "Sí participa.",
+   "Sí participa.",
+   "Sí; la granulisina es la principal.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0229",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Zonas de Jackson",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "De las tres zonas de una quemadura, ¿cuál tiene mayor probabilidad de recuperarse sin dificultad?",
+  "o": [
+   "Estasis",
+   "Central",
+   "Hiperemia",
+   "Coagulación"
+  ],
+  "a": 2,
+  "pepa": [
+   "Jackson de afuera hacia adentro: **hiperemia (se recupera) → estasis (rescatable) → coagulación (necrosis)**"
+  ],
+  "exp": [
+   "La zona de hiperemia es la más externa y siempre se recupera."
+  ],
+  "why": [
+   "Puede perderse si no se reanima bien.",
+   "Es la de coagulación.",
+   "",
+   "Es necrosis irreversible."
+  ]
+ },
+ {
+  "id": "tg-x0230",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Primarias",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "Un niño de 5 años tiene desde el nacimiento un apéndice preauricular pequeño, elevado y menor de 1 cm. ¿Qué término lo describe?",
+  "o": [
+   "Pápula",
+   "Placa",
+   "Nódulo",
+   "Tumor"
+  ],
+  "a": 0,
+  "pepa": [
+   "Elevada, sólida, **< 1 cm** = pápula"
+  ],
+  "exp": [
+   "Es una lesión elevada sólida pequeña: pápula."
+  ],
+  "why": [
+   "",
+   "La placa es más ancha que alta y mayor de 1 cm.",
+   "El nódulo es profundo y mayor de 1 cm.",
+   "Tumor es una masa grande."
+  ]
+ },
+ {
+  "id": "tg-x0231",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Especiales",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "En la zona umbilical de un neonato hay una lesión con contenido líquido amarillento maloliente, tapizada por epitelio similar al de la vejiga. ¿Qué término le corresponde?",
+  "o": [
+   "Absceso",
+   "Pústula",
+   "Quiste",
+   "Ampolla"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Quiste = cavidad con pared epitelial propia** (aquí, del uraco) · absceso = pus **sin** epitelio"
+  ],
+  "exp": [
+   "Tiene pared epitelial: es un quiste (del uraco), aunque esté infectado."
+  ],
+  "why": [
+   "El absceso no tiene revestimiento epitelial.",
+   "Es superficial y pequeña.",
+   "",
+   "Es intra o subepidérmica, sin epitelio propio."
+  ]
+ },
+ {
+  "id": "tg-x0233",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Inflamación",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "Un adolescente de 14 años con tuberculosis pulmonar en tratamiento se perfora la mano con un clavo oxidado. A las 48 h la herida está inflamada y drena material amarillento maloliente. ¿Qué tipo de necrosis es?",
+  "o": [
+   "Caseosa",
+   "Gangrenosa",
+   "Licuefactiva",
+   "Coagulativa"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Pus = necrosis licuefactiva** (bacterias + enzimas de neutrófilos) · caseosa = TBC (la trampa del caso)"
+  ],
+  "exp": [
+   "El pus es tejido licuado por enzimas de los neutrófilos."
+  ],
+  "why": [
+   "La TBC del caso es un distractor: la herida es una infección bacteriana aguda.",
+   "Es necrosis isquémica de un miembro.",
+   "",
+   "Es la de los infartos."
+  ]
+ },
+ {
+  "id": "tg-x0234",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Hipertricosis",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2020-0",
+  "exs": [
+   "Parcial 2020-0"
+  ],
+  "q": "Una niña de 13 años tiene desde el nacimiento un mechón de pelos largos y negros en la región presacra. ¿Cómo se llama esta alteración del pelo?",
+  "o": [
+   "Hirsutismo",
+   "Hipertricosis",
+   "Lanugo",
+   "Hiperplasia pilosa"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Hipertricosis lumbosacra («cola de fauno»)** → buscar **disrafismo espinal** (espina bífida oculta)"
+  ],
+  "exp": [
+   "Exceso de pelo localizado y congénito, no dependiente de andrógenos: hipertricosis."
+  ],
+  "why": [
+   "Requiere patrón masculino por andrógenos.",
+   "",
+   "Es el pelo fetal fino.",
+   "No es un término clínico."
+  ]
+ },
+ {
+  "id": "tg-x0235",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Inflamación",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Terminado un proceso inflamatorio agudo en cualquier tejido, ¿cuál es el destino de los neutrófilos?",
+  "o": [
+   "Mueren por necrosis",
+   "Mueren por apoptosis (activación de caspasas)",
+   "Se transforman en macrófagos",
+   "Regresan a la médula ósea"
+  ],
+  "a": 1,
+  "pepa": [
+   "Neutrófilos → **apoptosis** → los macrófagos los fagocitan (eferocitosis) → la inflamación se **resuelve**"
+  ],
+  "exp": [
+   "Los neutrófilos mueren por apoptosis y los macrófagos los retiran sin inflamar más (clave oficial 2021-1)."
+  ],
+  "why": [
+   "La necrosis prolongaría la inflamación.",
+   "",
+   "Los macrófagos vienen de monocitos.",
+   "No regresan."
+  ]
+ },
+ {
+  "id": "tg-x0236",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Grados",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Un paciente de 33 años tiene una cicatriz elevada, retráctil y de bordes irregulares. De niño le cayó agua hirviendo y la quemadura tardó más de 8 meses en cerrar, sin infección ni injerto. ¿De qué grado debió ser?",
+  "o": [
+   "Primer grado",
+   "Segundo grado superficial",
+   "Segundo grado profundo",
+   "Tercer grado"
+  ],
+  "a": 3,
+  "pepa": [
+   "Tiempo de cierre: **1.º < 1 sem · 2.º superficial 2–3 sem sin cicatriz · 2.º profundo 3–8 sem con cicatriz · 3.º meses, solo por contracción, necesita injerto**"
+  ],
+  "exp": [
+   "Si tardó meses en cerrar sin injerto y quedó retráctil, cerró por contracción desde los bordes: tercer grado (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Cura en días sin cicatriz.",
+   "Cura en 2–3 semanas sin cicatriz.",
+   "Cura en semanas, no en 8 meses.",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0237",
+  "sis": "tegumentario",
+  "tema": "Embriología de la piel",
+  "sub": "Origen de capas",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "El nevus epidérmico es una enfermedad congénita con pápulas agrupadas e hiperqueratósicas en miembros inferiores. ¿Qué tejido embrionario tuvo una señalización defectuosa?",
+  "o": [
+   "Mesodermo lateral somático",
+   "Ectodermo de superficie",
+   "Cresta neural",
+   "Mesodermo paraxial"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Nevus epidérmico** = hamartoma de **queratinocitos** → ectodermo de superficie · sigue **líneas de Blaschko**"
+  ],
+  "exp": [
+   "Es una proliferación de queratinocitos: ectodermo de superficie (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Es la trampa: forma la dermis de los miembros, pero la lesión es epidérmica.",
+   "",
+   "Daría alteración pigmentaria.",
+   "Da la dermis del dorso."
+  ]
+ },
+ {
+  "id": "tg-x0238",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Clasificación",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Un varón de 30 años sufre quemaduras en los genitales por aceite hirviendo; comprometen hasta la dermis profunda. ¿Qué porcentaje de superficie corporal y qué clasificación tiene?",
+  "o": [
+   "1 % / leve",
+   "1 % / crítico",
+   "9 % / moderado",
+   "9 % / crítico"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Genitales = 1 %** · **zona especial** (cara, manos, pies, genitales, periné, articulaciones) → sube la categoría"
+  ],
+  "exp": [
+   "Los genitales son solo 1 %, pero ser zona especial con 2.º profundo lo vuelve crítico (clave oficial 2021-1)."
+  ],
+  "why": [
+   "El porcentaje es bajo, pero la zona especial impide que sea leve.",
+   "",
+   "Los genitales no son 9 %.",
+   "Los genitales no son 9 %."
+  ]
+ },
+ {
+  "id": "tg-x0239",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Piel gruesa",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Al observar una muestra de piel del pulpejo del dedo, ¿qué encontrarás?",
+  "o": [
+   "Crestas epidérmicas profundas y continuas",
+   "Abundantes glándulas sebáceas",
+   "Folículos pilosos en anágeno",
+   "Estrato córneo delgado"
+  ],
+  "a": 0,
+  "pepa": [
+   "Piel gruesa (pulpejo): **crestas profundas y continuas** (dermatoglifos), estrato **lúcido**, córneo grueso, **sin pelo ni sebáceas**"
+  ],
+  "exp": [
+   "Las crestas epidérmicas profundas y continuas forman las huellas dactilares (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "El pulpejo no tiene sebáceas.",
+   "El pulpejo no tiene pelo.",
+   "El córneo es muy grueso."
+  ]
+ },
+ {
+  "id": "tg-x0240",
+  "sis": "tegumentario",
+  "tema": "Urticaria",
+  "sub": "Lesiones elementales",
+  "sem": 10,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Un niño de 5 años tuvo ayer múltiples lesiones eritematosas, levemente elevadas y muy pruriginosas de 0,5 a 2 cm. Hoy no se ve ninguna. ¿Qué lesión es más probable que haya tenido?",
+  "o": [
+   "Habones",
+   "Pápulas",
+   "Placas",
+   "Vesículas"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Habón**: edema dérmico, **< 24 h**, no deja marca"
+  ],
+  "exp": [
+   "Lesiones elevadas pruriginosas que desaparecen en horas: habones (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "Las pápulas no desaparecen en horas.",
+   "Las placas tampoco.",
+   "Las vesículas tienen líquido y dejan costra."
+  ]
+ },
+ {
+  "id": "tg-x0241",
+  "sis": "tegumentario",
+  "tema": "Psoriasis",
+  "sub": "Fisiopatología",
+  "sem": 9,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "La «enfermedad X» es una dermatosis de origen inmunológico con engrosamiento epidérmico (psoriasis). ¿Qué sustancia estimula ese engrosamiento?",
+  "o": [
+   "TGF-β",
+   "Poliaminas",
+   "Interleucina 10",
+   "Interferón α"
+  ],
+  "a": 1,
+  "pepa": [
+   "En las placas de psoriasis aumentan las **poliaminas** (y TGF-α, IL-22) que estimulan la proliferación"
+  ],
+  "exp": [
+   "Las poliaminas estimulan la proliferación de queratinocitos en la psoriasis (clave oficial 2021-1)."
+  ],
+  "why": [
+   "El TGF-β frena la proliferación epidérmica (el TGF-α es el que la estimula): trampa de una letra.",
+   "",
+   "La IL-10 es antiinflamatoria.",
+   "No es el estímulo proliferativo."
+  ]
+ },
+ {
+  "id": "tg-x0242",
+  "sis": "tegumentario",
+  "tema": "Quemaduras",
+  "sub": "Regla de los 9",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Un varón de 19 años se quema con agua hirviendo: tiene eritema en abdomen y cara anterior de ambos muslos, y ampollas en el dorso de ambos pies. Según la regla de los 9 de Wallace, ¿qué porcentaje de piel está afectado?",
+  "o": [
+   "3 %",
+   "9 %",
+   "18 %",
+   "21 %"
+  ],
+  "a": 0,
+  "pepa": [
+   "**El eritema (1.er grado) NO se cuenta** · solo cuenta el 2.º y 3.er grado"
+  ],
+  "exp": [
+   "Solo cuentan las ampollas: el dorso de ambos pies ≈ 3 % (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "Estarías contando parte del eritema.",
+   "Sumaste el eritema de los muslos.",
+   "Sumaste todo, incluido el eritema."
+  ]
+ },
+ {
+  "id": "tg-x0243",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Pérdida de calor",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Una persona vive en una ciudad a 37 °C con 17 % de humedad. ¿Qué mecanismo de transferencia de calor es incapaz de aumentarle la temperatura?",
+  "o": [
+   "Radiación",
+   "Conducción",
+   "Convección",
+   "Evaporación"
+  ],
+  "a": 3,
+  "pepa": [
+   "**La evaporación solo puede quitar calor** · con ambiente ≥ 37 °C, radiación, conducción y convección pueden **ganar** calor"
+  ],
+  "exp": [
+   "La evaporación siempre enfría; las otras tres vías van del más caliente al más frío y pueden calentarte (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Puede calentarte si el ambiente está más caliente.",
+   "Puede calentarte (una superficie caliente).",
+   "Puede calentarte (aire caliente en movimiento).",
+   ""
+  ]
+ },
+ {
+  "id": "tg-x0244",
+  "sis": "tegumentario",
+  "tema": "Glándulas cutáneas",
+  "sub": "Apocrinas",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "¿Qué característica tienen las glándulas sudoríparas apocrinas?",
+  "o": [
+   "Su conducto drena en el infundíbulo del folículo piloso",
+   "Su secreción es acuosa e hipotónica",
+   "Están en toda la superficie corporal",
+   "Su inervación es colinérgica"
+  ],
+  "a": 0,
+  "pepa": [
+   "Apocrina: drena en el **folículo**, por encima de la sebácea · ecrina: **directo a la superficie**"
+  ],
+  "exp": [
+   "La apocrina desemboca en el infundíbulo folicular (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "Eso es la ecrina.",
+   "Eso es la ecrina; la apocrina se limita a axila, areola y anogenital.",
+   "La apocrina es adrenérgica."
+  ]
+ },
+ {
+  "id": "tg-x0245",
+  "sis": "tegumentario",
+  "tema": "Lesiones elementales",
+  "sub": "Especiales",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Encuentras una lesión y necesitas saber si es un nódulo o un quiste. ¿Qué característica te ayuda a diferenciarlos?",
+  "o": [
+   "El mayor diámetro del nódulo",
+   "La presencia de una pared epitelial en el quiste",
+   "La consistencia dura del quiste",
+   "La localización en el subcutáneo"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Quiste = cavidad con epitelio** · el tamaño y la profundidad pueden ser iguales"
+  ],
+  "exp": [
+   "Lo que define al quiste es su revestimiento epitelial (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Ambos pueden medir lo mismo.",
+   "",
+   "Ambos pueden ser duros.",
+   "Ambos pueden estar ahí."
+  ]
+ },
+ {
+  "id": "tg-x0246",
+  "sis": "tegumentario",
+  "tema": "Emergencias",
+  "sub": "SSJ/NET",
+  "sem": 14,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Un varón de 25 años con alopurinol por gota desde hace 18 días tiene máculas, pápulas, ampollas y esfacelo en el 35 % de la superficie. Tiene NET. ¿Por apoptosis de los queratinocitos de qué estrato se forman las ampollas?",
+  "o": [
+   "Basal",
+   "Espinoso",
+   "Granuloso",
+   "Córneo"
+  ],
+  "a": 0,
+  "pepa": [
+   "NET: **necrosis de todo el espesor**, empieza por la **capa basal** → ampolla **subepidérmica**"
+  ],
+  "exp": [
+   "La apoptosis de los queratinocitos basales despega toda la epidermis (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "Se afecta, pero el despegue se produce por la caída de la capa basal.",
+   "No es el nivel de separación.",
+   "Ya son células muertas."
+  ]
+ },
+ {
+  "id": "tg-x0247",
+  "sis": "tegumentario",
+  "tema": "Termorregulación",
+  "sub": "Calor",
+  "sem": 1,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Al hacer ejercicio con temperatura ambiental alta, se activan mecanismos para eliminar todo el calor generado. ¿Qué puede producirse como consecuencia de estos mecanismos?",
+  "o": [
+   "Hipovolemia compensada con bradicardia",
+   "Isquemia esplácnica y renal por vasoconstricción intensa",
+   "Hipertensión arterial por más volumen",
+   "Hiperglucemia por glucogenólisis"
+  ],
+  "a": 1,
+  "pepa": [
+   "Calor: **vasodilatación cutánea** + sudor → se roba sangre de **vísceras y riñón** (vasoconstricción esplácnica) → isquemia"
+  ],
+  "exp": [
+   "Para mandar sangre a la piel, el cuerpo contrae los vasos esplácnicos y renales (clave oficial 2021-1)."
+  ],
+  "why": [
+   "La hipovolemia se compensa con taquicardia, no bradicardia.",
+   "",
+   "Se pierde volumen por el sudor.",
+   "No es consecuencia de la termorregulación."
+  ]
+ },
+ {
+  "id": "tg-x0248",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Ciclo",
+  "sem": 2,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "Sobre el pelo del cuero cabelludo: la fase ____ tiene división constante de la matriz germinal y la fase ____ se caracteriza por falta de nutrientes y ser la más corta.",
+  "o": [
+   "Anágena / catágena",
+   "Anágena / telógena",
+   "Catágena / telógena",
+   "Telógena / anágena"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Anágeno**: 2–6 años, 85–90 %, mitosis · **catágeno**: 2–3 semanas, la más corta, involución · **telógeno**: 3 meses, reposo"
+  ],
+  "exp": [
+   "La matriz se divide en anágeno; la catágena es la más corta (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "La telógena dura unos 3 meses; no es la más corta.",
+   "En catágeno no hay mitosis.",
+   "Está al revés."
+  ]
+ },
+ {
+  "id": "tg-x0250",
+  "sis": "tegumentario",
+  "tema": "Acné",
+  "sub": "Fisiopatología",
+  "sem": 3,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "En el acné, la mayor secreción de las glándulas sebáceas puede ser provocada por:",
+  "o": [
+   "Andrógenos",
+   "Estrógenos",
+   "Hormona de crecimiento",
+   "Cortisol"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Sebácea = 100 % hormonal (andrógenos, DHT)**"
+  ],
+  "exp": [
+   "Los andrógenos estimulan la sebácea (clave oficial 2021-1)."
+  ],
+  "why": [
+   "",
+   "Los estrógenos disminuyen el sebo.",
+   "No es el principal.",
+   "No es el principal."
+  ]
+ },
+ {
+  "id": "tg-x0251",
+  "sis": "tegumentario",
+  "tema": "Histología de la piel",
+  "sub": "Apoptosis",
+  "sem": 1,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2021-1",
+  "exs": [
+   "Parcial 2021-1"
+  ],
+  "q": "¿En cuál de estas situaciones ocurre muerte celular por apoptosis patológica?",
+  "o": [
+   "Pérdida de queratinocitos basales por renovación normal",
+   "Obstrucción del conducto excretor de la glándula ecrina",
+   "Involución del folículo en catágeno",
+   "Desprendimiento normal de corneocitos"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Obstrucción de un conducto glandular** → atrofia por apoptosis (patológica) · catágeno y recambio epidérmico = apoptosis **fisiológica**"
+  ],
+  "exp": [
+   "La obstrucción del conducto produce atrofia de la glándula por apoptosis patológica (clave oficial 2021-1)."
+  ],
+  "why": [
+   "Es fisiológica.",
+   "",
+   "Es apoptosis fisiológica.",
+   "Es cornificación, fisiológica."
+  ]
+ },
+ {
+  "id": "tg-x0259",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Fases",
+  "sem": 4,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "Un niño de 4 años se perfora la piel con un clavo oxidado; la herida se lava y se cubre. ¿Cuál es el evento inicial de su curación?",
+  "o": [
+   "Formación del coágulo de fibrina",
+   "Depósito de proteoglicanos y colágeno",
+   "Diferenciación y migración de miofibroblastos",
+   "Fagocitosis por macrófagos"
+  ],
+  "a": 0,
+  "pepa": [
+   "Orden: **hemostasia (coágulo de fibrina)** → inflamación → proliferación → remodelación"
+  ],
+  "exp": [
+   "Lo primero es la hemostasia: el coágulo sirve de matriz provisional."
+  ],
+  "why": [
+   "",
+   "Es de la fase proliferativa.",
+   "Es de la proliferativa (contracción).",
+   "Es de la fase inflamatoria, después del coágulo."
+  ]
+ },
+ {
+  "id": "tg-x0260",
+  "sis": "tegumentario",
+  "tema": "Pelo",
+  "sub": "Pigmento",
+  "sem": 2,
+  "tipo": "Teoría",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "El encanecimiento con la edad se debe a menos tirosinasa para sintetizar melanina. ¿En qué parte del pelo ocurre esa síntesis?",
+  "o": [
+   "Corteza pilosa",
+   "Papila dérmica",
+   "Matriz germinal",
+   "Vaina radicular interna"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Melanocitos del bulbo, en la matriz**, pasan pigmento a la **corteza** · canas = agotamiento de melanocitos y estrés oxidativo"
+  ],
+  "exp": [
+   "Los melanocitos que pigmentan el pelo están en la matriz, sobre la papila."
+  ],
+  "why": [
+   "Ahí se deposita la melanina, pero no se sintetiza.",
+   "Es dermis que nutre; no tiene melanocitos.",
+   "",
+   "No tiene melanocitos."
+  ]
+ },
+ {
+  "id": "tg-x0261",
+  "sis": "tegumentario",
+  "tema": "Cicatrización",
+  "sub": "Fases",
+  "sem": 4,
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "real": true,
+  "exn": "Parcial 2025-0",
+  "exs": [
+   "Parcial 2025-0"
+  ],
+  "q": "Se biopsia la base de una herida que cierra por segunda intención: tejido conectivo laxo con muchos vasos delgados, fibroblastos y algunas células inflamatorias. ¿En qué fase está?",
+  "o": [
+   "Inflamatoria",
+   "Remodelado",
+   "Proliferación",
+   "Contracción"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Tejido de granulación** = capilares nuevos + fibroblastos + matriz laxa = **fase proliferativa**"
+  ],
+  "exp": [
+   "Es tejido de granulación: fase proliferativa."
+  ],
+  "why": [
+   "Predominan neutrófilos y fibrina.",
+   "Pocos vasos y colágeno denso.",
+   "",
+   "No es una fase histológica aparte."
+  ]
+ }
+]

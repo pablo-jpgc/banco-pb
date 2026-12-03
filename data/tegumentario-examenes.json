@@ -73,42 +73,6 @@
   ]
  },
  {
-  "id": "tg-x0004",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Pérdida de calor",
-  "sem": 1,
-  "tipo": "Caso clínico",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2023-2",
-  "exs": [
-   "Parcial 2021-1",
-   "Parcial 2023-2"
-  ],
-  "q": "Caminas por una ciudad a 35 °C y sudas profusamente: tu piel está húmeda, pegajosa y muy caliente. ¿Qué puedes afirmar de la humedad atmosférica?",
-  "o": [
-   "Debe estar muy elevada, de modo que impide la evaporación del sudor",
-   "Debe ser muy baja, porque la evaporación funciona bien",
-   "No importa; el problema es solo la temperatura ambiental",
-   "Debe ser muy elevada porque impide que las glándulas sudoríparas funcionen"
-  ],
-  "a": 0,
-  "pepa": [
-   "Con el ambiente ≥ temperatura corporal, **la evaporación es la única vía** de perder calor",
-   "**Humedad alta = el sudor no se evapora** → piel mojada y caliente"
-  ],
-  "exp": [
-   "Sudor que se queda en la piel = no se evapora. Eso pasa cuando el aire ya está saturado de vapor (humedad alta)."
-  ],
-  "why": [
-   "",
-   "Si la humedad fuera baja, el sudor se evaporaría y la piel estaría seca y fresca.",
-   "Con 35 °C la humedad es justo lo que decide si puedes perder calor.",
-   "Las glándulas sí funcionan (estás sudando); lo que falla es la evaporación."
-  ]
- },
- {
   "id": "tg-x0005",
   "sis": "tegumentario",
   "tema": "Glándulas cutáneas",
@@ -142,42 +106,6 @@
    "",
    "El pH protector es ácido (bajo).",
    "La vitamina D no tiene ese papel en la superficie."
-  ]
- },
- {
-  "id": "tg-x0006",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Neonato",
-  "sem": 1,
-  "tipo": "Teoría",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2025-0",
-  "exs": [
-   "Parcial 2023-2",
-   "Parcial 2025-0"
-  ],
-  "q": "En el recién nacido hay que limitar la pérdida de calor. ¿Qué medida evita sobre todo las pérdidas por evaporación?",
-  "o": [
-   "Mantener la piel del neonato seca",
-   "Bañarlo por inmersión a temperatura controlada",
-   "Precalentar la incubadora antes de introducirlo",
-   "Precalentar los objetos que estarán en contacto con él"
-  ],
-  "a": 0,
-  "pepa": [
-   "Secar al RN = evita **evaporación**",
-   "Precalentar objetos = **conducción** · incubadora caliente = **convección/radiación**"
-  ],
-  "exp": [
-   "La evaporación ocurre cuando hay agua sobre la piel; secarlo es lo que la corta."
-  ],
-  "why": [
-   "",
-   "El baño moja la piel y aumenta la evaporación.",
-   "Esto actúa sobre convección y radiación.",
-   "Esto evita la conducción (estetoscopio, balanza)."
   ]
  },
  {
@@ -249,41 +177,6 @@
    "",
    "El mesodermo lateral somático forma dermis de extremidades y pared ventral.",
    "El paraxial forma la dermis del dorso."
-  ]
- },
- {
-  "id": "tg-x0009",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Neonato",
-  "sem": 1,
-  "tipo": "Teoría",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2021-1",
-  "exs": [
-   "Parcial 2020-0",
-   "Parcial 2021-1"
-  ],
-  "q": "En un neonato, ¿qué mecanismo de transferencia de calor ocurre entre su piel y el estetoscopio frío durante la auscultación?",
-  "o": [
-   "Conducción",
-   "Convección",
-   "Radiación",
-   "Evaporación"
-  ],
-  "a": 0,
-  "pepa": [
-   "**Contacto directo = conducción** (estetoscopio, balanza, colchón frío)"
-  ],
-  "exp": [
-   "El calor pasa por contacto directo de la piel al metal frío (clave oficial 2021-1)."
-  ],
-  "why": [
-   "",
-   "Convección requiere aire o líquido en movimiento.",
-   "Radiación es entre superficies sin contacto (paredes frías).",
-   "Evaporación necesita agua en la piel."
   ]
  },
  {
@@ -462,42 +355,6 @@
    "No existe como cuadro clínico.",
    "",
    "Es progresiva, por andrógenos, sin desencadenante agudo."
-  ]
- },
- {
-  "id": "tg-x0015",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Producción de calor",
-  "sem": 1,
-  "tipo": "Teoría",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2021-1",
-  "exs": [
-   "Parcial 2020-0",
-   "Parcial 2021-1"
-  ],
-  "q": "¿Cuál es el principal mecanismo generador de calor que se pierde en un adulto sedado?",
-  "o": [
-   "Piloerección",
-   "Lipólisis de la grasa",
-   "Escalofríos",
-   "Hormonas tiroideas"
-  ],
-  "a": 2,
-  "pepa": [
-   "Adulto: **escalofrío (tiritona)** es el gran generador · RN: **grasa parda** (termogénesis sin escalofrío)",
-   "Sedación y relajantes musculares anulan la tiritona"
-  ],
-  "exp": [
-   "Los sedantes y relajantes musculares abolen el escalofrío, que es la principal fuente de calor del adulto (clave oficial 2021-1)."
-  ],
-  "why": [
-   "En humanos la piloerección casi no produce calor.",
-   "La lipólisis de grasa parda es lo importante en el neonato.",
-   "",
-   "Las hormonas tiroideas actúan lento y no dependen de la sedación."
   ]
  },
  {
@@ -1298,75 +1155,6 @@
   ]
  },
  {
-  "id": "tg-x0052",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Calor",
-  "sem": 1,
-  "tipo": "Caso clínico",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2024-1",
-  "exs": [
-   "Parcial 2024-1"
-  ],
-  "q": "De vacaciones en una ciudad a 35 °C con 93 % de humedad, un varón de 70 años siente mareo, cefalea, vómitos y zumbido de oídos. Tiene 37,8 °C oral y signos vitales normales. Tras una hora tomando líquidos se va a su casa. ¿Qué tiene?",
-  "o": [
-   "Calambre por calor",
-   "Agotamiento por calor",
-   "Golpe de calor activo",
-   "Golpe de calor pasivo"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Agotamiento por calor**: T < 40 °C, síntomas inespecíficos, **sin alteración neurológica**, mejora con líquidos",
-   "**Golpe de calor**: T > 40 °C + **alteración del SNC**"
-  ],
-  "exp": [
-   "Síntomas generales, temperatura casi normal y recuperación con hidratación: agotamiento por calor."
-  ],
-  "why": [
-   "Solo da espasmos musculares.",
-   "",
-   "Requiere más de 40 °C y alteración neurológica (jóvenes con esfuerzo).",
-   "También requiere más de 40 °C y alteración neurológica (ancianos, sin esfuerzo)."
-  ]
- },
- {
-  "id": "tg-x0053",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Pérdida de calor",
-  "sem": 1,
-  "tipo": "Caso clínico",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2024-1",
-  "exs": [
-   "Parcial 2024-1"
-  ],
-  "q": "Con temperatura ambiental elevada y 75 % de humedad, una persona sentada en su cuarto sin corriente de aire se quita el polo para exponer más superficie y pasar calor al ambiente. ¿Qué mecanismo usa?",
-  "o": [
-   "Radiación",
-   "Convección",
-   "Evaporación",
-   "Contracorriente"
-  ],
-  "a": 0,
-  "pepa": [
-   "Sin contacto, sin aire en movimiento y sin sudor que se evapore → **radiación** (ondas infrarrojas)"
-  ],
-  "exp": [
-   "Exponer piel sin corriente de aire ni contacto aumenta la pérdida por radiación."
-  ],
-  "why": [
-   "",
-   "La pista «sin corriente de aire» descarta la convección.",
-   "Con humedad alta y sin sudoración descrita, no es la vía principal.",
-   "Es un intercambio de calor dentro de los vasos, no hacia el ambiente."
-  ]
- },
- {
   "id": "tg-x0054",
   "sis": "tegumentario",
   "tema": "Inmunidad cutánea",
@@ -1811,41 +1599,6 @@
    "Ahí persisten.",
    "",
    "Es el sitio típico."
-  ]
- },
- {
-  "id": "tg-x1069",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Hipotermia",
-  "sem": 1,
-  "tipo": "Caso clínico",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2025-1",
-  "exs": [
-   "Parcial 2025-1"
-  ],
-  "q": "Un niño de 2 años con gastroenteritis febril recibe una dosis de ibuprofeno. A las 10 horas su temperatura baja a 34,5 °C rectal. ¿Qué tipo de hipotermia tiene?",
-  "o": [
-   "Primaria leve",
-   "Accidental leve",
-   "Secundaria leve",
-   "Farmacológica moderada"
-  ],
-  "a": 2,
-  "pepa": [
-   "Leve **32–35 °C** · moderada 28–32 °C · grave < 28 °C",
-   "**Primaria/accidental** = frío ambiental · **secundaria** = otra causa (fármacos, sepsis, hipotiroidismo)"
-  ],
-  "exp": [
-   "Está entre 32 y 35 °C (leve) y la causa es un fármaco, no el frío: secundaria."
-  ],
-  "why": [
-   "Primaria implica exposición al frío.",
-   "Accidental es lo mismo que primaria.",
-   "",
-   "Moderada es por debajo de 32 °C."
   ]
  },
  {
@@ -2806,40 +2559,6 @@
    "Son formas clínicas, no fases de la patogenia.",
    "No son los nombres.",
    "Inducción y sensibilización son lo mismo.",
-   ""
-  ]
- },
- {
-  "id": "tg-x0136",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Hipotermia",
-  "sem": 1,
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "exn": "Final 2024-1",
-  "exs": [
-   "Final 2024-1"
-  ],
-  "q": "Para diagnosticar hipotermia se necesita una temperatura exacta. ¿Qué vía es la MENOS adecuada?",
-  "o": [
-   "Timpánica",
-   "Esofágica",
-   "Rectal",
-   "Oral"
-  ],
-  "a": 3,
-  "pepa": [
-   "Hipotermia: medir **temperatura central** (esofágica, rectal, vesical) · la oral se altera por respiración y bebidas, y muchos termómetros no bajan de 35 °C"
-  ],
-  "exp": [
-   "La oral es la menos fiable para temperatura central."
-  ],
-  "why": [
-   "Es aceptable.",
-   "Es la más exacta.",
-   "Es estándar.",
    ""
   ]
  },
@@ -3969,40 +3688,6 @@
    "Solo en sarna costrosa (noruega) hay muchos ácaros en costras.",
    "Es por rascado; no tiene ácaros.",
    "Es crónica por rascado; no tiene ácaros."
-  ]
- },
- {
-  "id": "tg-x0178",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Hipotermia",
-  "sem": 1,
-  "tipo": "Caso clínico",
-  "ex": "final",
-  "real": true,
-  "exn": "Final 2025-0",
-  "exs": [
-   "Final 2025-0"
-  ],
-  "q": "Un varón de 14 años tuvo un traumatismo encefalocraneano hace una semana. Sus padres notan que está frío: temperatura rectal de 30 °C. ¿Qué hipotermia tiene?",
-  "o": [
-   "Secundaria leve",
-   "Farmacológica leve",
-   "Accidental moderada",
-   "Secundaria moderada"
-  ],
-  "a": 3,
-  "pepa": [
-   "Leve 32–35 · **moderada 28–32** · grave < 28 °C · TEC → **hipotálamo** dañado = causa **secundaria**"
-  ],
-  "exp": [
-   "30 °C es moderada y la causa es una lesión hipotalámica, no el frío: secundaria moderada."
-  ],
-  "why": [
-   "30 °C no es leve.",
-   "No hay fármaco y no es leve.",
-   "No hubo exposición al frío.",
-   ""
   ]
  },
  {
@@ -5611,40 +5296,6 @@
   ]
  },
  {
-  "id": "tg-x0243",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Pérdida de calor",
-  "sem": 1,
-  "tipo": "Caso clínico",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2021-1",
-  "exs": [
-   "Parcial 2021-1"
-  ],
-  "q": "Una persona vive en una ciudad a 37 °C con 17 % de humedad. ¿Qué mecanismo de transferencia de calor es incapaz de aumentarle la temperatura?",
-  "o": [
-   "Radiación",
-   "Conducción",
-   "Convección",
-   "Evaporación"
-  ],
-  "a": 3,
-  "pepa": [
-   "**La evaporación solo puede quitar calor** · con ambiente ≥ 37 °C, radiación, conducción y convección pueden **ganar** calor"
-  ],
-  "exp": [
-   "La evaporación siempre enfría; las otras tres vías van del más caliente al más frío y pueden calentarte (clave oficial 2021-1)."
-  ],
-  "why": [
-   "Puede calentarte si el ambiente está más caliente.",
-   "Puede calentarte (una superficie caliente).",
-   "Puede calentarte (aire caliente en movimiento).",
-   ""
-  ]
- },
- {
   "id": "tg-x0244",
   "sis": "tegumentario",
   "tema": "Glándulas cutáneas",
@@ -5744,40 +5395,6 @@
    "Se afecta, pero el despegue se produce por la caída de la capa basal.",
    "No es el nivel de separación.",
    "Ya son células muertas."
-  ]
- },
- {
-  "id": "tg-x0247",
-  "sis": "tegumentario",
-  "tema": "Termorregulación",
-  "sub": "Calor",
-  "sem": 1,
-  "tipo": "Caso clínico",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2021-1",
-  "exs": [
-   "Parcial 2021-1"
-  ],
-  "q": "Al hacer ejercicio con temperatura ambiental alta, se activan mecanismos para eliminar todo el calor generado. ¿Qué puede producirse como consecuencia de estos mecanismos?",
-  "o": [
-   "Hipovolemia compensada con bradicardia",
-   "Isquemia esplácnica y renal por vasoconstricción intensa",
-   "Hipertensión arterial por más volumen",
-   "Hiperglucemia por glucogenólisis"
-  ],
-  "a": 1,
-  "pepa": [
-   "Calor: **vasodilatación cutánea** + sudor → se roba sangre de **vísceras y riñón** (vasoconstricción esplácnica) → isquemia"
-  ],
-  "exp": [
-   "Para mandar sangre a la piel, el cuerpo contrae los vasos esplácnicos y renales (clave oficial 2021-1)."
-  ],
-  "why": [
-   "La hipovolemia se compensa con taquicardia, no bradicardia.",
-   "",
-   "Se pierde volumen por el sudor.",
-   "No es consecuencia de la termorregulación."
   ]
  },
  {

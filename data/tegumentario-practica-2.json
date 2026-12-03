@@ -448,38 +448,6 @@
   ]
  },
  {
-  "id": "gtg1-015",
-  "sis": "tegumentario",
-  "sem": 1,
-  "tema": "Termorregulación",
-  "sub": "Golpe de calor",
-  "tipo": "Caso clínico",
-  "ex": "final",
-  "dif": 2,
-  "q": "Un recluta de 20 años hace una marcha con uniforme completo a 34 °C y 80 % de humedad. Se desploma, está confuso y agitado, tiene temperatura rectal de 41,2 °C, taquicardia y piel caliente. ¿Qué dato permite afirmar que es golpe de calor y no agotamiento por calor?",
-  "o": [
-   "La humedad ambiental elevada que impide la evaporación",
-   "La taquicardia",
-   "El esfuerzo físico intenso",
-   "La disfunción del sistema nervioso central"
-  ],
-  "a": 3,
-  "pepa": [
-   "**Golpe de calor** = T° central > 40 °C + **disfunción del SNC** (confusión, convulsiones, coma) → emergencia",
-   "**Agotamiento por calor**: T° < 40 °C, SNC normal, mejora con reposo y líquidos"
-  ],
-  "exp": [
-   "En el agotamiento por calor hay mareo, cefalea, náuseas y debilidad, con temperatura menor de 40 °C y **conciencia normal**. En el **golpe de calor** fracasa la termorregulación: la temperatura supera los 40 °C y aparece **disfunción del SNC**.",
-   "La piel puede estar seca o sudorosa (en el golpe de calor por esfuerzo suele haber sudor), así que la anhidrosis no es requisito. La conducta es enfriamiento rápido inmediato."
-  ],
-  "why": [
-   "La humedad alta favorece ambos cuadros al impedir la evaporación del sudor; no los distingue.",
-   "La taquicardia aparece en los dos.",
-   "El esfuerzo es el desencadenante del golpe de calor por ejercicio, pero también precede al agotamiento.",
-   ""
-  ]
- },
- {
   "id": "gtg1-016",
   "sis": "tegumentario",
   "sem": 2,
