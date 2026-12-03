@@ -357,6 +357,12 @@ button.mini:hover{border-color:var(--line2)}
 .time.low{background:var(--badbg);color:var(--bad)}
 #qfb{scroll-margin-top:calc(78px + env(safe-area-inset-top))}
 .qprog{position:sticky;top:calc(61px + env(safe-area-inset-top));z-index:7;height:3px;background:transparent}
+.qsp{position:absolute;left:0;right:0;top:0;height:0;pointer-events:none}
+.qsp u{position:absolute;top:1px;width:9px;height:9px;margin-left:-9px;text-decoration:none;color:var(--gold,#e0a526);font-size:9px;line-height:9px;text-align:center;opacity:.9}
+.qsp u.new{animation:spk .9s var(--ease) both}
+.qsp s{position:absolute;top:1px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--gold,#e0a526));opacity:.8;text-decoration:none}
+@keyframes spk{0%{transform:scale(.2);opacity:0;filter:drop-shadow(0 0 0 #e0a526)}45%{transform:scale(1.9);opacity:1;filter:drop-shadow(0 0 5px #e0a526)}100%{transform:scale(1);opacity:.9;filter:none}}
+@media(prefers-reduced-motion:reduce){.qsp u.new{animation:none}}
 .qprog i{display:block;height:100%;background:var(--c,var(--accentStrong));transition:width .35s var(--ease)}
 .qbody{max-width:1320px;margin:0 auto;padding:clamp(16px,2.6vw,30px) clamp(16px,3vw,36px) 0;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .qnav{position:relative;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -548,6 +554,7 @@ mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;b
 .road .rs:hover{transform:translateY(-2px);box-shadow:var(--sh2)}
 .road .dot{position:absolute;top:-22px;left:14px;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg)}
 .road .rd{display:flex;align-items:baseline;gap:6px}.road .rd b{font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}.road .rd small{color:var(--mut);font-weight:700}
+.road .rpred{display:block;margin-top:6px;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;font-weight:600;color:var(--ink)}.road .rpred b{font-size:18px;font-weight:800;color:var(--c)}.road .rpred small{display:block;color:var(--mut);font-weight:500;font-size:12px;margin-top:2px}
 .road .rn{font-weight:800;font-size:16px}.road .rt{color:var(--mut);font-size:13px;font-weight:600}
 .road .rb{display:block;height:6px;border-radius:99px;background:var(--surface3);overflow:hidden;margin:4px 0}.road .rb i{display:block;height:100%;background:var(--c);border-radius:99px}
 .midrow{display:grid;gap:16px;margin-bottom:28px}.midrow.two{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}
@@ -602,7 +609,7 @@ mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;b
       <button class="ibtn" id="flag" aria-pressed="false" aria-label="Marcar pregunta (M)" title="Marcar (M)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3h2v18H5zM8 4h11l-3 4.5 3 4.5H8z"/></svg><span class="flt" id="flagT">Marcar</span></button>
       <button class="ibtn" id="qHelp" aria-label="Atajos de teclado (?)" title="Atajos (?)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="6" width="19" height="12" rx="3"/><path d="M6.5 10h1M10.5 10h1M14.5 10h1M8 14h8" stroke-linecap="round"/></svg></button>
     </header>
-    <div class="qprog" aria-hidden="true"><i id="qbar"></i></div>
+    <div class="qprog" aria-hidden="true"><i id="qbar"></i><div id="qsp" class="qsp"></div></div>
     <div class="qbody">
       <div class="qnav"><button class="ctrb" id="ctrBtn" aria-haspopup="true" aria-expanded="false"></button><span class="qscore" id="qscore"></span><div class="jump hide" id="jump"></div></div>
       <div class="qleft">
@@ -914,14 +921,14 @@ function home(){
   if(errs.length>dueQ.filter(isErr).length)add("e","✕",`Corrige ${errs.length} ${plural(errs.length,"error","errores")}`,"De todos tus cursos · salen cuando los aciertas",()=>start(smart(A.filter(isErr)),"practica","Repaso de errores",null),"Corregir");
   if(weak)add("w","↯",`Refuerza ${esc(weak.t)}`,`${esc(shortOf(weak.s))} · ${weak.pct}% de aciertos`,()=>start(smart(weak.qs),"practica",weak.t,weak.s),"Reforzar");
   if(nextC&&nextC.n)add("n","＋",`${Math.min(10,nextC.n)} preguntas nuevas de ${esc(shortOf(nextC.sc))}`,`${ups[0]&&ups[0].sc===nextC.sc?"Tu próximo examen · ":""}te quedan ${nextC.n} sin ver`,()=>start(shuffle(nuevos.filter(q=>q.sis===nextC.sc).map(q=>q.id)).slice(0,10),"practica","Preguntas nuevas",nextC.sc),"Empezar");
-  if(cs.includes("tegumentario")&&trapsOf("tegumentario").length)add("f",FLAME,"Preguntas trampa",`Tegumentario · ${trapsOf("tegumentario").filter(q=>!st.stats[q.id]).length} sin ver`,()=>{view.course="tegumentario";view.ctab="ing";push({v:"curso",course:"tegumentario"});curso()},"Abrir");
+  {const tc=cs.find(c=>trapsOf(c).length);if(tc)add("f",FLAME,"Preguntas trampa",`${NAMES[tc]} · ${trapsOf(tc).filter(q=>!st.stats[q.id]).length} sin ver`,()=>{view.course=tc;view.ctab="ing";push({v:"curso",course:tc});curso()},"Abrir")}
   const M=Q[0],rest=Q.slice(1);
   const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);const k=d.toISOString().slice(0,10);return {k,n:st.dayN[k]||0,on:st.days.includes(k),l:d.toLocaleDateString("es-PE",{weekday:"short"}).slice(0,2)}});
   const mx=Math.max(goal,...days.map(d=>d.n));
   const ar={tegumentario:"piel",pm:"pm-hero",nervioso:"cerebro",pb1:"adn"};
   const sky=`<svg class="sky" viewBox="0 0 600 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="#fff">${[[60,40,1.6],[150,110,1],[240,30,1.2],[330,90,2],[420,40,1],[510,120,1.6],[560,30,1],[90,210,1.2],[200,260,1.8],[300,200,1],[400,250,1.4],[500,215,1],[580,270,1.6],[20,130,1],[460,170,1.2]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" opacity="${r>1.5?.9:.5}"/>`).join("")}</g></svg>`;
   const heroBtn=M?`<button class="btn gold lg" id="hMain">${esc(M.cta)} <span aria-hidden="true">→</span></button>${rest.length?`<a class="hmore" href="#hoyq">+${rest.length} ${plural(rest.length,"pendiente","pendientes")} más</a>`:""}`:`<a class="btn gold lg" href="#hcursos">Elegir un curso <span aria-hidden="true">↓</span></a>`;
-  const exT=ups.length?`<section class="road-c" aria-label="Camino a tus exámenes"><div class="sechead"><h2>Camino a tus exámenes</h2><button class="linkbtn" id="hSet">Editar fechas</button></div><ol class="road" style="--n:${ups.length}">${ups.map(x=>{const qs=A.filter(q=>q.sis===x.sc),pp=perf(qs),left=pp.n-pp.done,per=x.days?Math.ceil(left/x.days):left,pc=pp.n?Math.round(pp.dom/pp.n*100):0;return `<li style="${cvars(x.sc)}"><button class="rs" data-c="${esc(x.sc)}" aria-label="${esc(nameOf(x.sc))}, ${x.days===0?"examen hoy":x.days+" "+plural(x.days,"día","días")}, ${pc}% dominado"><span class="dot" aria-hidden="true"></span><span class="rd"><b>${x.days===0?"Hoy":x.days}</b>${x.days===0?"":`<small>${plural(x.days,"día","días")}</small>`}</span><span class="rn">${esc(nameOf(x.sc))}</span><span class="rt">${esc(fdate(x.d))}</span><span class="rb" aria-hidden="true"><i style="width:${pc}%"></i></span><span class="rt">${pc}% dominado${left?` · ${per}/día para verlo todo`:""}</span></button></li>`}).join("")}</ol></section>`:"";
+  const exT=ups.length?`<section class="road-c" aria-label="Camino a tus exámenes"><div class="sechead"><h2>Camino a tus exámenes</h2><button class="linkbtn" id="hSet">Editar fechas</button></div><ol class="road" style="--n:${ups.length}">${ups.map(x=>{const qs=A.filter(q=>q.sis===x.sc),pp=perf(qs),left=pp.n-pp.done,per=x.days?Math.ceil(left/x.days):left,pc=pp.n?Math.round(pp.dom/pp.n*100):0;return `<li style="${cvars(x.sc)}"><button class="rs" data-c="${esc(x.sc)}" aria-label="${esc(nameOf(x.sc))}, ${x.days===0?"examen hoy":x.days+" "+plural(x.days,"día","días")}, ${pc}% dominado"><span class="dot" aria-hidden="true"></span><span class="rd"><b>${x.days===0?"Hoy":x.days}</b>${x.days===0?"":`<small>${plural(x.days,"día","días")}</small>`}</span><span class="rn">${esc(nameOf(x.sc))}</span><span class="rt">${esc(fdate(x.d))}</span><span class="rb" aria-hidden="true"><i style="width:${pc}%"></i></span><span class="rt">${pc}% dominado${left?` · ${per}/día para verlo todo`:""}</span>${(()=>{const pr=x.days>0?predOf(x.sc,x.days):null;return pr?`<span class="rpred"><b>~${pr.nota}</b>/20 el ${esc(fdate(x.d))}<small>${pr.pace?`a tu ritmo (${pr.pace}/día) · rango ${pr.lo}–${pr.hi}`:`hoy ${pr.now} · sin ritmo reciente, practica para subir`}${pr.top?` · sube más: ${esc(pr.top.k)}`:""}</small></span>`:""})()}</button></li>`}).join("")}</ol></section>`:"";
   const tiles=rest.length?`<section class="card" id="hoyq"><div class="sechead"><h2>${M?"Más para hoy":"Repasa hoy"}</h2><span class="mut" style="font-size:14px;font-weight:600">Lo que más te conviene</span></div><div class="todo tiles stag">${rest.map((x,i)=>`<button class="it" data-q="${i+1}"><span class="ic ${x.k}" aria-hidden="true">${x.ic}</span><span><b>${x.t}</b><small>${x.sub}</small></span><span class="ar" aria-hidden="true">→</span></button>`).join("")}</div></section>`:"";
   const plan=planCard();
   const midrow=(plan||tiles)?`<div class="midrow ${plan&&tiles?"two":""}">${plan}${tiles}</div>`:"";
@@ -965,7 +972,7 @@ function home(){
 
 /* ---------- curso ---------- */
 const ICON={ing:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2c1 4 5 5.5 5 10.5A5 5 0 0 1 7 12.5C7 10 8.5 8.5 9.5 7c.3 2 1.3 3 2.5 3.5C12 7.5 11 5 12 2z"/></svg>`,tema:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>`,sim:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>`,marc:`<svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h2v18H5zM8 4h11l-3 4.5 3 4.5H8z"/></svg>`,teo:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5c3-1.5 6-1.5 9 0v15c-3-1.5-6-1.5-9 0zM21 5c-3-1.5-6-1.5-9 0v15c3-1.5 6-1.5 9 0z"/></svg>`,maq:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="15" cy="10" r="2.2" fill="currentColor"/><path d="M3 17l5-5 4 4 2-2 7 6"/></svg>`,err:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>`};
-const tabsFor=s=>[["tema","Practicar"],["teo","Recaps"]].concat(s==="nervioso"?[["maq","Maquetas"]]:[],s==="tegumentario"?[["ing","Trampa"]]:[],[["err","Mis errores"],["sim","Simulacro"]]);
+const tabsFor=s=>[["tema","Practicar"],["teo","Recaps"]].concat(s==="nervioso"?[["maq","Maquetas"]]:[],trapsOf(s).length?[["ing",s==="tegumentario"?"Trampa":"Trampas"]]:[],[["err","Mis errores"],["sim","Simulacro"]]);
 function curso(){
   const s=view.course;if(!s){home();return}
   const TABS=tabsFor(s);if(!TABS.some(t=>t[0]===view.ctab))view.ctab="tema";
@@ -1131,18 +1138,18 @@ function tabErr(s){
 }
 function tabIng(s){
   const T=trapsOf(s),p=perf(T),a=acc(T),nE=T.filter(isErr).length;
-  const hero=`<section class="ingrid"><div class="ing-h"><span class="ing-f" aria-hidden="true">${FLAME}</span><div><h2>TRAMPA</h2><p>Preguntas trampa al estilo de la Dra. Ingrid: conceptos que se parecen, palabras como <b>exclusivamente</b> o <b>siempre</b>, y el paso del mecanismo que casi nadie lee. Cada explicación te dice con qué te quiere confundir y trae las fijas de exámenes pasados.</p></div></div>
+  const hero=`<section class="ingrid"><div class="ing-h"><span class="ing-f" aria-hidden="true">${FLAME}</span><div><h2>${s==="tegumentario"?"TRAMPA":"TRAMPAS"}</h2><p>${s==="tegumentario"?"Preguntas trampa al estilo de la Dra. Ingrid: conceptos que se parecen, palabras como <b>exclusivamente</b> o <b>siempre</b>, y el paso del mecanismo que casi nadie lee. Cada explicación te dice con qué te quiere confundir y trae las fijas de exámenes pasados.":"Una trampa por tema: lo que se parece, el lado que se invierte y la excepción que el examen adora. Cada explicación te dice con qué te quieren confundir."}</p></div></div>
   <div class="hchips"><span class="hchip"><b>${T.length}</b> trampas</span><span class="hchip"><b>${p.done}</b> respondidas</span><span class="hchip"><b>${a==null?"—":a+"%"}</b> esquivadas</span>${nE?`<span class="hchip"><b>${nE}</b> te atraparon</span>`:""}</div>
   <div class="row" style="margin-top:16px"><button class="btn" id="ingAll" ${T.length?"":"disabled"}>Practicar todas</button>${nE?`<button class="btn sec" id="ingErr">Las que me atraparon (${nE})</button>`:""}</div></section>`;
   if(!T.length)return hero+`<div class="empty" style="margin-top:16px">Aún no hay trampas cargadas.</div>`;
   const rows=groupW(T).map(([t,qs,n],i)=>{const pp=perf(qs);return `<button class="wkrow" data-ig="${i}"><span class="wk">${n?"S"+n:"—"}</span><span class="grow"><b>${esc(n?wkName(s,n):t)}</b><small>${qs.length} ${plural(qs.length,"trampa","trampas")} · ${pp.done?pp.pct+"% esquivadas":"sin empezar"}</small><span class="bar"><i style="width:${qs.length?pp.done/qs.length*100:0}%"></i></span></span><span class="ar" aria-hidden="true">→</span></button>`}).join("");
-  return hero+`<div class="sechead" style="margin-top:24px"><h2>Por semana</h2></div><div class="wklist stag">${rows}</div>`;
+  return hero+`<div class="sechead" style="margin-top:24px"><h2>${s==="tegumentario"?"Por semana":"Por tema"}</h2></div><div class="wklist stag">${rows}</div>`;
 }
 function bindIng(s){
   const v=$("vCurso"),T=trapsOf(s),gs=groupW(T);const on=(id,fn)=>{const b=v.querySelector("#"+id);if(b)b.onclick=fn};
   on("ingAll",()=>start(smart(T),"practica","Trampa",s));
-  on("ingErr",()=>start(smart(T.filter(isErr)),"practica","Ingrid · me atraparon",s));
-  v.querySelectorAll("[data-ig]").forEach(b=>b.onclick=()=>{const g=gs[+b.dataset.ig];start(smart(g[1]),"practica","Ingrid · "+(g[2]?"S"+g[2]:g[0]),s)});
+  on("ingErr",()=>start(smart(T.filter(isErr)),"practica",(s==="tegumentario"?"Ingrid · ":"Trampa · ")+"me atraparon",s));
+  v.querySelectorAll("[data-ig]").forEach(b=>b.onclick=()=>{const g=gs[+b.dataset.ig];start(smart(g[1]),"practica",(s==="tegumentario"?"Ingrid · ":"Trampa · ")+(g[2]?"S"+g[2]:g[0]),s)});
 }
 function bindErr(s){
   const v=$("vCurso"),ids=()=>qsOf(s).filter(isErr).map(q=>q.id);
@@ -1347,6 +1354,7 @@ function render(first){
   $("qSub").textContent=(S.sis?nameOf(S.sis):"Todos los cursos")+(S.mode==="simulacro"?" · simulacro":"");
   const nAns=S.ids.filter(id=>S.ans[id]!=null).length;
   $("qbar").style.width=((S.mode==="practica"||S.done?S.i+1:nAns)/S.ids.length*100)+"%";
+  {const sp=$("qsp");let h="";if(S.mode==="practica"&&S.ids.length<=60){const n=S.ids.length;let run=0,rs=0;S.ids.forEach((id,ix)=>{const x=byId(id),an=S.ans[id];const ok=an!=null&&x&&an===x.a;if(ok){if(!run)rs=ix;run++;h+=`<u class="${anim&&id===q.id?"new":""}" style="left:${(ix+1)/n*100}%">★</u>`}else{if(run>1)h+=`<s style="left:${rs/n*100}%;width:${run/n*100}%"></s>`;run=0}});if(run>1)h+=`<s style="left:${rs/n*100}%;width:${run/n*100}%"></s>`}sp.innerHTML=h}
   $("ctrBtn").innerHTML=`Pregunta <b>${S.i+1}</b> de ${S.ids.length} <span aria-hidden="true">▾</span>`;
   if(S.mode==="practica"||S.done){let g=0,w=0;for(const id of S.ids){const x=byId(id),an=S.ans[id];if(an!=null&&x){if(an===x.a)g++;else w++}}$("qscore").innerHTML=`<span class="g">✓ ${g}</span> · <span class="w">✕ ${w}</span>`}
   else $("qscore").textContent=`${nAns} de ${S.ids.length} respondidas`;
@@ -1354,7 +1362,7 @@ function render(first){
   $("qt").textContent=q.q;
   {let im=$("qimg");if(!im){im=document.createElement("figure");im.id="qimg";im.className="qimg";$("qt").after(im)}const src=typeof q.img==="string"&&/^(img\/|data:image\/)/.test(q.img)?q.img:"";im.hidden=!src;im.innerHTML=src?`<img src="${esc(src)}" alt="Imagen de la pregunta" decoding="async"><figcaption>Toca para ampliar</figcaption>`:"";im.onclick=src?()=>im.classList.toggle("big"):null}
   const n=semOf(q);
-  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">${FLAME}Trampa Ingrid</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip tp">${esc(q.tipo)}</span>`:""}`;
+  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">${FLAME}${q.sis==="tegumentario"?"Trampa Ingrid":"Trampa"}</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip tp">${esc(q.tipo)}</span>`:""}`;
   $("opts").className="opts"+(rv?" lock":"");
   $("opts").innerHTML=P.map((k,pos)=>{const t=q.o[k];let c="";if(rv){if(k===q.a)c="ok";else if(k===a)c="bad"}else if(k===a||(S.pend&&S.pend.id===q.id&&S.pend.k===k))c="pick";
     const w=rv&&k!==q.a&&q.why&&q.why[k]?`<span class="ow">${fmt(q.why[k])}</span>`:"";
@@ -1371,7 +1379,7 @@ function render(first){
   else{
     const pe=(q.pepa||[]).length?`<div class="pepa reveal"><div class="h">${q.trampa?"Fijas de exámenes pasados":"Fijas"}</div><ul>${q.pepa.map(p=>`<li>${fmt(p)}</li>`).join("")}</ul></div>`:"";
     const mf=q.ficha?fichaFor(q.sis,q.ficha):null;
-    const ex=(q.exp||[]).length?`<div class="expbox reveal ${q.trampa?"trapbox":""}"><h4>${q.trampa?"Lo que la Dra. Ingrid quiere que confundas":"Explicación"}</h4><div class="exp">${q.exp.map(p=>`<p>${fmt(p)}</p>`).join("")}</div>${mf?fichaCard(mf,true):""}<div class="tags" style="margin-top:18px"><span class="tag t1">${esc(q.tipo||"Teoría")}</span><span class="tag">${esc(q.tema||"General")}</span>${q.sub?`<span class="tag">${esc(q.sub)}</span>`:""}</div></div>`:(mf?fichaCard(mf,true):"");
+    const ex=(q.exp||[]).length?`<div class="expbox reveal ${q.trampa?"trapbox":""}"><h4>${q.trampa?(q.sis==="tegumentario"?"Lo que la Dra. Ingrid quiere que confundas":"Con qué te quieren confundir"):"Explicación"}</h4><div class="exp">${q.exp.map(p=>`<p>${fmt(p)}</p>`).join("")}</div>${mf?fichaCard(mf,true):""}<div class="tags" style="margin-top:18px"><span class="tag t1">${esc(q.tipo||"Teoría")}</span><span class="tag">${esc(q.tema||"General")}</span>${q.sub?`<span class="tag">${esc(q.sub)}</span>`:""}</div></div>`:(mf?fichaCard(mf,true):"");
     $("pExp").innerHTML=pe+ex;
   }
   $("prev").disabled=navTarget(-1)==null;
@@ -1671,6 +1679,14 @@ function bindCal(v,s){
   const g=v.querySelector("#calGo");if(g)g.onclick=()=>{const ids=calPick(s);if(!ids.length)return;const c=calOf(s);start(ids,"simulacro","Simulacro calibrado",s);S.ex=view.exf;S.lim=c.min*60000;S.cal=1;persist();tick();render()};
   const cs=v.querySelector("#calSet");if(cs)cs.onclick=e=>openSettings(e.currentTarget);
   const E=estOf(s);v.querySelectorAll("[data-cg]").forEach(b=>b.onclick=()=>{const k=E.top[+b.dataset.cg].k;start(smart(qsOf(s).filter(q=>tkey(q)===k)),"practica",k,s)});
+}
+/* predicción: nota estimada hoy + lo que sumas si sigues a tu ritmo de los últimos 7 días hasta el examen (aprox.) */
+function predOf(s,days){
+  const E=estOf(s);if(E.nota==null)return null;
+  let t=0;for(let i=0;i<7;i++){const d=new Date();d.setDate(d.getDate()-i);t+=st.dayN[d.toISOString().slice(0,10)]||0}
+  const pace=Math.round(t/7),list=qsOf(s),unseen=Math.max(1,list.length-E.N),cov=Math.min(1,pace*days/unseen);
+  const gap=20-E.nota,up=Math.round(gap*cov*0.5*10)/10,n=Math.min(20,Math.round((E.nota+up)*10)/10);
+  return {pace,now:E.nota,nota:n,lo:Math.min(n,Math.max(0,Math.round((n-(E.nota-E.lo))*10)/10)),hi:Math.min(20,Math.round((n+(E.hi-E.nota))*10)/10),top:E.top[0],cov:Math.round(cov*100)};
 }
 /* rango de la nota real a partir de un simulacro calibrado */
 function calRange(ok,n){const p=ok/n,sd=Math.sqrt(Math.max(p*(1-p),.04)/n)*20*1.28,v=p*20;return [Math.max(0,Math.round((v-sd)*10)/10),Math.min(20,Math.round((v+sd)*10)/10)]}

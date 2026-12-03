@@ -1,0 +1,202 @@
+[
+ {
+  "id": "trp-001",
+  "trampa": true,
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas y dolor facial",
+  "sub": "Cefalea en racimos",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Varón de 35 años con dolor orbitario unilateral muy intenso de 60 minutos, con lagrimeo y rinorrea del mismo lado, inquieto, 3 episodios al día por 2 semanas. ¿Diagnóstico más probable?",
+  "o": [
+   "Migraña con aura",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino",
+   "Migraña sin aura"
+  ],
+  "a": 2,
+  "pepa": [
+   "Racimos: unilateral periorbitario, 15–180 min, signos autonómicos, **inquietud**; en migraña el paciente busca reposo."
+  ],
+  "exp": [
+   "La trampa es el dolor intenso: en migraña el paciente **se acuesta quieto**, en racimos **se mueve**. Aquí hay lagrimeo y rinorrea ipsilaterales y episodios diarios en bloques, típicos de **cefalea en racimos**.",
+   "Tratamiento agudo: oxígeno al 100 % y triptanes."
+  ],
+  "why": [
+   "Dura horas, con náuseas y fotofobia, y el paciente reposa.",
+   "Es bilateral, opresiva y leve a moderada.",
+   "",
+   "Dura segundos (descargas eléctricas) y es paroxística.",
+   "Mismo motivo: duración y comportamiento distintos."
+  ]
+ },
+ {
+  "id": "trp-002",
+  "trampa": true,
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Primer estudio en ACV",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Ante sospecha de ACV agudo en urgencias, ¿cuál es el primer estudio de imagen?",
+  "o": [
+   "Resonancia con difusión",
+   "Tomografía cerebral sin contraste",
+   "Angiografía cerebral",
+   "Doppler carotídeo",
+   "Electroencefalograma"
+  ],
+  "a": 1,
+  "pepa": [
+   "Primero **TC sin contraste**: descarta hemorragia y decide trombólisis. La RM es más sensible pero no es lo primero."
+  ],
+  "exp": [
+   "La RM con difusión detecta antes la isquemia, pero la decisión inmediata es **isquémico vs hemorrágico**, y la TC sin contraste lo define en minutos."
+  ],
+  "why": [
+   "Más sensible, pero más lenta y no es el primer paso.",
+   "",
+   "Es definitiva para vasos, no el estudio inicial.",
+   "Evalúa estenosis carotídea; se pide después.",
+   "No sirve para diferenciar el tipo de ACV."
+  ]
+ },
+ {
+  "id": "trp-003",
+  "trampa": true,
+  "sis": "pm",
+  "sem": 10,
+  "tema": "Epilepsia y crisis",
+  "sub": "Crisis focal",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Mujer de 24 años con aura epigástrica, mirada fija, automatismos de chupeteo por 90 segundos y confusión posterior de 10 minutos. ¿Qué tipo de crisis es?",
+  "o": [
+   "Crisis de ausencia",
+   "Crisis tónico-clónica generalizada",
+   "Crisis mioclónica",
+   "Crisis focal con alteración de la conciencia",
+   "Crisis atónica"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Aura + automatismos + postictal** = focal (típicamente temporal). Ausencia: ~10 s, sin aura ni postictal."
+  ],
+  "exp": [
+   "La \"mirada fija\" confunde con ausencia, pero la ausencia dura **segundos**, sin **aura** ni **confusión posterior**. Aquí sí hay aura, automatismos oromotores y período postictal: **crisis focal con alteración de conciencia**."
+  ],
+  "why": [
+   "Dura unos 10 segundos y no tiene aura ni postictal.",
+   "No hay convulsión bilateral con fase tónica y clónica.",
+   "Son sacudidas breves, sin automatismos ni aura.",
+   "",
+   "Es una pérdida súbita del tono, no esto."
+  ]
+ },
+ {
+  "id": "trp-004",
+  "trampa": true,
+  "sis": "pm",
+  "sem": 14,
+  "tema": "Conciencia, Glasgow y funciones corticales",
+  "sub": "Glasgow",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente abre los ojos al dolor, dice palabras inapropiadas y localiza el dolor. ¿Cuánto suma en la escala de Glasgow?",
+  "o": [
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "a": 2,
+  "pepa": [
+   "Ojos al dolor = 2 · palabras inapropiadas = 3 · localiza = 5 → **10**."
+  ],
+  "exp": [
+   "Apertura ocular al dolor **2**; respuesta verbal con **palabras inapropiadas 3** (no confundir con confusa = 4); respuesta motora que **localiza 5**. Total **10**."
+  ],
+  "why": [
+   "Resulta de contar la verbal como 2 y la motora como 4.",
+   "Un punto menos: revisa la verbal.",
+   "",
+   "Sería si la verbal fuera confusa (4).",
+   "Sobreestima la apertura ocular o la verbal."
+  ]
+ },
+ {
+  "id": "trp-005",
+  "trampa": true,
+  "sis": "pm",
+  "sem": 12,
+  "tema": "Vértigo y cerebelo",
+  "sub": "Lesión cerebelosa",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una lesión del hemisferio cerebeloso derecho produce dismetría y temblor intencional en:",
+  "o": [
+   "Hemicuerpo izquierdo",
+   "Ambos hemicuerpos por igual",
+   "Solo el tronco",
+   "Solo la cara",
+   "Hemicuerpo derecho"
+  ],
+  "a": 4,
+  "pepa": [
+   "Cerebelo: síntomas **ipsilaterales** a la lesión (doble cruce)."
+  ],
+  "exp": [
+   "Las vías cerebelosas cruzan **dos veces**, así que el hemisferio cerebeloso controla el **mismo lado** del cuerpo. Una lesión derecha causa dismetría y temblor intencional **derechos**.",
+   "La línea media (vermis) afecta tronco y marcha."
+  ],
+  "why": [
+   "Sería lo esperable en corteza motora, no en cerebelo.",
+   "Eso sugiere lesión del vermis o difusa.",
+   "Lesión del vermis, no del hemisferio.",
+   "No es el patrón de hemisferio.",
+   ""
+  ]
+ },
+ {
+  "id": "trp-006",
+  "trampa": true,
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Semiología de la piel",
+  "sub": "Nódulo",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Lesión sólida, elevada, circunscrita, mayor de 1 cm, que se extiende a la dermis profunda. ¿Cómo se llama?",
+  "o": [
+   "Nódulo",
+   "Pápula",
+   "Placa",
+   "Vesícula",
+   "Mácula"
+  ],
+  "a": 0,
+  "pepa": [
+   "Pápula < 1 cm · **nódulo ≥ 1 cm y profundo** · placa: elevada y plana, superficial."
+  ],
+  "exp": [
+   "La clave es la **profundidad**: el nódulo llega a dermis profunda o hipodermis. La placa también mide más de 1 cm pero es una elevación **plana y superficial**."
+  ],
+  "why": [
+   "",
+   "Mide menos de 1 cm.",
+   "Es extensa y plana, no profunda.",
+   "Es una lesión con líquido, no sólida.",
+   "No es elevada: es un cambio de color."
+  ]
+ }
+]

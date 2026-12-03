@@ -1,0 +1,189 @@
+[
+ {
+  "id": "trb-001",
+  "trampa": true,
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Enzimas",
+  "sub": "Inhibidor competitivo",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Qué efecto tiene un inhibidor competitivo sobre los parámetros cinéticos de una enzima?",
+  "o": [
+   "Aumenta Km y disminuye Vmax",
+   "Aumenta Km y la Vmax no cambia",
+   "Km no cambia y disminuye Vmax",
+   "Disminuyen Km y Vmax"
+  ],
+  "a": 1,
+  "pepa": [
+   "Competitivo: **Km ↑, Vmax igual** (se vence con más sustrato). No competitivo: Km igual, Vmax ↓."
+  ],
+  "exp": [
+   "El inhibidor compite por el sitio activo: hace falta **más sustrato** para llegar a la mitad de la velocidad (Km aparente ↑), pero con sustrato suficiente se alcanza la misma **Vmax**."
+  ],
+  "why": [
+   "La Vmax solo baja si el inhibidor no se puede desplazar con sustrato.",
+   "",
+   "Es el patrón del inhibidor no competitivo.",
+   "Es el patrón del inhibidor incompetitivo."
+  ]
+ },
+ {
+  "id": "trb-002",
+  "trampa": true,
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Metabolismo energético",
+  "sub": "ATP por glucosa",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿En qué etapa se genera la mayor cantidad de ATP a partir de una molécula de glucosa?",
+  "o": [
+   "Glucólisis",
+   "Ciclo de Krebs",
+   "Fosforilación oxidativa",
+   "Fermentación láctica"
+  ],
+  "a": 2,
+  "pepa": [
+   "Fosforilación oxidativa: ~26–28 ATP de los ~30–32 totales."
+  ],
+  "exp": [
+   "Glucólisis y Krebs dan pocos ATP directos (2 cada uno); su gran aporte es producir **NADH y FADH₂**, que la **cadena respiratoria** convierte en la mayor parte del ATP."
+  ],
+  "why": [
+   "Solo 2 ATP netos.",
+   "Solo 2 ATP directos; su producto principal es NADH/FADH₂.",
+   "",
+   "Da 2 ATP, igual que la glucólisis."
+  ]
+ },
+ {
+  "id": "trb-003",
+  "trampa": true,
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "Membrana y transporte",
+  "sub": "Na/K ATPasa",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "La bomba Na⁺/K⁺ ATPasa transporta en cada ciclo:",
+  "o": [
+   "3 Na⁺ al exterior y 2 K⁺ al interior",
+   "2 Na⁺ al exterior y 3 K⁺ al interior",
+   "3 Na⁺ al interior y 2 K⁺ al exterior",
+   "2 Na⁺ al interior y 3 K⁺ al exterior"
+  ],
+  "a": 0,
+  "pepa": [
+   "**3 Na⁺ sale, 2 K⁺ entra**, gastando 1 ATP: deja el interior más negativo."
+  ],
+  "exp": [
+   "Saca **3 Na⁺** e introduce **2 K⁺** contra su gradiente. Al sacar más cargas positivas de las que entran, contribuye al potencial de reposo negativo."
+  ],
+  "why": [
+   "",
+   "Invierte las cantidades.",
+   "Es el sentido contrario: iría a favor del gradiente.",
+   "Sentido contrario e invierte las cantidades."
+  ]
+ },
+ {
+  "id": "trb-004",
+  "trampa": true,
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Transcripción",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Si la cadena molde es 3′-TACG-5′, ¿cuál es el ARNm transcrito, escrito de 5′ a 3′?",
+  "o": [
+   "5′-AUGC-3′",
+   "5′-CGUA-3′",
+   "5′-ATGC-3′",
+   "5′-UACG-3′"
+  ],
+  "a": 1,
+  "pepa": [
+   "El ARNm es **complementario y antiparalelo** al molde: se lee de 5′ a 3′, invirtiendo el orden."
+  ],
+  "exp": [
+   "Al pegar bases al molde 3′-TACG-5′ queda 3′-AUGC-5′. Pero se escribe de **5′ a 3′**, así que se invierte: **5′-CGUA-3′**. La trampa es escribir AUGC sin invertir.",
+   "Además el ARN lleva **U**, no T."
+  ],
+  "why": [
+   "Complementa pero no invierte el sentido.",
+   "",
+   "Lleva T: es ADN, no ARN.",
+   "Es una copia del molde, no su complemento."
+  ]
+ },
+ {
+  "id": "trb-005",
+  "trampa": true,
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "p53",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Ante daño al ADN en G1, p53 detiene el ciclo porque induce la síntesis de:",
+  "o": [
+   "p21",
+   "Ciclina E",
+   "E2F",
+   "Telomerasa"
+  ],
+  "a": 0,
+  "pepa": [
+   "p53 → **p21** → inhibe ciclina-CDK → no pasa G1/S y se repara el ADN."
+  ],
+  "exp": [
+   "p53 activa la transcripción de **p21**, un inhibidor de los complejos ciclina-CDK. Sin su actividad, Rb sigue unida a E2F y la célula no entra a S."
+  ],
+  "why": [
+   "",
+   "Promueve el paso a S: sería lo contrario.",
+   "Es un factor que activa genes de S; p53 no lo induce.",
+   "Se asocia a proliferación sin límite, no a detención."
+  ]
+ },
+ {
+  "id": "trb-006",
+  "trampa": true,
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Química y biomoléculas",
+  "sub": "pH",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una solución de pH 3 comparada con una de pH 6 es:",
+  "o": [
+   "10 veces más ácida",
+   "30 veces más ácida",
+   "1000 veces más ácida",
+   "3 veces más ácida"
+  ],
+  "a": 2,
+  "pepa": [
+   "La escala de pH es **logarítmica**: cada unidad = ×10. 3 unidades = ×10³ = **1000**."
+  ],
+  "exp": [
+   "pH = −log[H⁺]. De pH 6 a 3, [H⁺] pasa de 10⁻⁶ a 10⁻³ M: es **1000 veces** mayor. La trampa es restar y creer que son 3 veces."
+  ],
+  "why": [
+   "Solo corresponde a 1 unidad de diferencia.",
+   "Trata la escala como lineal.",
+   "",
+   "Trata la escala como lineal."
+  ]
+ }
+]
