@@ -859,11 +859,12 @@ let st;try{st=Object.assign(blank(),JSON.parse(localStorage.getItem(KEY)||"{}"))
 for(const k of["stats","flags","notes","exams","temaEx","seen"])if(!st[k]||typeof st[k]!=="object"||Array.isArray(st[k]))st[k]={};
 for(const k of["custom","days","sessions","fichas"])if(!Array.isArray(st[k]))st[k]=[];
 if(!st.dayN||typeof st.dayN!=="object")st.dayN={};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){toast("No se pudo guardar en este navegador")}};
+let syncHook=()=>{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));syncHook()}catch(e){toast("No se pudo guardar en este navegador")}};
 const PFD=()=>({theme:"dark",goal:20,shuffle:true,exams:{tegumentario:"2026-12-07",pm:"2026-12-10",nervioso:"2026-12-12",pb1:"2026-12-14"}});
 let pf;try{pf=Object.assign(PFD(),JSON.parse(localStorage.getItem(PREF)||"{}"))}catch(e){pf=PFD()}
 if(!pf.exams||typeof pf.exams!=="object")pf.exams=PFD().exams;
-const savePf=()=>{try{localStorage.setItem(PREF,JSON.stringify(pf))}catch(e){}};
+const savePf=()=>{try{localStorage.setItem(PREF,JSON.stringify(pf));syncHook()}catch(e){}};
 
 /* ---------- datos ---------- */
 let EST={},EMB={},REP={},REPT={},EXQ=[],EXF=[],EXM=[],SEMS={},loaded=false;
@@ -1294,7 +1295,7 @@ const dbReady=dbOpen().then(dbAll).then(l=>{MAQ=l}).catch(()=>{});
 let mq={sel:"all",mode:"aprende",i:0,order:[],key:"",ok:0,n:0,ans:null,z:1,x:0,y:0,pend:null,msg:"",del:false,miss:[]};
 /* puntos propios sobre las maquetas incluidas: clave aparte, no toca banco-pb-v2 ni la IndexedDB */
 const OVK="stellar-maq-marks";let OV={};try{OV=JSON.parse(localStorage.getItem(OVK)||"{}")||{}}catch(e){OV={}}
-const saveOv=()=>{try{localStorage.setItem(OVK,JSON.stringify(OV));return true}catch(e){return false}};
+const saveOv=()=>{try{localStorage.setItem(OVK,JSON.stringify(OV));syncHook();return true}catch(e){return false}};
 const ovOf=id=>OV[id]||(OV[id]={a:[],h:[]});
 const ovApply=m=>{if(!m.demo)return m;if(!m._base)m._base=m.marks.slice();const o=OV[m.id]||{},h=o.h||[];m.marks=m._base.map((k,j)=>({...k,_bi:j})).filter(k=>!h.includes(k._bi)).concat((o.a||[]).map((k,i)=>({...k,_ui:i})));return m};
 /* fase de cada maqueta: pre o post parcial (por número de práctica); las fotos propias van aparte */
@@ -1620,7 +1621,7 @@ function openSettings(ret){
     const data=d&&d[KEY];if(!data||typeof data!=="object"||typeof data.stats!=="object"){$("sMsg").innerHTML=`<p class="msg">Ese archivo no es un respaldo de Stellar.</p>`;return}
     $("sMsg").innerHTML=`<p style="margin:0 0 10px">Respaldo del ${esc(d.fecha?dfmt(d.fecha):"—")}: ${Object.keys(data.stats).length} preguntas respondidas. Reemplazará tu progreso actual.</p><button class="btn sm" id="sImpGo">Reemplazar mi progreso</button>`;
     $("sImpGo").onclick=()=>{try{localStorage.setItem(KEY,JSON.stringify(data));if(d[PREF])localStorage.setItem(PREF,JSON.stringify(d[PREF]));location.reload()}catch(_){$("sMsg").innerHTML=`<p class="msg">No se pudo guardar en este navegador.</p>`}}};
-  let arm=false;$("sReset").onclick=()=>{if(!arm){arm=true;$("sReset").textContent="¿Seguro? No se puede deshacer. Toca otra vez";return}try{localStorage.setItem(KEY,JSON.stringify(blank()))}catch(_){}location.reload()};
+  let arm=false;$("sReset").onclick=()=>{if(!arm){arm=true;$("sReset").textContent="¿Seguro? No se puede deshacer. Toca otra vez";return}try{localStorage.setItem(KEY,JSON.stringify(blank()));localStorage.setItem("stellar-sync-force","1")}catch(_){}location.reload()};
 }
 
 /* ---------- hoja (modal) ---------- */
@@ -1839,7 +1840,7 @@ function bindWhy(v,s){const b=v.querySelector("#pairGo");if(b)b.onclick=()=>star
 
 /* ---- 5. plan día a día (se recalcula cada día con lo que te falta) ---- */
 const PLK="stellar-plan";let PL={};try{PL=JSON.parse(localStorage.getItem(PLK)||"{}")||{}}catch(e){PL={}}
-const savePl=()=>{try{localStorage.setItem(PLK,JSON.stringify(PL))}catch(e){}};
+const savePl=()=>{try{localStorage.setItem(PLK,JSON.stringify(PL));syncHook()}catch(e){}};
 const daysTo=d=>Math.ceil((new Date(d+"T08:00:00")-new Date())/864e5);
 function planOf(s){
   const ed=(pf.exams||{})[s];if(!ed)return null;const days=daysTo(ed);if(days<0)return null;
@@ -1905,6 +1906,73 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-hoja]");if
 
 /* ---------- arranque ---------- */
 applyTheme();
+
+/* ---------- sincronizar con la cuenta (Supabase, tabla `progreso`) ----------
+   Une el progreso local con el de la nube sin perder nada y lo sube tras cada cambio. Claves locales intactas; marcadores nuevos: stellar-sync (meta) y stellar-sync-force. */
+(()=>{
+  const SB=()=>window.stellarSB,MK="stellar-sync";
+  const meta=()=>{try{return JSON.parse(localStorage.getItem(MK)||"{}")||{}}catch(e){return{}}};
+  const setMeta=m=>{try{localStorage.setItem(MK,JSON.stringify(m))}catch(e){}};
+  const isO=x=>x&&typeof x==="object"&&!Array.isArray(x);
+  const uni=(a,b)=>{const m=new Map();for(const x of[].concat(a||[],b||[])){const k=typeof x==="string"?x:JSON.stringify(x);if(!m.has(k))m.set(k,x)}return[...m.values()]};
+  /* l = local, r = nube; en conflicto gana el lado con más actividad (stats) o la nube/local según `pref` */
+  const mergeSt=(l,r)=>{
+    const o=Object.assign({},r,l);
+    for(const k of["flags","notes","exams","temaEx","seen","sr","srf","why","dayN"]){if(isO(l[k])||isO(r[k]))o[k]=Object.assign({},isO(r[k])?r[k]:{},isO(l[k])?l[k]:{})}
+    {const a=isO(l.stats)?l.stats:{},b=isO(r.stats)?r.stats:{},m=Object.assign({},b);for(const id in a){const x=a[id],y=b[id];m[id]=(!y||(x&&(x.n||0)>=(y.n||0)))?x:y}o.stats=m}
+    if(isO(l.dayN)||isO(r.dayN)){const a=l.dayN||{},b=r.dayN||{},m=Object.assign({},b);for(const d in a)m[d]=Math.max(a[d]||0,b[d]||0);o.dayN=m}
+    {const a=isO(l.sr)?l.sr:{},b=isO(r.sr)?r.sr:{},m=Object.assign({},b);for(const id in a)m[id]=!b[id]||String(a[id].due||"")>=String(b[id].due||"")?a[id]:b[id];if(Object.keys(m).length)o.sr=m}
+    {const a=isO(l.srf)?l.srf:{},b=isO(r.srf)?r.srf:{},m=Object.assign({},b);for(const id in a)m[id]=!b[id]||String(a[id].due||"")>=String(b[id].due||"")?a[id]:b[id];if(Object.keys(m).length)o.srf=m}
+    o.days=uni(l.days,r.days).sort().slice(-400);
+    o.sessions=uni(l.sessions,r.sessions).sort((a,b)=>String(a.d||"").localeCompare(String(b.d||""))).slice(-60);
+    o.fichas=uni(l.fichas,r.fichas);
+    {const m=new Map();for(const q of[].concat(r.custom||[],l.custom||[]))if(q&&q.id!=null)m.set(q.id,q);o.custom=[...m.values()]}
+    o.cur=l.cur||r.cur||null;
+    return o};
+  const snap=()=>({v:1,st:JSON.parse(JSON.stringify(st)),pf:pf,ov:OV,pl:PL});
+  let busy=false,timer=null,bad=false;
+  const applyRemote=(d,replace)=>{
+    const rs=isO(d&&d.st)?d.st:{};
+    const ns=replace?Object.assign(blank(),rs):mergeSt(st,rs);
+    st=Object.assign(blank(),ns);
+    for(const k of["stats","flags","notes","exams","temaEx","seen"])if(!isO(st[k]))st[k]={};
+    for(const k of["custom","days","sessions","fichas"])if(!Array.isArray(st[k]))st[k]=[];
+    if(!isO(st.dayN))st.dayN={};
+    if(isO(d&&d.pf)){const loc=replace?{}:pf;pf=Object.assign(PFD(),d.pf,loc);if(!isO(pf.exams))pf.exams=PFD().exams}
+    if(isO(d&&d.ov))OV=replace?d.ov:Object.assign({},d.ov,OV);
+    if(isO(d&&d.pl))PL=replace?d.pl:Object.assign({},d.pl,PL);
+    try{localStorage.setItem(KEY,JSON.stringify(st));localStorage.setItem(PREF,JSON.stringify(pf));localStorage.setItem(OVK,JSON.stringify(OV));localStorage.setItem(PLK,JSON.stringify(PL))}catch(e){}
+    invalidate()};
+  const sync=async(opts={})=>{
+    const sb=SB();if(!sb||busy||bad)return;busy=true;
+    try{
+      const {data:{session}}=await sb.auth.getSession();if(!session)return;
+      const uid=session.user.id,m=meta(),force=localStorage.getItem("stellar-sync-force")==="1";
+      const {data:row,error}=await sb.from("progreso").select("data,updated_at").eq("user_id",uid).maybeSingle();
+      if(error){if(/relation|does not exist|42P01|PGRST205/i.test(error.message||error.code||""))bad=true;throw error}
+      let changed=false;
+      if(row&&!force&&row.updated_at!==m.at){
+        const other=m.uid&&m.uid!==uid;           /* otra cuenta en este navegador: no mezclar */
+        applyRemote(row.data,!!other);changed=true}
+      const body=snap(),now=new Date().toISOString();
+      const up=await sb.from("progreso").upsert({user_id:uid,data:body,updated_at:now},{onConflict:"user_id"});
+      if(up.error)throw up.error;
+      setMeta({uid,at:now});try{localStorage.removeItem("stellar-sync-force")}catch(e){}
+      if(changed&&opts.render!==false){const idle=!$("vQuiz").classList.contains("hide")===false;if(idle){if(!$("vHome").classList.contains("hide"))home();else if(!$("vCurso").classList.contains("hide"))curso()}}
+      if(changed&&opts.toast)toast("Progreso de tu cuenta cargado")
+    }catch(e){/* sin conexión o sin tabla: el progreso local sigue a salvo */}
+    finally{busy=false}};
+  syncHook=()=>{if(!SB()||bad)return;clearTimeout(timer);timer=setTimeout(()=>sync(),2500)};
+  window.stellarSync=sync;
+  const ready=window.stellarReady||Promise.resolve();
+  ready.then(()=>{if(SB())sync({toast:true})});
+  let lastV=Date.now();
+  document.addEventListener("visibilitychange",()=>{
+    if(document.visibilityState==="hidden"){clearTimeout(timer);if(SB()&&!bad)sync({render:false})}
+    else if(Date.now()-lastV>60000&&SB())sync();
+    lastV=Date.now()});
+  window.addEventListener("online",()=>sync());
+})();
 const deep=/^#c\/(.+)$/.exec(location.hash||"");
 history.replaceState({v:"home"},"",location.pathname+location.search);
 home();
