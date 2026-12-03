@@ -977,7 +977,7 @@ const qsOf=s=>all().filter(q=>q.sis===s&&!q.trampa&&(view.exf==="todo"||exOf(q)=
 function groups(list){const m=new Map();for(const q of list){const k=q.tema||"General";if(!m.has(k))m.set(k,[]);m.get(k).push(q)}return [...m.entries()]}
 /* Tegu S15: piel en enfermedades sistémicas (antes mezclado en S11). Para este examen solo entran Graves, LES y Cushing */
 const isSist=x=>x.sis==="tegumentario"&&/sist[eé]mic/i.test(x.tema||"");
-const T15=/graves|tiroid|mixedema|lupus|malar|\bles\b|cushing|suprarrenal/i;
+const T15=/graves|tiroid|mixedema|lupus|malar|\bles\b|cushing|suprarrenal|urticaria|angioedema/i;
 const fuera=x=>isSist(x)&&!T15.test([x.sub,x.titulo,x.q].join(" "));
 /* PB1: semanas según el sílabo 2026-2 (el parcial es S8, la unidad 3 corre una semana) */
 const PB1T={"Enzimas":7,"Metabolismo energético":13,"Membrana y transporte":10,"ADN, ARN y proteínas":9,"Señalización y excitabilidad":11,"Citoesqueleto, músculo y matriz":12,"Ciclo celular y cáncer":14,"Meiosis y herencia":15};

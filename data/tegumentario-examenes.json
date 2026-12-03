@@ -4211,41 +4211,6 @@
   ]
  },
  {
-  "id": "tg-x0193",
-  "sis": "tegumentario",
-  "tema": "Piel y enfermedades sistémicas",
-  "sub": "Acantosis nigricans",
-  "sem": 11,
-  "tipo": "Teoría",
-  "ex": "final",
-  "real": true,
-  "exn": "Final 2026-0",
-  "exs": [
-   "Final 2026-0"
-  ],
-  "q": "Un varón con obesidad mórbida tiene placas hiperpigmentadas aterciopeladas en el cuello. ¿Mecanismo predominante?",
-  "o": [
-   "Depósito de melanina dérmica por inflamación persistente",
-   "Hiperinsulinemia crónica con hiperproliferación epidérmica vía receptores IGF-1",
-   "Depósito de mucopolisacáridos entre las fibras colágenas",
-   "Ataque citotóxico contra queratinocitos basales"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Acantosis nigricans**: insulina alta → **IGF-1R** en queratinocitos y fibroblastos → papilomatosis · la oscuridad es por **hiperqueratosis**, no por melanina",
-   "En no obesos y de inicio brusco: buscar cáncer gástrico"
-  ],
-  "exp": [
-   "La insulina en exceso estimula los receptores de IGF-1 y engrosa la epidermis."
-  ],
-  "why": [
-   "El color se debe sobre todo a hiperqueratosis.",
-   "",
-   "Eso es mixedema.",
-   "Eso es liquen plano."
-  ]
- },
- {
   "id": "tg-x0194",
   "sis": "tegumentario",
   "tema": "Melanoma",
@@ -5915,40 +5880,6 @@
    "",
    "Es apoptosis fisiológica.",
    "Es cornificación, fisiológica."
-  ]
- },
- {
-  "id": "tg-x0258",
-  "sis": "tegumentario",
-  "tema": "Piel y enfermedades sistémicas",
-  "sub": "Xantelasma",
-  "sem": 11,
-  "tipo": "Teoría",
-  "ex": "parcial",
-  "real": true,
-  "exn": "Parcial 2025-0",
-  "exs": [
-   "Parcial 2025-0"
-  ],
-  "q": "Un paciente con hipercolesterolemia familiar tiene xantelasmas que aparecieron hace meses sobre piel sana. ¿Qué lesiones son?",
-  "o": [
-   "Primarias planas tipo mácula",
-   "Primarias elevadas tipo placa",
-   "Secundarias tipo habón",
-   "Secundarias tipo cicatriz hipertrófica"
-  ],
-  "a": 1,
-  "pepa": [
-   "**Xantelasma**: placas amarillas palpebrales (macrófagos espumosos) · **primaria** = aparece sobre piel sana"
-  ],
-  "exp": [
-   "Son elevadas, mayores de 1 cm, sobre piel sana: lesiones primarias tipo placa."
-  ],
-  "why": [
-   "Son elevadas.",
-   "",
-   "El habón es primario y evanescente.",
-   "No hubo herida previa."
   ]
  },
  {
