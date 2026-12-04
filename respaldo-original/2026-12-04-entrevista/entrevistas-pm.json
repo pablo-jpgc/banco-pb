@@ -1,0 +1,1236 @@
+{
+ "version": 1,
+ "nota": "Casos de entrevista PM. r = respuestas por intención genérica (el motor de index.html pone las regex y los valores por defecto de intro/cierre/FB). x = intenciones propias [categoría, etiqueta, regex, respuesta]. dxQ = [regex, respuesta] para describir lesiones/exploración. Datos de filiación no incluidos en las diapositivas fueron completados de forma coherente.",
+ "casos": [
+  {
+   "id": "s2c1",
+   "sem": 2,
+   "tit": "Cefalea tensional",
+   "dx": "Cefalea tensional",
+   "ddx": [
+    "Migraña",
+    "Cefalea en racimos",
+    "Cefalea secundaria"
+   ],
+   "resumen": "Cefalea primaria más frecuente. Dolor holocraneano opresivo (\"en banda\"), leve a moderado, sin náuseas ni foto/sonofobia, que empeora con el estrés y mejora con sueño y analgésicos. Se descartan signos de alarma antes de rotularla como primaria.",
+   "ficha": "Cefalea tensional y disfunción temporomandibular",
+   "informante": "paciente",
+   "sub": "Mujer · 34 años · consultorio",
+   "motivo": "Doctor, vengo porque desde hace unos días me duele mucho la cabeza.",
+   "vit": [
+    "78 lpm",
+    "116/74",
+    "36.6 °C",
+    "98 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Carmen Rojas Huamán.",
+    "edad": "Tengo 34 años.",
+    "ocup": "Soy secretaria en una oficina y estoy muy cargada de trabajo.",
+    "instr": "Superior técnica completa.",
+    "nac": "Nací en Huancayo.",
+    "proc": "Vivo en Lima, en San Martín de Porres.",
+    "tiempo": "Hace 20 días, doctor.",
+    "inicio": "Fue empezando poco a poco, no de golpe.",
+    "curso": "Viene y va, pero no se ha ido del todo en estas semanas.",
+    "sint": "Me duele toda la cabeza, como si me apretaran.",
+    "loc": "Me duele en toda la cabeza y a veces baja hasta el cuello.",
+    "dolor": "Es como una presión, un 5 sobre 10. No late, aprieta.",
+    "desenc": "Me empeora cuando estoy con mucho estrés. Me alivia dormir y las pastillas para el dolor.",
+    "apet": "Mi apetito es normal.",
+    "animo": "Estoy bastante estresada por el trabajo, la familia y la plata.",
+    "gen": "No fumo ni tomo. Vivo en casa de material noble con todos los servicios.",
+    "fis": "Mi regla es regular. Tengo dos hijos, partos normales.",
+    "pat": "No tengo enfermedades ni alergias. Tomo paracetamol cuando me duele.",
+    "fam": "En mi familia nadie sufre de dolores de cabeza fuertes."
+   },
+   "x": [
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica|escalofr",
+     "No, fiebre no he tenido."
+    ],
+    [
+     "neg",
+     "Niega fotofobia",
+     "luz|fotofobia|molesta la luz",
+     "No, la luz no me molesta."
+    ],
+    [
+     "neg",
+     "Niega sonofobia",
+     "ruido|sonofobia|sonido",
+     "Tampoco me molestan los ruidos."
+    ],
+    [
+     "neg",
+     "Niega náuseas y vómitos",
+     "n[aá]usea|v[oó]mito|asco|ganas de vomitar",
+     "No, náuseas ni vómitos no he tenido."
+    ],
+    [
+     "neg",
+     "Niega rinorrea",
+     "rinorrea|moco|congesti[oó]n|resfr|gripe",
+     "No tengo gripe ni mocos."
+    ]
+   ],
+   "dxQ": [
+    "despierta|noche|pulsa|late|aura|vista|visi[oó]n",
+    "No me despierta de noche ni veo luces. Solo es una presión constante."
+   ]
+  },
+  {
+   "id": "s3c1",
+   "sem": 3,
+   "tit": "Migraña en niños",
+   "dx": "Migraña",
+   "ddx": [
+    "Cefalea tensional",
+    "Migraña con aura",
+    "Cefalea en racimos",
+    "Cefalea secundaria"
+   ],
+   "resumen": "Cefalea primaria más frecuente en niños. Episodios de 4 a 72 h, pulsátiles, unilaterales o bilaterales, moderados a severos, con náuseas y foto/sonofobia. Hay predisposición familiar y desencadenantes: chocolate, ejercicio, estrés, ayuno, luz. Criterios IHS: ≥5 ataques.",
+   "ficha": "Migraña",
+   "informante": "madre",
+   "sub": "Madre de una niña de 10 años · consultorio",
+   "motivo": "Doctor, mi hija tiene un dolor de cabeza fuerte desde hace 3 horas y no se le pasa.",
+   "vit": [
+    "96 lpm",
+    "100/65",
+    "36.8 °C",
+    "99 %"
+   ],
+   "r": {
+    "nombre": "Se llama Alicia Torres Vega.",
+    "edad": "Tiene 10 años.",
+    "ocup": "Va al colegio, está en quinto de primaria.",
+    "instr": "Primaria, quinto grado.",
+    "nac": "Nació en Lima.",
+    "proc": "Vivimos en Lima, en Comas.",
+    "tiempo": "Desde hace 3 horas, doctor.",
+    "inicio": "Le empezó de golpe, en pocos minutos.",
+    "curso": "Es el quinto episodio que le da en este año, siempre parecido.",
+    "sint": "Le duele la cabeza y dice que le late.",
+    "loc": "Le duele a los dos lados, pero en algunas ocasiones solo de un lado.",
+    "dolor": "Dice que es un 8 sobre 10, le late como un pulso y a veces le dura unas 4 horas.",
+    "desenc": "Le da cuando hace mucho ejercicio o cuando come mucho chocolate. La luz fuerte le empeora y se calma cuando duerme.",
+    "apet": "Con el dolor casi no quiere comer, pero normalmente come bien.",
+    "animo": "Está tranquila, solo se queja del dolor.",
+    "gen": "Vive con nosotros en casa de material noble con servicios. Come chocolates seguido.",
+    "fis": "Nació de parto normal, sin problemas, sus vacunas están completas.",
+    "pat": "Ha tenido infección al oído 2 veces y anemia cuando tenía 2 años. No toma medicinas fijas.",
+    "fam": "Yo tengo migraña diagnosticada. Su papá es hipertenso."
+   },
+   "x": [
+    [
+     "ea",
+     "Acompañantes (náuseas)",
+     "n[aá]usea|v[oó]mito|asco|ganas de vomitar|acompa[nñ]a",
+     "Siente náuseas, pero no ha vomitado."
+    ],
+    [
+     "ea",
+     "Fotofobia / luz",
+     "luz|fotofobia|molesta",
+     "Sí, la luz fuerte le empeora el dolor."
+    ],
+    [
+     "ea",
+     "Irradiación",
+     "irradia|se va a otro lado|baja",
+     "No, no se le va a ningún otro lado."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No, fiebre no ha tenido."
+    ],
+    [
+     "neg",
+     "Niega traumatismo",
+     "golpe|ca[ií]da|traumatismo|trauma",
+     "No, no se ha golpeado la cabeza."
+    ]
+   ],
+   "dxQ": [
+    "aura|ve luces|ve manchas|visi[oó]n",
+    "No me ha dicho que vea luces ni manchas antes del dolor."
+   ]
+  },
+  {
+   "id": "s4c1",
+   "sem": 4,
+   "tit": "Leishmaniasis cutánea",
+   "dx": "Leishmaniasis cutánea",
+   "ddx": [
+    "Úlcera por insuficiencia venosa",
+    "Esporotricosis",
+    "Tuberculosis cutánea",
+    "Carcinoma basocelular",
+    "Ectima"
+   ],
+   "resumen": "Protozoosis transmitida por la picadura de Lutzomyia en zonas de selva y valles andinos. Lesión inicial en el sitio de la picadura (mácula, pápula) que evoluciona a nódulo y úlcera de bordes elevados con costra, indolora. Dx: frotis, cultivo y PCR. Tx: antimoniales.",
+   "ficha": "",
+   "informante": "paciente",
+   "sub": "Mujer · 28 años · consultorio",
+   "motivo": "Doctor, tengo una herida en el brazo que no me cicatriza desde hace casi un mes.",
+   "vit": [
+    "80 lpm",
+    "110/70",
+    "36.7 °C",
+    "98 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Lucía Paredes Cano.",
+    "edad": "Tengo 28 años.",
+    "ocup": "Soy agrónoma, trabajo en campo.",
+    "instr": "Superior completa.",
+    "nac": "Nací en Huaraz.",
+    "proc": "Vivo en Lima, en Jesús María.",
+    "tiempo": "Hace un mes, más o menos.",
+    "inicio": "Empezó de forma lenta, con una manchita.",
+    "curso": "Ha ido creciendo, no ha mejorado nada.",
+    "sint": "Una herida en el antebrazo que no cierra.",
+    "loc": "En el antebrazo derecho, en la parte de afuera.",
+    "evol": "Hace unas 4 semanas era una manchita, luego una ronchita, después se hizo un bultito y ahora es una herida abierta con costra.",
+    "dolor": "Casi no me duele, solo molesta un poco.",
+    "desenc": "Nada la mejora ni la empeora.",
+    "apet": "Mi apetito es normal.",
+    "animo": "Algo preocupada por la herida.",
+    "gen": "No fumo y tomo muy poco. Vivo en departamento con servicios básicos.",
+    "fis": "Mi regla es regular. No tengo hijos.",
+    "pat": "No tengo enfermedades ni alergias, no tomo medicinas.",
+    "fam": "Mi hermano tuvo un cuadro parecido hace un tiempo."
+   },
+   "x": [
+    [
+     "ea",
+     "Viajes / zona endémica",
+     "viaj|sali[oó] de lima|campo|selva|ancash|zona rural|visit[oó]|estuvo",
+     "Sí, hace como dos meses estuve de trabajo en el campo, en Áncash."
+    ],
+    [
+     "ea",
+     "Picadura de insectos",
+     "picadura|insecto|mosquito|zancudo|pic[oó]",
+     "Allá me picaron varios bichitos, sobre todo en los brazos."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No, fiebre no he tenido."
+    ],
+    [
+     "neg",
+     "Niega pus / secreción",
+     "pus|secreci[oó]n|supura|sangr",
+     "Ni pus ni sangre, solo la costra."
+    ],
+    [
+     "neg",
+     "Niega otras lesiones",
+     "otras lesiones|otro lugar|otras partes|en otra parte",
+     "No, solo tengo esa."
+    ]
+   ],
+   "dxQ": [
+    "descr[ií]ba|c[oó]mo (es|se ve|son)|lesi[oó]n|herida|bordes|costra",
+    "Es una herida redonda, con los bordes levantados y una costra encima, casi no duele."
+   ]
+  },
+  {
+   "id": "s4c2",
+   "sem": 4,
+   "tit": "Psoriasis",
+   "dx": "Psoriasis",
+   "ddx": [
+    "Dermatitis atópica",
+    "Dermatitis seborreica",
+    "Tiña corporis",
+    "Liquen plano",
+    "Sífilis secundaria",
+    "Pitiriasis rosada"
+   ],
+   "resumen": "Enfermedad inflamatoria crónica, hiperproliferativa, mediada por linfocitos T, con predisposición genética. Placas eritemato-escamosas en cuero cabelludo, codos y rodillas; brotes y remisiones. Desencadenantes: estrés, tabaco, alcohol, infecciones, litio e indometacina. Puede complicarse con artritis psoriásica, HTA, diabetes y enfermedad cardiovascular.",
+   "ficha": "Psoriasis",
+   "informante": "paciente",
+   "sub": "Mujer · 36 años · consultorio",
+   "motivo": "Doctor, vengo porque me han salido unas lesiones en la cabeza y en el cuerpo, y las de las manos y los pies me duelen.",
+   "vit": [
+    "82 lpm",
+    "118/76",
+    "36.7 °C",
+    "98 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Rosa Delgado Quispe.",
+    "edad": "Tengo 36 años.",
+    "ocup": "Soy contadora en una empresa y además tengo dos hijos pequeños.",
+    "instr": "Superior completa, estudié contabilidad.",
+    "nac": "Nací en Arequipa.",
+    "proc": "Ahora vivo en Lima, en Surco.",
+    "tiempo": "Hace como un año, doctor.",
+    "inicio": "Fue poco a poco, no fue de un día para otro.",
+    "curso": "Cada cierto tiempo aparecen y luego mejoran un poco, pero nunca se van del todo.",
+    "sint": "Me salieron lesiones en la cabeza y el cuerpo. Al inicio eran como ronchitas.",
+    "loc": "En la cabeza, los brazos, y ahora en las palmas de las manos y las plantas de los pies.",
+    "evol": "Primero eran ronchitas, luego fueron creciendo y juntándose, y se cubren de escamas blanquecinas.",
+    "dolor": "Las de las manos y pies me duelen al caminar y al agarrar cosas. En la cabeza más bien me pica un poco.",
+    "desenc": "Siempre me empeoran cuando estoy con mucho estrés, y últimamente tengo mucha carga en el trabajo y en la casa.",
+    "apet": "El apetito lo tengo disminuido, como menos de lo habitual.",
+    "animo": "Estoy preocupada y algo estresada, sí.",
+    "gen": "No fumo y tomo alcohol muy rara vez, en reuniones. Vivo en departamento con servicios básicos.",
+    "fis": "Mi regla es regular. Tengo dos hijos, ambos partos normales.",
+    "pat": "De niña me diagnosticaron dermatitis atópica. Desde los 18 años tengo episodios así, sobre todo cuando me estreso. No tomo medicinas fijas ni he sido operada, y no tengo alergias.",
+    "fam": "Mi mamá tiene dermatitis atópica, y mi hermano tiene lesiones parecidas a las mías."
+   },
+   "x": [
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica|escalofr|temperatura",
+     "No, fiebre no he tenido."
+    ],
+    [
+     "neg",
+     "Niega dolor articular",
+     "articulaci|dolor de (huesos|rodilla|manos)|rigidez|hinchaz[oó]n|inflamaci[oó]n",
+     "Articulaciones no, doctor, no me duelen ni se hinchan."
+    ],
+    [
+     "neg",
+     "Pregunta por uñas",
+     "u[nñ]as|ung[uü]e|se desprend",
+     "Las uñas están normales, creo."
+    ],
+    [
+     "neg",
+     "Pregunta por infección previa",
+     "garganta|amigdal|infecci[oó]n (previa|reciente)|gripe|resfr",
+     "No, no he estado enferma de la garganta ni con gripe últimamente."
+    ]
+   ],
+   "dxQ": [
+    "qu[eé] tipo de lesion|descr[ií]ba(me)? las lesiones|c[oó]mo son (las )?lesiones|c[oó]mo (se ven|es)",
+    "Son manchas rojas y levantadas, con escamas como plateadas encima. Si las rasco se cae una escamita y a veces sangran un poquito."
+   ]
+  },
+  {
+   "id": "s5c1",
+   "sem": 5,
+   "tit": "Neuropatía diabética",
+   "dx": "Neuropatía diabética (pie diabético)",
+   "ddx": [
+    "Neuropatía alcohólica",
+    "Déficit de vitamina B12",
+    "Neuropatía por fármacos",
+    "Radiculopatía lumbar",
+    "Insuficiencia arterial periférica"
+   ],
+   "resumen": "Polineuropatía sensitivo-motora distal, simétrica, \"en guante y calcetín\", por hiperglucemia crónica. Cursa con dolor ardiente, parestesias y pérdida de sensibilidad; las heridas pasan desapercibidas y evolucionan a úlcera de pie diabético. Se confirma con glucosa/HbA1c. Prevención: control glucémico y revisión diaria de los pies.",
+   "ficha": "",
+   "informante": "paciente",
+   "sub": "Mujer · 52 años · consultorio",
+   "motivo": "Doctor, hace 3 meses siento ardor y hormigueo en los pies y tengo una herida en un dedo que no sana.",
+   "vit": [
+    "88 lpm",
+    "130/80",
+    "36.8 °C",
+    "97 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Elena Mamani Flores.",
+    "edad": "Tengo 52 años.",
+    "ocup": "Vendo verduras en un mercado, paso todo el día de pie.",
+    "instr": "Secundaria completa.",
+    "nac": "Nací en Puno.",
+    "proc": "Vivo en Lima, en Villa El Salvador.",
+    "tiempo": "Hace 3 meses, doctor.",
+    "inicio": "Empezó poco a poco, con hormigueo.",
+    "curso": "Va empeorando, sobre todo en las noches.",
+    "sint": "Siento ardor y hormigueo en los pies.",
+    "loc": "En los dos pies, en las plantas y los dedos.",
+    "evol": "Primero era un hormigueo, luego ardor, y ahora a veces no siento nada en la planta.",
+    "dolor": "Me arde y a veces es como una descarga. Por la noche es peor.",
+    "desenc": "Se empeora de noche y al caminar mucho.",
+    "apet": "Tengo mucha hambre, como más de lo normal.",
+    "sed": "Tengo mucha sed, tomo bastante agua.",
+    "sueno": "Duermo mal porque me arden los pies.",
+    "peso": "He subido unos 20 kilos en el último tiempo.",
+    "orina": "Orino muchísimo, hasta de noche me levanto varias veces.",
+    "animo": "Estoy preocupada por la herida.",
+    "gen": "No fumo ni tomo. Mi dieta es muy dulce y con harina.",
+    "fis": "Mi regla ya se fue hace unos años. Tengo tres hijos, partos normales.",
+    "pat": "Me dijeron que tengo diabetes hace 6 años, pero no me traté ni tomé nada. No me han operado ni tengo alergias.",
+    "fam": "Mi mamá murió de diabetes."
+   },
+   "x": [
+    [
+     "ea",
+     "Herida en el pie",
+     "herida|llaga|lesi[oó]n|dedo|[uú]lcera",
+     "Tengo una herida en el dedo gordo del pie izquierdo desde hace 20 días, no me dolió al hacérmela."
+    ],
+    [
+     "ea",
+     "Parestesias / pérdida de sensibilidad",
+     "hormigue|adormec|sensibilidad|siente (el|los)|dormid",
+     "Sí, a veces siento los pies dormidos y no noto si piso algo."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No, fiebre no he tenido."
+    ],
+    [
+     "neg",
+     "Niega visión borrosa",
+     "vista|visi[oó]n|ve borroso",
+     "La vista la veo un poco borrosa, pero no la he revisado."
+    ],
+    [
+     "neg",
+     "Niega pus en la herida",
+     "pus|secreci[oó]n|mal olor|supura",
+     "Sale un poquito de líquido, pero no huele mal."
+    ]
+   ],
+   "dxQ": [
+    "descr[ií]ba|herida|[uú]lcera|dedo|c[oó]mo (es|se ve)",
+    "Es una herida redonda en el dedo gordo, con un borde duro y un poco de líquido. No me duele."
+   ]
+  },
+  {
+   "id": "s5c2",
+   "sem": 5,
+   "tit": "Herpes zóster",
+   "dx": "Herpes zóster",
+   "ddx": [
+    "Herpes simple",
+    "Dermatitis de contacto",
+    "Impétigo ampolloso",
+    "Pénfigo",
+    "Neuralgia intercostal"
+   ],
+   "resumen": "Reactivación del virus varicela-zóster latente en ganglios sensitivos. Dolor neuropático previo y erupción vesiculosa unilateral que respeta la línea media y sigue un dermatoma. Riesgo: neuralgia posherpética, mayor en adultos mayores. Tx: antivirales (aciclovir) en las primeras 72 h y analgesia.",
+   "ficha": "Herpes zóster",
+   "informante": "paciente",
+   "sub": "Mujer · 58 años · consultorio",
+   "motivo": "Doctor, me duele y me arde un lado del pecho y me han salido unas ampollitas.",
+   "vit": [
+    "84 lpm",
+    "128/78",
+    "37.8 °C",
+    "98 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Marta Salazar Díaz.",
+    "edad": "Tengo 58 años.",
+    "ocup": "Soy profesora de primaria, estoy a punto de jubilarme.",
+    "instr": "Superior completa.",
+    "nac": "Nací en Trujillo.",
+    "proc": "Vivo en Lima, en Pueblo Libre.",
+    "tiempo": "Hace 5 días.",
+    "inicio": "Primero fue de golpe, un dolor punzante.",
+    "curso": "Va empeorando, el dolor es cada vez más fuerte.",
+    "sint": "Un dolor punzante en un lado del pecho, que luego me empezó a arder.",
+    "loc": "Al lado derecho del tórax, desde la espalda hasta el pecho, como una franja.",
+    "evol": "Primero dolor, después fiebre, y al tercer día salieron lesiones rojas y luego ampollitas.",
+    "dolor": "Es punzante y ahora me arde, un 7 sobre 10. La ropa me molesta al tocarme.",
+    "desenc": "Me empeora al tocar la zona y con el estrés; he estado muy estresada en el colegio.",
+    "apet": "Con la fiebre he comido menos.",
+    "animo": "Estoy ansiosa por el dolor.",
+    "gen": "No fumo ni tomo. Vivo en casa con servicios básicos.",
+    "fis": "Ya no menstrúo hace 7 años. Tengo dos hijos, partos normales.",
+    "pat": "A los 3 años me dio varicela. Soy alérgica a la penicilina. No tomo otras medicinas.",
+    "fam": "Mi familia no tiene enfermedades importantes."
+   },
+   "x": [
+    [
+     "ea",
+     "Fiebre",
+     "fiebre|alza t[eé]rmica|escalofr|temperatura",
+     "Sí, tuve fiebre los primeros días, como 38."
+    ],
+    [
+     "ea",
+     "Lesiones en piel",
+     "ampolla|lesi[oó]n|erupci[oó]n|piel|ronchas",
+     "Sí, son ampollitas con líquido sobre piel roja, solo en el lado derecho."
+    ],
+    [
+     "neg",
+     "Niega contacto con enfermos",
+     "contacto|cerca de alguien|varicela|enfermo",
+     "No he estado cerca de nadie con varicela."
+    ],
+    [
+     "neg",
+     "Niega lesiones del otro lado",
+     "otro lado|izquierdo|ambos lados|ambos",
+     "No, solo del lado derecho."
+    ],
+    [
+     "neg",
+     "Niega lesiones en la cara",
+     "cara|ojo|boca",
+     "No, en la cara no me salió nada."
+    ]
+   ],
+   "dxQ": [
+    "descr[ií]ba|c[oó]mo (es|se ve|son)|lesi",
+    "Son ampollitas agrupadas sobre piel roja, en una franja del lado derecho, que no pasa del medio del pecho."
+   ]
+  },
+  {
+   "id": "s6c1",
+   "sem": 6,
+   "tit": "Tiña pedis y onicomicosis",
+   "dx": "Tiña pedis con onicomicosis",
+   "ddx": [
+    "Psoriasis ungueal",
+    "Dermatitis de contacto",
+    "Eccema dishidrótico",
+    "Candidiasis interdigital"
+   ],
+   "resumen": "Infección por dermatofitos (Trichophyton rubrum) del pie, interdigital o plantar, con compromiso ungueal. Descamación, maceración, prurito y mal olor; humedad y calzado cerrado son factores de riesgo. Dx: KOH y cultivo. Tx: antifúngicos tópicos; terbinafina oral en onicomicosis.",
+   "ficha": "Tiñas y reacción id",
+   "informante": "paciente",
+   "sub": "Mujer · 41 años · consultorio",
+   "motivo": "Doctor, tengo mal una uña del pie y entre los dedos me sale piel que se pela y huele mal.",
+   "vit": [
+    "76 lpm",
+    "112/72",
+    "36.6 °C",
+    "98 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Patricia Cárdenas Ruiz.",
+    "edad": "Tengo 41 años.",
+    "ocup": "Soy enfermera, paso muchas horas con zapatos cerrados.",
+    "instr": "Superior completa.",
+    "nac": "Nací en Chiclayo.",
+    "proc": "Vivo en Lima, en San Miguel.",
+    "tiempo": "Hace como 6 meses.",
+    "inicio": "Empezó poco a poco, con la piel entre los dedos.",
+    "curso": "Va y viene, mejora un poco y vuelve a salir.",
+    "sint": "Se me pela la piel entre los dedos del pie y una uña se ve mal.",
+    "loc": "En los dedos de los pies, entre ellos, y una uña del pie.",
+    "evol": "La uña se puso gruesa y amarillenta, y entre los dedos la piel se agrieta.",
+    "dolor": "Pica bastante, sobre todo cuando me saco los zapatos, y huele mal.",
+    "desenc": "Empeora con zapatos cerrados y calor, y cuando estoy estresada.",
+    "apet": "Mi apetito es normal.",
+    "animo": "Algo estresada por el trabajo.",
+    "gen": "No fumo ni tomo. Uso zapatos cerrados casi todo el día y a veces comparto la ducha del gimnasio.",
+    "fis": "Mi regla es regular. Tengo un hijo, parto normal.",
+    "pat": "Tengo asma desde niña, uso un inhalador cuando lo necesito. No tengo alergias a medicinas.",
+    "fam": "Mi mamá tiene asma."
+   },
+   "x": [
+    [
+     "ea",
+     "Mal olor",
+     "olor|huele",
+     "Sí, los pies huelen mal."
+    ],
+    [
+     "ea",
+     "Uñas",
+     "u[nñ]a|ung[uü]e",
+     "Una uña del pie está gruesa, amarilla y se me quiebra."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No, fiebre no he tenido."
+    ],
+    [
+     "neg",
+     "Niega diabetes",
+     "diab[eé]tes|az[uú]car",
+     "No, no tengo diabetes."
+    ],
+    [
+     "neg",
+     "Niega lesiones en manos",
+     "manos|otras partes|ingle|cuerpo",
+     "No, solo en los pies."
+    ]
+   ],
+   "dxQ": [
+    "descr[ií]ba|c[oó]mo (es|se ve|son)|lesi",
+    "La piel entre los dedos está blanca, pelada y con grietas. Una uña está gruesa y amarillenta."
+   ]
+  },
+  {
+   "id": "s7c1",
+   "sem": 7,
+   "tit": "Ictus isquémico",
+   "dx": "Ictus isquémico (ACV)",
+   "ddx": [
+    "Ictus hemorrágico",
+    "Hipoglucemia",
+    "Crisis epiléptica con parálisis de Todd",
+    "Migraña hemipléjica",
+    "Tumor cerebral"
+   ],
+   "resumen": "Déficit neurológico focal de inicio brusco por oclusión arterial (aterotrombótico, cardioembólico, lacunar). Debilidad derecha y afasia sugieren territorio de la arteria cerebral media izquierda. FR: HTA, DM, FA, dislipidemia. Ventana para trombólisis: hasta 4.5 h; TC cerebral sin contraste urgente.",
+   "ficha": "ACV isquémico: territorios",
+   "informante": "hija",
+   "sub": "Hija de una paciente de 72 años · emergencia",
+   "motivo": "Doctor, mi mamá de repente no puede mover el lado derecho y casi no habla bien.",
+   "vit": [
+    "96 lpm irreg.",
+    "172/96",
+    "36.9 °C",
+    "95 %"
+   ],
+   "r": {
+    "nombre": "Se llama Hilda Ramírez Torres.",
+    "edad": "Tiene 72 años.",
+    "ocup": "Es ama de casa, ya no trabaja.",
+    "instr": "Primaria completa.",
+    "nac": "Nació en Cusco.",
+    "proc": "Vive con nosotros en Lima, en Los Olivos.",
+    "tiempo": "Hace 3 horas.",
+    "inicio": "Fue de golpe, estaba cocinando y de repente se cayó la cuchara.",
+    "curso": "Desde entonces no ha mejorado, sigue igual.",
+    "sint": "No mueve bien el brazo y la pierna derechos y le cuesta hablar.",
+    "loc": "Del lado derecho: brazo, pierna y la cara.",
+    "evol": "Primero la mano, luego no pudo sostenerse y no encontraba las palabras.",
+    "dolor": "No se ha quejado de dolor, solo está asustada.",
+    "desenc": "No hizo ningún esfuerzo ni se golpeó, estaba tranquila.",
+    "apet": "Hoy no ha comido por lo que pasó.",
+    "animo": "Está asustada y confundida.",
+    "gen": "No fuma ni toma. Vive en casa de material noble con servicios.",
+    "fis": "Tuvo cuatro hijos, partos normales. Ya no menstrúa.",
+    "pat": "Tiene hipertensión, diabetes, una arritmia en el corazón y cálculos en la vesícula. Toma sus pastillas, pero a veces se olvida.",
+    "fam": "Su mamá también murió de derrame."
+   },
+   "x": [
+    [
+     "ea",
+     "Dificultad para hablar",
+     "habla|articul|pronunc|palabras|lenguaje",
+     "Sí, le cuesta decir las palabras, se le traba la lengua."
+    ],
+    [
+     "ea",
+     "Desviación de la boca",
+     "boca|cara|desvi|rostro",
+     "Sí, tiene la boca chueca hacia el lado izquierdo."
+    ],
+    [
+     "neg",
+     "Niega cefalea",
+     "dolor de cabeza|cefalea",
+     "No, no se quejó de dolor de cabeza."
+    ],
+    [
+     "neg",
+     "Niega pérdida de conciencia",
+     "conciencia|desmay|inconsci|convuls",
+     "No se desmayó ni convulsionó, estuvo despierta."
+    ],
+    [
+     "neg",
+     "Niega traumatismo",
+     "golpe|ca[ií]da|traumatismo|trauma",
+     "No se cayó ni se golpeó."
+    ],
+    [
+     "neg",
+     "Niega vómitos",
+     "v[oó]mito|n[aá]usea",
+     "No vomitó."
+    ]
+   ],
+   "dxQ": [
+    "medicinas|pastillas|anticoagul|aspirina|toma",
+    "Toma enalapril y metformina, pero a veces se olvida. No toma anticoagulantes."
+   ]
+  },
+  {
+   "id": "s9c1",
+   "sem": 9,
+   "tit": "Trombosis venosa profunda",
+   "dx": "Trombosis venosa profunda con TEP",
+   "ddx": [
+    "Celulitis",
+    "Insuficiencia venosa crónica",
+    "Insuficiencia cardiaca",
+    "Quiste de Baker roto",
+    "Síndrome nefrótico"
+   ],
+   "resumen": "Trombo en venas profundas de miembros inferiores (tríada de Virchow: estasis, hipercoagulabilidad, daño endotelial). El cáncer y la inmovilización son factores mayores. Edema unilateral, dolor y signo de Homans. La disnea, taquicardia y taquipnea obligan a descartar TEP. Dx: dímero D, ecodoppler, angio-TC. Tx: anticoagulación.",
+   "ficha": "",
+   "informante": "paciente",
+   "sub": "Mujer · 55 años · emergencia",
+   "motivo": "Doctor, mi pierna derecha se ha hinchado y me falta el aire.",
+   "vit": [
+    "110 lpm",
+    "150/80",
+    "37.2 °C",
+    "91 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Gladys Vargas Soto.",
+    "edad": "Tengo 55 años.",
+    "ocup": "Era comerciante, pero dejé de trabajar por mi enfermedad.",
+    "instr": "Secundaria completa.",
+    "nac": "Nací en Piura.",
+    "proc": "Vivo en Lima, en Independencia.",
+    "tiempo": "Hace 2 meses la pierna empezó a hincharse.",
+    "inicio": "Fue poco a poco, primero el tobillo.",
+    "curso": "Cada día se hincha más, y desde hace unos días me falta el aire.",
+    "sint": "Se me hincha la pierna derecha y me falta el aire.",
+    "loc": "En toda la pierna derecha, del pie al muslo.",
+    "evol": "Primero el tobillo, luego la pantorrilla y ahora todo el muslo.",
+    "dolor": "Me duele la pantorrilla y está caliente y roja.",
+    "desenc": "Me empeora cuando camino y mejora un poco si levanto la pierna.",
+    "apet": "He perdido el apetito.",
+    "peso": "Sí, he bajado de peso desde la operación.",
+    "animo": "Estoy asustada y decaída por mi enfermedad.",
+    "gen": "No fumo ni tomo. Paso casi todo el día echada en cama.",
+    "fis": "Ya no menstrúo. Tuve tres hijos, partos normales.",
+    "pat": "Me diagnosticaron cáncer de ovario hace 4 meses y me operaron. Desde entonces estoy postrada en cama. No tengo alergias.",
+    "fam": "Mi mamá tuvo cáncer de mama."
+   },
+   "x": [
+    [
+     "ea",
+     "Disnea",
+     "falta de aire|disnea|respir|ahoga|aire",
+     "Sí, me falta el aire incluso en reposo, y respiro rápido."
+    ],
+    [
+     "ea",
+     "Dolor de pecho",
+     "dolor (de|en) (el )?(pecho|t[oó]rax)|pecho",
+     "Me duele un poco el pecho al respirar hondo."
+    ],
+    [
+     "neg",
+     "Niega tos / hemoptisis",
+     "tos|sangre|hemopt",
+     "No he tosido ni escupido sangre."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No he tenido fiebre."
+    ],
+    [
+     "neg",
+     "Niega trombosis previa",
+     "antes|trombo|coagul|v[aá]rices",
+     "Nunca me había pasado algo así."
+    ]
+   ],
+   "dxQ": [
+    "descr[ií]ba|c[oó]mo (es|se ve)|pierna|piel|color",
+    "La pierna está más grande que la otra, caliente y rojiza, y duele al tocar la pantorrilla."
+   ]
+  },
+  {
+   "id": "s10c1",
+   "sem": 10,
+   "tit": "Neurocisticercosis",
+   "dx": "Neurocisticercosis",
+   "ddx": [
+    "Epilepsia primaria",
+    "Tumor cerebral",
+    "Absceso cerebral",
+    "Meningitis",
+    "Tuberculoma"
+   ],
+   "resumen": "Infección del SNC por larvas de Taenia solium (cisticerco) tras ingerir huevos por vía fecal-oral, contacto con cerdo o con portador. Es la causa más frecuente de epilepsia adquirida en zonas endémicas: crisis 50-60%, cefalea 40%. Dx: neuroimagen (TC/RM) y serología. Tx: albendazol ± praziquantel, corticoides y antiepilépticos.",
+   "ficha": "",
+   "informante": "paciente",
+   "sub": "Mujer · 27 años · consultorio",
+   "motivo": "Doctor, tengo dolor de cabeza y en dos ocasiones me han dado convulsiones.",
+   "vit": [
+    "86 lpm",
+    "110/70",
+    "36.8 °C",
+    "98 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Sandra Quispe Huaman.",
+    "edad": "Tengo 27 años.",
+    "ocup": "Crío y vendo cerdos en mi chacra.",
+    "instr": "Secundaria completa.",
+    "nac": "Nací en Huancavelica.",
+    "proc": "Vivo en una zona rural cerca de Huancayo.",
+    "tiempo": "Hace una semana.",
+    "inicio": "Fue de un momento a otro.",
+    "curso": "Viene y va, de repente me da y luego pasa.",
+    "sint": "Dolor de cabeza y convulsiones.",
+    "loc": "Me duele toda la cabeza, no se va a ninguna parte.",
+    "evol": "Empezó con dolor de cabeza y cansancio, y luego me dieron las convulsiones.",
+    "dolor": "Es opresivo, como una presión, un 6 sobre 10, dura media hora y se va solo.",
+    "desenc": "No lo relaciono con nada en particular.",
+    "apet": "Mi apetito está algo disminuido.",
+    "sueno": "Me siento cansada, duermo más.",
+    "animo": "Estoy asustada por las convulsiones.",
+    "gen": "Vivo en casa de adobe, sin desagüe, con letrina. Convivo con cerdos y no siempre me lavo bien las manos.",
+    "fis": "Mi regla es regular. Tengo un hijo, parto normal.",
+    "pat": "No tengo diabetes ni presión alta. Nunca había convulsionado antes.",
+    "fam": "Nadie en mi familia convulsiona."
+   },
+   "x": [
+    [
+     "ea",
+     "Convulsiones (número)",
+     "convuls|ataque|crisis|veces",
+     "Me han dado dos veces en estos días."
+    ],
+    [
+     "ea",
+     "Pérdida de conciencia",
+     "conciencia|desmay|inconsci|perdi[oó]|perdi",
+     "Sí, me quedé inconsciente un rato y no me acuerdo de lo que pasó."
+    ],
+    [
+     "ea",
+     "Aura previa",
+     "aura|antes de|sent[ií]a algo|avis",
+     "No sentí nada antes, vino de golpe."
+    ],
+    [
+     "ea",
+     "Tipo de crisis",
+     "movimientos|sacud|mirada|tiembl|brazos|piernas|todo el cuerpo|focal|generaliz",
+     "Según mi familia, se me sacudió todo el cuerpo."
+    ],
+    [
+     "ea",
+     "Incontinencia / sialorrea",
+     "orin[eé]|incontinen|esf[ií]nter|baba|espuma|lengua",
+     "Sí, me orinaron los pantalones y me salió espuma por la boca."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No he tenido fiebre."
+    ],
+    [
+     "neg",
+     "Niega náuseas y vómitos",
+     "n[aá]usea|v[oó]mito",
+     "No, náuseas ni vómitos no."
+    ],
+    [
+     "neg",
+     "Niega trauma",
+     "golpe|traumatismo|trauma|ca[ií]da",
+     "No me he golpeado la cabeza."
+    ],
+    [
+     "neg",
+     "Niega alcohol y drogas",
+     "alcohol|drogas|medicina|f[aá]rmaco",
+     "No tomo alcohol ni drogas ni medicinas."
+    ]
+   ],
+   "dxQ": [
+    "cerdo|carne|ganado|lavar|manos|gusanos|solitaria",
+    "Sí, trabajo con cerdos y a veces como su carne, pero no siempre bien cocida."
+   ]
+  },
+  {
+   "id": "s11c1",
+   "sem": 11,
+   "tit": "Parálisis de Bell",
+   "dx": "Parálisis facial periférica (de Bell)",
+   "ddx": [
+    "ACV (parálisis facial central)",
+    "Síndrome de Ramsay Hunt",
+    "Otitis media complicada",
+    "Tumor del ángulo pontocerebeloso",
+    "Enfermedad de Lyme"
+   ],
+   "resumen": "Parálisis facial periférica idiopática, de inicio agudo, que afecta frente y rostro del mismo lado (por eso no hay respeto de la frente). Se asocia a virus (VHS-1) y suele precederse por resfrío. Pueden haber otalgia, hiperacusia, disgeusia y menor lagrimeo. Signos de alarma: instauración lenta, bilateral, recurrente. Tx: prednisona precoz, protección ocular.",
+   "ficha": "Parálisis de Bell y Ramsay Hunt",
+   "informante": "paciente",
+   "sub": "Mujer · 39 años · emergencia",
+   "motivo": "Doctor, desde esta mañana siento la mitad de la cara adormecida y me duele.",
+   "vit": [
+    "78 lpm",
+    "124/78",
+    "36.8 °C",
+    "98 %"
+   ],
+   "r": {
+    "nombre": "Me llamo Verónica Castillo Pérez.",
+    "edad": "Tengo 39 años.",
+    "ocup": "Soy profesora de inglés.",
+    "instr": "Superior completa.",
+    "nac": "Nací en Tacna.",
+    "proc": "Vivo en Lima, en Magdalena.",
+    "tiempo": "Hace 14 horas, doctor.",
+    "inicio": "Me di cuenta de golpe al despertar.",
+    "curso": "Ha ido igual, sin mejorar.",
+    "sint": "Adormecimiento y dolor en la mitad derecha de la cara.",
+    "loc": "En la hemicara derecha, también un poco detrás de la oreja.",
+    "evol": "Me desperté con la cara dormida y al mirarme al espejo tenía la boca chueca.",
+    "dolor": "Es un dolor leve detrás de la oreja derecha y la mejilla.",
+    "desenc": "No sé qué lo provocó. Tuve un resfrío una semana antes.",
+    "apet": "Mi apetito es normal, pero me cuesta masticar de ese lado.",
+    "animo": "Estoy asustada, pensé que era un derrame.",
+    "gen": "No fumo y tomo alcohol muy rara vez. Vivo en departamento con servicios.",
+    "fis": "Mi regla es regular. Tengo una hija, parto normal.",
+    "pat": "Hace un año tuve un episodio igual: a las pocas horas se me paralizó el lado derecho de la cara y luego mejoró. No tengo alergias.",
+    "fam": "Mi papá es hipertenso."
+   },
+   "x": [
+    [
+     "ea",
+     "Cierra el ojo / lagrimeo",
+     "ojo|p[aá]rpado|lagrime|cierra|seca",
+     "No puedo cerrar bien el ojo derecho, me lagrimea y a veces me arde."
+    ],
+    [
+     "ea",
+     "Gusto",
+     "gusto|sabor|dis?geusia|sabe",
+     "Sí, noto la comida sin sabor de un lado."
+    ],
+    [
+     "ea",
+     "Sonidos / oído",
+     "o[ií]do|oreja|otalgia|hiperacusia|ruido|escucha",
+     "Siento un dolor detrás de la oreja y los sonidos me parecen más fuertes."
+    ],
+    [
+     "ea",
+     "Resfrío previo",
+     "resfr|gripe|infecci[oó]n|virus",
+     "Sí, una semana antes tuve resfrío."
+    ],
+    [
+     "neg",
+     "Niega debilidad en brazos o piernas",
+     "brazo|pierna|debilidad|fuerza|d[eé]bil|hablar|habla",
+     "No, el resto del cuerpo lo muevo normal y hablo bien."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No tengo fiebre."
+    ],
+    [
+     "neg",
+     "Niega cefalea / trauma",
+     "golpe|traumatismo|cefalea|dolor de cabeza",
+     "No me he golpeado y no me duele la cabeza."
+    ]
+   ],
+   "dxQ": [
+    "descr[ií]ba|c[oó]mo (es|se ve)|frente|arrugar|sonre|cara",
+    "No puedo arrugar la frente del lado derecho ni cerrar el ojo, y la boca se me va hacia el otro lado."
+   ]
+  },
+  {
+   "id": "s13c1",
+   "sem": 13,
+   "tit": "Alzheimer",
+   "dx": "Demencia tipo Alzheimer",
+   "ddx": [
+    "Demencia vascular",
+    "Demencia por cuerpos de Lewy",
+    "Depresión (pseudodemencia)",
+    "Hipotiroidismo",
+    "Hidrocefalia normotensiva",
+    "Déficit de B12"
+   ],
+   "resumen": "Demencia neurodegenerativa más frecuente: deterioro insidioso y progresivo de memoria reciente, luego otras áreas cognitivas, con alteración conductual y funcional. Histología: placas de β-amiloide y ovillos de tau. FR: edad, antecedente familiar, ApoE4. Dx clínico + neuroimagen y descarte de causas reversibles. Tx: inhibidores de colinesterasa y memantina.",
+   "ficha": "Demencia vs delirium",
+   "informante": "hija",
+   "sub": "Hija de una paciente de 65 años · consultorio",
+   "motivo": "Doctor, mi mamá se olvida de todo y está muy irritable desde hace unos meses.",
+   "vit": [
+    "74 lpm",
+    "126/78",
+    "36.6 °C",
+    "97 %"
+   ],
+   "r": {
+    "nombre": "Se llama Teresa Gutiérrez de Mejía.",
+    "edad": "Tiene 65 años.",
+    "ocup": "Es ama de casa, antes tenía una bodega.",
+    "instr": "Secundaria completa.",
+    "nac": "Nació en Ica.",
+    "proc": "Vive con nosotros en Lima, en Surquillo.",
+    "tiempo": "Hace 6 meses, doctor.",
+    "inicio": "Fue de a pocos, no nos dimos cuenta al inicio.",
+    "curso": "Cada mes se olvida más cosas.",
+    "sint": "Se olvida de las cosas y se pone irritable.",
+    "loc": "No sabría decirle una parte, es en la memoria.",
+    "evol": "Primero olvidaba dónde dejaba las cosas, luego conversaciones recientes, y ahora no recuerda si ya comió.",
+    "dolor": "No se queja de dolor.",
+    "desenc": "Se pone peor al final de la tarde, y cuando la contradecimos se irrita más.",
+    "apet": "Hace 3 meses que le ha disminuido el apetito.",
+    "sueno": "Duerme más de día que de noche.",
+    "peso": "Ha bajado un poco de peso.",
+    "animo": "Por momentos está muy irritable.",
+    "gen": "Vivimos en casa de material noble con todos los servicios. Ella no fuma ni toma.",
+    "fis": "Tuvo 4 partos, niega enfermedades de transmisión sexual. Su último Papanicolaou fue hace 5 años.",
+    "pat": "Le operaron el apéndice hace 30 años. Tiene dislipidemia hace 5 años, pero no se trata. Es alérgica a las penicilinas.",
+    "fam": "Mi abuela murió de ACV. Mi mamá estuvo 2 años en una casa de reposo porque se escapaba y no reconocía a los familiares."
+   },
+   "x": [
+    [
+     "ea",
+     "Olvidos de lo reciente",
+     "olvid|memoria|recuerda|acuerda",
+     "Sí, repite las preguntas, no recuerda lo que acaba de pasar, pero de su juventud sí se acuerda."
+    ],
+    [
+     "ea",
+     "Desorientación",
+     "orient|se pierde|calle|casa|reconoce|conoce",
+     "Sí, una vez salió y no encontraba cómo regresar a la casa."
+    ],
+    [
+     "ea",
+     "Actividades diarias",
+     "cocina|aseo|vestirse|solita|sola|vida diaria|actividades",
+     "Ahora necesita ayuda para vestirse y ya no maneja el dinero sola."
+    ],
+    [
+     "neg",
+     "Niega pérdida de conciencia",
+     "conciencia|desmay|inconsci|convuls",
+     "No ha perdido la conciencia ni convulsionado."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No ha tenido fiebre."
+    ],
+    [
+     "neg",
+     "Niega cefalea",
+     "dolor de cabeza|cefalea",
+     "No se queja de dolor de cabeza."
+    ],
+    [
+     "neg",
+     "Niega trauma previo",
+     "golpe|caída|traumatismo|trauma",
+     "No se ha golpeado la cabeza."
+    ]
+   ],
+   "dxQ": [
+    "medicinas|pastillas|toma|tratamiento",
+    "Solo toma vitaminas. No le dan nada para la memoria."
+   ]
+  },
+  {
+   "id": "s14c1",
+   "sem": 14,
+   "tit": "Hemorragia subaracnoidea",
+   "dx": "Hemorragia subaracnoidea por aneurisma",
+   "ddx": [
+    "Meningitis bacteriana",
+    "Hemorragia intraparenquimal",
+    "Ictus isquémico",
+    "Crisis epiléptica primaria",
+    "Neurocisticercosis"
+   ],
+   "resumen": "Sangrado en el espacio subaracnoideo, casi siempre por ruptura de aneurisma sacular. \"La peor cefalea de mi vida\", vómitos, rigidez de nuca, ptosis y diplopía (parálisis del III par) y crisis. Puede dejar coma estructural. Dx: TC sin contraste (<6 h) y angio-TC. Tx: control de PA, nimodipino y clipaje/embolización.",
+   "ficha": "Hemorragia subaracnoidea",
+   "informante": "hermana",
+   "sub": "Hermana de una paciente de 32 años · emergencia",
+   "motivo": "Doctor, mi hermana lleva 15 días con dolor de cabeza y hace una hora tuvo una convulsión; ahora no responde.",
+   "vit": [
+    "118 lpm",
+    "170/100",
+    "37.1 °C",
+    "94 %"
+   ],
+   "r": {
+    "nombre": "Se llama Karina Mendoza Ríos.",
+    "edad": "Tiene 32 años.",
+    "ocup": "Vende ropa en un puesto de comercio.",
+    "instr": "Secundaria completa.",
+    "nac": "Nació en Chimbote.",
+    "proc": "Vive en San Juan de Lurigancho.",
+    "tiempo": "Hace 15 días empezó con el dolor de cabeza.",
+    "inicio": "Empezó poco a poco.",
+    "curso": "Hace 7 días el dolor aumentó mucho y ya no cedía con nada.",
+    "sint": "Un dolor de cabeza muy fuerte, con vómitos y convulsión.",
+    "loc": "Se agarraba toda la cabeza, de todos lados.",
+    "evol": "Primero era un dolor soportable, un 5 sobre 10, luego subió a 9 sobre 10 y no la dejaba dormir.",
+    "dolor": "Era como una presión, un dolor muy intenso. Las pastillas ya no le hacían nada.",
+    "desenc": "Nada la mejoraba, ni las pastillas ni descansar.",
+    "apet": "Hace un mes que comía poco.",
+    "sueno": "Hace 3 días no dormía por el dolor.",
+    "peso": "Sí, había bajado de peso.",
+    "animo": "Estaba preocupada y con miedo.",
+    "gen": "No fuma ni toma, no usa drogas. Vive en casa con servicios.",
+    "fis": "Regla regular, tiene un hijo, parto normal. Tuvo una infección de transmisión sexual hace 2 años, ya tratada.",
+    "pat": "No tiene presión alta, diabetes ni TBC. Nunca había convulsionado.",
+    "fam": "Que yo sepa nadie de la familia tiene dolores de cabeza fuertes ni problemas del cerebro."
+   },
+   "x": [
+    [
+     "ea",
+     "Ptosis / diplopía",
+     "ojo|p[aá]rpado|ptosis|diplop|ve doble|visi[oó]n",
+     "Sí, se le caía el párpado y veía doble."
+    ],
+    [
+     "ea",
+     "Vómitos",
+     "v[oó]mito|n[aá]usea",
+     "Vomitó dos veces, media hora antes de la convulsión."
+    ],
+    [
+     "ea",
+     "Convulsión",
+     "convuls|ataque|crisis|movimientos|sacud|mirada",
+     "Se puso rígida y se sacudió todo el cuerpo por unos 3 minutos, con la mirada desviada, y se orinó."
+    ],
+    [
+     "ea",
+     "Estado de conciencia",
+     "conciencia|responde|despierta|desmay|inconsci",
+     "Desde hace 30 minutos no abre los ojos ni responde."
+    ],
+    [
+     "neg",
+     "Niega trauma",
+     "golpe|traumatismo|trauma|ca[ií]da",
+     "No se ha golpeado la cabeza."
+    ],
+    [
+     "neg",
+     "Niega fiebre",
+     "fiebre|alza t[eé]rmica",
+     "No tenía fiebre."
+    ],
+    [
+     "neg",
+     "Niega cefalea previa",
+     "antes|cefalea previa|migra[nñ]a|siempre",
+     "Antes nunca le dolía así la cabeza."
+    ]
+   ],
+   "dxQ": [
+    "glasgow|respira|pupilas|exam",
+    "Respira sola, pero no abre los ojos ni dice palabras, solo se mueve cuando la pellizcan."
+   ]
+  },
+  {
+   "id": "s15c1",
+   "sem": 15,
+   "tit": "Meningitis con hipertensión endocraneana",
+   "dx": "Síndrome de hipertensión endocraneana por meningitis",
+   "ddx": [
+    "Sepsis",
+    "Encefalitis viral",
+    "Gastroenteritis con deshidratación",
+    "Exantema viral",
+    "Tumor / hidrocefalia"
+   ],
+   "resumen": "SHE por inflamación meníngea e hidrocefalia. En lactantes: fontanela abombada, irritabilidad, vómitos explosivos, somnolencia, hipotonía y fiebre. Kernig y Brudzinski pueden faltar en lactantes. Dx: punción lumbar tras imagen si hay datos de HEC. Tx: antibiótico empírico precoz, dexametasona y manejo de HEC.",
+   "ficha": "Síndrome de hipertensión endocraneana",
+   "informante": "madre",
+   "sub": "Madre de una lactante de 8 meses · emergencia",
+   "motivo": "Doctor, mi bebé tiene fiebre alta hace 4 días, vomita fuerte y está muy irritable.",
+   "vit": [
+    "168 lpm",
+    "— ",
+    "39.5 °C",
+    "93 %"
+   ],
+   "r": {
+    "nombre": "Se llama Camila Huamán Rojas.",
+    "edad": "Tiene 8 meses.",
+    "ocup": "Es lactante, se queda conmigo; yo soy ama de casa.",
+    "instr": "Aún no estudia, es una bebé.",
+    "nac": "Nació en el hospital, por cesárea.",
+    "proc": "Vivimos en Ventanilla, en una casa de calamina y sin agua ni desagüe.",
+    "tiempo": "Hace 4 días.",
+    "inicio": "Empezó con fiebre de golpe.",
+    "curso": "La fiebre no baja y cada día está más decaída.",
+    "sint": "Fiebre alta y vómitos fuertes.",
+    "loc": "No sé decirle dónde le molesta, llora y se encoge.",
+    "evol": "Primero fiebre, luego vómitos y después se puso muy irritable y adormilada.",
+    "dolor": "Llora mucho cuando la muevo o la cargo.",
+    "desenc": "Nada la mejora, ni el paracetamol.",
+    "apet": "Casi no quiere pecho ni leche.",
+    "sed": "Toma poquito, está sedienta pero no recibe.",
+    "sueno": "Duerme mal, se despierta llorando, y últimamente está somnolienta.",
+    "peso": "Ha bajado de peso.",
+    "orina": "Moja menos pañales que antes.",
+    "animo": "Está decaída e irritable.",
+    "gen": "Vivimos hacinados, en 5 personas en un cuarto, con techo de calamina y sin servicios básicos.",
+    "fis": "Nació de cesárea, con bajo peso al nacer. Mi control prenatal fue incompleto y tuve anemia en el embarazo. Toma pecho y fórmula.",
+    "pat": "Le dan resfríos a repetición. Sus vacunas están incompletas.",
+    "fam": "En la familia nadie tiene enfermedades importantes."
+   },
+   "x": [
+    [
+     "ea",
+     "Fiebre",
+     "fiebre|alza t[eé]rmica|temperatura",
+     "Sí, hasta 39.5 °C."
+    ],
+    [
+     "ea",
+     "Vómitos",
+     "v[oó]mito|devuelve|vomit",
+     "Vomita fuerte, como chorro, después de casi todo lo que come."
+    ],
+    [
+     "ea",
+     "Lesiones en la piel",
+     "piel|manchas|ronchas|erupci[oó]n|lesi[oó]n|rash",
+     "Sí, le salieron manchas rojas en el pecho, cuello y brazos."
+    ],
+    [
+     "ea",
+     "Irritabilidad / conducta",
+     "irritab|llora|conducta|somnolien|decaid|reactiv",
+     "Llora sin consuelo y luego se queda muy dormida."
+    ],
+    [
+     "neg",
+     "Niega convulsiones",
+     "convuls|ataque|sacud",
+     "No ha convulsionado."
+    ],
+    [
+     "neg",
+     "Niega diarrea",
+     "diarrea|deposiciones l[ií]quidas|heces",
+     "No ha tenido diarrea."
+    ],
+    [
+     "neg",
+     "Niega trauma",
+     "golpe|ca[ií]da|traumatismo|trauma",
+     "No se ha golpeado la cabeza."
+    ]
+   ],
+   "dxQ": [
+    "fontanela|molleras?|hundid|abombad|rigidez|nuca",
+    "La mollera se le ve abultada y está muy dormida."
+   ]
+  }
+ ]
+}
