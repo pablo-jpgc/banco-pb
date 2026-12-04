@@ -252,7 +252,7 @@ pre{overflow-x:auto;background:var(--surface2);border-radius:12px;padding:14px;f
 .ctabs button:hover{color:var(--ink);background:var(--surface2)}
 .ctabs button[aria-selected=true]{color:var(--ink);background:var(--surface);box-shadow:var(--sh1),inset 0 0 0 1px var(--line)}
 .ctabs svg{width:19px;height:19px}
-@media (max-width:1023px){.ctabs{top:calc(64px + env(safe-area-inset-top))}}
+@media (max-width:1023px){.ctabs{top:0;padding-top:calc(8px + env(safe-area-inset-top))}body:not(.incurso) .ctabs{top:calc(64px + env(safe-area-inset-top));padding-top:8px}}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(18px,2.6vw,32px);align-items:start}
 @media(max-width:960px){.layout,.homegrid{grid-template-columns:minmax(0,1fr)}}
 .ronda{display:grid;gap:16px;margin-bottom:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r3);padding:clamp(18px,2.4vw,24px);border-left:5px solid var(--c)}
@@ -723,6 +723,27 @@ html.nite{caret-color:#f5d26b;scrollbar-color:#2a2d44 transparent}
 #entOv *{box-sizing:border-box}#entOv button{font:inherit;color:inherit;cursor:pointer}#entOv h2,#entOv h3,#entOv h4{margin:0}
 #entOv .en-chat{flex:1;min-height:0;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
 .entc-f{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.entc-w{border:1px solid var(--line2);background:var(--surface);color:var(--ink2);border-radius:99px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}.entc-w.on{background:var(--accentSoft);border-color:var(--accent);color:var(--accentStrong);font-weight:700}
+
+.entcs{margin-top:20px;max-width:560px;border:1px solid var(--line2);border-radius:20px;padding:16px 16px 14px;background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--accent) 7%,transparent),transparent 70%),var(--surface)}
+.entcs-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:baseline}.entcs-h h3{margin:0;font-size:16px}.entcs-h>div>span{font-size:12.5px;color:var(--mut);font-weight:600}.entcs .clg{margin:0;font-size:11.5px}
+.entcs-svg{display:block;width:100%;height:auto;margin:8px 0 2px;overflow:visible}
+.entcs-svg line{stroke:var(--mut);stroke-opacity:.22;stroke-width:.7;stroke-dasharray:2 3}.entcs-svg line.on{stroke:var(--accent);stroke-opacity:.5;stroke-dasharray:none;stroke-width:.9}
+.entcs-svg .cs{cursor:pointer;outline:none}.entcs-svg .hit{fill:transparent}
+.entcs-svg .pt{transition:r .25s var(--ease),fill .25s}
+.entcs-svg .d0 .pt{fill:var(--mut);fill-opacity:.55}
+.entcs-svg .d1 .pt{fill:#8fb4ff}.entcs-svg .d1 .halo{fill:#8fb4ff;fill-opacity:.16}
+.entcs-svg .d2 .pt{fill:#fff4c7}.entcs-svg .d2 .halo{fill:#f5b82e;fill-opacity:.16}.entcs-svg .d2 .sp{fill:#f5b82e;stroke:#f5b82e;stroke-width:.8;stroke-linejoin:round}
+.entcs-svg .d3 .pt{fill:var(--bad)}.entcs-svg .d3 .halo{fill:var(--bad);fill-opacity:.1;stroke:var(--bad);stroke-opacity:.35;stroke-width:.7}
+.entcs-svg text{font-size:7.2px;font-weight:700;fill:var(--mut);text-anchor:middle;opacity:.85}
+.entcs-svg .cs:hover text,.entcs-svg .cs.sel text,.entcs-svg .cs:focus-visible text{fill:var(--ink);opacity:1}
+.entcs-svg .cs.sel .pt,.entcs-svg .cs:focus-visible .pt{stroke:var(--ink);stroke-width:1}
+.entcs-cap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;margin:6px 0 0;padding:8px 12px;border-radius:12px;background:var(--surface2,color-mix(in srgb,var(--ink) 5%,transparent));font-size:13px}.entcs-cap div{display:grid;gap:1px}.entcs-cap b{font-size:14px}.entcs-cap span{color:var(--mut);font-size:12.5px}
+.entcs-go{border:1px solid var(--accent);background:var(--accentSoft);color:var(--accentStrong);border-radius:99px;padding:6px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.entcs-w{margin-top:12px}.entcs-w h4{margin:0 0 4px;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.entcs-r{position:relative;display:flex;justify-content:space-between;gap:10px;width:100%;border:0;background:none;color:var(--ink);font:inherit;font-size:13.5px;padding:8px 2px 11px;cursor:pointer;text-align:left}.entcs-r b{font-variant-numeric:tabular-nums;color:var(--ink2)}.entcs-r b.lo{color:var(--bad)}
+.entcs-r i{position:absolute;left:2px;right:2px;bottom:4px;height:2px;border-radius:2px;background:color-mix(in srgb,var(--mut) 25%,transparent)}.entcs-r i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:2px;background:var(--accent)}
+.entcs-r:hover span{color:var(--accentStrong)}
+@media(prefers-reduced-motion:reduce){.entcs-svg .halo{animation:none!important}}
 .entc-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .entc{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px 16px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:var(--r2);font:inherit;cursor:pointer;transition:border-color .15s,transform .15s}
 .entc:hover{border-color:var(--accent);transform:translateY(-1px)}.entc:focus-visible,.entc-w:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -1352,7 +1373,7 @@ const ENT_KEY="stellar-entrevistas",ENT_WORKER="";
 let ENTD=null,EN=null;
 const entLoad=()=>ENTD?Promise.resolve(ENTD):fetch("data/entrevistas-pm.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promise.reject()).then(j=>ENTD=(j&&Array.isArray(j.casos))?j.casos:[]).catch(()=>ENTD=[]);
 const entHist=()=>{try{return JSON.parse(localStorage.getItem(ENT_KEY))||{}}catch(e){return{}}};
-const entSave=(id,n)=>{const h=entHist(),o=h[id]||{best:0,n:0};o.best=Math.max(o.best||0,n);o.n=(o.n||0)+1;o.last=Date.now();h[id]=o;try{localStorage.setItem(ENT_KEY,JSON.stringify(h))}catch(e){}};
+const entSave=(id,n)=>{const h=entHist(),o=h[id]||{best:0,n:0};o.best=Math.max(o.best||0,n);o.n=(o.n||0)+1;o.last=Date.now();o.ult=n;h[id]=o;try{localStorage.setItem(ENT_KEY,JSON.stringify(h))}catch(e){}};
 const ENT_CATS={intro:"Introducción",fil:"Filiación",ea:"Enfermedad actual",neg:"Síntomas negativos",fb:"Funciones biológicas",ap:"Antecedentes",cierre:"Cierre"};
 /* intenciones comunes: [clave, categoría, etiqueta, regex, respuesta por defecto ("" = solo si el caso la trae)] */
 const ENT_GEN=[
@@ -1396,18 +1417,38 @@ function entBuild(c){const I={};
 const entKeys=c=>Object.keys(EN.I).filter(k=>EN.I[k][0]===c);
 /* lista de casos en la pestaña */
 const ENT_G=[["a","S2–S5",2,5],["b","S6–S10",6,10],["c","S11–S15",11,15]];
+function entConste(h){
+  const items=[...ENTD].sort((a,b)=>a.sem-b.sem),N=items.length,cols=4,rows=Math.ceil(N/cols),W=340,H=rows*96+24;
+  const nv=c=>{const x=h[c.id];return x?(x.ult!=null?x.ult:x.best):null};
+  const pts=items.map((c,i)=>{const r=Math.floor(i/cols),k=i%cols,j=q=>((i*7919+q*104729)%23)/23-.5;const v=nv(c);
+    return{c,v,i,x:44+k*82+j(1)*10+(r%2?14:0)*(k<cols-1?1:0),y:30+r*96+Math.sin(k*1.3+r)*7+j(2)*8,cls:v==null?"d0":v<6?"d3":v>=8?"d2":"d1"}});
+  const ord=pts.map((o,i)=>i).sort((a,b)=>{const ra=Math.floor(a/cols),rb=Math.floor(b/cols);return ra-rb||(ra%2?b-a:a-b)}).map(i=>pts[i]);
+  const lines=ord.slice(1).map((b,i)=>{const a=ord[i];return `<line x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" class="${a.v!=null&&b.v!=null?"on":""}"/>`}).join("");
+  const spark=(x,y,R)=>{const q=R*.3,d=[[0,-R],[q,-q],[R,0],[q,q],[0,R],[-q,q],[-R,0],[-q,-q]];return 'M'+d.map(a=>(x+a[0]).toFixed(1)+' '+(y+a[1]).toFixed(1)).join('L')+'Z'};
+  const wrap=t=>{const L=[''];(t||'').replace(/\s*\(.*?\)/g,'').split(/\s+/).forEach(x=>{let c=L.length-1;if(L[c]&&(L[c]+' '+x).length>16)L.push('');c=L.length-1;L[c]=(L[c]?L[c]+' ':'')+x});return L.slice(0,3)};
+  const dots=pts.map(o=>{const r=o.v==null?2.6:3+o.v*.32,ls=wrap(o.c.tit);
+    return `<g class="cs ${o.cls}" data-ei="${o.i}" tabindex="0" role="button" aria-label="${esc(o.c.tit)}: ${o.v==null?"sin intentos":"nota "+o.v.toFixed(1)}"><circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="22" class="hit"/>${o.v!=null?`<circle class="halo" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${(r*2.6).toFixed(1)}"/>`:""}${o.v!=null&&o.v>=8?`<path class="sp" d="${spark(o.x,o.y,r*2.3)}"/>`:""}<circle class="pt" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${(o.v!=null&&o.v>=8?r*.5:r).toFixed(1)}"/><text x="${o.x.toFixed(1)}" y="${(o.y+23).toFixed(1)}">${ls.map((l,n)=>`<tspan x="${o.x.toFixed(1)}" dy="${n?8.5:0}">${esc(l)}</tspan>`).join("")}</text></g>`}).join("");
+  const done=pts.filter(o=>o.v!=null),avg=done.length?done.reduce((a,o)=>a+o.v,0)/done.length:0;
+  const dev=[...done].sort((a,b)=>a.v-b.v).filter(o=>o.v<8).slice(0,4);
+  window.__entPts=pts;
+  return `<div class="entcs"><div class="entcs-h"><div><h3>Tu constelación</h3><span>${done.length?`${done.length} de ${N} encendidas · promedio ${avg.toFixed(1)}`:`${N} casos por encender`}</span></div><div class="clg"><span><i class="d0"></i>Sin intentar</span><span><i class="d1"></i>En camino</span><span><i class="d2"></i>Brilla</span><span><i class="d3"></i>Reforzar</span></div></div>
+  <svg class="entcs-svg" viewBox="0 0 ${W} ${H}" role="group" aria-label="Mapa de estrellas de tus entrevistas">${lines}${dots}</svg>
+  <div class="entcs-cap" id="entCap" aria-live="polite"><span class="mut">Toca una estrella para ver el caso.</span></div>
+  ${dev.length?`<div class="entcs-w"><h4>Para reforzar</h4>${dev.map(o=>`<button class="entcs-r" data-ec="${esc(o.c.id)}"><span>${esc(o.c.tit)}</span><b class="${o.v<6?"lo":""}">${o.v.toFixed(1)}</b><i style="--w:${Math.max(4,o.v*10)}%"></i></button>`).join("")}</div>`:""}</div>`}
 function tabEnt(s){
   if(!ENTD){entLoad().then(()=>{if(view.ctab==="ent"&&view.course===s)curso()});return `<p class="lead">Cargando casos…</p>`}
   if(!ENTD.length)return `<div class="empty" style="grid-column:1/-1"><span><b>No se pudieron cargar los casos.</b></span><span>Revisa tu conexión y vuelve a entrar.</span></div>`;
   const h=entHist(),w=ENT_G.some(g=>g[0]===view.entW)||view.entW==="x"?view.entW:"a",G=ENT_G.find(g=>g[0]===w);
   const bar=`<div class="entc-f">${ENT_G.map(g=>`<button class="entc-w${g[0]===w?" on":""}" data-ew="${g[0]}">${g[1]}</button>`).join("")}<button class="entc-w entc-x${w==="x"?" on":""}" data-ew="x">⏱ Examen</button></div>`;
-  if(w==="x"){const x=h.examen;return `<p class="lead">Como en el examen real: sin pistas ni datos del caso. Tienes 6 minutos para hacer toda la entrevista. Cuando queden 30 segundos aparece el globo <b>Diagnóstico</b>: dile a la paciente tu diagnóstico y despídete (gracias por su tiempo, espero su pronta mejoría…).</p>${bar}<button class="entc entc-ex" id="entEx"><span class="entc-s">Caso al azar</span><b>Empezar examen</b><span class="entc-m">6 min · sin pistas · nota con la rúbrica</span><span class="entc-b">${x?`Mejor nota ${x.best.toFixed(1)} · ${x.n} ${x.n===1?"intento":"intentos"}`:"Sin intentos"}</span></button>`}
+  if(w==="x"){const x=h.examen;return `<p class="lead">Como en el examen real: sin pistas ni datos del caso. Tienes 6 minutos para hacer toda la entrevista. Cuando queden 30 segundos aparece el globo <b>Diagnóstico</b>: dile a la paciente tu diagnóstico y despídete (gracias por su tiempo, espero su pronta mejoría…).</p>${bar}<button class="entc entc-ex" id="entEx"><span class="entc-s">Caso al azar</span><b>Empezar examen</b><span class="entc-m">6 min · sin pistas · nota con la rúbrica</span><span class="entc-b">${x?`Mejor nota ${x.best.toFixed(1)} · ${x.n} ${x.n===1?"intento":"intentos"}`:"Sin intentos"}</span></button><div style="margin-top:18px;max-width:520px">${entConste(h)}</div>`}
   const list=ENTD.filter(c=>c.sem>=G[2]&&c.sem<=G[3]);
   return `<p class="lead">Practica la anamnesis con una paciente virtual: háblale por micrófono o escribe, y al final recibes la nota con la rúbrica oficial. Casos reales de tus entrevistas.</p>${bar}
   <div class="entc-g">${list.map(c=>{const x=h[c.id];return `<button class="entc" data-ec="${esc(c.id)}"><span class="entc-s">Semana ${c.sem}</span><b>${esc(c.tit)}</b><span class="entc-m">${esc(c.sub||"")}</span><span class="entc-b">${x?`Mejor nota ${x.best.toFixed(1)} · ${x.n} ${x.n===1?"intento":"intentos"}`:"Sin intentos"}</span></button>`}).join("")}</div>`}
 function bindEnt(s){const v=$("vCurso");
   v.querySelectorAll("[data-ew]").forEach(b=>b.onclick=()=>{view.entW=b.dataset.ew;curso()});const ex=$("entEx");if(ex)ex.onclick=()=>entExam();
-  v.querySelectorAll("[data-ec]").forEach(b=>b.onclick=()=>entOpen(b.dataset.ec))}
+  v.querySelectorAll(".entcs .cs").forEach(g=>{const sel=()=>{const o=(window.__entPts||[])[+g.dataset.ei],cap=$("entCap");if(!o||!cap)return;v.querySelectorAll(".entcs .cs.sel").forEach(x=>x.classList.remove("sel"));g.classList.add("sel");cap.innerHTML=`<div><b>${esc(o.c.tit)}</b><span>Semana ${o.c.sem} · ${o.v==null?"sin intentos":"última nota "+o.v.toFixed(1)+"/10"}</span></div><button class="entcs-go" data-ec="${esc(o.c.id)}">Practicar</button>`;cap.querySelector("[data-ec]").onclick=()=>entOpen(o.c.id)};g.onclick=sel;g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();sel()}}});
+  v.querySelectorAll(".entcs-r[data-ec]").forEach(b=>b.onclick=()=>entOpen(b.dataset.ec));
+  v.querySelectorAll(".entc[data-ec]").forEach(b=>{b.onclick=()=>entOpen(b.dataset.ec);b.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();entOpen(b.dataset.ec)}}})}
 /* overlay */
 const ENT_SVG="<svg class=\"en-seat\" viewBox=\"0 0 150 226\">\n<path d=\"M36 84C30 40 54 18 76 18c24 0 46 22 40 66l4 50c-18 8-70 8-88 0z\" fill=\"#3b2a22\"/>\n<path d=\"M38 148h74l6 26H32z\" fill=\"#2f3b57\"/>\n<path d=\"M42 170h26l-2 46H46zM82 170h26l-2 46H86z\" fill=\"#2f3b57\"/>\n<path d=\"M40 214h30l2 8H38zM80 214h30l2 8H78z\" fill=\"#f4f1ea\"/><path d=\"M38 220h34v3H38zM78 220h34v3H78z\" fill=\"#d9d3c6\"/>\n<path d=\"M28 150c0-34 18-44 47-44s47 10 47 44z\" fill=\"#e9b949\"/>\n<path d=\"M61 106l14 30 14-30z\" fill=\"#fffdf6\"/>\n<path d=\"M30 118c-8 18-6 40 10 52l12-8c-8-10-8-22-4-34zM120 118c8 18 6 40-10 52l-12-8c8-10 8-22 4-34z\" fill=\"#e9b949\"/>\n<ellipse cx=\"55\" cy=\"168\" rx=\"9\" ry=\"7\" fill=\"#f0c4a4\"/><ellipse cx=\"95\" cy=\"168\" rx=\"9\" ry=\"7\" fill=\"#f0c4a4\"/>\n<path d=\"M97 122l2 5 5 .5-4 3.5 1.2 5-4.2-2.800-4.2 2.800 1.2-5-4-3.5 5-.5z\" fill=\"#fff3c4\" stroke=\"#b8860b\" stroke-width=\".8\"/>\n<rect x=\"67\" y=\"94\" width=\"16\" height=\"16\" rx=\"6\" fill=\"#e3b394\"/>\n<ellipse cx=\"48\" cy=\"72\" rx=\"4\" ry=\"6\" fill=\"#e8b99a\"/><ellipse cx=\"102\" cy=\"72\" rx=\"4\" ry=\"6\" fill=\"#e8b99a\"/>\n<ellipse cx=\"75\" cy=\"68\" rx=\"28\" ry=\"31\" fill=\"#f4cdb0\"/>\n<path d=\"M45 70C42 40 60 28 78 28c20 0 32 16 30 42-5-14-14-24-32-26-14 2-24 12-31 26z\" fill=\"#3b2a22\"/>\n<circle cx=\"56\" cy=\"80\" r=\"6\" fill=\"#f08a8a\" opacity=\".32\"/><circle cx=\"94\" cy=\"80\" r=\"6\" fill=\"#f08a8a\" opacity=\".32\"/>\n<ellipse cx=\"64\" cy=\"68\" rx=\"3.4\" ry=\"4\" fill=\"#3a2418\"/><ellipse cx=\"86\" cy=\"68\" rx=\"3.4\" ry=\"4\" fill=\"#3a2418\"/>\n<circle cx=\"65.200\" cy=\"66.600\" r=\"1.2\" fill=\"#fff\"/><circle cx=\"87.200\" cy=\"66.600\" r=\"1.2\" fill=\"#fff\"/>\n<path d=\"M57 60q7-5 13-1M80 59q6-4 13 1\" stroke=\"#3b2a22\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\"/>\n<path d=\"M75 72q-2 6 1 7\" stroke=\"#cf9a7c\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"/>\n<path class=\"en-smile\" d=\"M65 85q10 10 20 0\" stroke=\"#b5504d\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\"/>\n<ellipse class=\"en-mouth\" cx=\"75\" cy=\"88\" rx=\"6\" ry=\"3.6\" fill=\"#a23f46\"/>\n</svg>";
 function entExam(){if(!ENTD||!ENTD.length)return;const last=EN&&EN.c?EN.c.id:localStorage.getItem("stellar-ent-last");const p=ENTD.filter(c=>c.id!==last),c=(p.length?p:ENTD)[Math.floor(Math.random()*(p.length||ENTD.length))];try{localStorage.setItem("stellar-ent-last",c.id)}catch(e){}entOpen(c.id,true)}
@@ -1488,7 +1529,7 @@ function entCalc(){const H=EN.hechos,cnt=c=>entKeys(c).filter(k=>H.has(k)).lengt
 const ENT_TIPS={"Introducción":"Salúdala, preséntate, pide permiso y pregunta si está cómoda. Son 4 gestos de 15 segundos.","Filiación":"Pregunta nombre, edad, ocupación, instrucción, nacimiento y procedencia.","Enfermedad actual":"Empieza por el tiempo de enfermedad, luego forma de inicio, curso, localización, evolución y desencadenantes. No olvides los síntomas negativos.","Funciones biológicas":"Recorre apetito, sed, sueño, peso, deposiciones, orina, ánimo y sudor siempre en el mismo orden.","Antecedentes personales y familiares":"Generales, fisiológicos, patológicos y familiares. Con 4 de 4 sacas el puntaje completo.","Cierre":"Informa qué sigue, agradece y desea pronta mejoría."};
 const entNivel=p=>p>=8.5?["Excelente","Anamnesis completa y ordenada."]:p>=7?["Muy bien","Buena base; afina lo que faltó."]:p>=5?["Aprobado","Cubriste lo esencial, pero se te escaparon puntos."]:["A reforzar","Repasa el orden de la rúbrica y vuelve a intentarlo."];
 function entNota(){if(!EN)return;if("speechSynthesis"in window)speechSynthesis.cancel();if(EN.ex){clearInterval(EN.clock);$("enDxB").classList.remove("on")}const c=EN.c,R=entCalc(),tot=R.reduce((a,r)=>a+r[1],0),nv=entNivel(tot),mm=Math.max(1,Math.round((Date.now()-EN.T0)/60000));
-  if(!EN.saved&&EN.nPreg){entSave(EN.ex?"examen":c.id,tot);EN.saved=true}
+  if(!EN.saved&&EN.nPreg){entSave(c.id,tot);if(EN.ex)entSave("examen",tot);EN.saved=true}
   let h=`<div class="en-hero"><div class="en-ring" style="--p:${tot*10}"><div><span><b>${tot.toFixed(1)}</b><small>de 10</small></span></div></div><div><h2>${nv[0]}</h2><p>${nv[1]}<br>${EN.nPreg} ${EN.nPreg===1?"pregunta":"preguntas"} · ${mm} min</p></div></div>`;
   R.forEach(r=>{const ok=r[3].filter(k=>EN.hechos.has(k)).map(k=>EN.I[k][1]),no=r[3].filter(k=>!EN.hechos.has(k)).map(k=>EN.I[k][1]),full=r[1]>=r[2];
    h+=`<div class="en-sec${full?" en-full":""}"><div class="en-h"><span>${r[0]}</span><span>${r[1]} / ${r[2]}</span></div><div class="en-pbar"><i style="width:${100*r[1]/r[2]}%"></i></div><div class="en-chips">${ok.map(x=>`<span class="en-chp en-ok">✓ ${esc(x)}</span>`).join("")}${no.map(x=>`<span class="en-chp en-no">✗ ${esc(x)}</span>`).join("")}</div>${full?"":`<div class="en-tip">${ENT_TIPS[r[0]]||""}</div>`}</div>`});
