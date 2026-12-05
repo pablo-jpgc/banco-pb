@@ -729,10 +729,10 @@ html.nite{caret-color:#f5d26b;scrollbar-color:#2a2d44 transparent}
 .entcs-svg{display:block;width:100%;height:auto;margin:8px 0 2px;overflow:visible}
 .entcs-svg line{stroke:var(--mut);stroke-opacity:.22;stroke-width:.7;stroke-dasharray:2 3}.entcs-svg line.on{stroke:var(--accent);stroke-opacity:.5;stroke-dasharray:none;stroke-width:.9}
 .entcs-svg .cs{cursor:pointer;outline:none}.entcs-svg .hit{fill:transparent}
-.entcs-svg .pt{transition:r .25s var(--ease),fill .25s}
+.entcs-svg .pt{transition:fill .25s}
 .entcs-svg .d0 .pt{fill:var(--mut);fill-opacity:.55}
 .entcs-svg .d1 .pt{fill:#8fb4ff}.entcs-svg .d1 .halo{fill:#8fb4ff;fill-opacity:.16}
-.entcs-svg .d2 .pt{fill:#fff4c7}.entcs-svg .d2 .halo{fill:#f5b82e;fill-opacity:.16}.entcs-svg .d2 .sp{fill:#f5b82e;stroke:#f5b82e;stroke-width:.8;stroke-linejoin:round}
+.entcs-svg .d2 .pt{fill:#f5b82e}.entcs-svg .d2 .halo{fill:#f5b82e;fill-opacity:.16}.entcs-svg .d2 .sp{fill:#f5b82e;stroke:#f5b82e;stroke-width:.8;stroke-linejoin:round}
 .entcs-svg .d3 .pt{fill:var(--bad)}.entcs-svg .d3 .halo{fill:var(--bad);fill-opacity:.1;stroke:var(--bad);stroke-opacity:.35;stroke-width:.7}
 .entcs-svg text{font-size:7.2px;font-weight:700;fill:var(--mut);text-anchor:middle;opacity:.85}
 .entcs-svg .cs:hover text,.entcs-svg .cs.sel text,.entcs-svg .cs:focus-visible text{fill:var(--ink);opacity:1}
@@ -1424,10 +1424,10 @@ function entConste(h){
     return{c,v,i,x:44+k*82+j(1)*10+(r%2?14:0)*(k<cols-1?1:0),y:30+r*96+Math.sin(k*1.3+r)*7+j(2)*8,cls:v==null?"d0":v<6?"d3":v>=8?"d2":"d1"}});
   const ord=pts.map((o,i)=>i).sort((a,b)=>{const ra=Math.floor(a/cols),rb=Math.floor(b/cols);return ra-rb||(ra%2?b-a:a-b)}).map(i=>pts[i]);
   const lines=ord.slice(1).map((b,i)=>{const a=ord[i];return `<line x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" class="${a.v!=null&&b.v!=null?"on":""}"/>`}).join("");
-  const spark=(x,y,R)=>{const q=R*.3,d=[[0,-R],[q,-q],[R,0],[q,q],[0,R],[-q,q],[-R,0],[-q,-q]];return 'M'+d.map(a=>(x+a[0]).toFixed(1)+' '+(y+a[1]).toFixed(1)).join('L')+'Z'};
+  const spark=(x,y,R)=>{const k=R*.16,f=n=>n.toFixed(1);return `M${f(x)} ${f(y-R)}Q${f(x+k)} ${f(y-k)} ${f(x+R)} ${f(y)}Q${f(x+k)} ${f(y+k)} ${f(x)} ${f(y+R)}Q${f(x-k)} ${f(y+k)} ${f(x-R)} ${f(y)}Q${f(x-k)} ${f(y-k)} ${f(x)} ${f(y-R)}Z`};
   const wrap=t=>{const L=[''];(t||'').replace(/\s*\(.*?\)/g,'').split(/\s+/).forEach(x=>{let c=L.length-1;if(L[c]&&(L[c]+' '+x).length>16)L.push('');c=L.length-1;L[c]=(L[c]?L[c]+' ':'')+x});return L.slice(0,3)};
   const dots=pts.map(o=>{const r=o.v==null?2.6:3+o.v*.32,ls=wrap(o.c.tit);
-    return `<g class="cs ${o.cls}" data-ei="${o.i}" tabindex="0" role="button" aria-label="${esc(o.c.tit)}: ${o.v==null?"sin intentos":"nota "+o.v.toFixed(1)}"><circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="22" class="hit"/>${o.v!=null?`<circle class="halo" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${(r*2.6).toFixed(1)}"/>`:""}${o.v!=null&&o.v>=8?`<path class="sp" d="${spark(o.x,o.y,r*2.3)}"/>`:""}<circle class="pt" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${(o.v!=null&&o.v>=8?r*.5:r).toFixed(1)}"/><text x="${o.x.toFixed(1)}" y="${(o.y+23).toFixed(1)}">${ls.map((l,n)=>`<tspan x="${o.x.toFixed(1)}" dy="${n?8.5:0}">${esc(l)}</tspan>`).join("")}</text></g>`}).join("");
+    return `<g class="cs ${o.cls}" data-ei="${o.i}" tabindex="0" role="button" aria-label="${esc(o.c.tit)}: ${o.v==null?"sin intentos":"nota "+o.v.toFixed(1)}"><circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="22" class="hit"/>${o.v!=null?`<circle class="halo" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${(r*2.6).toFixed(1)}"/>`:""}<path class="pt" d="${spark(o.x,o.y,o.v==null?4.5:5+o.v*.7)}"/><text x="${o.x.toFixed(1)}" y="${(o.y+23).toFixed(1)}">${ls.map((l,n)=>`<tspan x="${o.x.toFixed(1)}" dy="${n?8.5:0}">${esc(l)}</tspan>`).join("")}</text></g>`}).join("");
   const done=pts.filter(o=>o.v!=null),avg=done.length?done.reduce((a,o)=>a+o.v,0)/done.length:0;
   const dev=[...done].sort((a,b)=>a.v-b.v).filter(o=>o.v<8).slice(0,4);
   window.__entPts=pts;
