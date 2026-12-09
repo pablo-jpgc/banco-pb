@@ -40,9 +40,9 @@
   "dif": 2,
   "q": "Un paciente fallecido presenta rigidez cadavérica generalizada. ¿Qué evento molecular explica la rigidez?",
   "o": [
-   "Exceso de Ca²⁺ que bloquea a la troponina",
-   "Ausencia de tropomiosina",
-   "Hidrólisis excesiva de ATP",
+   "Exceso de Ca²⁺ que bloquea el sitio de unión de la troponina",
+   "Ausencia de tropomiosina sobre los filamentos de actina",
+   "Hidrólisis excesiva de ATP por la cabeza de miosina",
    "Falta de ATP que impide separar la miosina de la actina"
   ],
   "a": 3,
@@ -53,9 +53,9 @@
    "Sin ATP, la cabeza de miosina permanece unida a actina: rigidez."
   ],
   "why": [
-   "El Ca²⁺ permite la unión; no la bloquea.",
-   "La tropomiosina sigue en su sitio.",
-   "Sin ATP no hay hidrólisis.",
+   "Con Ca²⁺ la troponina libera el sitio; no lo bloquea.",
+   "La tropomiosina está en su sitio; el problema es otro.",
+   "Sin ATP no hay hidrólisis, no es excesiva.",
    ""
   ]
  },
@@ -100,10 +100,10 @@
   "dif": 2,
   "q": "En una biopsia de piel se observa que las células epiteliales pierden resistencia mecánica y se separan al mínimo roce. ¿Qué componente del citoesqueleto está alterado?",
   "o": [
-   "Microtúbulos de tubulina",
+   "Microtúbulos de tubulina del huso",
    "Filamentos intermedios de queratina",
-   "Microfilamentos de actina",
-   "Centriolos"
+   "Microfilamentos de actina cortical",
+   "Centriolos del centrosoma"
   ],
   "a": 1,
   "pepa": [
@@ -113,10 +113,10 @@
    "La queratina forma los filamentos más resistentes y se ancla en desmosomas."
   ],
   "why": [
-   "Sirven para transporte y huso.",
+   "Los microtúbulos transportan y forman el huso; no dan resistencia mecánica.",
    "",
-   "Dan forma y motilidad, menos resistencia.",
-   "Organizan el huso mitótico."
+   "Los microfilamentos dan forma y motilidad, con menos resistencia.",
+   "Los centriolos organizan el huso mitótico."
   ]
  },
  {
@@ -160,9 +160,9 @@
   "dif": 2,
   "q": "Un fármaco rompe las proteínas que sellan las células epiteliales del intestino y permite el paso libre de moléculas entre ellas. ¿Qué proteínas se afectaron?",
   "o": [
-   "Conexinas",
-   "Cadherinas",
-   "Integrinas",
+   "Conexinas de las uniones comunicantes",
+   "Cadherinas de las uniones adherentes",
+   "Integrinas de los hemidesmosomas",
    "Claudinas y ocludinas"
   ],
   "a": 3,
@@ -173,9 +173,9 @@
    "Sellan el espacio paracelular y mantienen la polaridad apical-basal."
   ],
   "why": [
-   "Forman uniones comunicantes (gap).",
-   "Forman uniones adherentes y desmosomas.",
-   "Unen la célula con la lámina basal.",
+   "Las conexinas forman uniones comunicantes, no sellan.",
+   "Las cadherinas forman uniones adherentes y desmosomas.",
+   "Las integrinas anclan a la matriz en hemidesmosomas.",
    ""
   ]
  },
@@ -190,10 +190,10 @@
   "dif": 2,
   "q": "Las células cardíacas se contraen de forma sincrónica porque pasan iones directamente de una célula a otra. ¿Qué estructura lo permite?",
   "o": [
-   "Desmosomas",
-   "Hemidesmosomas",
+   "Desmosomas con cadherinas",
+   "Hemidesmosomas con integrinas",
    "Uniones comunicantes con conexones",
-   "Uniones estrechas"
+   "Uniones estrechas con claudinas"
   ],
   "a": 2,
   "pepa": [
@@ -203,10 +203,10 @@
    "Los conexones forman canales entre dos citoplasmas."
   ],
   "why": [
-   "Anclan filamentos intermedios, no pasan iones.",
-   "Anclan células a la lámina basal.",
+   "Los desmosomas dan adhesión mecánica, no comunican.",
+   "Los hemidesmosomas anclan a la matriz.",
    "",
-   "Sellan, no comunican."
+   "Las uniones estrechas sellan el espacio, no pasan iones."
   ]
  },
  {
@@ -220,10 +220,10 @@
   "dif": 3,
   "q": "En una enfermedad ampollar, hay autoanticuerpos contra proteínas que anclan la queratina de las células basales a la lámina basal. ¿Qué unión se afecta?",
   "o": [
-   "Desmosoma (cadherinas)",
+   "Desmosoma (cadherinas–filamentos intermedios)",
    "Hemidesmosoma (integrinas–laminina)",
-   "Unión adherente (actina)",
-   "Unión estrecha"
+   "Unión adherente (cadherinas–actina)",
+   "Unión estrecha (claudinas–ocludinas)"
   ],
   "a": 1,
   "pepa": [
@@ -233,10 +233,10 @@
    "Une célula con matriz mediante integrinas."
   ],
   "why": [
-   "Une célula con célula.",
+   "El desmosoma une células entre sí, no a la matriz.",
    "",
-   "Une célula con célula vía actina.",
-   "Sella el espacio intercelular."
+   "La unión adherente conecta células por actina.",
+   "La unión estrecha sella entre células."
   ]
  },
  {
@@ -310,10 +310,10 @@
   "dif": 2,
   "q": "Un paciente con intoxicación digitálica inhibe la bomba Na⁺/K⁺-ATPasa. ¿Qué ocurre con el transporte de iones por esta bomba normalmente?",
   "o": [
-   "Sale 2 Na⁺ y entran 3 K⁺",
-   "Entran 3 Na⁺ y salen 2 K⁺",
+   "Sale 2 Na⁺ y entran 3 K⁺ por ciclo",
+   "Entran 3 Na⁺ y salen 2 K⁺ por ciclo",
    "Sale 3 Na⁺ y entran 2 K⁺ por ciclo",
-   "Salen 3 K⁺ y entran 2 Na⁺"
+   "Salen 3 K⁺ y entran 2 Na⁺ por ciclo"
   ],
   "a": 2,
   "pepa": [
@@ -323,10 +323,10 @@
    "Es transporte activo primario."
   ],
   "why": [
-   "Invierte la estequiometría.",
-   "Va a favor de gradiente de Na⁺.",
+   "Invierte el sentido de los iones.",
+   "Invierte el sentido: salen 3 Na⁺ y entran 2 K⁺.",
    "",
-   "Invierte los iones."
+   "Los iones no son los que transporta la bomba."
   ]
  },
  {
@@ -340,9 +340,9 @@
   "dif": 2,
   "q": "Un glóbulo rojo se coloca en solución hipotónica. ¿Qué le ocurrirá?",
   "o": [
-   "Sale agua y se crenaza",
+   "Sale agua y se encoge (crenación)",
    "Entra agua y se hincha hasta lisarse",
-   "No hay cambio",
+   "No hay movimiento neto de agua",
    "Entra soluto y se contrae"
   ],
   "a": 1,
@@ -353,10 +353,10 @@
    "La célula animal sin pared se lisa."
   ],
   "why": [
-   "Eso ocurre en hipertónica.",
+   "Eso ocurre en medio hipertónico.",
    "",
-   "Solo en isotónica.",
-   "El agua se mueve, no el soluto."
+   "El agua se mueve hacia el medio de mayor osmolaridad.",
+   "El soluto no entra libremente; es el agua la que se mueve."
   ]
  },
  {
@@ -400,9 +400,9 @@
   "dif": 2,
   "q": "Una célula incorpora LDL mediante receptores agrupados en fosas recubiertas de clatrina. ¿Qué proceso ocurre?",
   "o": [
-   "Fagocitosis",
-   "Pinocitosis inespecífica",
-   "Exocitosis",
+   "Fagocitosis de partículas grandes",
+   "Pinocitosis inespecífica de líquido",
+   "Exocitosis de contenido vesicular",
    "Endocitosis mediada por receptor"
   ],
   "a": 3,
@@ -413,9 +413,9 @@
    "Es específica y usa clatrina."
   ],
   "why": [
-   "Engloba partículas grandes.",
-   "No usa receptor específico.",
-   "Es salida.",
+   "La fagocitosis incorpora partículas grandes, sin receptor específico.",
+   "La pinocitosis es inespecífica.",
+   "La exocitosis libera contenido, no lo incorpora.",
    ""
   ]
  },
@@ -430,10 +430,10 @@
   "dif": 3,
   "q": "Un transportista cotransporta glucosa con Na⁺ al interior del enterocito gracias al gradiente creado por la bomba Na⁺/K⁺. ¿Cómo se llama este transporte?",
   "o": [
-   "Transporte activo primario",
-   "Difusión simple",
+   "Transporte activo primario con ATP",
+   "Difusión simple a favor de gradiente",
    "Transporte activo secundario",
-   "Uniporte"
+   "Uniporte por difusión facilitada"
   ],
   "a": 2,
   "pepa": [
@@ -443,10 +443,10 @@
    "El ATP lo gasta la bomba, no el cotransportador."
   ],
   "why": [
-   "Hidroliza ATP directamente.",
-   "No requiere proteína.",
+   "Usa ATP directamente, no un gradiente ajeno.",
+   "La difusión simple no mueve contra gradiente.",
    "",
-   "Mueve un solo soluto."
+   "El uniporte es facilitado, sin acoplamiento."
   ]
  },
  {
@@ -520,9 +520,9 @@
   "dif": 2,
   "q": "En la cadena rezagada, la síntesis es discontinua. ¿Cómo se llaman los fragmentos y qué enzima los une?",
   "o": [
-   "Cebadores; primasa",
+   "Cebadores de ARN; primasa",
    "Fragmentos de Okazaki; helicasa",
-   "Exones; ligasa",
+   "Exones; ADN ligasa",
    "Fragmentos de Okazaki; ADN ligasa"
   ],
   "a": 3,
@@ -533,9 +533,9 @@
    "La ligasa sella las muescas."
   ],
   "why": [
-   "La primasa no los une.",
-   "La helicasa abre la doble hélice.",
-   "Los exones son del ARN.",
+   "Los cebadores no se unen con ligasa; los pone la primasa.",
+   "La helicasa abre la hélice, no une fragmentos.",
+   "Los exones son del ARN, no de la replicación.",
    ""
   ]
  },
@@ -582,8 +582,8 @@
   "o": [
    "Caperuza de 7-metilguanosina en 5'",
    "Adición de la secuencia Shine-Dalgarno",
-   "Cola poli-A en 3'",
-   "Empalme de intrones"
+   "Cola poli-A en el extremo 3'",
+   "Empalme de intrones por el espliceosoma"
   ],
   "a": 1,
   "pepa": [
@@ -593,10 +593,10 @@
    "Shine-Dalgarno es procariota."
   ],
   "why": [
-   "Sí forma parte.",
+   "La caperuza es del ARNm eucariota, no de procariota.",
    "",
-   "Sí forma parte.",
-   "Sí forma parte."
+   "La cola poli-A es eucariota.",
+   "El empalme es eucariota."
   ]
  },
  {
@@ -670,10 +670,10 @@
   "dif": 3,
   "q": "La inserción de un solo nucleótido en la región codificante de un gen altera todos los codones siguientes. ¿Qué mutación es?",
   "o": [
-   "Silenciosa",
-   "Con cambio de sentido",
+   "Silenciosa (mismo aminoácido)",
+   "Con cambio de sentido (otro aminoácido)",
    "Cambio del marco de lectura",
-   "Sin sentido"
+   "Sin sentido (codón de parada)"
   ],
   "a": 2,
   "pepa": [
@@ -683,7 +683,7 @@
    "Desplaza la lectura."
   ],
   "why": [
-   "No altera el aminoácido.",
+   "La mutación silenciosa no altera el aminoácido.",
    "Afecta un único aminoácido.",
    "",
    "Introduce parada en un punto."
@@ -702,8 +702,8 @@
   "o": [
    "Al retículo endoplásmico rugoso",
    "Al núcleo por los poros nucleares",
-   "A la mitocondria",
-   "Al exterior de la célula"
+   "A la matriz mitocondrial",
+   "Al exterior por la vía secretora"
   ],
   "a": 1,
   "pepa": [
@@ -713,10 +713,10 @@
    "Se transporta a través del poro."
   ],
   "why": [
-   "Requiere péptido señal del RE.",
+   "El RER es destino de proteínas secretoras, no de factores de transcripción.",
    "",
-   "Requiere secuencia mitocondrial.",
-   "Requiere vía secretora."
+   "La matriz mitocondrial requiere otra señal.",
+   "La vía secretora es para proteínas exportadas."
   ]
  },
  {
@@ -732,8 +732,8 @@
   "o": [
    "Canales de Na⁺ dependientes de voltaje",
    "Canales de K⁺ dependientes de voltaje",
-   "Canales de Cl⁻",
-   "Bomba Na⁺/K⁺"
+   "Canales de Cl⁻ de fuga",
+   "Bomba Na⁺/K⁺-ATPasa"
   ],
   "a": 0,
   "pepa": [
@@ -744,9 +744,9 @@
   ],
   "why": [
    "",
-   "Provocan repolarización.",
-   "No son los principales.",
-   "No genera el cambio rápido."
+   "Los canales de K⁺ participan en la repolarización.",
+   "Los canales de fuga no generan la despolarización.",
+   "La bomba restablece gradientes, no genera el pico."
   ]
  },
  {
@@ -760,10 +760,10 @@
   "dif": 3,
   "q": "Un anestésico local bloquea los canales de sodio dependientes de voltaje. ¿Qué efecto tiene?",
   "o": [
-   "Aumenta la repolarización",
-   "Abre los canales de K⁺",
-   "Prolonga el potencial",
-   "Impide la despolarización y la conducción del impulso"
+   "Aumenta la velocidad de repolarización",
+   "Abre los canales de K⁺ de la membrana",
+   "Prolonga la duración del potencial",
+   "Impide la despolarización y la conducción"
   ],
   "a": 3,
   "pepa": [
@@ -773,9 +773,9 @@
    "El bloqueo evita generar el potencial."
   ],
   "why": [
-   "No es el efecto principal.",
-   "No los abre.",
-   "Lo bloquea.",
+   "Lo bloquea, no acelera la repolarización.",
+   "No abre canales de K⁺.",
+   "No prolonga el potencial; lo impide.",
    ""
   ]
  },
@@ -850,9 +850,9 @@
   "dif": 2,
   "q": "Las hormonas esteroideas, a diferencia de las peptídicas, atraviesan la membrana. ¿Dónde están sus receptores?",
   "o": [
-   "En el citoplasma o núcleo",
+   "En el citoplasma o el núcleo",
    "En la membrana plasmática",
-   "En el retículo",
+   "En la membrana del retículo",
    "En la matriz mitocondrial"
   ],
   "a": 0,
@@ -864,9 +864,9 @@
   ],
   "why": [
    "",
-   "Son para hidrosolubles.",
-   "No es el sitio.",
-   "No es el sitio."
+   "La membrana plasmática no es donde actúan.",
+   "El retículo no es el sitio.",
+   "La matriz mitocondrial no es el sitio."
   ]
  },
  {
@@ -1000,10 +1000,10 @@
   "dif": 2,
   "q": "Una mutación en p53 impide detener el ciclo ante daño del ADN. ¿Qué tipo de gen es p53?",
   "o": [
-   "Protooncogén",
-   "Oncogén",
-   "Gen constitutivo",
-   "Supresor de tumores"
+   "Protooncogén normal",
+   "Oncogén activado",
+   "Gen constitutivo o housekeeping",
+   "Gen supresor de tumores"
   ],
   "a": 3,
   "pepa": [
@@ -1013,9 +1013,9 @@
    "Detiene el ciclo para reparar."
   ],
   "why": [
-   "Estimula la división.",
-   "Es la forma mutada de un protooncogén.",
-   "No es la clasificación.",
+   "El protooncogén es el gen normal que promueve ciclo.",
+   "El oncogén activado promueve el cáncer, no lo frena.",
+   "Los housekeeping son de expresión constante.",
    ""
   ]
  },
@@ -1062,7 +1062,7 @@
   "o": [
    "Inflamasoma; caspasa 1",
    "Apoptosoma; procaspasa 9",
-   "Apoptosoma; Bcl-2",
+   "Apoptosoma; proteína Bcl-2",
    "Cinetocoro; procaspasa 3"
   ],
   "a": 1,
@@ -1073,10 +1073,10 @@
    "Inicia la cascada."
   ],
   "why": [
-   "No es la vía descrita.",
+   "El inflamasoma activa caspasa 1 en inflamación.",
    "",
    "Bcl-2 es antiapoptótico.",
-   "No participa."
+   "El cinetocoro no participa."
   ]
  },
  {
@@ -1120,9 +1120,9 @@
   "dif": 2,
   "q": "¿Cuál es la diferencia principal entre apoptosis y necrosis?",
   "o": [
-   "La necrosis es programada",
-   "La apoptosis rompe la membrana",
-   "La necrosis usa caspasas",
+   "La necrosis es una muerte celular programada",
+   "La apoptosis rompe la membrana y derrama contenido",
+   "La necrosis se ejecuta mediante caspasas",
    "La apoptosis es ordenada y no genera inflamación"
   ],
   "a": 3,
@@ -1133,9 +1133,9 @@
    "La célula se retrae sin dañar vecinas."
   ],
   "why": [
-   "Es por lesión.",
-   "Se mantiene la membrana.",
-   "Usa caspasas la apoptosis.",
+   "La necrosis no es programada.",
+   "La apoptosis conserva la membrana.",
+   "La necrosis no usa caspasas.",
    ""
   ]
  },
@@ -1150,10 +1150,10 @@
   "dif": 2,
   "q": "¿Cuál es el balance neto de la glucólisis por una molécula de glucosa?",
   "o": [
-   "38 ATP",
+   "38 ATP y 10 NADH",
    "2 ATP y 2 acetil-CoA",
    "2 ATP, 2 NADH y 2 piruvatos",
-   "4 FADH₂"
+   "4 ATP y 2 FADH₂"
   ],
   "a": 2,
   "pepa": [
@@ -1163,10 +1163,10 @@
    "Ocurre en el citosol."
   ],
   "why": [
-   "Es el rendimiento total.",
-   "El acetil-CoA viene después.",
+   "Es el rendimiento de la fosforilación oxidativa, no de la glucólisis.",
+   "El acetil-CoA viene después de la glucólisis.",
    "",
-   "No produce FADH₂."
+   "Los 4 ATP son brutos; el neto es 2, y no hay FADH₂."
   ]
  },
  {
@@ -1240,10 +1240,10 @@
   "dif": 2,
   "q": "El cianuro bloquea la cadena transportadora de electrones. ¿Qué ocurre con la síntesis de ATP mitocondrial?",
   "o": [
-   "Aumenta",
-   "No cambia",
-   "Se vuelve independiente de O₂",
-   "Se detiene porque no se mantiene el gradiente de protones"
+   "Aumenta por mayor flujo de electrones",
+   "No cambia porque usa fermentación",
+   "Se vuelve independiente del oxígeno",
+   "Se detiene al perder el gradiente de protones"
   ],
   "a": 3,
   "pepa": [
@@ -1253,9 +1253,9 @@
    "La ATP sintasa depende del gradiente."
   ],
   "why": [
-   "Disminuye.",
-   "Se afecta.",
-   "Depende de O₂.",
+   "Sin gradiente baja, no aumenta.",
+   "No cambia a fermentación en la cadena.",
+   "La cadena depende del oxígeno.",
    ""
   ]
  },
@@ -1300,10 +1300,10 @@
   "dif": 1,
   "q": "Una reacción tiene ΔG negativo. ¿Cómo se clasifica?",
   "o": [
-   "Endergónica",
+   "Endergónica y no espontánea",
    "Exergónica y espontánea",
-   "Anabólica obligatoria",
-   "Imposible"
+   "Anabólica y obligatoria",
+   "Imposible sin aporte de energía"
   ],
   "a": 1,
   "pepa": [
@@ -1313,10 +1313,10 @@
    "Libera energía."
   ],
   "why": [
-   "ΔG > 0.",
+   "Eso describe una reacción endergónica.",
    "",
-   "No es lo que define.",
-   "Sí ocurre."
+   "Anabólica no implica obligatoria.",
+   "Una reacción exergónica libera energía."
   ]
  },
  {
@@ -1360,7 +1360,7 @@
   "dif": 2,
   "q": "El entrecruzamiento (crossing over) ocurre durante:",
   "o": [
-   "Leptonema",
+   "Leptonema de la profase I",
    "Metafase II",
    "Anafase I",
    "Paquinema de la profase I"
@@ -1373,9 +1373,9 @@
    "Se intercambian segmentos."
   ],
   "why": [
-   "Es condensación.",
-   "No ocurre.",
-   "No ocurre.",
+   "El leptonema es condensación, antes del sinapsis.",
+   "La metafase II no tiene entrecruzamiento.",
+   "La anafase I separa homólogos.",
    ""
   ]
  },
@@ -1390,7 +1390,7 @@
   "dif": 2,
   "q": "Un recién nacido presenta cariotipo 47,XX,+21, defectos cardíacos y facies aplanada. ¿Qué ocurrió?",
   "o": [
-   "Monosomía X",
+   "Monosomía X por no disyunción",
    "Trisomía sexual XXY",
    "Trisomía 21 por no disyunción",
    "Translocación balanceada"
@@ -1403,10 +1403,10 @@
    "Se debe a no disyunción."
   ],
   "why": [
-   "Es Turner.",
-   "Es Klinefelter.",
+   "La monosomía X es 45,X.",
+   "La trisomía sexual no es la 21.",
    "",
-   "No explica 47 cromosomas."
+   "La translocación balanceada no cambia el número."
   ]
  },
  {
@@ -1451,8 +1451,8 @@
   "q": "Se cruzan dos plantas heterocigotas Aa × Aa. ¿Qué proporción fenotípica se espera con dominancia completa?",
   "o": [
    "3 dominantes : 1 recesivo",
-   "1 : 1",
-   "1 : 2 : 1",
+   "1 dominante : 1 recesivo",
+   "1 : 2 : 1 en fenotipo",
    "Todos dominantes"
   ],
   "a": 0,
@@ -1464,9 +1464,9 @@
   ],
   "why": [
    "",
-   "Es de prueba.",
-   "Es genotípica.",
-   "Es de homocigotos."
+   "Es proporción de un cruce de prueba.",
+   "La proporción 1:2:1 es genotípica.",
+   "Solo si uno es homocigoto dominante."
   ]
  },
  {
