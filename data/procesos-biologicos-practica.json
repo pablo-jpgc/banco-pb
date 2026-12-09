@@ -20,7 +20,8 @@
    "Ca²⁺ → **troponina** → desplaza tropomiosina → se expone el sitio activo de la actina."
   ],
   "exp": [
-   "La troponina se une al Ca²⁺ y cambia de forma, desplazando la tropomiosina."
+   "La troponina se une al Ca²⁺ y cambia de forma, desplazando la tropomiosina.",
+   "**Para profundizar:** El Ca²⁺ liberado del retículo sarcoplásmico se une a la troponina C, lo que desplaza la tropomiosina y permite que la miosina se una a la actina. La calmodulina cumple ese papel en el músculo liso."
   ],
   "why": [
    "",
@@ -50,7 +51,8 @@
    "Un **nuevo ATP** une la miosina y debilita su unión a la actina; sin ATP queda pegada."
   ],
   "exp": [
-   "Sin ATP, la cabeza de miosina permanece unida a actina: rigidez."
+   "Sin ATP, la cabeza de miosina permanece unida a actina: rigidez.",
+   "**Para profundizar:** Tras la muerte se agota el ATP, y sin él la cabeza de miosina no se separa de la actina, por lo que los puentes cruzados quedan fijos y el músculo se pone rígido (rigor mortis). Se resuelve cuando se degradan las proteínas."
   ],
   "why": [
    "Con Ca²⁺ la troponina libera el sitio; no lo bloquea.",
@@ -80,7 +82,8 @@
    "La **dineína** mueve cilios y flagelos (microtúbulos)."
   ],
   "exp": [
-   "El defecto de dineína impide el movimiento ciliar y flagelar."
+   "El defecto de dineína impide el movimiento ciliar y flagelar.",
+   "**Para profundizar:** En el síndrome de cilios inmóviles (discinesia ciliar primaria) falla la dineína del axonema, el motor que desliza los dobletes de microtúbulos. Produce infecciones respiratorias, infertilidad y a veces situs inversus (Kartagener)."
   ],
   "why": [
    "Es filamento intermedio estructural.",
@@ -110,7 +113,8 @@
    "Los **filamentos intermedios** dan resistencia a la tensión."
   ],
   "exp": [
-   "La queratina forma los filamentos más resistentes y se ancla en desmosomas."
+   "La queratina forma los filamentos más resistentes y se ancla en desmosomas.",
+   "**Para profundizar:** Los filamentos intermedios de queratina dan resistencia mecánica a las células epiteliales y se anclan en desmosomas y hemidesmosomas. Sus defectos causan ampollas (epidermólisis ampollosa simple)."
   ],
   "why": [
    "Los microtúbulos transportan y forman el huso; no dan resistencia mecánica.",
@@ -140,7 +144,8 @@
    "Microtúbulos = **dímeros α/β tubulina**."
   ],
   "exp": [
-   "Los microtúbulos son tubos huecos de α y β tubulina."
+   "Los microtúbulos son tubos huecos de α y β tubulina.",
+   "**Para profundizar:** Los microtúbulos son polímeros de heterodímeros de tubulina α y β, con polaridad (extremo + y −) e inestabilidad dinámica regulada por GTP. Los fármacos como colchicina y paclitaxel actúan sobre ellos."
   ],
   "why": [
    "",
@@ -170,7 +175,8 @@
    "Uniones estrechas = **claudinas y ocludinas**."
   ],
   "exp": [
-   "Sellan el espacio paracelular y mantienen la polaridad apical-basal."
+   "Sellan el espacio paracelular y mantienen la polaridad apical-basal.",
+   "**Para profundizar:** Las claudinas y ocludinas forman las uniones estrechas (zonula occludens), que sellan el espacio paracelular y mantienen la polaridad de la membrana. Su ruptura aumenta la permeabilidad."
   ],
   "why": [
    "Las conexinas forman uniones comunicantes, no sellan.",
@@ -200,7 +206,8 @@
    "Unión gap: **conexones** → acoplamiento eléctrico y metabólico."
   ],
   "exp": [
-   "Los conexones forman canales entre dos citoplasmas."
+   "Los conexones forman canales entre dos citoplasmas.",
+   "**Para profundizar:** Las uniones comunicantes (gap) con conexones (6 conexinas) dejan pasar iones y moléculas pequeñas de una célula a otra. En el corazón permiten que el impulso se propague de forma sincrónica."
   ],
   "why": [
    "Los desmosomas dan adhesión mecánica, no comunican.",
@@ -230,7 +237,8 @@
    "Hemidesmosoma: **integrinas** ↔ laminina, filamentos intermedios."
   ],
   "exp": [
-   "Une célula con matriz mediante integrinas."
+   "Une célula con matriz mediante integrinas.",
+   "**Para profundizar:** Los hemidesmosomas anclan las células basales a la lámina basal con integrinas α6β4 y laminina, y se conectan con queratina. Los autoanticuerpos contra el colágeno XVII producen el penfigoide ampollar."
   ],
   "why": [
    "El desmosoma une células entre sí, no a la matriz.",
@@ -260,7 +268,8 @@
    "Gram +: **mucho peptidoglucano**, color morado."
   ],
   "exp": [
-   "Pared gruesa sin membrana externa: Gram positiva."
+   "Pared gruesa sin membrana externa: Gram positiva.",
+   "**Para profundizar:** Las bacterias Gram positivas retienen el cristal violeta (se tiñen de morado) por su gruesa pared de peptidoglucano con ácidos teicoicos, sin membrana externa. Las Gram negativas se tiñen de rosado."
   ],
   "why": [
    "",
@@ -290,7 +299,8 @@
    "Difusión facilitada: **a favor del gradiente**, proteína, sin ATP, saturable."
   ],
   "exp": [
-   "Usa carrier, sin energía."
+   "Usa carrier, sin energía.",
+   "**Para profundizar:** La difusión facilitada usa proteínas transportadoras o canales para mover solutos a favor de su gradiente, es saturable y no gasta ATP. La glucosa entra a la mayoría de las células por GLUT."
   ],
   "why": [
    "No requiere proteínas ni se satura.",
@@ -320,7 +330,8 @@
    "Bomba Na/K: **3 Na⁺ fuera, 2 K⁺ dentro**, gasta ATP."
   ],
   "exp": [
-   "Es transporte activo primario."
+   "Es transporte activo primario.",
+   "**Para profundizar:** La Na⁺/K⁺-ATPasa saca 3 Na⁺ e introduce 2 K⁺ por cada ATP hidrolizado, por lo que es electrogénica y mantiene el potencial de reposo y el volumen celular. La digoxina la inhibe."
   ],
   "why": [
    "",
@@ -350,7 +361,8 @@
    "Hipotónica: el agua **entra** a la célula."
   ],
   "exp": [
-   "La célula animal sin pared se lisa."
+   "La célula animal sin pared se lisa.",
+   "**Para profundizar:** En una solución hipotónica el medio tiene menos soluto que la célula, por lo que entra agua por ósmosis y el glóbulo rojo se hincha hasta lisarse (hemólisis), pues no tiene pared celular."
   ],
   "why": [
    "Eso ocurre en medio hipertónico.",
@@ -380,7 +392,8 @@
    "El colesterol actúa como **amortiguador de fluidez**."
   ],
   "exp": [
-   "Regula la fluidez según temperatura."
+   "Regula la fluidez según temperatura.",
+   "**Para profundizar:** El colesterol es el amortiguador de fluidez de la membrana: la reduce a temperaturas altas (rigidiza la bicapa) y evita que se solidifique a bajas. Los ácidos grasos saturados se empaquetan de forma compacta y aumentan la rigidez, mientras que los insaturados cis la disminuyen."
   ],
   "why": [
    "",
@@ -410,7 +423,8 @@
    "Receptor + clatrina = **endocitosis mediada por receptor**."
   ],
   "exp": [
-   "Es específica y usa clatrina."
+   "Es específica y usa clatrina.",
+   "**Para profundizar:** La endocitosis mediada por receptor internaliza el complejo LDL-receptor en fosas recubiertas de clatrina, que forman vesículas y luego endosomas. Su falla produce hipercolesterolemia familiar."
   ],
   "why": [
    "La fagocitosis incorpora partículas grandes, sin receptor específico.",
@@ -440,7 +454,8 @@
    "Activo secundario: usa **gradiente de otro ion** (indirecto)."
   ],
   "exp": [
-   "El ATP lo gasta la bomba, no el cotransportador."
+   "El ATP lo gasta la bomba, no el cotransportador.",
+   "**Para profundizar:** El cotransporte de glucosa con Na⁺ (SGLT) usa la energía del gradiente de Na⁺ creado por la Na⁺/K⁺-ATPasa: transporte activo secundario (simporte). No gasta ATP directamente."
   ],
   "why": [
    "Usa ATP directamente, no un gradiente ajeno.",
@@ -470,7 +485,8 @@
    "Pequeñas y apolares cruzan **sin ayuda**."
   ],
   "exp": [
-   "El O₂ es pequeño y apolar."
+   "El O₂ es pequeño y apolar.",
+   "**Para profundizar:** El O₂ es pequeño, apolar y sin carga, por lo que atraviesa la bicapa por difusión simple. Los iones y moléculas polares grandes, como la glucosa, necesitan transportadores."
   ],
   "why": [
    "Es polar y grande.",
@@ -500,7 +516,8 @@
    "**Primasa** sintetiza el cebador ARN."
   ],
   "exp": [
-   "La ADN polimerasa necesita un extremo 3'-OH previo."
+   "La ADN polimerasa necesita un extremo 3'-OH previo.",
+   "**Para profundizar:** La primasa es una ARN polimerasa que sintetiza cebadores cortos de ARN, y de ellos parte la ADN polimerasa III, que solo extiende un extremo 3'-OH. Cada fragmento de Okazaki necesita su cebador."
   ],
   "why": [
    "",
@@ -530,7 +547,8 @@
    "Cadena rezagada: **Okazaki** → unidos por ligasa."
   ],
   "exp": [
-   "La ligasa sella las muescas."
+   "La ligasa sella las muescas.",
+   "**Para profundizar:** En la hebra rezagada la síntesis es discontinua y produce fragmentos de Okazaki. Luego la ADN polimerasa I elimina los cebadores y la ADN ligasa sella los cortes."
   ],
   "why": [
    "Los cebadores no se unen con ligasa; los pone la primasa.",
@@ -560,7 +578,8 @@
    "ARN pol II → **ARNm**."
   ],
   "exp": [
-   "Es la polimerasa de genes que codifican proteínas."
+   "Es la polimerasa de genes que codifican proteínas.",
+   "**Para profundizar:** La ARN polimerasa II transcribe los genes que codifican proteínas (ARNm) y algunos ARN pequeños. La toxina α-amanitina de Amanita phalloides la inhibe. La I hace ARNr y la III hace ARNt."
   ],
   "why": [
    "Es de ARN pol I.",
@@ -590,7 +609,8 @@
    "Procesamiento: **caperuza, poli-A, splicing**."
   ],
   "exp": [
-   "Shine-Dalgarno es procariota."
+   "Shine-Dalgarno es procariota.",
+   "**Para profundizar:** El procesamiento del ARNm eucariota incluye caperuza 5', poliadenilación 3' y corte y empalme (splicing). La secuencia Shine-Dalgarno es propia de ARNm procariotas, para unir el ribosoma."
   ],
   "why": [
    "La caperuza es del ARNm eucariota, no de procariota.",
@@ -620,7 +640,8 @@
    "**ARNt** tiene anticodón y aminoácido."
   ],
   "exp": [
-   "Es el adaptador."
+   "Es el adaptador.",
+   "**Para profundizar:** El ARNt une un aminoácido en su extremo 3' (CCA) y reconoce el codón del ARNm por su anticodón. Las aminoacil-ARNt sintetasas lo cargan con el aminoácido correcto."
   ],
   "why": [
    "",
@@ -650,7 +671,8 @@
    "Codón de parada = **sin sentido (nonsense)**."
   ],
   "exp": [
-   "Se trunca la proteína."
+   "Se trunca la proteína.",
+   "**Para profundizar:** Si un cambio de base genera un codón de parada (UAA, UAG, UGA) es una mutación sin sentido, que produce una proteína truncada. Si cambiara de aminoácido sería de cambio de sentido (missense)."
   ],
   "why": [
    "No cambia el aminoácido.",
@@ -680,7 +702,8 @@
    "Inserción/deleción no múltiplo de 3 = **frameshift**."
   ],
   "exp": [
-   "Desplaza la lectura."
+   "Desplaza la lectura.",
+   "**Para profundizar:** La inserción o deleción de un número de nucleótidos que no es múltiplo de tres cambia el marco de lectura (frameshift): todos los codones siguientes cambian y suele aparecer un stop prematuro."
   ],
   "why": [
    "La mutación silenciosa no altera el aminoácido.",
@@ -710,7 +733,8 @@
    "NLS → **núcleo**."
   ],
   "exp": [
-   "Se transporta a través del poro."
+   "Se transporta a través del poro.",
+   "**Para profundizar:** Las proteínas con señal de localización nuclear (NLS) se traducen en ribosomas libres, se unen a importinas y entran al núcleo por los poros nucleares con gasto de GTP (Ran)."
   ],
   "why": [
    "El RER es destino de proteínas secretoras, no de factores de transcripción.",
@@ -740,7 +764,8 @@
    "Despolarización = **entrada de Na⁺**."
   ],
   "exp": [
-   "Al llegar al umbral se abren los canales de Na⁺."
+   "Al llegar al umbral se abren los canales de Na⁺.",
+   "**Para profundizar:** En la despolarización se abren los canales de Na⁺ dependientes de voltaje y entra Na⁺ a favor de su gradiente. Después se inactivan y se abren los de K⁺ para la repolarización."
   ],
   "why": [
    "",
@@ -770,7 +795,8 @@
    "Sin Na⁺ no hay **fase ascendente**."
   ],
   "exp": [
-   "El bloqueo evita generar el potencial."
+   "El bloqueo evita generar el potencial.",
+   "**Para profundizar:** Los anestésicos locales (lidocaína) bloquean los canales de Na⁺ dependientes de voltaje y por eso impiden la despolarización y la conducción del impulso nervioso doloroso."
   ],
   "why": [
    "Lo bloquea, no acelera la repolarización.",
@@ -800,7 +826,8 @@
    "Activación = **GDP → GTP**."
   ],
   "exp": [
-   "La subunidad α se activa."
+   "La subunidad α se activa.",
+   "**Para profundizar:** Al activarse el receptor acoplado a proteína G, la subunidad α cambia GDP por GTP y se separa de βγ para activar efectores como la adenilato ciclasa o la fosfolipasa C. Se inactiva al hidrolizar el GTP."
   ],
   "why": [
    "No es el ciclo de la proteína G.",
@@ -830,7 +857,8 @@
    "Segundos mensajeros: **AMPc, IP₃, DAG, Ca²⁺**."
   ],
   "exp": [
-   "El AMPc amplifica la señal."
+   "El AMPc amplifica la señal.",
+   "**Para profundizar:** El AMPc es un segundo mensajero clásico, producido por la adenilato ciclasa y que activa la proteína cinasa A. Otros son IP₃, DAG, Ca²⁺ y GMPc."
   ],
   "why": [
    "Es el primer mensajero.",
@@ -860,7 +888,8 @@
    "Hormonas liposolubles: receptores **intracelulares**."
   ],
   "exp": [
-   "Actúan como factores de transcripción."
+   "Actúan como factores de transcripción.",
+   "**Para profundizar:** Las hormonas esteroideas, liposolubles, atraviesan la membrana y se unen a receptores intracelulares, en el citoplasma o el núcleo, que actúan como factores de transcripción. Las peptídicas usan receptores de membrana."
   ],
   "why": [
    "",
@@ -890,7 +919,8 @@
    "Replicación del ADN = **fase S**."
   ],
   "exp": [
-   "Se duplica el ADN y se sintetizan histonas."
+   "Se duplica el ADN y se sintetizan histonas.",
+   "**Para profundizar:** La replicación del ADN ocurre en la fase S del ciclo celular. En G1 la célula crece, en G2 se prepara para la mitosis y en M se divide."
   ],
   "why": [
    "Es crecimiento.",
@@ -920,7 +950,8 @@
    "**G0** = quiescencia permanente."
   ],
   "exp": [
-   "No vuelve al ciclo."
+   "No vuelve al ciclo.",
+   "**Para profundizar:** Las neuronas maduras están en G0, un estado de reposo (diferenciación terminal) del que no salen, a diferencia de las células quiescentes, como los linfocitos o hepatocitos, que sí pueden reingresar al ciclo."
   ],
   "why": [
    "Sigue en el ciclo.",
@@ -950,7 +981,8 @@
    "**Metafase**: placa ecuatorial."
   ],
   "exp": [
-   "Es la etapa más larga de la mitosis."
+   "Es la etapa más larga de la mitosis.",
+   "**Para profundizar:** En la metafase los cromosomas, unidos a los microtúbulos del huso por los cinetocoros, se alinean en la placa ecuatorial. El punto de control del huso verifica este paso antes de la anafase."
   ],
   "why": [
    "Se condensa la cromatina.",
@@ -980,7 +1012,8 @@
    "**MPF** = ciclina-CdK de G2/M."
   ],
   "exp": [
-   "Promueve la mitosis."
+   "Promueve la mitosis.",
+   "**Para profundizar:** El MPF (factor promotor de la mitosis) es el complejo ciclina B–Cdk1, que permite la transición G2/M. Al final de la mitosis se degrada la ciclina y se inactiva."
   ],
   "why": [
    "",
@@ -1010,7 +1043,8 @@
    "p53 = **supresor de tumores**; activa p21."
   ],
   "exp": [
-   "Detiene el ciclo para reparar."
+   "Detiene el ciclo para reparar.",
+   "**Para profundizar:** p53 es un gen supresor de tumores, guardián del genoma. Detiene el ciclo en G1 (vía p21) ante daño del ADN o induce apoptosis, y su pérdida favorece el cáncer."
   ],
   "why": [
    "El protooncogén es el gen normal que promueve ciclo.",
@@ -1040,7 +1074,8 @@
    "Ras mutado = **oncogén**."
   ],
   "exp": [
-   "Es la forma alterada del protooncogén."
+   "Es la forma alterada del protooncogén.",
+   "**Para profundizar:** Un gen mutado que estimula la proliferación de forma continua se llama oncogén, y su forma normal es un protooncogén. Ras es un protooncogén típico y las mutaciones lo dejan activo."
   ],
   "why": [
    "Frena la división.",
@@ -1070,7 +1105,8 @@
    "Citocromo c + Apaf-1 = **apoptosoma** → caspasa 9."
   ],
   "exp": [
-   "Inicia la cascada."
+   "Inicia la cascada.",
+   "**Para profundizar:** El citocromo c se une a Apaf-1 y forma el apoptosoma, que activa la procaspasa 9. La caspasa 9 activa luego las caspasas ejecutoras (3, 6, 7)."
   ],
   "why": [
    "El inflamasoma activa caspasa 1 en inflamación.",
@@ -1100,7 +1136,8 @@
    "**Bax y Bak** activan; Bcl-2 inhibe."
   ],
   "exp": [
-   "Bax favorece la liberación de citocromo c."
+   "Bax favorece la liberación de citocromo c.",
+   "**Para profundizar:** Bax, Bak y Bad son proapoptóticas de la familia Bcl-2. Bcl-2 y Bcl-xL son antiapoptóticas. El equilibrio entre ellas decide si hay liberación de citocromo c."
   ],
   "why": [
    "",
@@ -1130,7 +1167,8 @@
    "Apoptosis: **limpia**; necrosis: lesión, **inflamación**."
   ],
   "exp": [
-   "La célula se retrae sin dañar vecinas."
+   "La célula se retrae sin dañar vecinas.",
+   "**Para profundizar:** La apoptosis es muerte programada y ordenada, con formación de cuerpos apoptóticos fagocitados sin inflamación. La necrosis es una muerte accidental con rotura de membrana e inflamación."
   ],
   "why": [
    "La necrosis no es programada.",
@@ -1160,7 +1198,8 @@
    "Glucólisis: **2 ATP, 2 NADH, 2 piruvato** (citosol)."
   ],
   "exp": [
-   "Ocurre en el citosol."
+   "Ocurre en el citosol.",
+   "**Para profundizar:** La glucólisis rinde por glucosa 2 piruvatos, 2 NADH y un neto de 2 ATP (se gastan 2 y se producen 4). Ocurre en el citosol y no requiere oxígeno."
   ],
   "why": [
    "Es el rendimiento de la fosforilación oxidativa, no de la glucólisis.",
@@ -1190,7 +1229,8 @@
    "**Piruvato deshidrogenasa** une glucólisis y Krebs."
   ],
   "exp": [
-   "Libera CO₂ y NADH."
+   "Libera CO₂ y NADH.",
+   "**Para profundizar:** La piruvato deshidrogenasa (complejo con tiamina, lipoato, CoA, FAD y NAD⁺) convierte el piruvato en acetil-CoA, con producción de NADH y CO₂. Es irreversible."
   ],
   "why": [
    "Forma lactato.",
@@ -1220,7 +1260,8 @@
    "Krebs = **matriz mitocondrial**."
   ],
   "exp": [
-   "Allí están sus enzimas."
+   "Allí están sus enzimas.",
+   "**Para profundizar:** El ciclo de Krebs ocurre en la matriz mitocondrial, excepto la succinato deshidrogenasa, que está en la membrana interna (complejo II)."
   ],
   "why": [
    "",
@@ -1250,7 +1291,8 @@
    "Sin transporte no hay **gradiente H⁺** → no hay ATP."
   ],
   "exp": [
-   "La ATP sintasa depende del gradiente."
+   "La ATP sintasa depende del gradiente.",
+   "**Para profundizar:** El cianuro bloquea el complejo IV (citocromo c oxidasa), lo que detiene el flujo de electrones y la bomba de protones. Sin gradiente la ATP sintasa no produce ATP."
   ],
   "why": [
    "Sin gradiente baja, no aumenta.",
@@ -1280,7 +1322,8 @@
    "NADH → **I**; FADH₂ → **II**."
   ],
   "exp": [
-   "Por eso rinde menos ATP."
+   "Por eso rinde menos ATP.",
+   "**Para profundizar:** El FADH₂ cede sus electrones al complejo II (succinato deshidrogenasa), que no bombea protones, por lo que el FADH₂ rinde menos ATP (≈1,5) que el NADH (≈2,5), que entra por el complejo I."
   ],
   "why": [
    "Recibe NADH.",
@@ -1310,7 +1353,8 @@
    "ΔG < 0 = **exergónica**."
   ],
   "exp": [
-   "Libera energía."
+   "Libera energía.",
+   "**Para profundizar:** Una reacción con ΔG negativo libera energía, es exergónica y ocurre de forma espontánea. Si es positivo, es endergónica y requiere aporte de energía. La velocidad depende de la cinética, no del ΔG."
   ],
   "why": [
    "Eso describe una reacción endergónica.",
@@ -1340,7 +1384,8 @@
    "Meiosis I separa **homólogos**; II, cromátides."
   ],
   "exp": [
-   "Es la división reduccional."
+   "Es la división reduccional.",
+   "**Para profundizar:** En la anafase I se separan los cromosomas homólogos (reduccional), y en la anafase II lo hacen las cromátidas hermanas. Por eso la meiosis I reduce el número cromosómico a la mitad."
   ],
   "why": [
    "",
@@ -1370,7 +1415,8 @@
    "Crossing over = **paquinema**."
   ],
   "exp": [
-   "Se intercambian segmentos."
+   "Se intercambian segmentos.",
+   "**Para profundizar:** El entrecruzamiento ocurre en el paquiteno (paquinema) de la profase I, entre cromátidas no hermanas de cromosomas homólogos apareados, con formación de quiasmas visibles en el diploteno."
   ],
   "why": [
    "El leptonema es condensación, antes del sinapsis.",
@@ -1400,7 +1446,8 @@
    "Down = **trisomía 21**, casi siempre por **no disyunción** meiótica."
   ],
   "exp": [
-   "Se debe a no disyunción."
+   "Se debe a no disyunción.",
+   "**Para profundizar:** La trisomía 21 (síndrome de Down) suele deberse a no disyunción meiótica del cromosoma 21, más frecuente en la ovogénesis y con la edad materna avanzada."
   ],
   "why": [
    "La monosomía X es 45,X y no afecta al 21.",
@@ -1430,7 +1477,8 @@
    "Turner = **45,X0**."
   ],
   "exp": [
-   "Monosomía X."
+   "Monosomía X.",
+   "**Para profundizar:** El síndrome de Turner es 45,X0: baja estatura, cuello alado, disgenesia gonadal con infertilidad y cardiopatías (coartación aórtica)."
   ],
   "why": [
    "Es Klinefelter.",
@@ -1460,7 +1508,8 @@
    "Aa × Aa = **3:1**."
   ],
   "exp": [
-   "Segregación de alelos."
+   "Segregación de alelos.",
+   "**Para profundizar:** Aa × Aa da 1 AA : 2 Aa : 1 aa, es decir, 3 dominantes y 1 recesivo en fenotipo (3:1) con dominancia completa. En genotipo la proporción es 1:2:1."
   ],
   "why": [
    "",
@@ -1490,7 +1539,8 @@
    "Fenotipo **intermedio** = incompleta."
   ],
   "exp": [
-   "Ningún alelo domina."
+   "Ningún alelo domina.",
+   "**Para profundizar:** Si el heterocigoto tiene un fenotipo intermedio (rosado) hay dominancia incompleta. Ningún alelo es totalmente dominante, y en la F2 aparece 1:2:1 en fenotipo."
   ],
   "why": [
    "Ambos se expresan.",
@@ -1520,7 +1570,8 @@
    "Grupo AB = **codominancia**."
   ],
   "exp": [
-   "Ambos alelos visibles."
+   "Ambos alelos visibles.",
+   "**Para profundizar:** En el grupo AB ambos alelos (IA e IB) se expresan a la vez: codominancia. El alelo i del grupo O es recesivo."
   ],
   "why": [
    "Sería intermedio.",
@@ -1550,7 +1601,8 @@
    "Aa × Aa → **1/4 aa**."
   ],
   "exp": [
-   "Probabilidad = 25 %."
+   "Probabilidad = 25 %.",
+   "**Para profundizar:** Dos portadores de un alelo recesivo (Aa × Aa) tienen 25 % de probabilidad de tener un hijo afectado (aa), 50 % de portador y 25 % de sano, en cada embarazo."
   ],
   "why": [
    "Sería con un padre afectado.",
@@ -1580,7 +1632,8 @@
    "Competitivo: **↑Km, Vmax igual**; se revierte con más sustrato."
   ],
   "exp": [
-   "El etanol compite con el metanol por el mismo sitio activo, por lo que se necesita más sustrato para alcanzar la mitad de la Vmax: sube la **Km aparente**. Con sustrato en exceso la Vmax se alcanza igual."
+   "El etanol compite con el metanol por el mismo sitio activo, por lo que se necesita más sustrato para alcanzar la mitad de la Vmax: sube la **Km aparente**. Con sustrato en exceso la Vmax se alcanza igual.",
+   "**Para profundizar:** El etanol es un inhibidor competitivo de la alcohol deshidrogenasa, ya que comparte el sustrato con el metanol. Los inhibidores competitivos aumentan la Km aparente y no cambian la Vmax, porque un exceso de sustrato los vence."
   ],
   "why": [
    "",
@@ -1610,7 +1663,8 @@
    "No competitivo: **Vmax ↓, Km igual**; no se revierte con sustrato."
   ],
   "exp": [
-   "El inhibidor se une a un sitio distinto del activo y reduce la cantidad de enzima funcional. El sustrato no lo desplaza, así que la **Vmax baja** y la afinidad por el sustrato (**Km**) no cambia."
+   "El inhibidor se une a un sitio distinto del activo y reduce la cantidad de enzima funcional. El sustrato no lo desplaza, así que la **Vmax baja** y la afinidad por el sustrato (**Km**) no cambia.",
+   "**Para profundizar:** Un inhibidor que se une lejos del sitio activo es no competitivo: reduce la Vmax y deja la Km igual. Aumentar el sustrato no lo supera, porque la enzima funcional disponible disminuye."
   ],
   "why": [
    "Es el patrón competitivo, que sí se revierte con más sustrato.",
@@ -1640,7 +1694,8 @@
    "A [S] = Km, **v = Vmax/2**."
   ],
   "exp": [
-   "Por definición, la Km es la concentración de sustrato a la que la velocidad es la mitad de la Vmax. Como v = 40 µmol/min a [S] = Km, la Vmax es **80 µmol/min**."
+   "Por definición, la Km es la concentración de sustrato a la que la velocidad es la mitad de la Vmax. Como v = 40 µmol/min a [S] = Km, la Vmax es **80 µmol/min**.",
+   "**Para profundizar:** Cuando [S] = Km, la velocidad es la mitad de la Vmax. Si v = 40 con [S] = 5 mM = Km, entonces Vmax = 80 µmol/min."
   ],
   "why": [
    "Confunde la velocidad medida con la Vmax; a [S] = Km la velocidad es la mitad de la Vmax.",
@@ -1670,7 +1725,8 @@
    "Curva sigmoidea = enzima **alostérica** con cooperatividad."
   ],
   "exp": [
-   "La unión del sustrato a una subunidad cambia la afinidad de las demás, lo que da la forma sigmoidea. Es típica de enzimas **alostéricas** como la fosfofructoquinasa-1."
+   "La unión del sustrato a una subunidad cambia la afinidad de las demás, lo que da la forma sigmoidea. Es típica de enzimas **alostéricas** como la fosfofructoquinasa-1.",
+   "**Para profundizar:** Una curva sigmoidea indica cooperatividad entre subunidades (enzima alostérica): la unión del sustrato en una subunidad facilita la unión en las demás. Las enzimas michaelianas tienen curva hiperbólica."
   ],
   "why": [
    "La inhibición competitiva mantiene la curva hiperbólica y solo desplaza la Km.",
@@ -1700,7 +1756,8 @@
    "Tiamina (B1) → **TPP**: piruvato DH y α-cetoglutarato DH."
   ],
   "exp": [
-   "La deficiencia de **tiamina** frecuente en el alcoholismo reduce el pirofosfato de tiamina, coenzima de la piruvato deshidrogenasa. El piruvato se acumula y se convierte en lactato."
+   "La deficiencia de **tiamina** frecuente en el alcoholismo reduce el pirofosfato de tiamina, coenzima de la piruvato deshidrogenasa. El piruvato se acumula y se convierte en lactato.",
+   "**Para profundizar:** El déficit de tiamina (alcoholismo crónico) produce Wernicke con confusión y oftalmoplejía, y acidosis láctica por baja actividad de la piruvato deshidrogenasa. Su cofactor es el pirofosfato de tiamina."
   ],
   "why": [
    "Es coenzima de las transaminasas y no de la piruvato deshidrogenasa.",
@@ -1730,7 +1787,8 @@
    "pH = pKa + log([HCO₃⁻]/[CO₂]); razón 20:1 → **7,4**."
   ],
   "exp": [
-   "Con Henderson-Hasselbalch, pH = 6,1 + log(24/1,2) = 6,1 + log 20 = 6,1 + 1,3 = **7,4**."
+   "Con Henderson-Hasselbalch, pH = 6,1 + log(24/1,2) = 6,1 + log 20 = 6,1 + 1,3 = **7,4**.",
+   "**Para profundizar:** Por Henderson-Hasselbalch pH = 6,1 + log(24/1,2) = 6,1 + log 20 = 6,1 + 1,3 = 7,4. Es el pH arterial normal."
   ],
   "why": [
    "Es el pKa; el pH solo sería igual si el bicarbonato y el CO₂ estuvieran en proporción 1:1.",
@@ -1760,7 +1818,8 @@
    "Desnaturalizar rompe enlaces débiles; el **enlace peptídico** se mantiene."
   ],
   "exp": [
-   "La urea altera las interacciones no covalentes y se pierde la forma tridimensional. Los **enlaces peptídicos** son covalentes y resisten, por lo que la estructura primaria queda intacta."
+   "La urea altera las interacciones no covalentes y se pierde la forma tridimensional. Los **enlaces peptídicos** son covalentes y resisten, por lo que la estructura primaria queda intacta.",
+   "**Para profundizar:** La urea desnaturaliza la proteína al romper enlaces no covalentes (puentes de hidrógeno, hidrofóbicos) y destruye estructuras secundaria, terciaria y cuaternaria, pero deja intactos los enlaces peptídicos, es decir, la estructura primaria."
   ],
   "why": [
    "La urea rompe puentes de hidrógeno e interacciones hidrofóbicas, que mantienen el plegamiento.",
@@ -1790,7 +1849,8 @@
    "Doble enlace **cis** = codo → menos empaquetamiento → **más fluidez**."
   ],
   "exp": [
-   "El doble enlace cis dobla la cadena y separa los fosfolípidos entre sí. Se reducen las fuerzas de van der Waals y la membrana se vuelve más fluida."
+   "El doble enlace cis dobla la cadena y separa los fosfolípidos entre sí. Se reducen las fuerzas de van der Waals y la membrana se vuelve más fluida.",
+   "**Para profundizar:** Los ácidos grasos insaturados cis tienen una torcedura en la cadena que impide empaquetarse de forma compacta, lo que aumenta la fluidez de la membrana. Los saturados y los trans se empaquetan mejor."
   ],
   "why": [
    "",
@@ -1820,7 +1880,8 @@
    "Enfermedad de células I: falta **manosa-6-fosfato** → las hidrolasas salen al plasma."
   ],
   "exp": [
-   "Sin el marcaje con manosa-6-fosfato en el Golgi, las hidrolasas ácidas no llegan al lisosoma y se secretan al plasma. Los lisosomas quedan sin enzimas y acumulan material, lo que forma los **cuerpos de inclusión**."
+   "Sin el marcaje con manosa-6-fosfato en el Golgi, las hidrolasas ácidas no llegan al lisosoma y se secretan al plasma. Los lisosomas quedan sin enzimas y acumulan material, lo que forma los **cuerpos de inclusión**.",
+   "**Para profundizar:** En el Golgi cis las hidrolasas ácidas son marcadas con manosa-6-fosfato para ir a los lisosomas. Su ausencia (enfermedad de células I, déficit de GlcNAc-fosfotransferasa) las deja secretarse al plasma."
   ],
   "why": [
    "Las enzimas lisosomales se sintetizan en el RE rugoso, no en ribosomas libres.",
@@ -1850,7 +1911,8 @@
    "Peroxisoma: **β-oxidación de AG de cadena muy larga**; Zellweger."
   ],
   "exp": [
-   "Los peroxisomas inician la oxidación de los ácidos grasos de cadena muy larga. En el síndrome de **Zellweger** falla la importación de sus proteínas y esos ácidos se acumulan."
+   "Los peroxisomas inician la oxidación de los ácidos grasos de cadena muy larga. En el síndrome de **Zellweger** falla la importación de sus proteínas y esos ácidos se acumulan.",
+   "**Para profundizar:** El peroxisoma oxida ácidos grasos de cadena muy larga. Su falla (síndrome de Zellweger, adrenoleucodistrofia) los acumula y causa hipotonía, hepatomegalia y facies dismórfica."
   ],
   "why": [
    "",
@@ -1880,7 +1942,8 @@
    "Fármacos inducen **RE liso** (citocromo P450)."
   ],
   "exp": [
-   "El RE liso del hepatocito contiene el citocromo P450. La exposición crónica a fenobarbital induce su hipertrofia para acelerar la detoxificación."
+   "El RE liso del hepatocito contiene el citocromo P450. La exposición crónica a fenobarbital induce su hipertrofia para acelerar la detoxificación.",
+   "**Para profundizar:** El fenobarbital induce las enzimas del citocromo P450, localizadas en el retículo endoplásmico liso, que se hipertrofia en los hepatocitos para detoxificar fármacos."
   ],
   "why": [
    "Se asocia a la síntesis de proteínas de secreción, no a la detoxificación de fármacos.",
@@ -1910,7 +1973,8 @@
    "**SRP** → péptido señal → traducción continúa en el **RE rugoso**."
   ],
   "exp": [
-   "La SRP se une al péptido señal y detiene la traducción. Luego lleva el complejo al translocón del RE, donde la proteína entra a la luz mientras se sigue sintetizando."
+   "La SRP se une al péptido señal y detiene la traducción. Luego lleva el complejo al translocón del RE, donde la proteína entra a la luz mientras se sigue sintetizando.",
+   "**Para profundizar:** El péptido señal hidrofóbico es reconocido por la SRP, que detiene la traducción y lleva el ribosoma al receptor del retículo endoplásmico rugoso, donde la proteína se transloca al lumen."
   ],
   "why": [
    "Reconoce señales de localización nuclear, no péptidos señal del RE.",

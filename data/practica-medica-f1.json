@@ -1,1 +1,968 @@
-[{"id": "pmf1-002", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "sub": "S1–7 · Vía óptica y campo visual", "ex": "final", "real": true, "q": "Un adolescente varón de 14 años es evaluado por cefalea de una semana de evolución, frontal, opresiva, sin síntomas ni signos de alarma. No asocia aura, fotofobia ni fonofobia. Al explorar el campo visual usted evidencia lo que aprecia en la imagen. Marque la respuesta correcta:", "o": ["La lesión está ubicada probablemente en el quiasma óptico", "Presenta cefalea de origen tensional con signos de alarma", "Debo evaluar la agudeza visual para descartar hipermetropía", "Debo solicitar una radiografía de cráneo para ampliar estudios", "Presenta un tipo de migraña atípica por la hemianopsia"], "a": 0, "pepa": ["Hemianopsia **bitemporal** (cada ojo pierde su mitad temporal) = lesión del **quiasma óptico**."], "exp": ["En el quiasma se cruzan las fibras **nasales** de cada retina (que ven el campo temporal). Una lesión central (adenoma hipofisario, craneofaringioma, meningioma supraselar) las daña y produce **hemianopsia bitemporal**.", "Un déficit de campo visual es un **signo de alarma** en una cefalea: obliga a descartar lesión ocupante con RM (cortes selares), no a rotularla como cefalea tensional simple.", "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 2"], "why": ["", "La cefalea tensional sí es opresiva, pero un defecto de campo visual la saca de ese diagnóstico: hay que buscar causa estructural.", "La hipermetropía es un error refractivo: no produce pérdida de hemicampos.", "La radiografía de cráneo no estudia bien la silla turca/quiasma; se requiere RM (o TC) cerebral.", "El aura migrañosa es positiva, transitoria y precede al dolor; un defecto de campo fijo bitemporal no es aura."], "ficha": "Defectos del campo visual", "img": "img/pmf1-002.jpg", "exn": "Final 2025-2", "sem": 11}, {"id": "pmf1-005", "sis": "pm", "tema": "Neuroimagen y hemorragias", "sub": "S14 · Hematoma epidural", "ex": "final", "real": true, "q": "Paciente varón de 70 años ingresa a emergencia por traumatismo encefalocraneal, se solicita tomografía cerebral sin contraste. Mencione qué afirmación sería la correcta según la imagen:", "o": ["Hematoma extradural / origen arterial es más frecuente", "Hematoma subdural / origen venoso es más frecuente", "Hematoma epidural / origen venoso es más frecuente", "Hematoma de cuero cabelludo / origen venoso es más frecuente", "Hematoma subdural / origen arterial es más frecuente"], "a": 0, "pepa": ["Lente biconvexa hiperdensa que no cruza suturas = **epidural (extradural)**; sangrado **arterial** (a. meníngea media)."], "exp": ["El hematoma epidural se ve en la TC sin contraste como una **lente biconvexa hiperdensa** limitada por las suturas. Suele deberse a fractura temporal con rotura de la **arteria meníngea media** (sangrado arterial, evolución rápida).", "El subdural, en cambio, es una **semiluna** que cruza suturas y proviene de **venas puente** (origen venoso).", "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 5"], "why": ["", "El origen venoso sí es el del subdural, pero la imagen es biconvexa (epidural), no en semiluna.", "Epidural = extradural, pero su origen más frecuente es arterial, no venoso.", "El hematoma de cuero cabelludo (subgaleal) es extracraneal; la imagen muestra colección intracraneal.", "El subdural es de origen venoso, no arterial, y no corresponde al aspecto de la imagen."], "ficha": "Hematoma epidural vs subdural", "img": "img/pmf1-005.jpg", "exn": "Final 2025-2", "sem": 14}, {"id": "pmf1-017", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "sub": "S11 · Nervio hipogloso (XII)", "ex": "final", "real": true, "q": "Un paciente de 64 años consulta por sensación de cuerpo extraño en la boca de 2 semanas de evolución. Presenta alergia a AINES, hipertensión arterial tratada y dislipemia controladas. Al pedirle que saque la lengua hacia adelante observa lo siguiente y concluye:", "o": ["Presenta lesión del nervio hipogloso izquierdo", "Presenta parálisis facial periférica", "Presenta lesión del nervio glosofaríngeo derecho", "Presenta lesión del nervio hipogloso derecho", "Presenta lesión del nervio glosofaríngeo izquierdo"], "a": 3, "pepa": ["Al protruir, la lengua **se desvía hacia el lado enfermo** (lesión del XII ipsilateral)."], "exp": ["El nervio hipogloso (XII) inerva los músculos de la lengua. En la lesión unilateral, el geniogloso sano empuja la lengua hacia el lado **paralizado**: la lengua se **desvía hacia el lado de la lesión**.", "En la imagen la lengua se desvía hacia el lado derecho del paciente → lesión del XII derecho.", "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 17"], "why": ["El lado izquierdo no coincide con la desviación observada.", "La parálisis facial periférica compromete la mímica, no la protrusión de la lengua.", "El glosofaríngeo (IX) afecta el reflejo nauseoso y la sensibilidad faríngea, no la motilidad lingual.", "", "Mismo error: el IX no explica la desviación de la lengua."], "ficha": "Nervio hipogloso (XII)", "img": "img/pmf1-017.jpg", "exn": "Final 2025-2", "sem": 11}, {"id": "pmf1-049", "sis": "pm", "tema": "Cefaleas y dolor facial", "sub": "S9–15 · Disfunción temporomandibular", "ex": "final", "real": true, "q": "Acude a la consulta una mujer joven que aqueja dolor en ambas zonas temporales y que se irradia delante de ambas orejas. Nota que el dolor se incrementa al agacharse. ¿En qué sospecharía usted?", "o": ["Cefalea tensional crónica", "Disfunción temporomandibular", "Sinusitis frontal bilateral", "Neuralgia del trigémino", "Otitis media bilateral"], "a": 1, "pepa": ["Dolor **temporal y preauricular bilateral** (zona de la ATM) en mujer joven = **disfunción temporomandibular**."], "exp": ["La DTM produce dolor temporal/preauricular, a veces irradiado al oído, que se relaciona con masticación, bruxismo y tensión muscular; puede haber chasquidos y limitación de apertura. La región preauricular es la localización de la articulación temporomandibular.", "El diagnóstico es clínico (palpación de ATM/músculos masticatorios).", "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 9"], "why": ["Tensional crónica: opresiva 'en banda', sin localización preauricular.", "", "La sinusitis frontal empeora al agacharse, pero su dolor es frontal con rinorrea, no temporal-preauricular.", "Neuralgia del trigémino: descargas lancinantes unilaterales con zonas gatillo.", "Otitis media: otalgia con fiebre e hipoacusia, no dolor temporal bilateral crónico."], "ficha": "Cefalea tensional y disfunción temporomandibular", "sem": 2}, {"id": "pmf1-061", "sis": "pm", "tema": "Edemas", "sub": "S9 · Linfedema", "ex": "final", "real": true, "q": "Usted se encuentra evaluando una paciente mujer de 60 años, al examen físico evidencia los siguientes cambios en MMII (observe la imagen). ¿Cuál de los siguientes mecanismos explica la aparición de dicho edema?", "o": ["Aumento de la presión oncótica", "Disminución de la permeabilidad capilar", "Ocurre cuando la presión hidrostática disminuye", "Obstrucción linfática", "Puede ser secundario a hipoxia"], "a": 3, "pepa": ["Edema **unilateral, duro**, de un miembro con piel engrosada = **linfedema** por **obstrucción del drenaje linfático**."], "exp": ["En el linfedema se acumula líquido rico en proteínas en el intersticio por obstrucción o ausencia de vasos linfáticos (primario o secundario a cirugía, radioterapia, filariasis, neoplasia). El miembro se agranda de forma **asimétrica**, con piel engrosada y, en estadios avanzados, **sin fóvea**.", "Signo de Stemmer: imposibilidad de pellizcar la piel del dorso del segundo dedo del pie.", "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 21"], "why": ["Un aumento de la presión oncótica retiene líquido en el vaso: **reduce** el edema.", "Menor permeabilidad capilar tampoco favorece edema.", "Es el **aumento** de la presión hidrostática el que produce edema.", "", "La hipoxia puede aumentar la permeabilidad capilar, pero no explica el edema crónico unilateral linfático."], "ficha": "Lipedema, linfedema y celulitis", "img": "img/pmf1-061.jpg", "sem": 9}, {"id": "pmf1-066", "sis": "pm", "tema": "Neuroimagen y hemorragias", "sub": "S14 · Hematoma epidural", "ex": "final", "real": true, "q": "Revisan el caso de un paciente de 18 años con antecedente de caída de altura de 2 metros, actualmente Glasgow 8 puntos, cuenta con la siguiente tomografía, marque el diagnóstico correcto:", "o": ["Hemorragia subdural izquierda subaguda", "Hemorragia subdural derecha aguda", "Hemorragia epidural izquierda subaguda", "Hemorragia epidural derecha aguda", "Hemorragia subgaleal derecha aguda"], "a": 3, "pepa": ["Lente biconvexa **hiperdensa** (sangre aguda) en el lado derecho del paciente = **epidural derecha aguda**."], "exp": ["La sangre aguda es **hiperdensa**; la subaguda es isodensa. La morfología **biconvexa** que no cruza suturas corresponde a hematoma epidural. En la convención radiológica, el lado **izquierdo de la imagen** corresponde al lado **derecho** del paciente.", "Glasgow 8 y trauma craneal con colección epidural es una urgencia neuroquirúrgica.", "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 26"], "why": ["Subdural en semiluna y lado equivocado; además la imagen es aguda.", "El subdural es cóncavo, en semiluna; aquí la lente es biconvexa.", "Lado equivocado y no es subaguda (es hiperdensa).", "", "Subgaleal: colección extracraneal bajo el cuero cabelludo."], "ficha": "Hematoma epidural vs subdural", "img": "img/pmf1-066.jpg", "sem": 14}, {"id": "pmf1-075", "sis": "pm", "tema": "Dermatología: semiología y lesiones", "sub": "S1–7 · Lesiones elementales primarias", "ex": "final", "real": true, "q": "Un lactante es traído a consulta para evaluación de una lesión cutánea presente desde nacimiento. Al examen físico se observa lo siguiente. ¿Cuál de las siguientes lesiones corresponde a la imagen?", "o": ["Púrpura", "Placa", "Mancha", "Hematoma", "Mácula"], "a": 2, "pepa": ["Cambio de color **plano** de **>1 cm** presente desde el nacimiento (mancha vascular) = **mancha**."], "exp": ["La **mácula** es un cambio de color plano **<1 cm**; si supera 1 cm se llama **mancha**. La lesión facial extensa congénita (mancha vascular tipo nevus flammeus) es una mancha.", "Una mancha no se palpa; si fuese elevada sería placa.", "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 35"], "why": ["Púrpura: sangre extravasada, no blanquea a la presión.", "Placa: elevada.", "", "Hematoma: colección de sangre palpable.", "Mácula: <1 cm; la lesión es mayor."], "ficha": "Lesiones elementales", "img": "img/pmf1-075.jpg", "sem": 1}, {"id": "pmf1-078", "sis": "pm", "tema": "Edemas", "sub": "S9 · Lipedema", "ex": "final", "real": true, "q": "Acude a consulta paciente de 44 años, por presentar lesiones en miembros inferiores. En la siguiente imagen se evidencia:", "o": ["Lipedema", "Linfangitis", "Vasculitis", "Celulitis", "Insuficiencia venosa"], "a": 0, "pepa": ["Aumento **simétrico y bilateral** de grasa en muslos y piernas, que **respeta los pies**, en mujer = **lipedema**."], "exp": ["El lipedema es un trastorno del tejido adiposo que casi solo afecta a mujeres: depósito simétrico de grasa desde caderas hasta tobillos con **respeto de los pies** (signo del manguito), dolor a la palpación y facilidad para hematomas. Deja fóvea leve o ninguna y no mejora con el reposo.", "Se diferencia del linfedema porque este es asimétrico y compromete el dorso del pie.", "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 38"], "why": ["", "Linfangitis: líneas eritematosas ascendentes dolorosas.", "Vasculitis: púrpura palpable, úlceras.", "Celulitis: unilateral, eritema y fiebre.", "Insuficiencia venosa: varices, edema vespertino, pigmentación, úlceras; suele ser asimétrica."], "ficha": "Lipedema, linfedema y celulitis", "img": "img/pmf1-078.jpg", "sem": 9}, {"id": "pmf1-080", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "sub": "S11 · Parálisis facial periférica", "ex": "final", "real": true, "q": "Una paciente de sexo femenino de 66 años de edad presentó súbitamente parálisis facial como puede apreciar en la imagen. Marque la afirmación correcta:", "o": ["El compromiso de la frente orienta a una parálisis facial central", "Generalmente causada por un infarto cerebral", "La presencia de hemiparesia corroboraría que sea periférica", "Están afectadas las fibras que unen la corteza cerebral con el nervio facial", "La presencia de otalgia es ocasional y corroboraría el origen periférico"], "a": 4, "pepa": ["Parálisis facial **periférica**: compromete **frente y hemicara**; puede haber **otalgia** retroauricular. Idiopática (**Bell**) es la causa más frecuente."], "exp": ["En la parálisis periférica (lesión del nervio facial) se afecta toda la hemicara, incluida la **frente**, y el ojo no cierra. Puede acompañarse de **otalgia**, alteración del gusto e hiperacusia.", "La parálisis central respeta la frente (inervación cortical bilateral) y suele acompañarse de hemiparesia contralateral.", "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 40"], "why": ["La afectación de la frente indica lesión **periférica**; la central la respeta.", "El infarto cerebral causa parálisis central; la periférica es idiopática (Bell) en la mayoría.", "La hemiparesia indica lesión central (vía corticoespinal).", "Las fibras corticonucleares (corteza→núcleo facial) corresponden a la parálisis central.", ""], "ficha": "Parálisis facial central vs periférica", "img": "img/pmf1-080.jpg", "sem": 11}, {"ficha": true, "id": "pmf1-f01", "sis": "pm", "tema": "Cefaleas y dolor facial", "titulo": "Neuralgia del trigémino", "alt": ["Tic doloroso"], "que": "Dolor facial paroxístico, **lancinante, 'en descarga eléctrica'**, de segundos de duración, en territorio de V2/V3 (menos V1), desencadenado por estímulos leves (tocar, masticar, hablar). Examen neurológico normal.", "clin": "Zona gatillo; más frecuente >50 años; puede confundirse con dolor dental.\nSi hay déficit sensitivo o <40 años: descartar causa secundaria (esclerosis múltiple, tumor, compresión vascular) con RM.", "rec": "Tratamiento de primera línea: **carbamazepina**."}, {"ficha": true, "id": "pmf1-f02", "sis": "pm", "tema": "Cefaleas y dolor facial", "titulo": "Migraña", "alt": ["Jaqueca"], "que": "Cefalea primaria recurrente, **unilateral, pulsátil**, moderada-severa, de 4–72 h (2–72 h en niños), con náuseas/vómitos, foto y fonofobia; empeora con la actividad física.", "clin": "**Con aura**: síntomas neurológicos focales reversibles (visuales, sensitivos, del lenguaje) de 5–60 min que **preceden** o acompañan el inicio del dolor.\n**Sin aura**: igual dolor, sin síntomas previos.\nPregunta clave del aura: '¿ve luces o siente adormecimientos **antes** del dolor?'", "rec": "Fotofobia y vómitos NO son aura (son acompañantes)."}, {"ficha": true, "id": "pmf1-f03", "sis": "pm", "tema": "Cefaleas y dolor facial", "titulo": "Cefaleas trigémino-autonómicas", "alt": ["Cefalea en racimos"], "que": "Dolor **periorbitario unilateral** muy intenso con signos **autonómicos ipsilaterales** (lagrimeo, ojo rojo, rinorrea, ptosis).", "clin": "Racimos: 15–180 min, hasta 8 veces al día, en series; más en varones; agitación durante la crisis.\nTratamiento agudo: oxígeno al 100% y triptanes.", "rec": "Crisis cortas + lagrimeo/ojo rojo = trigémino-autonómica; horas + aura/náuseas = migraña."}, {"ficha": true, "id": "pmf1-f04", "sis": "pm", "tema": "Cefaleas y dolor facial", "titulo": "Cefalea tensional y disfunción temporomandibular", "que": "**Tensional**: cefalea bilateral, opresiva ('en banda'), leve-moderada, sin náuseas ni agravamiento con el esfuerzo.\n**DTM**: dolor temporal/preauricular relacionado con la masticación y el bruxismo, a veces con chasquidos de la ATM.", "clin": "La DTM duele delante del oído y en sienes; la sinusitis frontal empeora al agacharse y tiene rinorrea.\nLa tensional crónica tiene ≥15 días de cefalea al mes.", "rec": "Preauricular + masticación = ATM.", "sem": 2}, {"ficha": true, "id": "pmf1-f05", "sis": "pm", "tema": "Epilepsia y crisis", "titulo": "Epilepsia: definición y clasificación de las crisis", "que": "Epilepsia (ILAE): **≥2 crisis no provocadas** separadas por >24 h, o 1 crisis con riesgo de recurrencia ≥60%, o un síndrome epiléptico. Crisis provocadas (fiebre, hipoglucemia, alcohol) **no** cuentan.", "clin": "Focal (conciencia conservada o alterada; automatismos, aura) · Generalizada (ausencia, mioclónica, tónico-clónica, atónica) · Focal a tónico-clónica bilateral.\nAusencia: niño, mirada fija, **punta-onda 3 Hz**, etosuximida.\nEMJ: mioclonías al despertar, privación de sueño.\n**Estatus** >5 min: benzodiacepina IV/IM.", "rec": "Estudio de elección: **RM**. Diagnóstico principalmente **clínico**; el EEG apoya.", "sem": 10, "img": ["img/fic-pm-02-12-52.jpg", "img/fic-pm-02-08-42.jpg"], "hy": ["Epilepsia = **≥ 2 crisis no provocadas** separadas por > 24 h; las provocadas (fiebre, hipoglucemia, alcohol) no cuentan.", "**Ausencias**: niño, mirada fija, **punta-onda 3 Hz**, etosuximida · **mioclónica juvenil**: mioclonías al despertar.", "**Estatus** = > 5 min → **benzodiacepina** · estudio de imagen de elección: **RM**."]}, {"ficha": true, "id": "pmf1-f06", "sis": "pm", "tema": "Epilepsia y crisis", "titulo": "Crisis febriles", "que": "Crisis convulsiva asociada a fiebre en niños de **6 meses a 5 años**, sin infección del SNC.", "clin": "**Simple**: generalizada, <15 min, única en 24 h, sin déficit postictal.\n**Compleja**: >15 min, focal o recurrente en 24 h (o déficit postictal).\nNo se requiere EEG ni neuroimagen de rutina en la simple; los antipiréticos no previenen recurrencias.", "rec": "Cualquiera de **>15 min, focal, recurrente** = compleja.", "sem": 10}, {"ficha": true, "id": "pmf1-f07", "sis": "pm", "tema": "Vértigo y cerebelo", "titulo": "Vértigo periférico vs central", "que": "**Periférico** (laberinto/VIII): intenso, náuseas, nistagmo horizontal-torsional **unidireccional**, se **inhibe con la fijación**, puede haber hipoacusia; marcha posible.\n**Central** (tronco/cerebelo): nistagmo vertical o bidireccional, **no se inhibe**, **ataxia severa**, signos neurológicos (disartria, diplopía, debilidad).", "clin": "VPPB: <1 min, posicional (Dix-Hallpike; Epley).\nNeuritis vestibular: días, sin síntomas auditivos.\nMigraña vestibular: minutos-72 h, cefalea, audiometría normal.\nHINTS: impulso cefálico normal = sospechar ACV.", "rec": "No puede caminar solo + sin hipoacusia = pensar **cerebelo**.", "sem": 12, "img": ["img/fic-pm-11-32-481.jpg", "img/fic-pm-11-40-502.jpg"], "hy": ["**Periférico**: nistagmo **unidireccional** que se **inhibe con la fijación**, puede haber hipoacusia, la marcha es posible.", "**Central**: nistagmo vertical o bidireccional, **no se inhibe**, **ataxia severa** y otros signos neurológicos.", "**VPPB**: < 1 min, posicional (**Dix-Hallpike**, Epley) · HINTS con **impulso cefálico normal** = sospecha de ACV."]}, {"ficha": true, "id": "pmf1-f08", "sis": "pm", "tema": "Vértigo y cerebelo", "titulo": "Enfermedad de Ménière", "que": "Hidrops endolinfático: crisis de **vértigo de 20 min a 12 h** + **hipoacusia neurosensorial fluctuante** (baja frecuencia) + **tinnitus** + **plenitud ótica**.", "clin": "La hipoacusia puede hacerse permanente. Tratamiento conservador: **restricción de sal ± diuréticos**; refractarios: intratimpánicos o cirugía.", "rec": "Vértigo + oído (hipoacusia, tinnitus, plenitud) = Ménière; vértigo + cefalea y audiometría normal = migraña vestibular.", "sem": 12, "img": ["img/fic-pm-09-28-107.jpg"], "hy": ["Tétrada: **vértigo** (20 min–12 h) + **hipoacusia neurosensorial fluctuante** de baja frecuencia + **tinnitus** + **plenitud ótica**.", "Causa: **hidrops endolinfático**.", "Tratamiento inicial: **restricción de sal ± diuréticos** · vs migraña vestibular: ahí la audiometría es normal."]}, {"ficha": true, "id": "pmf1-f09", "sis": "pm", "tema": "Vértigo y cerebelo", "titulo": "Síndrome cerebeloso", "que": "Lesión del cerebelo con signos **ipsilaterales**: hemisferios (dismetría, disdiadococinesia, temblor intencional, hipotonía) y vermis (ataxia de tronco y marcha).", "clin": "**Marcha cerebelosa**: base amplia, oscilación del tronco ('ebria').\n**Romberg**: inestable con ojos abiertos y cerrados (no empeora marcadamente al cerrar los ojos); el Romberg positivo típico es sensitivo (empeora sin visión).\nDisdiadococinesia: pronosupinación lenta e irregular.", "rec": "Cerebelo = 'DANISH': Disdiadococinesia, Ataxia, Nistagmo, Intención (temblor), Speech (disartria), Hipotonía.", "sem": 12, "img": ["img/fic-pm-08-04-23.jpg", "img/fic-pm-08-07-39.jpg"], "hy": ["Signos **ipsilaterales** a la lesión.", "Hemisferios: **dismetría, disdiadococinesia, temblor intencional** · vermis: **ataxia de tronco** y marcha.", "Romberg: inestable **con ojos abiertos y cerrados** · el Romberg que empeora al cerrar los ojos es **sensitivo**."]}, {"ficha": true, "id": "pmf1-f11", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Parálisis de Bell y Ramsay Hunt", "que": "**Bell**: parálisis facial periférica idiopática de inicio agudo; máximo déficit en **≤72 h**; diagnóstico de exclusión.\n**Ramsay Hunt**: reactivación del **VVZ** en el ganglio geniculado: otalgia, **vesículas en el CAE/pabellón**, parálisis facial, ± hipoacusia y vértigo.", "clin": "Bell: **corticoides** en ≤72 h + protección ocular.\nRamsay Hunt: antiviral + corticoide; peor pronóstico.\nEvolución progresiva por semanas o sin mejoría en 3–4 meses: buscar tumor.", "rec": "Vesículas en el oído = Ramsay Hunt.", "sem": 11, "img": ["img/fic-pm-06-24-128.jpg", "img/fic-pm-06-22-118.jpg"], "hy": ["**Bell**: periférica, idiopática, máximo déficit en **≤ 72 h** → **corticoides** + protección ocular.", "**Ramsay Hunt**: VVZ en el **ganglio geniculado** → **vesículas en el CAE** + otalgia + parálisis facial.", "Progresiva por semanas o sin mejoría en 3–4 meses → buscar **tumor**."]}, {"ficha": true, "id": "pmf1-f12", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Síndrome de Horner", "que": "Lesión de la vía **simpática** al ojo y la cara: **ptosis leve + miosis + anhidrosis** ipsilaterales (+ enoftalmos aparente).", "clin": "Ptosis con adenopatías cervicales y pérdida de peso: descartar neoplasia (p. ej., tumor de Pancoast).\nNo hay afectación del III ni VI pares.", "rec": "Horner = **miosis** (el III par da midriasis).", "sem": 11, "img": ["img/fic-ner-10-6.jpg"]}, {"ficha": true, "id": "pmf1-f13", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Pares oculomotores (III, IV y VI)", "que": "**III**: elevador del párpado, rectos superior/medial/inferior, oblicuo inferior y constrictor de la pupila.\n**IV**: oblicuo superior.\n**VI**: recto lateral.", "clin": "**III**: ptosis, midriasis, ojo 'abajo y afuera' + diplopía.\n**IV**: diplopía vertical al bajar escaleras; inclina la cabeza al lado sano.\n**VI**: no abduce; ojo desviado **hacia adentro**; diplopía horizontal.", "rec": "'LR6 SO4' y todo lo demás es III.", "sem": 11, "img": ["img/fic-pm-07-09-49.jpg", "img/fic-pm-07-12-60.jpg", "img/fic-pm-07-10-53.jpg"], "hy": ["**LR6 SO4**: recto lateral = VI · oblicuo superior = IV · el resto = III.", "**III**: ptosis + **midriasis** + ojo **abajo y afuera**.", "**IV**: diplopía vertical al **bajar escaleras**, inclina la cabeza al lado sano · **VI**: ojo desviado **hacia adentro**."]}, {"ficha": true, "id": "pmf1-f14", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Nervio hipogloso (XII)", "que": "Nervio motor de los músculos de la lengua.", "clin": "En la lesión unilateral, al sacar la lengua esta **se desvía hacia el lado enfermo** (el geniogloso sano la empuja hacia el lado paralizado). Atrofia y fasciculaciones en lesión crónica.", "rec": "La lengua 'apunta' al lado de la lesión; la úvula (vago) se aleja del lado de la lesión.", "sem": 11, "img": ["img/fic-pm-07-26-110.jpg"]}, {"ficha": true, "id": "pmf1-f15", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Retinopatía diabética", "que": "Microangiopatía de la retina en diabetes.", "clin": "**No proliferativa**: microaneurismas, hemorragias en puntos y manchas, **exudados duros**, **manchas algodonosas**.\n**Proliferativa**: **neovasos** (riesgo de hemorragia vítrea y desprendimiento).\nIndica daño microvascular: buscar nefropatía y neuropatía; control glucémico y derivar a oftalmología.", "rec": "Neovasos = proliferativa. Tratamiento: láser/anti-VEGF.", "sem": 11, "hy": ["**No proliferativa**: microaneurismas, hemorragias, **exudados duros**, **manchas algodonosas**.", "**Proliferativa** = **neovasos** → hemorragia vítrea y desprendimiento de retina.", "Es daño **microvascular**: buscar nefropatía y neuropatía · tratamiento: **láser / anti-VEGF**."]}, {"ficha": true, "id": "pmf1-f16", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Defectos del campo visual", "que": "Localización de lesiones de la vía óptica según el defecto del campo visual.", "clin": "Nervio óptico: pérdida monocular.\n**Quiasma**: hemianopsia **bitemporal** (adenoma hipofisario, craneofaringioma).\nTracto/radiaciones/occipital: hemianopsia homónima contralateral.", "rec": "Un defecto de campo en una cefalea es **signo de alarma** (pedir RM).", "sem": 11, "img": ["img/fic-ner-1-5.jpg", "img/fic-ner-1-2.jpg"]}, {"ficha": true, "id": "pmf1-f17", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Nervio vestibulococlear (VIII)", "que": "Dos ramas: **coclear** (audición) y **vestibular** (equilibrio).", "clin": "**Susurro** (60 cm), diapasón (Rinne, Weber) y audiometría evalúan la audición.\nRomberg, marcha, Dix-Hallpike y HINTS evalúan función vestibular.\nTrago y tirón del pabellón: dolor en otitis externa; mastoides: mastoiditis.", "rec": "Hipoacusia unilateral progresiva + tinnitus → RM (schwannoma).", "sem": 11, "img": ["img/fic-pm-11-35-489.jpg"], "hy": ["Rama **coclear** = audición (susurro, **Rinne, Weber**, audiometría) · rama **vestibular** = equilibrio.", "Vestibular: Romberg, marcha, **Dix-Hallpike** y **HINTS**.", "Hipoacusia **unilateral progresiva + tinnitus** → **RM** (schwannoma vestibular)."]}, {"ficha": true, "id": "pmf1-f18", "sis": "pm", "tema": "Pares craneales, ojo y parálisis facial", "titulo": "Pares craneales: exploración y reflejos", "que": "Reflejos que integran dos pares: **corneal** (aferente V1, eferente VII), **fotomotor** (aferente II, eferente III), **nauseoso** (aferente IX, eferente X).", "clin": "Reflejo corneal ausente en ambos ojos al estimular un lado: falla la aferencia (V) de ese lado.\n**Úvula**: se desvía hacia el lado sano en lesión del vago.\n**XI**: trapecio y ECM; ECM derecho gira la cabeza hacia la izquierda.", "rec": "Si falla la respuesta de un solo lado al estimular los dos: eferente (facial) de ese lado.", "sem": 11, "img": ["img/fic-pm-07-01-9.jpg", "img/fic-pm-07-15-76.jpg", "img/fic-pm-07-05-36.jpg"], "hy": ["**Corneal**: aferente **V1**, eferente **VII** · **fotomotor**: aferente **II**, eferente **III** · **nauseoso**: aferente **IX**, eferente **X**.", "Ningún ojo parpadea al estimular un lado = falla la **aferencia (V)** de ese lado · un solo lado no parpadea = falla el **VII** de ese lado.", "Lesión del **vago**: la úvula se desvía **al lado sano** · ECM derecho gira la cabeza a la **izquierda**."]}, {"ficha": true, "id": "pmf1-f19", "sis": "pm", "tema": "Demencia, delirium y Parkinson", "titulo": "Demencia vs delirium", "que": "**Delirium**: síndrome confusional **agudo, fluctuante**, con **inatención**, desorientación, inversión del ciclo sueño-vigilia; desencadenante médico (infección, fármacos). **Reversible**.\n**Demencia**: deterioro cognitivo **crónico y progresivo** con repercusión funcional.", "clin": "Alzheimer: amnesia reciente, atrofia hipocampal, placas amiloides + ovillos tau.\nLewy: alucinaciones visuales, fluctuación, parkinsonismo, sensibilidad a neurolépticos.\nDFT conductual: **desinhibición y cambios de personalidad**.\nVascular: curso escalonado.\nHidrocefalia normotensiva: marcha magnética + incontinencia + demencia (tratable).\nPseudodemencia: depresión.", "rec": "Delirium: tratar la causa y evitar benzodiacepinas.", "sem": 13, "hy": ["**Delirium**: **agudo, fluctuante**, con **inatención**, desencadenante médico, reversible · **demencia**: crónica y progresiva.", "**Lewy**: alucinaciones visuales + fluctuación + parkinsonismo + sensibilidad a neurolépticos · **DFT**: desinhibición y cambios de personalidad.", "**Hidrocefalia normotensiva** (tratable): marcha magnética + incontinencia + demencia · vascular = curso **escalonado**."]}, {"ficha": true, "id": "pmf1-f20", "sis": "pm", "tema": "Demencia, delirium y Parkinson", "titulo": "Minimental (MMSE)", "que": "Tamizaje cognitivo de **30 puntos**; no diagnostica.", "clin": "Dominios: orientación temporal (5) y espacial (5), registro (3), atención/cálculo (5), evocación (3), lenguaje (8) y praxia constructiva.\nGuía: 24–30 normal; 19–23 leve; 10–18 moderado; ≤9 grave.\nTras un puntaje bajo: laboratorio (B12, TSH), imagen y evaluación completa.", "rec": "La fecha = orientación temporal.", "sem": 13, "hy": ["Tamizaje de **30 puntos**; **no diagnostica**.", "Guía: **24–30** normal · 19–23 leve · 10–18 moderado · **≤ 9** grave.", "Puntaje bajo → pedir **B12, TSH**, imagen y evaluación completa."]}, {"ficha": true, "id": "pmf1-f21", "sis": "pm", "tema": "Demencia, delirium y Parkinson", "titulo": "Enfermedad de Parkinson", "que": "Neurodegeneración dopaminérgica de la sustancia negra.", "clin": "**Bradicinesia** (indispensable) + **temblor de reposo** o **rigidez** (en rueda dentada); inestabilidad postural tardía.\nNo motores: **hiposmia**, trastorno REM (sueños vívidos), estreñimiento, depresión, hipotensión ortostática, demencia.\nTratamiento: **levodopa + carbidopa**; evitar neurolépticos.", "rec": "Pasos cortos con dificultad para iniciar = marcha parkinsoniana.", "sem": 13, "img": ["img/fic-ner-29-19.jpg", "img/fic-pm-08-07-39.jpg"], "hy": ["**Bradicinesia** (indispensable) + **temblor de reposo** o **rigidez en rueda dentada**.", "No motores tempranos: **hiposmia**, trastorno de conducta del **sueño REM**, estreñimiento.", "Tratamiento: **levodopa + carbidopa** · evitar neurolépticos."]}, {"ficha": true, "id": "pmf1-f23", "sis": "pm", "tema": "Conciencia, Glasgow y funciones corticales", "titulo": "Niveles de conciencia", "que": "De menor a mayor compromiso: **letargia → obnubilación → estupor → coma**.", "clin": "Letargia: somnoliento y desorientado, pero despierto.\nObnubilación: despierta con estímulos leves; obedece órdenes simples.\n**Estupor**: se despierta solo con estímulos **intensos/dolorosos**.\nComa: no despierta con ningún estímulo.", "rec": "Delirium no es un nivel de vigilia: es alteración aguda de atención.", "sem": 14, "img": ["img/fic-pm-17-m-i11.jpg", "img/fic-pm-17-m-i12.jpg"], "hy": ["De menor a mayor: **letargia → obnubilación → estupor → coma**.", "**Estupor**: solo despierta con estímulos **intensos o dolorosos** · coma: no despierta con nada.", "El **delirium** no es un nivel de vigilia: es una alteración aguda de la **atención**."]}, {"ficha": true, "id": "pmf1-f25", "sis": "pm", "tema": "Conciencia, Glasgow y funciones corticales", "titulo": "ACV isquémico: territorios", "que": "Oclusión arterial con déficit focal; la TC sin contraste puede ser normal en horas y sirve para **descartar hemorragia**.", "clin": "**ACM izquierda**: hemiplejia faciobraquial derecha, **afasia**, desviación de la mirada hacia la lesión.\n**ACA**: debilidad predominante de la pierna, abulia.\n**ACP**: hemianopsia homónima contralateral.\nLacunar: síndromes puros (motor/sensitivo).\nVentana de trombólisis: hasta 4,5 h.", "rec": "Afasia + hemiplejia contralateral = ACM.", "sem": 14, "img": ["img/fic-pm-33-03-24.jpg", "img/fic-pm-33-05-40.jpg", "img/fic-pm-33-07-50.jpg"], "hy": ["**ACM izquierda**: hemiplejia **faciobraquial derecha** + **afasia** + mirada desviada **hacia la lesión**.", "**ACA**: predomina la **pierna** · **ACP**: **hemianopsia homónima** contralateral.", "TC sin contraste para **descartar hemorragia** (puede ser normal al inicio) · trombólisis hasta **4,5 h**."]}, {"ficha": true, "id": "pmf1-f26", "sis": "pm", "tema": "Neuroimagen y hemorragias", "titulo": "Hematoma epidural vs subdural", "que": "**Epidural**: lente **biconvexa** hiperdensa, **no cruza suturas**; **arterial** (a. meníngea media); fractura temporal; **intervalo lúcido**; urgencia quirúrgica.\n**Subdural**: **semiluna**, **cruza suturas**; **venas puente**; ancianos y alcohólicos; puede ser crónico (hipodenso).", "clin": "Aguda hiperdensa · subaguda isodensa · crónica hipodensa.\nHematoma subgaleal: extracraneal.", "rec": "Epidural = lente + arteria; subdural = luna + vena.", "sem": 7, "img": ["img/fic-pm-33-09-65.jpg", "img/fic-pm-33-11-74.jpg", "img/fic-pm-33-11-76.jpg"]}, {"ficha": true, "id": "pmf1-f27", "sis": "pm", "tema": "Neuroimagen y hemorragias", "titulo": "Hemorragia subaracnoidea", "alt": ["HSA"], "que": "Sangrado en el espacio subaracnoideo, casi siempre por **aneurisma sacular** roto.", "clin": "Cefalea **súbita, 'en trueno'**, vómitos, rigidez de nuca, fotofobia, ± deterioro de conciencia.\nTC sin contraste: **hiperdensidad en cisternas basales y cisura de Silvio**. Si TC normal y sospecha alta: punción lumbar (xantocromía).\nFactores de riesgo: hipertensión y tabaquismo.", "rec": "Peor cefalea de mi vida + meningismo = HSA.", "img": ["img/fic-pm-33-08-58.jpg", "img/fic-pm-33-09-64.jpg"]}, {"ficha": true, "id": "pmf1-f28", "sis": "pm", "tema": "Neuroimagen y hemorragias", "titulo": "Interpretación de la TC cerebral", "que": "Corte axial estándar: **frontal arriba, occipital abajo**; el lado derecho de la imagen corresponde al hemisferio **izquierdo** del paciente (convención radiológica).", "clin": "Densidades: **hueso > sangre aguda > parénquima > LCR (agua) > grasa > aire**.\nHiperdensos: hueso, calcificación, sangre aguda. Hipodensos: LCR, edema, isquemia, grasa.\nEl edema vasogénico es **hipodenso**.\nPara epilepsia el estudio de elección es la **RM**.", "rec": "Sangre aguda = blanca; edema e isquemia = oscuros.", "sem": 7, "img": ["img/fic-pm-21-21-167.jpg", "img/fic-pm-33-08-56.jpg"], "hy": ["La **derecha de la imagen** es el hemisferio **izquierdo** del paciente.", "Densidad: **hueso > sangre aguda > parénquima > LCR > grasa > aire**.", "Sangre aguda = **blanca** · edema e isquemia = **oscuros** · para epilepsia se prefiere **RM**."]}, {"ficha": true, "id": "pmf1-f29", "sis": "pm", "tema": "Meningitis, SHE y signos meníngeos", "titulo": "Signos meníngeos", "que": "Respuestas reflejas a maniobras que indican **irritación meníngea** (meningitis, HSA).", "clin": "**Rigidez de nuca**: resistencia a la flexión pasiva del cuello.\n**Kernig**: extensión de la rodilla con cadera flexionada → dolor/resistencia.\n**Brudzinski**: flexión pasiva del cuello → flexión de rodillas y caderas.\nEn lactantes pueden faltar.\nBabinski, Chaddock, Oppenheim, Hoffman, Schaeffer: signos piramidales.", "rec": "Brudzinski = nuca → rodillas.", "sem": 15, "img": ["img/fic-pm-04-m-i12.jpg", "img/fic-pm-04-m-i13.jpg", "img/fic-pm-04-m-i10.jpg"]}, {"ficha": true, "id": "pmf1-f30", "sis": "pm", "tema": "Meningitis, SHE y signos meníngeos", "titulo": "Síndrome de hipertensión endocraneana", "alt": ["SHE"], "que": "Aumento de la presión intracraneal por masa, edema, hidrocefalia, hemorragia o infección.", "clin": "Cefalea **holocraneana progresiva** (matutina, peor con Valsalva), **vómitos en proyectil**, **papiledema**, alteración del sensorio.\nTardío: **tríada de Cushing** (hipertensión + bradicardia + respiración irregular).\nManejo: cabecera a 30°, osmoterapia; **no** punción lumbar con masa.", "rec": "Papiledema o somnolencia: TC antes de puncionar.", "sem": 15, "hy": ["Cefalea **matutina** que empeora con Valsalva + **vómitos en proyectil** + **papiledema**.", "Tardío: **tríada de Cushing** = hipertensión + **bradicardia** + respiración irregular.", "Con papiledema o somnolencia: **TC antes de puncionar** · cabecera a 30° y osmoterapia."]}, {"ficha": true, "id": "pmf1-f31", "sis": "pm", "tema": "Meningitis, SHE y signos meníngeos", "titulo": "Meningitis: punción lumbar", "que": "Inflamación de las meninges por bacterias (neumococo, meningococo, Haemophilus, **Listeria**), virus (**enterovirus**) u hongos/TB (crónica).", "clin": "**LCR bacteriano**: neutrófilos, glucosa baja, proteínas altas.\n**Viral**: linfocitos, glucosa normal.\n**Criptocócica**: tinta china positiva (VIH).\nTC antes de la punción si hay papiledema, alteración de conciencia, déficit focal o convulsión.\n**Petequias/púrpura** = meningococo: antibiótico inmediato.", "rec": "Listeria: embarazadas, recién nacidos, ancianos, inmunodeprimidos (ampicilina).", "sem": 15, "hy": ["LCR **bacteriano**: neutrófilos, **glucosa baja**, proteínas altas · **viral**: linfocitos, glucosa normal.", "**Petequias o púrpura** = meningococo → antibiótico **inmediato** · tinta china + = criptococo (VIH).", "**Listeria** (embarazadas, neonatos, ancianos, inmunodeprimidos) → agregar **ampicilina**."]}, {"ficha": true, "id": "pmf1-f32", "sis": "pm", "tema": "Edemas", "titulo": "Tipos de edema", "que": "Mecanismos (Starling): ↑ presión hidrostática, ↓ presión oncótica, ↑ permeabilidad capilar, obstrucción linfática.", "clin": "**Cardiaco**: bilateral, declive, fóvea. **Renal/nefrótico**: palpebral matutino, hipoalbuminemia. **Hepático**: hipoalbuminemia + ascitis.\n**Inflamatorio**: localizado, **caliente, rojo, doloroso**; alérgico/angioedema por ↑ permeabilidad (IECA: bradicinina).\n**Venoso**: indoloro, fóvea 2/4, mejora con elevación, pigmentación.\n**Mixedema**: duro, **sin fóvea**, hipotiroidismo.\n**Grados de fóvea**: 1 leve instantánea; 2 hasta 4 mm (~15 s); 3 hasta 6 mm (~1 min); 4 hasta 1 cm (2–5 min).", "rec": "Unilateral + dolor + factores trombóticos = TVP (eco Doppler).", "sem": 9, "img": ["img/fic-pm-35-m-i5.jpg", "img/fic-pm-35-m-i4.jpg", "img/fic-pm-35-m-i27.jpg"], "hy": ["Starling: ↑ presión **hidrostática**, ↓ presión **oncótica**, ↑ **permeabilidad**, obstrucción **linfática**.", "Renal/nefrótico: **palpebral matutino** · cardiaco: bilateral, en declive, con fóvea · **mixedema**: duro, **sin fóvea**.", "Unilateral + dolor + factores trombóticos = **TVP** → eco Doppler · angioedema por IECA = **bradicinina**."]}, {"ficha": true, "id": "pmf1-f33", "sis": "pm", "tema": "Edemas", "titulo": "Lipedema, linfedema y celulitis", "que": "**Lipedema**: lipodistrofia en mujeres, simétrica, **respeta los pies**, dolorosa; fóvea leve o ausente.\n**Linfedema**: obstrucción linfática; edema **duro, sin fóvea**, asimétrico; secundario a cirugía, radioterapia, neoplasia, filariasis; Stemmer positivo.\n**Celulitis**: infección dermo-hipodérmica unilateral con eritema, calor, dolor, bordes mal definidos y fiebre.", "rec": "Pies respetados = lipedema; fiebre y eritema = celulitis; duro y asimétrico = linfedema.", "sem": 9, "img": ["img/fic-pm-35-m-i41.jpg", "img/fic-pm-35-m-i11.jpg", "img/fic-pm-35-m-i23.jpg"]}, {"ficha": true, "id": "pmf1-f35", "sis": "pm", "tema": "Dermatología: semiología y lesiones", "titulo": "Lesiones secundarias", "que": "Escama · Costra · Erosión (solo epidermis, sin cicatriz) · **Úlcera** (pérdida que llega a dermis, deja cicatriz) · Fisura · Escara (necrosis) · Cicatriz · Atrofia · **Liquenificación** (engrosamiento con pliegues acentuados por rascado crónico).", "clin": "Escara en paciente postrado: complicación inmediata = **sobreinfección bacteriana**.\nDermatitis atópica crónica: liquenificación.", "rec": "Erosión cura sin cicatriz; úlcera con cicatriz.", "img": ["img/fic-pm-24-03-6.jpg", "img/fic-pm-24-04-18.jpg", "img/fic-pm-23-m-i87.jpg"]}, {"ficha": true, "id": "pmf1-f36", "sis": "pm", "tema": "Dermatología: enfermedades de la piel", "titulo": "Herpes zóster", "que": "Reactivación del VVZ en ganglios sensitivos: dolor y **vesículas agrupadas en un dermatoma unilateral**.", "clin": "Favorecen: estrés, inmunosupresión, edad.\nComplicaciones: neuralgia posherpética, meningitis, **Ramsay Hunt** (VII), zóster oftálmico.\nAntiviral en ≤72 h.", "rec": "Dolor + vesículas en un lado = zóster.", "sem": 4, "img": ["img/fic-pm-23-m-i150.jpg", "img/fic-teg-18-04-35.jpg"]}, {"ficha": true, "id": "pmf1-f37", "sis": "pm", "tema": "Dermatología: enfermedades de la piel", "titulo": "Psoriasis", "que": "Placas eritematoescamosas de bordes bien delimitados, en codos y rodillas.", "clin": "**Signo de Auspitz**: puntos hemorrágicos al retirar las escamas.\n**Koebner**: lesiones en sitios de trauma.\nPits ungueales (depresiones puntiformes).\nPápula → placa → escama.", "rec": "Auspitz = psoriasis; Nikolsky = pénfigo/SSSS; Homans = TVP.", "sem": 4, "img": ["img/fic-pm-23-m-i33.jpg", "img/fic-pm-23-m-i35.jpg"]}, {"ficha": true, "id": "pmf1-f38", "sis": "pm", "tema": "Dermatología: enfermedades de la piel", "titulo": "Tiña capitis", "que": "Dermatofitosis del cuero cabelludo, frecuente en niños.", "clin": "Placas redondas de alopecia con **descamación** y **pelos rotos a un mismo nivel** (2–3 mm).\nDiagnóstico: KOH y cultivo.\nTratamiento oral: **griseofulvina o terbinafina**.", "rec": "Pelos rotos a distinta altura = tricotilomanía; piel lisa sin escama = areata.", "sem": 4, "img": ["img/fic-teg-21-05-53.jpg"], "hy": ["Niño con placas de alopecia **con descamación** y **pelos rotos a un mismo nivel**.", "Diagnóstico: **KOH y cultivo**.", "Tratamiento **oral** (griseofulvina o terbinafina) · pelos a distinta altura = tricotilomanía · piel lisa = areata."]}, {"ficha": true, "id": "pmf1-f39", "sis": "pm", "tema": "Dermatología: enfermedades de la piel", "titulo": "Síndrome de piel escaldada estafilocócica", "alt": ["SSSS"], "que": "Toxina exfoliativa de *S. aureus* que rompe la desmogleína 1.", "clin": "Niños <5 años: fiebre, eritema doloroso y **ampollas flácidas generalizadas**; **Nikolsky positivo**; sin compromiso de mucosas.\nTratamiento antiestafilocócico.", "rec": "Niño + fiebre + ampollas flácidas + Nikolsky = SSSS.", "sem": 4, "img": ["img/fic-teg-ssss.jpg", "img/fic-teg-ssss2.jpg"], "hy": ["Toxina exfoliativa de *S. aureus* contra la **desmogleína 1**.", "Niño **< 5 años** con fiebre + ampollas flácidas + **Nikolsky +**, **sin mucosas**.", "Tratamiento: **antiestafilocócico** · si hay mucosas y fármaco, piensa en NET."]}, {"ficha": true, "id": "pmf1-f40", "sis": "pm", "tema": "Uñas y cabello", "titulo": "Alteraciones ungueales", "que": "**Uñas de Terry**: blanco 'vidrio esmerilado' con banda distal rosada y sin lúnula (cirrosis, IC, diabetes).\n**Acropaquia**: uña convexa con pérdida del ángulo de Lovibond (patología pulmonar crónica).\n**Coiloniquia**: en cuchara (ferropenia).\n**Leuconiquia**: manchas blancas.\n**Onicólisis**: separación del lecho.\n**Melanoniquia**: banda pigmentada.", "clin": "**Hemorragia subungueal**: mancha oscura tras trauma, avanza con el crecimiento; si no hay trauma, descartar melanoma.\nLíneas de Beau: surcos transversales.", "rec": "Terry = hígado.", "sem": 4, "img": ["img/fic-teg-12-04-181.jpg", "img/fic-teg-12-02-154.jpg"], "hy": ["**Terry** (blanca, sin lúnula, banda distal rosada) = **cirrosis** · **coiloniquia** = ferropenia.", "**Acropaquia** (pérdida del ángulo de Lovibond) = patología **pulmonar** crónica.", "Mancha oscura **sin trauma** que no avanza con el crecimiento → descartar **melanoma**."]}, {"ficha": true, "id": "pmf1-f41", "sis": "pm", "tema": "Uñas y cabello", "titulo": "Alopecias", "que": "**Androgenética**: adelgazamiento frontal/vértice con **línea frontal conservada** en mujeres.\n**Areata**: placas lisas redondas, pelos en 'signo de exclamación'.\n**Tricotilomanía**: pelos rotos a distintas longitudes.\n**Cicatrizal**: destrucción folicular con atrofia o cicatriz.", "clin": "Sin descamación ni placas: androgenética.\nCon descamación y pelos rotos a un mismo nivel: tiña.", "rec": "Línea frontal intacta = androgenética femenina.", "sem": 4, "img": ["img/fic-teg-11-12-60.jpg", "img/fic-teg-11-15-71.jpg"], "hy": ["**Androgenética** femenina: adelgazamiento difuso con la **línea frontal conservada**.", "**Areata**: placas **lisas** con pelos en **signo de exclamación**.", "**Tricotilomanía**: pelos rotos a **distintas** longitudes · tiña: rotos a la **misma** altura y con escama."]}]
+[
+ {
+  "id": "pmf1-002",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "sub": "S1–7 · Vía óptica y campo visual",
+  "ex": "final",
+  "real": true,
+  "q": "Un adolescente varón de 14 años es evaluado por cefalea de una semana de evolución, frontal, opresiva, sin síntomas ni signos de alarma. No asocia aura, fotofobia ni fonofobia. Al explorar el campo visual usted evidencia lo que aprecia en la imagen. Marque la respuesta correcta:",
+  "o": [
+   "La lesión está ubicada probablemente en el quiasma óptico",
+   "Presenta cefalea de origen tensional con signos de alarma",
+   "Debo evaluar la agudeza visual para descartar hipermetropía",
+   "Debo solicitar una radiografía de cráneo para ampliar estudios",
+   "Presenta un tipo de migraña atípica por la hemianopsia"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hemianopsia **bitemporal** (cada ojo pierde su mitad temporal) = lesión del **quiasma óptico**."
+  ],
+  "exp": [
+   "En el quiasma se cruzan las fibras **nasales** de cada retina (que ven el campo temporal). Una lesión central (adenoma hipofisario, craneofaringioma, meningioma supraselar) las daña y produce **hemianopsia bitemporal**.",
+   "Un déficit de campo visual es un **signo de alarma** en una cefalea: obliga a descartar lesión ocupante con RM (cortes selares), no a rotularla como cefalea tensional simple.",
+   "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 2",
+   "**Para profundizar:** Aplica la lógica por niveles: nervio óptico = ceguera de un ojo; quiasma = **hemianopsia bitemporal**; cintilla o radiaciones = hemianopsia homónima contralateral. En el quiasma la causa más común es el adenoma hipofisario (también hay hiperprolactinemia o acromegalia). Pide RM de silla turca y perfil hormonal."
+  ],
+  "why": [
+   "",
+   "La cefalea tensional sí es opresiva, pero un defecto de campo visual la saca de ese diagnóstico: hay que buscar causa estructural.",
+   "La hipermetropía es un error refractivo: no produce pérdida de hemicampos.",
+   "La radiografía de cráneo no estudia bien la silla turca/quiasma; se requiere RM (o TC) cerebral.",
+   "El aura migrañosa es positiva, transitoria y precede al dolor; un defecto de campo fijo bitemporal no es aura."
+  ],
+  "ficha": "Defectos del campo visual",
+  "img": "img/pmf1-002.jpg",
+  "exn": "Final 2025-2",
+  "sem": 11
+ },
+ {
+  "id": "pmf1-005",
+  "sis": "pm",
+  "tema": "Neuroimagen y hemorragias",
+  "sub": "S14 · Hematoma epidural",
+  "ex": "final",
+  "real": true,
+  "q": "Paciente varón de 70 años ingresa a emergencia por traumatismo encefalocraneal, se solicita tomografía cerebral sin contraste. Mencione qué afirmación sería la correcta según la imagen:",
+  "o": [
+   "Hematoma extradural / origen arterial es más frecuente",
+   "Hematoma subdural / origen venoso es más frecuente",
+   "Hematoma epidural / origen venoso es más frecuente",
+   "Hematoma de cuero cabelludo / origen venoso es más frecuente",
+   "Hematoma subdural / origen arterial es más frecuente"
+  ],
+  "a": 0,
+  "pepa": [
+   "Lente biconvexa hiperdensa que no cruza suturas = **epidural (extradural)**; sangrado **arterial** (a. meníngea media)."
+  ],
+  "exp": [
+   "El hematoma epidural se ve en la TC sin contraste como una **lente biconvexa hiperdensa** limitada por las suturas. Suele deberse a fractura temporal con rotura de la **arteria meníngea media** (sangrado arterial, evolución rápida).",
+   "El subdural, en cambio, es una **semiluna** que cruza suturas y proviene de **venas puente** (origen venoso).",
+   "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 5",
+   "**Para profundizar:** En la TC: epidural = **lente biconvexa**, no cruza suturas; subdural = **medialuna** que sí cruza suturas (rotura de venas puente). El epidural tiene el clásico **intervalo lúcido** y requiere cirugía urgente si es voluminoso, con muy buen pronóstico si se opera a tiempo."
+  ],
+  "why": [
+   "",
+   "El origen venoso sí es el del subdural, pero la imagen es biconvexa (epidural), no en semiluna.",
+   "Epidural = extradural, pero su origen más frecuente es arterial, no venoso.",
+   "El hematoma de cuero cabelludo (subgaleal) es extracraneal; la imagen muestra colección intracraneal.",
+   "El subdural es de origen venoso, no arterial, y no corresponde al aspecto de la imagen."
+  ],
+  "ficha": "Hematoma epidural vs subdural",
+  "img": "img/pmf1-005.jpg",
+  "exn": "Final 2025-2",
+  "sem": 14
+ },
+ {
+  "id": "pmf1-017",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "sub": "S11 · Nervio hipogloso (XII)",
+  "ex": "final",
+  "real": true,
+  "q": "Un paciente de 64 años consulta por sensación de cuerpo extraño en la boca de 2 semanas de evolución. Presenta alergia a AINES, hipertensión arterial tratada y dislipemia controladas. Al pedirle que saque la lengua hacia adelante observa lo siguiente y concluye:",
+  "o": [
+   "Presenta lesión del nervio hipogloso izquierdo",
+   "Presenta parálisis facial periférica",
+   "Presenta lesión del nervio glosofaríngeo derecho",
+   "Presenta lesión del nervio hipogloso derecho",
+   "Presenta lesión del nervio glosofaríngeo izquierdo"
+  ],
+  "a": 3,
+  "pepa": [
+   "Al protruir, la lengua **se desvía hacia el lado enfermo** (lesión del XII ipsilateral)."
+  ],
+  "exp": [
+   "El nervio hipogloso (XII) inerva los músculos de la lengua. En la lesión unilateral, el geniogloso sano empuja la lengua hacia el lado **paralizado**: la lengua se **desvía hacia el lado de la lesión**.",
+   "En la imagen la lengua se desvía hacia el lado derecho del paciente → lesión del XII derecho.",
+   "⭐ (vinieron en exámenes reales) — Final 2025-02, preg. 17",
+   "**Para profundizar:** Recuerda: en la lesión del XII la lengua **apunta hacia el lado enfermo** al protruirla, mientras que en la parálisis facial central el paciente apunta hacia el lado sano con la desviación de la comisura. La sensación de cuerpo extraño y la desviación lingual sostenida obligan a descartar una masa o lesión base de cráneo."
+  ],
+  "why": [
+   "El lado izquierdo no coincide con la desviación observada.",
+   "La parálisis facial periférica compromete la mímica, no la protrusión de la lengua.",
+   "El glosofaríngeo (IX) afecta el reflejo nauseoso y la sensibilidad faríngea, no la motilidad lingual.",
+   "",
+   "Mismo error: el IX no explica la desviación de la lengua."
+  ],
+  "ficha": "Nervio hipogloso (XII)",
+  "img": "img/pmf1-017.jpg",
+  "exn": "Final 2025-2",
+  "sem": 11
+ },
+ {
+  "id": "pmf1-049",
+  "sis": "pm",
+  "tema": "Cefaleas y dolor facial",
+  "sub": "S9–15 · Disfunción temporomandibular",
+  "ex": "final",
+  "real": true,
+  "q": "Acude a la consulta una mujer joven que aqueja dolor en ambas zonas temporales y que se irradia delante de ambas orejas. Nota que el dolor se incrementa al agacharse. ¿En qué sospecharía usted?",
+  "o": [
+   "Cefalea tensional crónica",
+   "Disfunción temporomandibular",
+   "Sinusitis frontal bilateral",
+   "Neuralgia del trigémino",
+   "Otitis media bilateral"
+  ],
+  "a": 1,
+  "pepa": [
+   "Dolor **temporal y preauricular bilateral** (zona de la ATM) en mujer joven = **disfunción temporomandibular**."
+  ],
+  "exp": [
+   "La DTM produce dolor temporal/preauricular, a veces irradiado al oído, que se relaciona con masticación, bruxismo y tensión muscular; puede haber chasquidos y limitación de apertura. La región preauricular es la localización de la articulación temporomandibular.",
+   "El diagnóstico es clínico (palpación de ATM/músculos masticatorios).",
+   "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 9",
+   "**Para profundizar:** Examina la ATM: dolor a la palpación, chasquido, apertura mandibular limitada o desviada y bruxismo. El dolor empeora con la masticación y puede irradiar al oído, por lo que se confunde con otalgia. El manejo es conservador: dieta blanda, calor local, AINE, férula de descarga y fisioterapia."
+  ],
+  "why": [
+   "Tensional crónica: opresiva 'en banda', sin localización preauricular.",
+   "",
+   "La sinusitis frontal empeora al agacharse, pero su dolor es frontal con rinorrea, no temporal-preauricular.",
+   "Neuralgia del trigémino: descargas lancinantes unilaterales con zonas gatillo.",
+   "Otitis media: otalgia con fiebre e hipoacusia, no dolor temporal bilateral crónico."
+  ],
+  "ficha": "Cefalea tensional y disfunción temporomandibular",
+  "sem": 2
+ },
+ {
+  "id": "pmf1-061",
+  "sis": "pm",
+  "tema": "Edemas",
+  "sub": "S9 · Linfedema",
+  "ex": "final",
+  "real": true,
+  "q": "Usted se encuentra evaluando una paciente mujer de 60 años, al examen físico evidencia los siguientes cambios en MMII (observe la imagen). ¿Cuál de los siguientes mecanismos explica la aparición de dicho edema?",
+  "o": [
+   "Aumento de la presión oncótica",
+   "Disminución de la permeabilidad capilar",
+   "Ocurre cuando la presión hidrostática disminuye",
+   "Obstrucción linfática",
+   "Puede ser secundario a hipoxia"
+  ],
+  "a": 3,
+  "pepa": [
+   "Edema **unilateral, duro**, de un miembro con piel engrosada = **linfedema** por **obstrucción del drenaje linfático**."
+  ],
+  "exp": [
+   "En el linfedema se acumula líquido rico en proteínas en el intersticio por obstrucción o ausencia de vasos linfáticos (primario o secundario a cirugía, radioterapia, filariasis, neoplasia). El miembro se agranda de forma **asimétrica**, con piel engrosada y, en estadios avanzados, **sin fóvea**.",
+   "Signo de Stemmer: imposibilidad de pellizcar la piel del dorso del segundo dedo del pie.",
+   "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 21",
+   "**Para profundizar:** En el linfedema el edema es **duro, no deja fóvea con el tiempo** y suele comprometer el dorso del pie (signo de Stemmer positivo: no se puede pellizcar la piel del dedo). La causa más frecuente en el mundo es la filariasis y en nuestro medio, el postquirúrgico (cáncer de mama o ginecológico). Se trata con drenaje linfático y compresión."
+  ],
+  "why": [
+   "Un aumento de la presión oncótica retiene líquido en el vaso: **reduce** el edema.",
+   "Menor permeabilidad capilar tampoco favorece edema.",
+   "Es el **aumento** de la presión hidrostática el que produce edema.",
+   "",
+   "La hipoxia puede aumentar la permeabilidad capilar, pero no explica el edema crónico unilateral linfático."
+  ],
+  "ficha": "Lipedema, linfedema y celulitis",
+  "img": "img/pmf1-061.jpg",
+  "sem": 9
+ },
+ {
+  "id": "pmf1-066",
+  "sis": "pm",
+  "tema": "Neuroimagen y hemorragias",
+  "sub": "S14 · Hematoma epidural",
+  "ex": "final",
+  "real": true,
+  "q": "Revisan el caso de un paciente de 18 años con antecedente de caída de altura de 2 metros, actualmente Glasgow 8 puntos, cuenta con la siguiente tomografía, marque el diagnóstico correcto:",
+  "o": [
+   "Hemorragia subdural izquierda subaguda",
+   "Hemorragia subdural derecha aguda",
+   "Hemorragia epidural izquierda subaguda",
+   "Hemorragia epidural derecha aguda",
+   "Hemorragia subgaleal derecha aguda"
+  ],
+  "a": 3,
+  "pepa": [
+   "Lente biconvexa **hiperdensa** (sangre aguda) en el lado derecho del paciente = **epidural derecha aguda**."
+  ],
+  "exp": [
+   "La sangre aguda es **hiperdensa**; la subaguda es isodensa. La morfología **biconvexa** que no cruza suturas corresponde a hematoma epidural. En la convención radiológica, el lado **izquierdo de la imagen** corresponde al lado **derecho** del paciente.",
+   "Glasgow 8 y trauma craneal con colección epidural es una urgencia neuroquirúrgica.",
+   "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 26",
+   "**Para profundizar:** El Glasgow bajo tras caída de altura con la lente biconvexa significa urgencia neuroquirúrgica. En la TC, hiperdenso = sangre aguda (hasta 3 días); isodenso = subaguda; hipodenso = crónico. Recuerda el artefacto de lateralidad: el lado derecho de la imagen es el izquierdo del paciente."
+  ],
+  "why": [
+   "Subdural en semiluna y lado equivocado; además la imagen es aguda.",
+   "El subdural es cóncavo, en semiluna; aquí la lente es biconvexa.",
+   "Lado equivocado y no es subaguda (es hiperdensa).",
+   "",
+   "Subgaleal: colección extracraneal bajo el cuero cabelludo."
+  ],
+  "ficha": "Hematoma epidural vs subdural",
+  "img": "img/pmf1-066.jpg",
+  "sem": 14
+ },
+ {
+  "id": "pmf1-075",
+  "sis": "pm",
+  "tema": "Dermatología: semiología y lesiones",
+  "sub": "S1–7 · Lesiones elementales primarias",
+  "ex": "final",
+  "real": true,
+  "q": "Un lactante es traído a consulta para evaluación de una lesión cutánea presente desde nacimiento. Al examen físico se observa lo siguiente. ¿Cuál de las siguientes lesiones corresponde a la imagen?",
+  "o": [
+   "Púrpura",
+   "Placa",
+   "Mancha",
+   "Hematoma",
+   "Mácula"
+  ],
+  "a": 2,
+  "pepa": [
+   "Cambio de color **plano** de **>1 cm** presente desde el nacimiento (mancha vascular) = **mancha**."
+  ],
+  "exp": [
+   "La **mácula** es un cambio de color plano **<1 cm**; si supera 1 cm se llama **mancha**. La lesión facial extensa congénita (mancha vascular tipo nevus flammeus) es una mancha.",
+   "Una mancha no se palpa; si fuese elevada sería placa.",
+   "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 35",
+   "**Para profundizar:** Las manchas congénitas más típicas: **nevus flammeus** (mancha en vino de Oporto, vascular), mancha café con leche, mancha mongólica (azul-gris en la región lumbosacra) y nevus melanocítico. Una mancha vascular en la rama V1 del trigémino puede asociarse a Sturge-Weber (glaucoma y convulsiones)."
+  ],
+  "why": [
+   "Púrpura: sangre extravasada, no blanquea a la presión.",
+   "Placa: elevada.",
+   "",
+   "Hematoma: colección de sangre palpable.",
+   "Mácula: <1 cm; la lesión es mayor."
+  ],
+  "ficha": "Lesiones elementales",
+  "img": "img/pmf1-075.jpg",
+  "sem": 1
+ },
+ {
+  "id": "pmf1-078",
+  "sis": "pm",
+  "tema": "Edemas",
+  "sub": "S9 · Lipedema",
+  "ex": "final",
+  "real": true,
+  "q": "Acude a consulta paciente de 44 años, por presentar lesiones en miembros inferiores. En la siguiente imagen se evidencia:",
+  "o": [
+   "Lipedema",
+   "Linfangitis",
+   "Vasculitis",
+   "Celulitis",
+   "Insuficiencia venosa"
+  ],
+  "a": 0,
+  "pepa": [
+   "Aumento **simétrico y bilateral** de grasa en muslos y piernas, que **respeta los pies**, en mujer = **lipedema**."
+  ],
+  "exp": [
+   "El lipedema es un trastorno del tejido adiposo que casi solo afecta a mujeres: depósito simétrico de grasa desde caderas hasta tobillos con **respeto de los pies** (signo del manguito), dolor a la palpación y facilidad para hematomas. Deja fóvea leve o ninguna y no mejora con el reposo.",
+   "Se diferencia del linfedema porque este es asimétrico y compromete el dorso del pie.",
+   "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 38",
+   "**Para profundizar:** Diferenciales de edema en miembros inferiores: lipedema = simétrico, doloroso, **respeta los pies**; linfedema = incluye el pie (Stemmer +); insuficiencia venosa = fóvea con cambios cutáneos; obesidad = sin dolor ni equimosis. El lipedema no baja con dieta ni elevación de las piernas y responde a compresión y liposucción especializada."
+  ],
+  "why": [
+   "",
+   "Linfangitis: líneas eritematosas ascendentes dolorosas.",
+   "Vasculitis: púrpura palpable, úlceras.",
+   "Celulitis: unilateral, eritema y fiebre.",
+   "Insuficiencia venosa: varices, edema vespertino, pigmentación, úlceras; suele ser asimétrica."
+  ],
+  "ficha": "Lipedema, linfedema y celulitis",
+  "img": "img/pmf1-078.jpg",
+  "sem": 9
+ },
+ {
+  "id": "pmf1-080",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "sub": "S11 · Parálisis facial periférica",
+  "ex": "final",
+  "real": true,
+  "q": "Una paciente de sexo femenino de 66 años de edad presentó súbitamente parálisis facial como puede apreciar en la imagen. Marque la afirmación correcta:",
+  "o": [
+   "El compromiso de la frente orienta a una parálisis facial central",
+   "Generalmente causada por un infarto cerebral",
+   "La presencia de hemiparesia corroboraría que sea periférica",
+   "Están afectadas las fibras que unen la corteza cerebral con el nervio facial",
+   "La presencia de otalgia es ocasional y corroboraría el origen periférico"
+  ],
+  "a": 4,
+  "pepa": [
+   "Parálisis facial **periférica**: compromete **frente y hemicara**; puede haber **otalgia** retroauricular. Idiopática (**Bell**) es la causa más frecuente."
+  ],
+  "exp": [
+   "En la parálisis periférica (lesión del nervio facial) se afecta toda la hemicara, incluida la **frente**, y el ojo no cierra. Puede acompañarse de **otalgia**, alteración del gusto e hiperacusia.",
+   "La parálisis central respeta la frente (inervación cortical bilateral) y suele acompañarse de hemiparesia contralateral.",
+   "⭐ (vinieron en exámenes reales) — Final 2026-01, preg. 40",
+   "**Para profundizar:** Para distinguir **periférica de central**: en la periférica hay parálisis de toda la hemicara (frente incluida) por lesión de la neurona motora inferior; en la central se respeta la frente porque tiene inervación cortical bilateral. La otalgia retroauricular y el cambio del gusto orientan a la causa periférica."
+  ],
+  "why": [
+   "La afectación de la frente indica lesión **periférica**; la central la respeta.",
+   "El infarto cerebral causa parálisis central; la periférica es idiopática (Bell) en la mayoría.",
+   "La hemiparesia indica lesión central (vía corticoespinal).",
+   "Las fibras corticonucleares (corteza→núcleo facial) corresponden a la parálisis central.",
+   ""
+  ],
+  "ficha": "Parálisis facial central vs periférica",
+  "img": "img/pmf1-080.jpg",
+  "sem": 11
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f01",
+  "sis": "pm",
+  "tema": "Cefaleas y dolor facial",
+  "titulo": "Neuralgia del trigémino",
+  "alt": [
+   "Tic doloroso"
+  ],
+  "que": "Dolor facial paroxístico, **lancinante, 'en descarga eléctrica'**, de segundos de duración, en territorio de V2/V3 (menos V1), desencadenado por estímulos leves (tocar, masticar, hablar). Examen neurológico normal.",
+  "clin": "Zona gatillo; más frecuente >50 años; puede confundirse con dolor dental.\nSi hay déficit sensitivo o <40 años: descartar causa secundaria (esclerosis múltiple, tumor, compresión vascular) con RM.",
+  "rec": "Tratamiento de primera línea: **carbamazepina**."
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f02",
+  "sis": "pm",
+  "tema": "Cefaleas y dolor facial",
+  "titulo": "Migraña",
+  "alt": [
+   "Jaqueca"
+  ],
+  "que": "Cefalea primaria recurrente, **unilateral, pulsátil**, moderada-severa, de 4–72 h (2–72 h en niños), con náuseas/vómitos, foto y fonofobia; empeora con la actividad física.",
+  "clin": "**Con aura**: síntomas neurológicos focales reversibles (visuales, sensitivos, del lenguaje) de 5–60 min que **preceden** o acompañan el inicio del dolor.\n**Sin aura**: igual dolor, sin síntomas previos.\nPregunta clave del aura: '¿ve luces o siente adormecimientos **antes** del dolor?'",
+  "rec": "Fotofobia y vómitos NO son aura (son acompañantes)."
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f03",
+  "sis": "pm",
+  "tema": "Cefaleas y dolor facial",
+  "titulo": "Cefaleas trigémino-autonómicas",
+  "alt": [
+   "Cefalea en racimos"
+  ],
+  "que": "Dolor **periorbitario unilateral** muy intenso con signos **autonómicos ipsilaterales** (lagrimeo, ojo rojo, rinorrea, ptosis).",
+  "clin": "Racimos: 15–180 min, hasta 8 veces al día, en series; más en varones; agitación durante la crisis.\nTratamiento agudo: oxígeno al 100% y triptanes.",
+  "rec": "Crisis cortas + lagrimeo/ojo rojo = trigémino-autonómica; horas + aura/náuseas = migraña."
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f04",
+  "sis": "pm",
+  "tema": "Cefaleas y dolor facial",
+  "titulo": "Cefalea tensional y disfunción temporomandibular",
+  "que": "**Tensional**: cefalea bilateral, opresiva ('en banda'), leve-moderada, sin náuseas ni agravamiento con el esfuerzo.\n**DTM**: dolor temporal/preauricular relacionado con la masticación y el bruxismo, a veces con chasquidos de la ATM.",
+  "clin": "La DTM duele delante del oído y en sienes; la sinusitis frontal empeora al agacharse y tiene rinorrea.\nLa tensional crónica tiene ≥15 días de cefalea al mes.",
+  "rec": "Preauricular + masticación = ATM.",
+  "sem": 2
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f05",
+  "sis": "pm",
+  "tema": "Epilepsia y crisis",
+  "titulo": "Epilepsia: definición y clasificación de las crisis",
+  "que": "Epilepsia (ILAE): **≥2 crisis no provocadas** separadas por >24 h, o 1 crisis con riesgo de recurrencia ≥60%, o un síndrome epiléptico. Crisis provocadas (fiebre, hipoglucemia, alcohol) **no** cuentan.",
+  "clin": "Focal (conciencia conservada o alterada; automatismos, aura) · Generalizada (ausencia, mioclónica, tónico-clónica, atónica) · Focal a tónico-clónica bilateral.\nAusencia: niño, mirada fija, **punta-onda 3 Hz**, etosuximida.\nEMJ: mioclonías al despertar, privación de sueño.\n**Estatus** >5 min: benzodiacepina IV/IM.",
+  "rec": "Estudio de elección: **RM**. Diagnóstico principalmente **clínico**; el EEG apoya.",
+  "sem": 10,
+  "img": [
+   "img/fic-pm-02-12-52.jpg",
+   "img/fic-pm-02-08-42.jpg"
+  ],
+  "hy": [
+   "Epilepsia = **≥ 2 crisis no provocadas** separadas por > 24 h; las provocadas (fiebre, hipoglucemia, alcohol) no cuentan.",
+   "**Ausencias**: niño, mirada fija, **punta-onda 3 Hz**, etosuximida · **mioclónica juvenil**: mioclonías al despertar.",
+   "**Estatus** = > 5 min → **benzodiacepina** · estudio de imagen de elección: **RM**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f06",
+  "sis": "pm",
+  "tema": "Epilepsia y crisis",
+  "titulo": "Crisis febriles",
+  "que": "Crisis convulsiva asociada a fiebre en niños de **6 meses a 5 años**, sin infección del SNC.",
+  "clin": "**Simple**: generalizada, <15 min, única en 24 h, sin déficit postictal.\n**Compleja**: >15 min, focal o recurrente en 24 h (o déficit postictal).\nNo se requiere EEG ni neuroimagen de rutina en la simple; los antipiréticos no previenen recurrencias.",
+  "rec": "Cualquiera de **>15 min, focal, recurrente** = compleja.",
+  "sem": 10
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f07",
+  "sis": "pm",
+  "tema": "Vértigo y cerebelo",
+  "titulo": "Vértigo periférico vs central",
+  "que": "**Periférico** (laberinto/VIII): intenso, náuseas, nistagmo horizontal-torsional **unidireccional**, se **inhibe con la fijación**, puede haber hipoacusia; marcha posible.\n**Central** (tronco/cerebelo): nistagmo vertical o bidireccional, **no se inhibe**, **ataxia severa**, signos neurológicos (disartria, diplopía, debilidad).",
+  "clin": "VPPB: <1 min, posicional (Dix-Hallpike; Epley).\nNeuritis vestibular: días, sin síntomas auditivos.\nMigraña vestibular: minutos-72 h, cefalea, audiometría normal.\nHINTS: impulso cefálico normal = sospechar ACV.",
+  "rec": "No puede caminar solo + sin hipoacusia = pensar **cerebelo**.",
+  "sem": 12,
+  "img": [
+   "img/fic-pm-11-32-481.jpg",
+   "img/fic-pm-11-40-502.jpg"
+  ],
+  "hy": [
+   "**Periférico**: nistagmo **unidireccional** que se **inhibe con la fijación**, puede haber hipoacusia, la marcha es posible.",
+   "**Central**: nistagmo vertical o bidireccional, **no se inhibe**, **ataxia severa** y otros signos neurológicos.",
+   "**VPPB**: < 1 min, posicional (**Dix-Hallpike**, Epley) · HINTS con **impulso cefálico normal** = sospecha de ACV."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f08",
+  "sis": "pm",
+  "tema": "Vértigo y cerebelo",
+  "titulo": "Enfermedad de Ménière",
+  "que": "Hidrops endolinfático: crisis de **vértigo de 20 min a 12 h** + **hipoacusia neurosensorial fluctuante** (baja frecuencia) + **tinnitus** + **plenitud ótica**.",
+  "clin": "La hipoacusia puede hacerse permanente. Tratamiento conservador: **restricción de sal ± diuréticos**; refractarios: intratimpánicos o cirugía.",
+  "rec": "Vértigo + oído (hipoacusia, tinnitus, plenitud) = Ménière; vértigo + cefalea y audiometría normal = migraña vestibular.",
+  "sem": 12,
+  "img": [
+   "img/fic-pm-09-28-107.jpg"
+  ],
+  "hy": [
+   "Tétrada: **vértigo** (20 min–12 h) + **hipoacusia neurosensorial fluctuante** de baja frecuencia + **tinnitus** + **plenitud ótica**.",
+   "Causa: **hidrops endolinfático**.",
+   "Tratamiento inicial: **restricción de sal ± diuréticos** · vs migraña vestibular: ahí la audiometría es normal."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f09",
+  "sis": "pm",
+  "tema": "Vértigo y cerebelo",
+  "titulo": "Síndrome cerebeloso",
+  "que": "Lesión del cerebelo con signos **ipsilaterales**: hemisferios (dismetría, disdiadococinesia, temblor intencional, hipotonía) y vermis (ataxia de tronco y marcha).",
+  "clin": "**Marcha cerebelosa**: base amplia, oscilación del tronco ('ebria').\n**Romberg**: inestable con ojos abiertos y cerrados (no empeora marcadamente al cerrar los ojos); el Romberg positivo típico es sensitivo (empeora sin visión).\nDisdiadococinesia: pronosupinación lenta e irregular.",
+  "rec": "Cerebelo = 'DANISH': Disdiadococinesia, Ataxia, Nistagmo, Intención (temblor), Speech (disartria), Hipotonía.",
+  "sem": 12,
+  "img": [
+   "img/fic-pm-08-04-23.jpg",
+   "img/fic-pm-08-07-39.jpg"
+  ],
+  "hy": [
+   "Signos **ipsilaterales** a la lesión.",
+   "Hemisferios: **dismetría, disdiadococinesia, temblor intencional** · vermis: **ataxia de tronco** y marcha.",
+   "Romberg: inestable **con ojos abiertos y cerrados** · el Romberg que empeora al cerrar los ojos es **sensitivo**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f11",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Parálisis de Bell y Ramsay Hunt",
+  "que": "**Bell**: parálisis facial periférica idiopática de inicio agudo; máximo déficit en **≤72 h**; diagnóstico de exclusión.\n**Ramsay Hunt**: reactivación del **VVZ** en el ganglio geniculado: otalgia, **vesículas en el CAE/pabellón**, parálisis facial, ± hipoacusia y vértigo.",
+  "clin": "Bell: **corticoides** en ≤72 h + protección ocular.\nRamsay Hunt: antiviral + corticoide; peor pronóstico.\nEvolución progresiva por semanas o sin mejoría en 3–4 meses: buscar tumor.",
+  "rec": "Vesículas en el oído = Ramsay Hunt.",
+  "sem": 11,
+  "img": [
+   "img/fic-pm-06-24-128.jpg",
+   "img/fic-pm-06-22-118.jpg"
+  ],
+  "hy": [
+   "**Bell**: periférica, idiopática, máximo déficit en **≤ 72 h** → **corticoides** + protección ocular.",
+   "**Ramsay Hunt**: VVZ en el **ganglio geniculado** → **vesículas en el CAE** + otalgia + parálisis facial.",
+   "Progresiva por semanas o sin mejoría en 3–4 meses → buscar **tumor**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f12",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Síndrome de Horner",
+  "que": "Lesión de la vía **simpática** al ojo y la cara: **ptosis leve + miosis + anhidrosis** ipsilaterales (+ enoftalmos aparente).",
+  "clin": "Ptosis con adenopatías cervicales y pérdida de peso: descartar neoplasia (p. ej., tumor de Pancoast).\nNo hay afectación del III ni VI pares.",
+  "rec": "Horner = **miosis** (el III par da midriasis).",
+  "sem": 11,
+  "img": [
+   "img/fic-ner-10-6.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f13",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Pares oculomotores (III, IV y VI)",
+  "que": "**III**: elevador del párpado, rectos superior/medial/inferior, oblicuo inferior y constrictor de la pupila.\n**IV**: oblicuo superior.\n**VI**: recto lateral.",
+  "clin": "**III**: ptosis, midriasis, ojo 'abajo y afuera' + diplopía.\n**IV**: diplopía vertical al bajar escaleras; inclina la cabeza al lado sano.\n**VI**: no abduce; ojo desviado **hacia adentro**; diplopía horizontal.",
+  "rec": "'LR6 SO4' y todo lo demás es III.",
+  "sem": 11,
+  "img": [
+   "img/fic-pm-07-09-49.jpg",
+   "img/fic-pm-07-12-60.jpg",
+   "img/fic-pm-07-10-53.jpg"
+  ],
+  "hy": [
+   "**LR6 SO4**: recto lateral = VI · oblicuo superior = IV · el resto = III.",
+   "**III**: ptosis + **midriasis** + ojo **abajo y afuera**.",
+   "**IV**: diplopía vertical al **bajar escaleras**, inclina la cabeza al lado sano · **VI**: ojo desviado **hacia adentro**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f14",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Nervio hipogloso (XII)",
+  "que": "Nervio motor de los músculos de la lengua.",
+  "clin": "En la lesión unilateral, al sacar la lengua esta **se desvía hacia el lado enfermo** (el geniogloso sano la empuja hacia el lado paralizado). Atrofia y fasciculaciones en lesión crónica.",
+  "rec": "La lengua 'apunta' al lado de la lesión; la úvula (vago) se aleja del lado de la lesión.",
+  "sem": 11,
+  "img": [
+   "img/fic-pm-07-26-110.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f15",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Retinopatía diabética",
+  "que": "Microangiopatía de la retina en diabetes.",
+  "clin": "**No proliferativa**: microaneurismas, hemorragias en puntos y manchas, **exudados duros**, **manchas algodonosas**.\n**Proliferativa**: **neovasos** (riesgo de hemorragia vítrea y desprendimiento).\nIndica daño microvascular: buscar nefropatía y neuropatía; control glucémico y derivar a oftalmología.",
+  "rec": "Neovasos = proliferativa. Tratamiento: láser/anti-VEGF.",
+  "sem": 11,
+  "hy": [
+   "**No proliferativa**: microaneurismas, hemorragias, **exudados duros**, **manchas algodonosas**.",
+   "**Proliferativa** = **neovasos** → hemorragia vítrea y desprendimiento de retina.",
+   "Es daño **microvascular**: buscar nefropatía y neuropatía · tratamiento: **láser / anti-VEGF**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f16",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Defectos del campo visual",
+  "que": "Localización de lesiones de la vía óptica según el defecto del campo visual.",
+  "clin": "Nervio óptico: pérdida monocular.\n**Quiasma**: hemianopsia **bitemporal** (adenoma hipofisario, craneofaringioma).\nTracto/radiaciones/occipital: hemianopsia homónima contralateral.",
+  "rec": "Un defecto de campo en una cefalea es **signo de alarma** (pedir RM).",
+  "sem": 11,
+  "img": [
+   "img/fic-ner-1-5.jpg",
+   "img/fic-ner-1-2.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f17",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Nervio vestibulococlear (VIII)",
+  "que": "Dos ramas: **coclear** (audición) y **vestibular** (equilibrio).",
+  "clin": "**Susurro** (60 cm), diapasón (Rinne, Weber) y audiometría evalúan la audición.\nRomberg, marcha, Dix-Hallpike y HINTS evalúan función vestibular.\nTrago y tirón del pabellón: dolor en otitis externa; mastoides: mastoiditis.",
+  "rec": "Hipoacusia unilateral progresiva + tinnitus → RM (schwannoma).",
+  "sem": 11,
+  "img": [
+   "img/fic-pm-11-35-489.jpg"
+  ],
+  "hy": [
+   "Rama **coclear** = audición (susurro, **Rinne, Weber**, audiometría) · rama **vestibular** = equilibrio.",
+   "Vestibular: Romberg, marcha, **Dix-Hallpike** y **HINTS**.",
+   "Hipoacusia **unilateral progresiva + tinnitus** → **RM** (schwannoma vestibular)."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f18",
+  "sis": "pm",
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "titulo": "Pares craneales: exploración y reflejos",
+  "que": "Reflejos que integran dos pares: **corneal** (aferente V1, eferente VII), **fotomotor** (aferente II, eferente III), **nauseoso** (aferente IX, eferente X).",
+  "clin": "Reflejo corneal ausente en ambos ojos al estimular un lado: falla la aferencia (V) de ese lado.\n**Úvula**: se desvía hacia el lado sano en lesión del vago.\n**XI**: trapecio y ECM; ECM derecho gira la cabeza hacia la izquierda.",
+  "rec": "Si falla la respuesta de un solo lado al estimular los dos: eferente (facial) de ese lado.",
+  "sem": 11,
+  "img": [
+   "img/fic-pm-07-01-9.jpg",
+   "img/fic-pm-07-15-76.jpg",
+   "img/fic-pm-07-05-36.jpg"
+  ],
+  "hy": [
+   "**Corneal**: aferente **V1**, eferente **VII** · **fotomotor**: aferente **II**, eferente **III** · **nauseoso**: aferente **IX**, eferente **X**.",
+   "Ningún ojo parpadea al estimular un lado = falla la **aferencia (V)** de ese lado · un solo lado no parpadea = falla el **VII** de ese lado.",
+   "Lesión del **vago**: la úvula se desvía **al lado sano** · ECM derecho gira la cabeza a la **izquierda**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f19",
+  "sis": "pm",
+  "tema": "Demencia, delirium y Parkinson",
+  "titulo": "Demencia vs delirium",
+  "que": "**Delirium**: síndrome confusional **agudo, fluctuante**, con **inatención**, desorientación, inversión del ciclo sueño-vigilia; desencadenante médico (infección, fármacos). **Reversible**.\n**Demencia**: deterioro cognitivo **crónico y progresivo** con repercusión funcional.",
+  "clin": "Alzheimer: amnesia reciente, atrofia hipocampal, placas amiloides + ovillos tau.\nLewy: alucinaciones visuales, fluctuación, parkinsonismo, sensibilidad a neurolépticos.\nDFT conductual: **desinhibición y cambios de personalidad**.\nVascular: curso escalonado.\nHidrocefalia normotensiva: marcha magnética + incontinencia + demencia (tratable).\nPseudodemencia: depresión.",
+  "rec": "Delirium: tratar la causa y evitar benzodiacepinas.",
+  "sem": 13,
+  "hy": [
+   "**Delirium**: **agudo, fluctuante**, con **inatención**, desencadenante médico, reversible · **demencia**: crónica y progresiva.",
+   "**Lewy**: alucinaciones visuales + fluctuación + parkinsonismo + sensibilidad a neurolépticos · **DFT**: desinhibición y cambios de personalidad.",
+   "**Hidrocefalia normotensiva** (tratable): marcha magnética + incontinencia + demencia · vascular = curso **escalonado**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f20",
+  "sis": "pm",
+  "tema": "Demencia, delirium y Parkinson",
+  "titulo": "Minimental (MMSE)",
+  "que": "Tamizaje cognitivo de **30 puntos**; no diagnostica.",
+  "clin": "Dominios: orientación temporal (5) y espacial (5), registro (3), atención/cálculo (5), evocación (3), lenguaje (8) y praxia constructiva.\nGuía: 24–30 normal; 19–23 leve; 10–18 moderado; ≤9 grave.\nTras un puntaje bajo: laboratorio (B12, TSH), imagen y evaluación completa.",
+  "rec": "La fecha = orientación temporal.",
+  "sem": 13,
+  "hy": [
+   "Tamizaje de **30 puntos**; **no diagnostica**.",
+   "Guía: **24–30** normal · 19–23 leve · 10–18 moderado · **≤ 9** grave.",
+   "Puntaje bajo → pedir **B12, TSH**, imagen y evaluación completa."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f21",
+  "sis": "pm",
+  "tema": "Demencia, delirium y Parkinson",
+  "titulo": "Enfermedad de Parkinson",
+  "que": "Neurodegeneración dopaminérgica de la sustancia negra.",
+  "clin": "**Bradicinesia** (indispensable) + **temblor de reposo** o **rigidez** (en rueda dentada); inestabilidad postural tardía.\nNo motores: **hiposmia**, trastorno REM (sueños vívidos), estreñimiento, depresión, hipotensión ortostática, demencia.\nTratamiento: **levodopa + carbidopa**; evitar neurolépticos.",
+  "rec": "Pasos cortos con dificultad para iniciar = marcha parkinsoniana.",
+  "sem": 13,
+  "img": [
+   "img/fic-ner-29-19.jpg",
+   "img/fic-pm-08-07-39.jpg"
+  ],
+  "hy": [
+   "**Bradicinesia** (indispensable) + **temblor de reposo** o **rigidez en rueda dentada**.",
+   "No motores tempranos: **hiposmia**, trastorno de conducta del **sueño REM**, estreñimiento.",
+   "Tratamiento: **levodopa + carbidopa** · evitar neurolépticos."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f23",
+  "sis": "pm",
+  "tema": "Conciencia, Glasgow y funciones corticales",
+  "titulo": "Niveles de conciencia",
+  "que": "De menor a mayor compromiso: **letargia → obnubilación → estupor → coma**.",
+  "clin": "Letargia: somnoliento y desorientado, pero despierto.\nObnubilación: despierta con estímulos leves; obedece órdenes simples.\n**Estupor**: se despierta solo con estímulos **intensos/dolorosos**.\nComa: no despierta con ningún estímulo.",
+  "rec": "Delirium no es un nivel de vigilia: es alteración aguda de atención.",
+  "sem": 14,
+  "img": [
+   "img/fic-pm-17-m-i11.jpg",
+   "img/fic-pm-17-m-i12.jpg"
+  ],
+  "hy": [
+   "De menor a mayor: **letargia → obnubilación → estupor → coma**.",
+   "**Estupor**: solo despierta con estímulos **intensos o dolorosos** · coma: no despierta con nada.",
+   "El **delirium** no es un nivel de vigilia: es una alteración aguda de la **atención**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f25",
+  "sis": "pm",
+  "tema": "Conciencia, Glasgow y funciones corticales",
+  "titulo": "ACV isquémico: territorios",
+  "que": "Oclusión arterial con déficit focal; la TC sin contraste puede ser normal en horas y sirve para **descartar hemorragia**.",
+  "clin": "**ACM izquierda**: hemiplejia faciobraquial derecha, **afasia**, desviación de la mirada hacia la lesión.\n**ACA**: debilidad predominante de la pierna, abulia.\n**ACP**: hemianopsia homónima contralateral.\nLacunar: síndromes puros (motor/sensitivo).\nVentana de trombólisis: hasta 4,5 h.",
+  "rec": "Afasia + hemiplejia contralateral = ACM.",
+  "sem": 14,
+  "img": [
+   "img/fic-pm-33-03-24.jpg",
+   "img/fic-pm-33-05-40.jpg",
+   "img/fic-pm-33-07-50.jpg"
+  ],
+  "hy": [
+   "**ACM izquierda**: hemiplejia **faciobraquial derecha** + **afasia** + mirada desviada **hacia la lesión**.",
+   "**ACA**: predomina la **pierna** · **ACP**: **hemianopsia homónima** contralateral.",
+   "TC sin contraste para **descartar hemorragia** (puede ser normal al inicio) · trombólisis hasta **4,5 h**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f26",
+  "sis": "pm",
+  "tema": "Neuroimagen y hemorragias",
+  "titulo": "Hematoma epidural vs subdural",
+  "que": "**Epidural**: lente **biconvexa** hiperdensa, **no cruza suturas**; **arterial** (a. meníngea media); fractura temporal; **intervalo lúcido**; urgencia quirúrgica.\n**Subdural**: **semiluna**, **cruza suturas**; **venas puente**; ancianos y alcohólicos; puede ser crónico (hipodenso).",
+  "clin": "Aguda hiperdensa · subaguda isodensa · crónica hipodensa.\nHematoma subgaleal: extracraneal.",
+  "rec": "Epidural = lente + arteria; subdural = luna + vena.",
+  "sem": 7,
+  "img": [
+   "img/fic-pm-33-09-65.jpg",
+   "img/fic-pm-33-11-74.jpg",
+   "img/fic-pm-33-11-76.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f27",
+  "sis": "pm",
+  "tema": "Neuroimagen y hemorragias",
+  "titulo": "Hemorragia subaracnoidea",
+  "alt": [
+   "HSA"
+  ],
+  "que": "Sangrado en el espacio subaracnoideo, casi siempre por **aneurisma sacular** roto.",
+  "clin": "Cefalea **súbita, 'en trueno'**, vómitos, rigidez de nuca, fotofobia, ± deterioro de conciencia.\nTC sin contraste: **hiperdensidad en cisternas basales y cisura de Silvio**. Si TC normal y sospecha alta: punción lumbar (xantocromía).\nFactores de riesgo: hipertensión y tabaquismo.",
+  "rec": "Peor cefalea de mi vida + meningismo = HSA.",
+  "img": [
+   "img/fic-pm-33-08-58.jpg",
+   "img/fic-pm-33-09-64.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f28",
+  "sis": "pm",
+  "tema": "Neuroimagen y hemorragias",
+  "titulo": "Interpretación de la TC cerebral",
+  "que": "Corte axial estándar: **frontal arriba, occipital abajo**; el lado derecho de la imagen corresponde al hemisferio **izquierdo** del paciente (convención radiológica).",
+  "clin": "Densidades: **hueso > sangre aguda > parénquima > LCR (agua) > grasa > aire**.\nHiperdensos: hueso, calcificación, sangre aguda. Hipodensos: LCR, edema, isquemia, grasa.\nEl edema vasogénico es **hipodenso**.\nPara epilepsia el estudio de elección es la **RM**.",
+  "rec": "Sangre aguda = blanca; edema e isquemia = oscuros.",
+  "sem": 7,
+  "img": [
+   "img/fic-pm-21-21-167.jpg",
+   "img/fic-pm-33-08-56.jpg"
+  ],
+  "hy": [
+   "La **derecha de la imagen** es el hemisferio **izquierdo** del paciente.",
+   "Densidad: **hueso > sangre aguda > parénquima > LCR > grasa > aire**.",
+   "Sangre aguda = **blanca** · edema e isquemia = **oscuros** · para epilepsia se prefiere **RM**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f29",
+  "sis": "pm",
+  "tema": "Meningitis, SHE y signos meníngeos",
+  "titulo": "Signos meníngeos",
+  "que": "Respuestas reflejas a maniobras que indican **irritación meníngea** (meningitis, HSA).",
+  "clin": "**Rigidez de nuca**: resistencia a la flexión pasiva del cuello.\n**Kernig**: extensión de la rodilla con cadera flexionada → dolor/resistencia.\n**Brudzinski**: flexión pasiva del cuello → flexión de rodillas y caderas.\nEn lactantes pueden faltar.\nBabinski, Chaddock, Oppenheim, Hoffman, Schaeffer: signos piramidales.",
+  "rec": "Brudzinski = nuca → rodillas.",
+  "sem": 15,
+  "img": [
+   "img/fic-pm-04-m-i12.jpg",
+   "img/fic-pm-04-m-i13.jpg",
+   "img/fic-pm-04-m-i10.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f30",
+  "sis": "pm",
+  "tema": "Meningitis, SHE y signos meníngeos",
+  "titulo": "Síndrome de hipertensión endocraneana",
+  "alt": [
+   "SHE"
+  ],
+  "que": "Aumento de la presión intracraneal por masa, edema, hidrocefalia, hemorragia o infección.",
+  "clin": "Cefalea **holocraneana progresiva** (matutina, peor con Valsalva), **vómitos en proyectil**, **papiledema**, alteración del sensorio.\nTardío: **tríada de Cushing** (hipertensión + bradicardia + respiración irregular).\nManejo: cabecera a 30°, osmoterapia; **no** punción lumbar con masa.",
+  "rec": "Papiledema o somnolencia: TC antes de puncionar.",
+  "sem": 15,
+  "hy": [
+   "Cefalea **matutina** que empeora con Valsalva + **vómitos en proyectil** + **papiledema**.",
+   "Tardío: **tríada de Cushing** = hipertensión + **bradicardia** + respiración irregular.",
+   "Con papiledema o somnolencia: **TC antes de puncionar** · cabecera a 30° y osmoterapia."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f31",
+  "sis": "pm",
+  "tema": "Meningitis, SHE y signos meníngeos",
+  "titulo": "Meningitis: punción lumbar",
+  "que": "Inflamación de las meninges por bacterias (neumococo, meningococo, Haemophilus, **Listeria**), virus (**enterovirus**) u hongos/TB (crónica).",
+  "clin": "**LCR bacteriano**: neutrófilos, glucosa baja, proteínas altas.\n**Viral**: linfocitos, glucosa normal.\n**Criptocócica**: tinta china positiva (VIH).\nTC antes de la punción si hay papiledema, alteración de conciencia, déficit focal o convulsión.\n**Petequias/púrpura** = meningococo: antibiótico inmediato.",
+  "rec": "Listeria: embarazadas, recién nacidos, ancianos, inmunodeprimidos (ampicilina).",
+  "sem": 15,
+  "hy": [
+   "LCR **bacteriano**: neutrófilos, **glucosa baja**, proteínas altas · **viral**: linfocitos, glucosa normal.",
+   "**Petequias o púrpura** = meningococo → antibiótico **inmediato** · tinta china + = criptococo (VIH).",
+   "**Listeria** (embarazadas, neonatos, ancianos, inmunodeprimidos) → agregar **ampicilina**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f32",
+  "sis": "pm",
+  "tema": "Edemas",
+  "titulo": "Tipos de edema",
+  "que": "Mecanismos (Starling): ↑ presión hidrostática, ↓ presión oncótica, ↑ permeabilidad capilar, obstrucción linfática.",
+  "clin": "**Cardiaco**: bilateral, declive, fóvea. **Renal/nefrótico**: palpebral matutino, hipoalbuminemia. **Hepático**: hipoalbuminemia + ascitis.\n**Inflamatorio**: localizado, **caliente, rojo, doloroso**; alérgico/angioedema por ↑ permeabilidad (IECA: bradicinina).\n**Venoso**: indoloro, fóvea 2/4, mejora con elevación, pigmentación.\n**Mixedema**: duro, **sin fóvea**, hipotiroidismo.\n**Grados de fóvea**: 1 leve instantánea; 2 hasta 4 mm (~15 s); 3 hasta 6 mm (~1 min); 4 hasta 1 cm (2–5 min).",
+  "rec": "Unilateral + dolor + factores trombóticos = TVP (eco Doppler).",
+  "sem": 9,
+  "img": [
+   "img/fic-pm-35-m-i5.jpg",
+   "img/fic-pm-35-m-i4.jpg",
+   "img/fic-pm-35-m-i27.jpg"
+  ],
+  "hy": [
+   "Starling: ↑ presión **hidrostática**, ↓ presión **oncótica**, ↑ **permeabilidad**, obstrucción **linfática**.",
+   "Renal/nefrótico: **palpebral matutino** · cardiaco: bilateral, en declive, con fóvea · **mixedema**: duro, **sin fóvea**.",
+   "Unilateral + dolor + factores trombóticos = **TVP** → eco Doppler · angioedema por IECA = **bradicinina**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f33",
+  "sis": "pm",
+  "tema": "Edemas",
+  "titulo": "Lipedema, linfedema y celulitis",
+  "que": "**Lipedema**: lipodistrofia en mujeres, simétrica, **respeta los pies**, dolorosa; fóvea leve o ausente.\n**Linfedema**: obstrucción linfática; edema **duro, sin fóvea**, asimétrico; secundario a cirugía, radioterapia, neoplasia, filariasis; Stemmer positivo.\n**Celulitis**: infección dermo-hipodérmica unilateral con eritema, calor, dolor, bordes mal definidos y fiebre.",
+  "rec": "Pies respetados = lipedema; fiebre y eritema = celulitis; duro y asimétrico = linfedema.",
+  "sem": 9,
+  "img": [
+   "img/fic-pm-35-m-i41.jpg",
+   "img/fic-pm-35-m-i11.jpg",
+   "img/fic-pm-35-m-i23.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f35",
+  "sis": "pm",
+  "tema": "Dermatología: semiología y lesiones",
+  "titulo": "Lesiones secundarias",
+  "que": "Escama · Costra · Erosión (solo epidermis, sin cicatriz) · **Úlcera** (pérdida que llega a dermis, deja cicatriz) · Fisura · Escara (necrosis) · Cicatriz · Atrofia · **Liquenificación** (engrosamiento con pliegues acentuados por rascado crónico).",
+  "clin": "Escara en paciente postrado: complicación inmediata = **sobreinfección bacteriana**.\nDermatitis atópica crónica: liquenificación.",
+  "rec": "Erosión cura sin cicatriz; úlcera con cicatriz.",
+  "img": [
+   "img/fic-pm-24-03-6.jpg",
+   "img/fic-pm-24-04-18.jpg",
+   "img/fic-pm-23-m-i87.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f36",
+  "sis": "pm",
+  "tema": "Dermatología: enfermedades de la piel",
+  "titulo": "Herpes zóster",
+  "que": "Reactivación del VVZ en ganglios sensitivos: dolor y **vesículas agrupadas en un dermatoma unilateral**.",
+  "clin": "Favorecen: estrés, inmunosupresión, edad.\nComplicaciones: neuralgia posherpética, meningitis, **Ramsay Hunt** (VII), zóster oftálmico.\nAntiviral en ≤72 h.",
+  "rec": "Dolor + vesículas en un lado = zóster.",
+  "sem": 4,
+  "img": [
+   "img/fic-pm-23-m-i150.jpg",
+   "img/fic-teg-18-04-35.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f37",
+  "sis": "pm",
+  "tema": "Dermatología: enfermedades de la piel",
+  "titulo": "Psoriasis",
+  "que": "Placas eritematoescamosas de bordes bien delimitados, en codos y rodillas.",
+  "clin": "**Signo de Auspitz**: puntos hemorrágicos al retirar las escamas.\n**Koebner**: lesiones en sitios de trauma.\nPits ungueales (depresiones puntiformes).\nPápula → placa → escama.",
+  "rec": "Auspitz = psoriasis; Nikolsky = pénfigo/SSSS; Homans = TVP.",
+  "sem": 4,
+  "img": [
+   "img/fic-pm-23-m-i33.jpg",
+   "img/fic-pm-23-m-i35.jpg"
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f38",
+  "sis": "pm",
+  "tema": "Dermatología: enfermedades de la piel",
+  "titulo": "Tiña capitis",
+  "que": "Dermatofitosis del cuero cabelludo, frecuente en niños.",
+  "clin": "Placas redondas de alopecia con **descamación** y **pelos rotos a un mismo nivel** (2–3 mm).\nDiagnóstico: KOH y cultivo.\nTratamiento oral: **griseofulvina o terbinafina**.",
+  "rec": "Pelos rotos a distinta altura = tricotilomanía; piel lisa sin escama = areata.",
+  "sem": 4,
+  "img": [
+   "img/fic-teg-21-05-53.jpg"
+  ],
+  "hy": [
+   "Niño con placas de alopecia **con descamación** y **pelos rotos a un mismo nivel**.",
+   "Diagnóstico: **KOH y cultivo**.",
+   "Tratamiento **oral** (griseofulvina o terbinafina) · pelos a distinta altura = tricotilomanía · piel lisa = areata."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f39",
+  "sis": "pm",
+  "tema": "Dermatología: enfermedades de la piel",
+  "titulo": "Síndrome de piel escaldada estafilocócica",
+  "alt": [
+   "SSSS"
+  ],
+  "que": "Toxina exfoliativa de *S. aureus* que rompe la desmogleína 1.",
+  "clin": "Niños <5 años: fiebre, eritema doloroso y **ampollas flácidas generalizadas**; **Nikolsky positivo**; sin compromiso de mucosas.\nTratamiento antiestafilocócico.",
+  "rec": "Niño + fiebre + ampollas flácidas + Nikolsky = SSSS.",
+  "sem": 4,
+  "img": [
+   "img/fic-teg-ssss.jpg",
+   "img/fic-teg-ssss2.jpg"
+  ],
+  "hy": [
+   "Toxina exfoliativa de *S. aureus* contra la **desmogleína 1**.",
+   "Niño **< 5 años** con fiebre + ampollas flácidas + **Nikolsky +**, **sin mucosas**.",
+   "Tratamiento: **antiestafilocócico** · si hay mucosas y fármaco, piensa en NET."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f40",
+  "sis": "pm",
+  "tema": "Uñas y cabello",
+  "titulo": "Alteraciones ungueales",
+  "que": "**Uñas de Terry**: blanco 'vidrio esmerilado' con banda distal rosada y sin lúnula (cirrosis, IC, diabetes).\n**Acropaquia**: uña convexa con pérdida del ángulo de Lovibond (patología pulmonar crónica).\n**Coiloniquia**: en cuchara (ferropenia).\n**Leuconiquia**: manchas blancas.\n**Onicólisis**: separación del lecho.\n**Melanoniquia**: banda pigmentada.",
+  "clin": "**Hemorragia subungueal**: mancha oscura tras trauma, avanza con el crecimiento; si no hay trauma, descartar melanoma.\nLíneas de Beau: surcos transversales.",
+  "rec": "Terry = hígado.",
+  "sem": 4,
+  "img": [
+   "img/fic-teg-12-04-181.jpg",
+   "img/fic-teg-12-02-154.jpg"
+  ],
+  "hy": [
+   "**Terry** (blanca, sin lúnula, banda distal rosada) = **cirrosis** · **coiloniquia** = ferropenia.",
+   "**Acropaquia** (pérdida del ángulo de Lovibond) = patología **pulmonar** crónica.",
+   "Mancha oscura **sin trauma** que no avanza con el crecimiento → descartar **melanoma**."
+  ]
+ },
+ {
+  "ficha": true,
+  "id": "pmf1-f41",
+  "sis": "pm",
+  "tema": "Uñas y cabello",
+  "titulo": "Alopecias",
+  "que": "**Androgenética**: adelgazamiento frontal/vértice con **línea frontal conservada** en mujeres.\n**Areata**: placas lisas redondas, pelos en 'signo de exclamación'.\n**Tricotilomanía**: pelos rotos a distintas longitudes.\n**Cicatrizal**: destrucción folicular con atrofia o cicatriz.",
+  "clin": "Sin descamación ni placas: androgenética.\nCon descamación y pelos rotos a un mismo nivel: tiña.",
+  "rec": "Línea frontal intacta = androgenética femenina.",
+  "sem": 4,
+  "img": [
+   "img/fic-teg-11-12-60.jpg",
+   "img/fic-teg-11-15-71.jpg"
+  ],
+  "hy": [
+   "**Androgenética** femenina: adelgazamiento difuso con la **línea frontal conservada**.",
+   "**Areata**: placas **lisas** con pelos en **signo de exclamación**.",
+   "**Tricotilomanía**: pelos rotos a **distintas** longitudes · tiña: rotos a la **misma** altura y con escama."
+  ]
+ }
+]

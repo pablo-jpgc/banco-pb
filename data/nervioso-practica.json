@@ -22,7 +22,8 @@
   ],
   "exp": [
    "El tubo neural se cierra como una cremallera desde la región cervical hacia ambos extremos. El último punto craneal es el **neuroporo rostral** (≈ día 25); si no se cierra, el prosencéfalo queda expuesto al líquido amniótico y degenera: **anencefalia**.",
-   "Como el defecto es abierto, la **AFP** pasa al líquido amniótico y a la sangre materna. El factor de riesgo modificable clásico es el **déficit de folato**."
+   "Como el defecto es abierto, la **AFP** pasa al líquido amniótico y a la sangre materna. El factor de riesgo modificable clásico es el **déficit de folato**.",
+   "**Para profundizar:** La anencefalia (ausencia de bóveda craneal) resulta de que el neuroporo rostral no se cierra hacia la semana 4; el neuroporo caudal origina espina bífida. El ácido fólico periconcepcional reduce el riesgo, y la alfafetoproteína elevada apoya el diagnóstico."
   ],
   "why": [
    "El neuroporo caudal se cierra hacia el día 27-28; su falla produce espina bífida/mielomeningocele, no anencefalia.",
@@ -54,7 +55,8 @@
   ],
   "exp": [
    "El neuroepitelio del tubo neural forma todas las neuronas y la macroglía del **SNC**, incluido el **oligodendrocito**. La cresta neural forma casi todo el **SNP**: neuronas de ganglios sensitivos y autonómicos y su glía (Schwann y satélite).",
-   "Trampa frecuente: \"célula que forma mielina\" no implica un mismo origen; Schwann (cresta) y oligodendrocito (tubo neural) tienen orígenes distintos."
+   "Trampa frecuente: \"célula que forma mielina\" no implica un mismo origen; Schwann (cresta) y oligodendrocito (tubo neural) tienen orígenes distintos.",
+   "**Para profundizar:** El ectodermo neural da dos poblaciones: el tubo neural (neuronas, astrocitos, oligodendrocitos, ependimocitos del SNC) y la cresta neural (Schwann, ganglios, melanocitos). El oligodendrocito de la sustancia blanca central viene del tubo neural, y la microglía es la excepción, de origen mesodérmico."
   ],
   "why": [
    "Las neuronas de los ganglios sensitivos (raíz dorsal y craneales) derivan de la cresta neural.",
@@ -86,7 +88,8 @@
   ],
   "exp": [
    "Las 3 vesículas primarias (prosencéfalo, mesencéfalo, rombencéfalo) dan 5 secundarias. El **rombencéfalo** se divide en **metencéfalo**, que forma la **protuberancia y el cerebelo**, y mielencéfalo, que forma el bulbo.",
-   "Por eso protuberancia y cerebelo comparten origen y ambos limitan el cuarto ventrículo."
+   "Por eso protuberancia y cerebelo comparten origen y ambos limitan el cuarto ventrículo.",
+   "**Para profundizar:** El metencéfalo (rombencéfalo) origina la protuberancia y el cerebelo; el mielencéfalo origina el bulbo. Un tumor que une puente y hemisferio cerebeloso compromete derivados del mismo vesículo."
   ],
   "why": [
    "El mielencéfalo forma el bulbo raquídeo, no la protuberancia ni el cerebelo.",
@@ -118,7 +121,8 @@
   ],
   "exp": [
    "La BHE tiene endotelio **continuo no fenestrado** con **uniones estrechas**, pocas vesículas de pinocitosis y transportadores específicos (GLUT1). Ese endotelio es el que bloquea el paso paracelular.",
-   "Los **pies de los astrocitos** cubren casi toda la superficie capilar y envían señales que mantienen las uniones estrechas, por eso son un distractor clásico: son necesarios para inducir la barrera, no son el sello."
+   "Los **pies de los astrocitos** cubren casi toda la superficie capilar y envían señales que mantienen las uniones estrechas, por eso son un distractor clásico: son necesarios para inducir la barrera, no son el sello.",
+   "**Para profundizar:** La BHE depende sobre todo de las uniones estrechas entre células endoteliales capilares, que fuerzan el paso transcelular. Astrocitos (pies perivasculares) y pericitos la inducen y mantienen, pero el sello físico es la unión estrecha."
   ],
   "why": [
    "Los pies astrocitarios inducen y mantienen la barrera, pero no son el sello físico: dejan hendiduras entre sí.",
@@ -150,7 +154,8 @@
   ],
   "exp": [
    "La tetanospasmina entra por la terminal de la motoneurona en la placa motora y sube por **transporte axonal rápido retrógrado** (dineína, sobre microtúbulos) hasta el asta anterior. Allí pasa a las interneuronas inhibidoras y corta la sinaptobrevina, bloqueando la liberación de glicina y GABA.",
-   "Así se explican el **trismo**, la rigidez y los espasmos: se pierde la inhibición de las motoneuronas."
+   "Así se explican el **trismo**, la rigidez y los espasmos: se pierde la inhibición de las motoneuronas.",
+   "**Para profundizar:** La toxina tetánica sube por transporte axonal retrógrado (dineína) hasta la médula e inhibe la liberación de GABA y glicina en las interneuronas inhibidoras, causando espasmos y trismo. Es el mismo mecanismo de entrada de rabia y herpes."
   ],
   "why": [
    "",
@@ -182,7 +187,8 @@
   ],
   "exp": [
    "Los **péptidos** (sustancia P, endorfinas, etc.) requieren síntesis en ribosomas y empaquetamiento en Golgi, que solo existen en el **soma** y las dendritas proximales. Llegan a la terminal en vesículas de núcleo denso por **cinesina**.",
-   "En cambio, la acetilcolina o la noradrenalina se sintetizan localmente en la terminal a partir de precursores y enzimas que sí llegaron por transporte axonal."
+   "En cambio, la acetilcolina o la noradrenalina se sintetizan localmente en la terminal a partir de precursores y enzimas que sí llegaron por transporte axonal.",
+   "**Para profundizar:** Los neuropéptidos se sintetizan en el soma (RER/Golgi) y viajan por transporte anterógrado rápido; no se sintetizan en el terminal. Los neurotransmisores pequeños sí se sintetizan en la terminal axónica."
   ],
   "why": [
    "Es verdadero: la cinesina mueve vesículas y organelas hacia el extremo + del microtúbulo (terminal).",
@@ -214,7 +220,8 @@
   ],
   "exp": [
    "Tras cortar un axón, el soma reacciona con la **reacción axonal o cromatólisis**: se hincha, los grumos de Nissl (RER) se disgregan y el núcleo se desplaza a la periferia. Es un intento de sintetizar las proteínas necesarias para regenerar.",
-   "El segmento **distal** separado del soma sufre **degeneración walleriana**, y las células de Schwann forman **bandas de Büngner** que guían el rebrote."
+   "El segmento **distal** separado del soma sufre **degeneración walleriana**, y las células de Schwann forman **bandas de Büngner** que guían el rebrote.",
+   "**Para profundizar:** Tras axotomía el soma muestra cromatólisis (Nissl disperso, núcleo excéntrico, edema) y el segmento distal sufre degeneración walleriana. Es el cuadro de respuesta reparativa que prepara la regeneración."
   ],
   "why": [
    "",
@@ -246,7 +253,8 @@
   ],
   "exp": [
    "Los **cuerpos de Nissl** son acúmulos de **retículo endoplasmático rugoso** y polirribosomas; el ARN ribosomal los hace basófilos con colorantes básicos (violeta de cresilo, azul de toluidina).",
-   "Su ausencia en el **cono axónico** y el axón explica por qué las proteínas axonales dependen del transporte desde el soma."
+   "Su ausencia en el **cono axónico** y el axón explica por qué las proteínas axonales dependen del transporte desde el soma.",
+   "**Para profundizar:** Los gránulos basófilos de Nissl son retículo endoplasmático rugoso y ribosomas libres, sitio de síntesis proteica de la neurona. Se ven en el soma y dendritas proximales, pero no en el cono axónico."
   ],
   "why": [
    "Los neurofilamentos se tiñen con impregnación argéntica, no con colorantes básicos.",
@@ -278,7 +286,8 @@
   ],
   "exp": [
    "La neurona sensitiva primaria tiene un único tallo que se divide en **T**: una rama periférica hacia el receptor y una central hacia la médula. El impulso salta del ramo periférico al central sin pasar por el soma.",
-   "Por eso se llama **seudounipolar**: en el embrión es bipolar y sus dos prolongaciones se fusionan."
+   "Por eso se llama **seudounipolar**: en el embrión es bipolar y sus dos prolongaciones se fusionan.",
+   "**Para profundizar:** Las neuronas del ganglio de la raíz dorsal son seudounipolares: un único tallo que se bifurca en rama periférica y central. Son neuronas sensitivas primarias con soma fuera del SNC."
   ],
   "why": [
    "Las multipolares predominan en el SNC (motoneuronas, piramidales) y en los ganglios autonómicos.",
@@ -310,7 +319,8 @@
   ],
   "exp": [
    "Las neuronas **bipolares** tienen dos prolongaciones en polos opuestos. Son típicas de vías sensoriales especiales: la **retina** (entre fotorreceptores y ganglionares), el epitelio olfatorio y los ganglios espiral y vestibular.",
-   "Las demás opciones son ejemplos de neuronas **multipolares**, el tipo más común."
+   "Las demás opciones son ejemplos de neuronas **multipolares**, el tipo más común.",
+   "**Para profundizar:** Las neuronas bipolares aparecen en retina (capa nuclear interna), epitelio olfatorio y ganglios coclear y vestibular, es decir, en vías sensoriales especiales."
   ],
   "why": [
    "",
@@ -342,7 +352,8 @@
   ],
   "exp": [
    "La **microglía** deriva de precursores mieloides del saco vitelino, expresa CD4 y correceptores, y por eso es infectada por el **VIH**. Al fusionarse forma **células gigantes multinucleadas**, sello de la encefalitis por VIH y base de la demencia asociada.",
-   "Es la única glía del SNC que no viene del ectodermo."
+   "Es la única glía del SNC que no viene del ectodermo.",
+   "**Para profundizar:** La microglía deriva del mesodermo (monocitos/macrófagos) y es el macrófago residente del SNC; el VIH infecta microglía y macrófagos, causando el complejo demencia asociado a VIH, con células gigantes multinucleadas."
   ],
   "why": [
    "Los astrocitos pueden infectarse de forma restringida, pero no forman las células gigantes ni son el principal reservorio.",
@@ -374,7 +385,8 @@
   ],
   "exp": [
    "El astrocito contiene filamentos intermedios de **GFAP**. Ante una lesión se hipertrofia y prolifera (**gliosis reactiva**), formando la cicatriz que delimita la cavidad del infarto antiguo.",
-   "Esa cicatriz glial, junto con moléculas inhibitorias, contribuye a que los axones centrales no regeneren."
+   "Esa cicatriz glial, junto con moléculas inhibitorias, contribuye a que los axones centrales no regeneren.",
+   "**Para profundizar:** Tras un infarto, el astrocito reactivo forma la cicatriz glial (gliosis) en el borde de la lesión, mientras la microglía fagocita los restos necróticos. La gliosis es la 'cicatriz' del SNC, que no tiene fibroblastos."
   ],
   "why": [
    "",
@@ -406,7 +418,8 @@
   ],
   "exp": [
    "Las **células ependimarias** son glía epitelial cúbica o cilíndrica con cilios y microvellosidades. Tapizan todo el sistema ventricular y el conducto ependimario.",
-   "En los plexos coroideos se modifican: se unen por **uniones estrechas** y secretan LCR."
+   "En los plexos coroideos se modifican: se unen por **uniones estrechas** y secretan LCR.",
+   "**Para profundizar:** El epéndimo (célula ependimaria) es un epitelio cúbico ciliado que tapiza ventrículos y conducto central, y los cilios ayudan a movilizar el LCR. En el plexo coroideo está modificado para producir LCR."
   ],
   "why": [
    "El astrocito protoplasmático está en la sustancia gris y forma pies perivasculares, no un epitelio ventricular.",
@@ -438,7 +451,8 @@
   ],
   "exp": [
    "El síndrome de **Guillain-Barré** es una polirradiculoneuropatía inflamatoria aguda, por mimetismo molecular. El ataque inmune se dirige a la **mielina de Schwann**, por eso cae la velocidad de conducción y se pierden los reflejos.",
-   "La trampa es elegir oligodendrocito: el patrón (arreflexia, flacidez, VCN baja) es de neurona motora inferior y nervio periférico."
+   "La trampa es elegir oligodendrocito: el patrón (arreflexia, flacidez, VCN baja) es de neurona motora inferior y nervio periférico.",
+   "**Para profundizar:** El síndrome de Guillain-Barré es una polineuropatía desmielinizante autoinmune tras infección (Campylobacter), y daña la mielina periférica, formada por células de Schwann. Debilidad ascendente simétrica con arreflexia."
   ],
   "why": [
    "",
@@ -470,7 +484,8 @@
   ],
   "exp": [
    "El **oligodendrocito** extiende hasta decenas de prolongaciones, cada una enrollada en un internodo de un axón distinto. La **célula de Schwann** forma la mielina de un solo internodo y su núcleo queda en la superficie de esa vaina.",
-   "Las fibras amielínicas periféricas sí comparten una misma célula de Schwann (haz de Remak), pero sin mielina."
+   "Las fibras amielínicas periféricas sí comparten una misma célula de Schwann (haz de Remak), pero sin mielina.",
+   "**Para profundizar:** En el SNC un oligodendrocito mieliniza segmentos de varios axones (hasta ~50), mientras que cada Schwann mieliniza solo un segmento de un axón. Por eso una lesión de un oligodendrocito afecta más axones."
   ],
   "why": [
    "Es al revés: cada Schwann mieliniza un solo internodo de un solo axón (aunque puede envolver varios axones amielínicos).",
@@ -502,7 +517,8 @@
   ],
   "exp": [
    "En el nervio periférico, las **células de Schwann** del muñón distal proliferan, forman **bandas de Büngner** y secretan factores neurotróficos; los macrófagos limpian rápido la mielina. El axón rebrota a ~1 mm/día.",
-   "En el SNC, la **gliosis** y las moléculas inhibidoras de la mielina central (Nogo-A, MAG, OMgp) frenan el crecimiento axonal, y la microglía limpia lentamente los restos."
+   "En el SNC, la **gliosis** y las moléculas inhibidoras de la mielina central (Nogo-A, MAG, OMgp) frenan el crecimiento axonal, y la microglía limpia lentamente los restos.",
+   "**Para profundizar:** En el SNP las células de Schwann guían el rebrote axonal (tubos de Büngner), mientras que en el SNC hay cicatriz glial e inhibidores (Nogo, de la mielina) que impiden regenerar. Por eso el nervio periférico se recupera mejor."
   ],
   "why": [
    "Las neuronas son posmitóticas; la recuperación periférica se debe a rebrote axonal, no a división neuronal.",
@@ -534,7 +550,8 @@
   ],
   "exp": [
    "El **perineuro** está formado por capas de células epitelioides unidas por **uniones estrechas**, que aíslan el ambiente endoneural: es la **barrera hematonerviosa**.",
-   "El epineuro aporta resistencia mecánica y contiene los vasos nutricios; el endoneuro es conectivo laxo alrededor de cada axón."
+   "El epineuro aporta resistencia mecánica y contiene los vasos nutricios; el endoneuro es conectivo laxo alrededor de cada axón.",
+   "**Para profundizar:** El perineuro rodea cada fascículo y forma la barrera hematonerviosa por sus uniones estrechas. El endoneuro rodea cada fibra y el epineuro envuelve el nervio completo."
   ],
   "why": [
    "El epineuro es la capa externa, laxa, que envuelve todo el nervio y une los fascículos; no es barrera.",
@@ -566,7 +583,8 @@
   ],
   "exp": [
    "En la médula la **sustancia gris** forma una **H** central con astas posteriores (sensitivas), anteriores (motoras) y, en T1-L2, laterales (simpáticas). La **sustancia blanca** la rodea en tres cordones a cada lado: anterior, lateral y posterior.",
-   "En el encéfalo, la corteza gris es externa y la sustancia blanca interna, con núcleos grises incluidos."
+   "En el encéfalo, la corteza gris es externa y la sustancia blanca interna, con núcleos grises incluidos.",
+   "**Para profundizar:** En la médula la sustancia gris forma una H o mariposa central y la blanca (tractos) es periférica. En el encéfalo es al revés en gran parte: corteza gris externa y blanca interna."
   ],
   "why": [
    "Esa disposición (corteza gris externa) es la del cerebro y el cerebelo, no la de la médula.",
@@ -598,7 +616,8 @@
   ],
   "exp": [
    "El nervio óptico deriva de una evaginación del **diencéfalo** (copa óptica). Sus axones están mielinizados por **oligodendrocitos** y está rodeado de duramadre, aracnoides y piamadre. Por eso enferma en la **esclerosis múltiple** y en la neuromielitis óptica.",
-   "La neuritis óptica es una forma de presentación muy frecuente de la EM."
+   "La neuritis óptica es una forma de presentación muy frecuente de la EM.",
+   "**Para profundizar:** El nervio óptico es en realidad una prolongación del diencéfalo, y está mielinizado por oligodendrocitos con meninges. Por eso se afecta en esclerosis múltiple (neuritis óptica) y no en enfermedades del SNP."
   ],
   "why": [
    "",
@@ -630,7 +649,8 @@
   ],
   "exp": [
    "La motoneurona alfa sale del SNC y llega sin relevo al músculo esquelético, liberando ACh sobre receptores nicotínicos musculares. En el sistema autónomo, una neurona **preganglionar** central hace sinapsis en un **ganglio** con una neurona **posganglionar** que llega al efector visceral.",
-   "Esta organización es la base del sistema nervioso autónomo que se verá en semanas posteriores."
+   "Esta organización es la base del sistema nervioso autónomo que se verá en semanas posteriores.",
+   "**Para profundizar:** La vía eferente autonómica usa dos neuronas (pre y posganglionar) con un ganglio intermedio; la somática usa una sola motoneurona desde el SNC hasta el músculo estriado."
   ],
   "why": [
    "",
@@ -662,7 +682,8 @@
   ],
   "exp": [
    "La proteína **tau** se une a los microtúbulos y los estabiliza. Al hiperfosforilarse se desprende, se agrega en filamentos helicoidales pareados y forma los **ovillos neurofibrilares**, que alteran el transporte axonal.",
-   "En la enfermedad de Alzheimer coexisten con las placas de beta-amiloide; la carga de ovillos se correlaciona mejor con el deterioro cognitivo."
+   "En la enfermedad de Alzheimer coexisten con las placas de beta-amiloide; la carga de ovillos se correlaciona mejor con el deterioro cognitivo.",
+   "**Para profundizar:** En Alzheimer hay placas de beta-amiloide extracelulares y ovillos neurofibrilares intracelulares de tau hiperfosforilada, proteína asociada a microtúbulos. Afecta primero hipocampo y corteza entorrinal."
   ],
   "why": [
    "El beta-amiloide forma las placas seniles, que son extracelulares, no ovillos intraneuronales.",
@@ -694,7 +715,8 @@
   ],
   "exp": [
    "En la médula y el tronco encefálico el eje es casi vertical, así que dorsal equivale a posterior. A nivel de la unión mesodiencefálica el neuroeje se dobla unos 80-110°: en el cerebro, **dorsal pasa a ser superior** y ventral, inferior.",
-   "Es un concepto base para leer cortes y vías."
+   "Es un concepto base para leer cortes y vías.",
+   "**Para profundizar:** El prosencéfalo se flexiona con el eje de Forel respecto del tronco, de modo que el eje cerebral apunta hacia arriba y adelante (bóveda craneal), a diferencia de los vertebrados no bípedos donde son colineales."
   ],
   "why": [
    "Posterior en el cerebro corresponde a caudal en el eje de Forel, no a dorsal.",
@@ -726,7 +748,8 @@
   ],
   "exp": [
    "El virus JC permanece latente y se reactiva en inmunosupresión (VIH, trasplante, natalizumab). Infecta y destruye los **oligodendrocitos**, produciendo focos de **desmielinización** que confluyen en la sustancia blanca.",
-   "Los astrocitos pueden verse atípicos, pero la pérdida de mielina se debe a la muerte del oligodendrocito."
+   "Los astrocitos pueden verse atípicos, pero la pérdida de mielina se debe a la muerte del oligodendrocito.",
+   "**Para profundizar:** La LMP por virus JC destruye oligodendrocitos en inmunosuprimidos, causando desmielinización multifocal con hemiparesia, déficit visual y cognitivo. El oligodendrocito es la célula diana."
   ],
   "why": [
    "",
@@ -758,7 +781,8 @@
   ],
   "exp": [
    "El VIII par, al salir del tronco, cambia mielina central por **mielina de Schwann** cerca del conducto auditivo interno. Allí nace el **schwannoma vestibular**, tumor benigno que comprime el nervio coclear (hipoacusia, acúfenos) y, al crecer, el V y VII pares y el cerebelo.",
-   "Es el tumor más frecuente del ángulo pontocerebeloso."
+   "Es el tumor más frecuente del ángulo pontocerebeloso.",
+   "**Para profundizar:** El schwannoma vestibular (neurinoma del acústico) proviene de las células de Schwann del VIII par en el ángulo pontocerebeloso, con hipoacusia, acúfenos y desequilibrio. Si es bilateral, sospechar NF2."
   ],
   "why": [
    "El oligodendrocito origina oligodendrogliomas, intraparenquimatosos y en general supratentoriales.",
@@ -790,7 +814,8 @@
   ],
   "exp": [
    "La capa del manto del tubo neural se engrosa en una **placa alar** dorsal, que forma las neuronas de las **astas posteriores** (sensitivas), y una **placa basal** ventral, que forma las **astas anteriores** (motoras) y las laterales (autonómicas).",
-   "En el tronco, al abrirse el IV ventrículo, la placa alar queda lateral y la basal medial respecto del surco limitante."
+   "En el tronco, al abrirse el IV ventrículo, la placa alar queda lateral y la basal medial respecto del surco limitante.",
+   "**Para profundizar:** El surco limitante separa placa alar (dorsal, astas posteriores sensitivas) y placa basal (ventral, astas anteriores motoras). Los núcleos sensitivos están dorsales y los motores ventrales."
   ],
   "why": [
    "",
@@ -822,7 +847,8 @@
   ],
   "exp": [
    "Según la ecuación de Nernst, al aumentar el K⁺ extracelular el **E_K** se vuelve menos negativo, y como la membrana en reposo es sobre todo permeable al K⁺, el **potencial de reposo se despolariza**.",
-   "La despolarización sostenida mantiene cerradas las compuertas de inactivación de los canales de Na⁺ dependientes de voltaje, por eso la célula se vuelve **menos excitable**: debilidad muscular y riesgo de arritmias graves."
+   "La despolarización sostenida mantiene cerradas las compuertas de inactivación de los canales de Na⁺ dependientes de voltaje, por eso la célula se vuelve **menos excitable**: debilidad muscular y riesgo de arritmias graves.",
+   "**Para profundizar:** En hiperpotasemia el K⁺ extracelular alto reduce el gradiente y la membrana se despolariza (menos negativa), lo que inactiva canales de Na⁺ y causa debilidad y arritmias. Es la hiperpotasemia de la insuficiencia renal sin diálisis."
   ],
   "why": [
    "Más K⁺ extracelular reduce el gradiente y la salida neta de K⁺; el potencial se acerca a cero.",
@@ -854,7 +880,8 @@
   ],
   "exp": [
    "Cada ciclo de la bomba saca 3 cargas positivas e ingresa 2, por lo que es **electrógena** y aporta unos pocos milivoltios de negatividad. Lo importante es que **mantiene los gradientes** de Na⁺ y K⁺ de los que depende el potencial de reposo.",
-   "Un solo potencial de acción cambia muy poco las concentraciones; por eso, si se bloquea la bomba, la neurona sigue disparando un tiempo y solo después se despolariza gradualmente."
+   "Un solo potencial de acción cambia muy poco las concentraciones; por eso, si se bloquea la bomba, la neurona sigue disparando un tiempo y solo después se despolariza gradualmente.",
+   "**Para profundizar:** La bomba Na⁺/K⁺ ATPasa saca 3 Na⁺ e ingresa 2 K⁺ con gasto de ATP, y su efecto electrogénico aporta un poco de negatividad. Mantiene los gradientes que sostienen el potencial de reposo."
   ],
   "why": [
    "La estequiometría es 3 Na⁺ fuera y 2 K⁺ dentro; y su aporte directo al reposo es pequeño.",
@@ -886,7 +913,8 @@
   ],
   "exp": [
    "Al superar el umbral, se abren las compuertas de activación de los **canales de Na⁺ dependientes de voltaje**; la entrada de Na⁺ despolariza más y abre más canales (ciclo de Hodgkin). Así el potencial sube en menos de 1 ms.",
-   "Luego los canales de Na⁺ se inactivan y se abren los de K⁺ lentos, que repolarizan."
+   "Luego los canales de Na⁺ se inactivan y se abren los de K⁺ lentos, que repolarizan.",
+   "**Para profundizar:** La despolarización rápida del potencial de acción se debe a la apertura de canales de Na⁺ dependientes de voltaje y entrada masiva de Na⁺; la repolarización es por salida de K⁺ y cierre del Na⁺."
   ],
   "why": [
    "La salida de K⁺ produce la repolarización e hiperpolarización posterior.",
@@ -918,7 +946,8 @@
   ],
   "exp": [
    "Tras abrirse, el canal de Na⁺ entra en estado **inactivado** y no puede reabrirse hasta que la membrana se repolarice y la compuerta de inactivación se reabra. Mientras la mayoría está inactivada, no hay suficiente corriente de Na⁺ disponible.",
-   "En el periodo relativo, algunos canales ya se recuperaron, pero la conductancia al K⁺ sigue alta, por eso se requiere un estímulo supraumbral."
+   "En el periodo relativo, algunos canales ya se recuperaron, pero la conductancia al K⁺ sigue alta, por eso se requiere un estímulo supraumbral.",
+   "**Para profundizar:** En el periodo refractario absoluto las compuertas de inactivación de los canales de Na⁺ están cerradas y no se abren hasta repolarizar. Asegura que el potencial se propague en un solo sentido."
   ],
   "why": [
    "Durante el refractario absoluto los canales de K⁺ ya se están abriendo; su apertura no explica el bloqueo total.",
@@ -950,7 +979,8 @@
   ],
   "exp": [
    "La lidocaína, en forma no ionizada, cruza la membrana; dentro se ioniza y bloquea el **canal de Na⁺** abierto o inactivado (bloqueo dependiente de uso). Sin corriente de Na⁺ no hay potencial de acción.",
-   "Las **fibras finas** (C amielínicas, Aδ poco mielinizadas) se bloquean con menor concentración y longitud expuesta, por eso el dolor desaparece antes que el tacto y la fuerza."
+   "Las **fibras finas** (C amielínicas, Aδ poco mielinizadas) se bloquean con menor concentración y longitud expuesta, por eso el dolor desaparece antes que el tacto y la fuerza.",
+   "**Para profundizar:** La lidocaína bloquea canales de Na⁺ dependientes de voltaje, y las fibras finas (Aδ y C, dolor) se bloquean antes que las gruesas por su mayor relación superficie/volumen y menor mielina. Se pierde primero dolor y temperatura, y luego tacto y motor."
   ],
   "why": [
    "La lidocaína bloquea canales de Na⁺, no de K⁺; y las fibras gruesas son las últimas en bloquearse.",
@@ -982,7 +1012,8 @@
   ],
   "exp": [
    "La **tetrodotoxina** se une al poro externo del canal de Na⁺ dependiente de voltaje e impide la entrada de Na⁺. Sin despolarización rápida no se generan ni propagan potenciales de acción en nervios sensitivos y motores.",
-   "Por eso aparecen parestesias, parálisis flácida y falla respiratoria, sin síntomas colinérgicos."
+   "Por eso aparecen parestesias, parálisis flácida y falla respiratoria, sin síntomas colinérgicos.",
+   "**Para profundizar:** La tetrodotoxina del pez globo bloquea canales de Na⁺ dependientes de voltaje y detiene el potencial de acción, con parestesias y parálisis respiratoria. La saxitoxina actúa igual."
   ],
   "why": [
    "El bloqueo de receptores nicotínicos es el mecanismo del curare o de la alfa-bungarotoxina.",
@@ -1014,7 +1045,8 @@
   ],
   "exp": [
    "En los **nodos de Ranvier** hay una altísima densidad de canales de Na⁺ dependientes de voltaje; bajo la mielina casi no hay. La mielina actúa como aislante: reduce las fugas de corriente y la carga que debe moverse, de modo que la despolarización llega al nodo siguiente con suficiente intensidad.",
-   "El resultado es mayor velocidad y menor gasto energético. En la desmielinización, el internodo expuesto no tiene canales suficientes y la conducción falla."
+   "El resultado es mayor velocidad y menor gasto energético. En la desmielinización, el internodo expuesto no tiene canales suficientes y la conducción falla.",
+   "**Para profundizar:** En el axón mielínico los canales de Na⁺ se concentran en los nodos de Ranvier, y el potencial salta de nodo en nodo (conducción saltatoria), más rápida y con menos gasto energético."
   ],
   "why": [
    "Si los canales se distribuyeran uniformemente, la conducción sería continua; en el axón mielínico se agrupan en los nodos.",
@@ -1046,7 +1078,8 @@
   ],
   "exp": [
    "El **dolor sordo y tardío** viaja por **fibras C**, amielínicas y finas, con conducción continua a 0,5-2 m/s; en un trayecto de más de un metro tarda alrededor de un segundo más que el dolor rápido.",
-   "El primer dolor, agudo, viaja por fibras **Aδ** mielínicas finas. Ambos ejemplos muestran que diámetro y mielina determinan la velocidad."
+   "El primer dolor, agudo, viaja por fibras **Aδ** mielínicas finas. Ambos ejemplos muestran que diámetro y mielina determinan la velocidad.",
+   "**Para profundizar:** El primer dolor agudo y localizado lo llevan fibras Aδ mielínicas, y el segundo dolor sordo y difuso lo llevan fibras C amielínicas de pequeño diámetro, más lentas."
   ],
   "why": [
    "",
@@ -1078,7 +1111,8 @@
   ],
   "exp": [
    "El Ca²⁺ extracelular se une a cargas negativas de la superficie de la membrana y de los canales de Na⁺, haciendo que se necesite más despolarización para abrirlos. Si el Ca²⁺ baja, el **umbral efectivo se acerca al reposo** y los axones disparan espontáneamente.",
-   "Por eso aparecen parestesias y tetania. Causa clásica: lesión o resección de las paratiroides tras tiroidectomía."
+   "Por eso aparecen parestesias y tetania. Causa clásica: lesión o resección de las paratiroides tras tiroidectomía.",
+   "**Para profundizar:** La hipocalcemia (tras tiroidectomía por daño de paratiroides) baja el umbral de apertura de los canales de Na⁺, por lo que las neuronas son hiperexcitables y hay parestesias y tetania. Signos de Chvostek y Trousseau."
   ],
   "why": [
    "La hipocalcemia no hiperpolariza; acerca el umbral al potencial de reposo.",
@@ -1110,7 +1144,8 @@
   ],
   "exp": [
    "La entrada de Ca²⁺ por canales P/Q dispara la exocitosis de ACh. Si hay menos canales, cada impulso libera pocos cuantos. Con contracciones repetidas, el Ca²⁺ se acumula en la terminal y la liberación mejora: **facilitación**.",
-   "Trampa: la miastenia también da debilidad, pero **empeora** con el uso y no causa disautonomía (los canales P/Q también están en terminales autonómicas)."
+   "Trampa: la miastenia también da debilidad, pero **empeora** con el uso y no causa disautonomía (los canales P/Q también están en terminales autonómicas).",
+   "**Para profundizar:** En el síndrome de Lambert-Eaton (paraneoplásico de cáncer pulmonar de células pequeñas) los anticuerpos atacan canales de Ca²⁺ P/Q presinápticos y baja la liberación de ACh. La fuerza mejora con el esfuerzo repetido."
   ],
   "why": [
    "Los anticuerpos contra el receptor nicotínico causan miastenia gravis: empeora con el esfuerzo, sin síntomas autonómicos.",
@@ -1142,7 +1177,8 @@
   ],
   "exp": [
    "Los **potenciales postsinápticos** son locales y decrecen con la distancia y el tiempo. Si un segundo PPSE llega antes de que el primero se disipe, se suman: **sumación temporal**. La suma se integra en el **cono axónico**, donde se decide si se alcanza el umbral.",
-   "La **sumación espacial** sucede cuando sinapsis distintas se activan simultáneamente sobre la misma neurona."
+   "La **sumación espacial** sucede cuando sinapsis distintas se activan simultáneamente sobre la misma neurona.",
+   "**Para profundizar:** Si el PPSE subumbral de una sola sinapsis se repite en el tiempo y se suma antes de decaer, hay sumación temporal. La espacial es de varias sinapsis simultáneas."
   ],
   "why": [
    "La sumación espacial es la suma de PPSE de varias sinapsis distintas activadas al mismo tiempo.",
@@ -1174,7 +1210,8 @@
   ],
   "exp": [
    "En la sinapsis eléctrica, las membranas pre y postsináptica están unidas por **conexones** formados por **conexinas**, que dejan pasar iones directamente. La corriente pasa de una célula a otra **casi sin retraso** y generalmente en ambas direcciones.",
-   "La sinapsis química es más lenta, pero permite amplificar, inhibir y modular la señal."
+   "La sinapsis química es más lenta, pero permite amplificar, inhibir y modular la señal.",
+   "**Para profundizar:** La sinapsis eléctrica comunica células por uniones en hendidura (conexinas) con paso directo de iones, sin retraso sináptico y bidireccional. La química usa neurotransmisores."
   ],
   "why": [
    "La exocitosis dependiente de Ca²⁺ es la base de la sinapsis química.",
@@ -1206,7 +1243,8 @@
   ],
   "exp": [
    "El receptor **nicotínico** es un pentámero que forma un **canal catiónico**: al unir dos moléculas de ACh se abre en milisegundos y despolariza la placa. El **muscarínico** tiene siete dominios transmembrana y activa una **proteína G**, con efectos más lentos mediados por segundos mensajeros o por apertura indirecta de canales.",
-   "En el corazón, el M2 (Gi) abre canales de K⁺ y enlentece la frecuencia cardiaca."
+   "En el corazón, el M2 (Gi) abre canales de K⁺ y enlentece la frecuencia cardiaca.",
+   "**Para profundizar:** El receptor nicotínico es un canal iónico (ionotrópico, rápido) y el muscarínico está acoplado a proteína G (metabotrópico, lento). La ACh actúa sobre ambos según el tejido."
   ],
   "why": [
    "",
@@ -1238,7 +1276,8 @@
   ],
   "exp": [
    "Un potencial de acción motor libera cientos de vesículas, y el **potencial de placa** resultante supera con creces el umbral de la fibra muscular. Este exceso es el **factor de seguridad**: garantiza una transmisión 1:1 incluso si disminuye algo la liberación en estímulos repetidos.",
-   "Cuando hay menos receptores (miastenia) o menos liberación (Lambert-Eaton), el margen desaparece y aparecen fallas de transmisión."
+   "Cuando hay menos receptores (miastenia) o menos liberación (Lambert-Eaton), el margen desaparece y aparecen fallas de transmisión.",
+   "**Para profundizar:** El potencial de placa motora supera ampliamente el umbral (factor de seguridad), por lo que cada potencial de acción de la motoneurona produce uno de la fibra muscular. Se pierde en miastenia."
   ],
   "why": [
    "Un potencial miniatura (un cuanto) produce ~0,5-1 mV; está muy lejos del umbral.",
@@ -1270,7 +1309,8 @@
   ],
   "exp": [
    "Sin acetilcolinesterasa, la ACh se acumula en la placa. Al inicio produce **fasciculaciones**; luego la despolarización persistente **inactiva los canales de Na⁺** de la membrana muscular alrededor de la placa y los receptores se desensibilizan: **bloqueo despolarizante** con debilidad.",
-   "Los síntomas muscarínicos (miosis, broncorrea, bradicardia) se explican por el mismo exceso de ACh."
+   "Los síntomas muscarínicos (miosis, broncorrea, bradicardia) se explican por el mismo exceso de ACh.",
+   "**Para profundizar:** Los organofosforados inhiben la acetilcolinesterasa y causan exceso de ACh con efectos muscarínicos (miosis, sialorrea, broncorrea) y nicotínicos. Se trata con atropina y pralidoxima."
   ],
   "why": [
    "Los organofosforados no bloquean el receptor; aumentan la ACh en la hendidura.",
@@ -1302,7 +1342,8 @@
   ],
   "exp": [
    "La succinilcolina se une al receptor nicotínico como la ACh, pero no la degrada la acetilcolinesterasa de la placa. La membrana queda **despolarizada**: primero hay contracciones desordenadas (**fasciculaciones**) y luego los canales de Na⁺ perisinápticos se inactivan y el músculo no responde.",
-   "Los inhibidores de la acetilcolinesterasa empeoran este bloqueo en fase I, a diferencia de los no despolarizantes."
+   "Los inhibidores de la acetilcolinesterasa empeoran este bloqueo en fase I, a diferencia de los no despolarizantes.",
+   "**Para profundizar:** La succinilcolina es agonista nicotínico que despolariza la placa motora de forma persistente: primero fasciculaciones y luego parálisis flácida. Se hidroliza por la colinesterasa plasmática."
   ],
   "why": [
    "Así actúan los no despolarizantes (curare, rocuronio), que no producen fasciculaciones.",
@@ -1334,7 +1375,8 @@
   ],
   "exp": [
    "El **timo** participa en la génesis de los anticuerpos antirreceptor de ACh: está hiperplásico en la mayoría y alberga un **timoma** en un grupo relevante. Por eso, ante una miastenia confirmada, se obtiene imagen del mediastino anterior; la timectomía mejora el pronóstico en muchos pacientes.",
-   "La debilidad empeora con el uso porque cada descarga libera menos ACh y hay menos receptores disponibles."
+   "La debilidad empeora con el uso porque cada descarga libera menos ACh y hay menos receptores disponibles.",
+   "**Para profundizar:** En miastenia gravis (anticuerpos anti-receptor de ACh) con ptosis fluctuante, hay que buscar timoma o hiperplasia tímica con TC de tórax. El tratamiento incluye anticolinesterásicos."
   ],
   "why": [
    "",
@@ -1366,7 +1408,8 @@
   ],
   "exp": [
    "Las benzodiacepinas se unen a un sitio alostérico del **receptor GABA-A** (entre subunidades α y γ) y aumentan la afinidad por GABA: el canal se abre con **mayor frecuencia**. La entrada de Cl⁻ estabiliza o hiperpolariza la membrana, alejándola del umbral.",
-   "Truco clásico: \"**fre**nzodiacepinas = **fre**cuencia; **bar**bitúricos = duración\"."
+   "Truco clásico: \"**fre**nzodiacepinas = **fre**cuencia; **bar**bitúricos = duración\".",
+   "**Para profundizar:** Las benzodiacepinas aumentan la frecuencia de apertura del canal de Cl⁻ del receptor GABA-A, mientras que los barbitúricos aumentan la duración. Así se hiperpolariza la neurona y se frena la crisis."
   ],
   "why": [
    "Aumentar la duración de apertura es el mecanismo de los barbitúricos.",
@@ -1398,7 +1441,8 @@
   ],
   "exp": [
    "La ecuación de Goldman pondera cada ion por su permeabilidad. En reposo la membrana es mucho más permeable al **K⁺** (canales de fuga), por eso el potencial de reposo (~-70 mV) está cerca de **E_K (-90 mV)**.",
-   "La pequeña permeabilidad al Na⁺ desplaza el valor algunos milivoltios hacia el positivo."
+   "La pequeña permeabilidad al Na⁺ desplaza el valor algunos milivoltios hacia el positivo.",
+   "**Para profundizar:** El potencial de equilibrio del K⁺ (~-90 mV) es el más cercano al potencial de reposo (-70 mV), porque la membrana en reposo es mucho más permeable al K⁺."
   ],
   "why": [
    "El E_Na es ~+60 mV, muy lejos del reposo; por eso el Na⁺ entra al abrirse sus canales.",
@@ -1430,7 +1474,8 @@
   ],
   "exp": [
    "La **arteria meníngea media** entra por el agujero espinoso y corre entre la duramadre y la cara interna del hueso temporal, bajo el **pterion**, la zona más delgada. Una fractura la desgarra y la sangre arterial despega la duramadre del hueso.",
-   "Como la duramadre está muy adherida a las suturas, la colección queda **biconvexa** y limitada por ellas. El **intervalo lúcido** se debe a que el hematoma tarda en crecer hasta comprimir el encéfalo."
+   "Como la duramadre está muy adherida a las suturas, la colección queda **biconvexa** y limitada por ellas. El **intervalo lúcido** se debe a que el hematoma tarda en crecer hasta comprimir el encéfalo.",
+   "**Para profundizar:** Un golpe temporal con pérdida de conciencia breve, intervalo lúcido y deterioro sugiere hematoma epidural por rotura de la arteria meníngea media (pterion). En la TC es lenticular biconvexo."
   ],
   "why": [
    "",
@@ -1462,7 +1507,8 @@
   ],
   "exp": [
    "Las **venas puente** atraviesan el espacio subdural para drenar en el seno sagital superior. Con la **atrofia cerebral** quedan estiradas y una desaceleración leve las rompe. La sangre venosa se acumula despacio entre la duramadre y la aracnoides, sin límite de suturas, formando una **semiluna**.",
-   "El cuadro subagudo o crónico con confusión fluctuante es típico del adulto mayor."
+   "El cuadro subagudo o crónico con confusión fluctuante es típico del adulto mayor.",
+   "**Para profundizar:** El hematoma subdural crónico, típico de ancianos, alcohólicos y anticoagulados, proviene de venas puente que drenan al seno sagital superior. En la TC es en semiluna."
   ],
   "why": [
    "La meníngea media da hematoma epidural, agudo y biconvexo.",
@@ -1494,7 +1540,8 @@
   ],
   "exp": [
    "Las arterias grandes de la base del encéfalo recorren el **espacio subaracnoideo**, entre aracnoides y piamadre. Al romperse un aneurisma, la sangre se mezcla con el LCR y llena **cisternas y surcos**, irritando las meninges (rigidez de nuca).",
-   "Por esa comunicación, la sangre aparece en el LCR obtenido por punción lumbar."
+   "Por esa comunicación, la sangre aparece en el LCR obtenido por punción lumbar.",
+   "**Para profundizar:** La hemorragia subaracnoidea ('peor cefalea de su vida') ocurre en el espacio subaracnoideo, entre aracnoides y piamadre, donde circula el LCR, por rotura de aneurisma sacular del polígono de Willis."
   ],
   "why": [
    "Ese es el espacio epidural (potencial en el cráneo).",
@@ -1526,7 +1573,8 @@
   ],
   "exp": [
    "El **ligamento amarillo** es denso y elástico; al atravesarlo se pierde resistencia al entrar en el **espacio epidural** (grasa y plexo venoso). Al perforar la **duramadre** (con la aracnoides adherida) se siente el segundo cambio y la aguja llega al **espacio subaracnoideo**, donde está el LCR.",
-   "En el canal vertebral, a diferencia del cráneo, el espacio epidural es real."
+   "En el canal vertebral, a diferencia del cráneo, el espacio epidural es real.",
+   "**Para profundizar:** En la punción lumbar la aguja atraviesa piel, tejido subcutáneo, ligamento supraespinoso, interespinoso, ligamento amarillo (aumento de resistencia) y duramadre (pérdida súbita de resistencia)."
   ],
   "why": [
    "El supraespinoso es superficial y no precede directamente al espacio epidural; el amarillo sí.",
@@ -1558,7 +1606,8 @@
   ],
   "exp": [
    "La línea que une los puntos más altos de las **crestas ilíacas** cruza la **apófisis espinosa de L4** o el espacio L4–L5. Puncionar en L3–L4 o L4–L5 es seguro porque la médula termina en L1–L2 y debajo solo hay raíces de la cola de caballo, que se desplazan ante la aguja.",
-   "En recién nacidos el cono está más bajo (~L3), por eso se prefiere L4–L5."
+   "En recién nacidos el cono está más bajo (~L3), por eso se prefiere L4–L5.",
+   "**Para profundizar:** La línea intercrestal une las crestas ilíacas y cruza L4 o el espacio L4-L5, y se usa como referencia para la punción lumbar por debajo del cono medular (L1-L2)."
   ],
   "why": [
    "Los ángulos escapulares marcan aproximadamente T7, muy por encima del sitio de punción.",
@@ -1590,7 +1639,8 @@
   ],
   "exp": [
    "Los **plexos coroideos** de los ventrículos laterales, III y IV secretan la mayor parte del LCR a unos 0,35 mL/min (≈ 500 mL/día). Como solo hay unos **150 mL** en ventrículos y espacio subaracnoideo, el líquido se renueva varias veces al día.",
-   "Por eso una obstrucción del flujo produce hidrocefalia de forma rápida."
+   "Por eso una obstrucción del flujo produce hidrocefalia de forma rápida.",
+   "**Para profundizar:** Se producen ~500 mL/día de LCR y el volumen total es ~150 mL, por lo que se renueva unas 3 veces al día. Un drenaje externo debe vigilar este balance."
   ],
   "why": [
    "Están invertidos: se producen ~500 mL/día y hay ~150 mL en el sistema.",
@@ -1622,7 +1672,8 @@
   ],
   "exp": [
    "El LCR va de los ventrículos laterales por los **agujeros de Monro** al **III ventrículo**, luego por el **acueducto mesencefálico** al **IV ventrículo** y sale por las aberturas de Luschka y Magendie al espacio subaracnoideo.",
-   "Si el III está dilatado y el IV no, el bloqueo está entre ambos: el **acueducto**, la parte más estrecha del sistema."
+   "Si el III está dilatado y el IV no, el bloqueo está entre ambos: el **acueducto**, la parte más estrecha del sistema.",
+   "**Para profundizar:** En la hidrocefalia obstructiva congénita la causa frecuente es la estenosis del acueducto mesencefálico (de Silvio), con ventrículos laterales y III dilatados y IV normal."
   ],
   "why": [
    "",
@@ -1654,7 +1705,8 @@
   ],
   "exp": [
    "El exudado y la sangre en el espacio subaracnoideo producen **aracnoiditis y fibrosis de las granulaciones aracnoideas**, por donde el LCR pasa a los senos venosos. El flujo dentro de los ventrículos está libre (por eso es **comunicante**), pero el líquido se acumula y dilata todo el sistema.",
-   "La hidrocefalia no comunicante (obstructiva) dilata solo los ventrículos situados antes del bloqueo."
+   "La hidrocefalia no comunicante (obstructiva) dilata solo los ventrículos situados antes del bloqueo.",
+   "**Para profundizar:** Tras meningitis la fibrosis de las granulaciones aracnoideas impide la reabsorción de LCR: hidrocefalia comunicante, con todos los ventrículos dilatados y sin obstrucción interna."
   ],
   "why": [
    "Una estenosis del acueducto dejaría el IV ventrículo normal.",
@@ -1686,7 +1738,8 @@
   ],
   "exp": [
    "En la **hidrocefalia normotensiva** hay una falla parcial de la reabsorción de LCR con presión media normal pero pulsos de presión altos. Los ventrículos dilatados estiran las fibras periventriculares que van a las piernas y a centros de la micción.",
-   "La mejoría tras extraer LCR (*tap test*) predice buena respuesta a la derivación. Es una de las causas reversibles de demencia."
+   "La mejoría tras extraer LCR (*tap test*) predice buena respuesta a la derivación. Es una de las causas reversibles de demencia.",
+   "**Para profundizar:** La tríada de marcha magnética, incontinencia urinaria y demencia en el anciano es la hidrocefalia normotensiva, con ventrículos dilatados y presión normal. Mejora con derivación o punción lumbar evacuadora."
   ],
   "why": [
    "El Alzheimer empieza con trastorno de memoria; la dilatación ventricular sería proporcional a la atrofia y la punción no mejoraría la marcha.",
@@ -1718,7 +1771,8 @@
   ],
   "exp": [
    "Si las aberturas del techo del **IV ventrículo** no se abren (o lo hacen tarde), el LCR distiende el ventrículo como un quiste que ocupa la fosa posterior y altera el desarrollo del **vermis**. El flujo hacia el espacio subaracnoideo se reduce y se dilatan los ventrículos supratentoriales.",
-   "Es la contraparte de las malformaciones de Chiari, donde la fosa posterior es pequeña."
+   "Es la contraparte de las malformaciones de Chiari, donde la fosa posterior es pequeña.",
+   "**Para profundizar:** La malformación de Dandy-Walker implica atresia de las aberturas media y laterales del IV ventrículo, con quiste de fosa posterior, hipoplasia del vermis y macrocefalia occipital."
   ],
   "why": [
    "La herniación amigdalar es la malformación de Chiari I; la fosa posterior es pequeña, no quística.",
@@ -1750,7 +1804,8 @@
   ],
   "exp": [
    "Los **agujeros de Monro** comunican cada ventrículo lateral con el III ventrículo. El **quiste coloide** se ubica justo entre ellos, en la parte anterosuperior del III ventrículo, y al moverse con la posición de la cabeza los obstruye de forma intermitente (efecto de válvula).",
-   "Por eso se dilatan solo los ventrículos laterales; el III y el IV, distales al bloqueo, quedan normales."
+   "Por eso se dilatan solo los ventrículos laterales; el III y el IV, distales al bloqueo, quedan normales.",
+   "**Para profundizar:** Un quiste coloide del III ventrículo obstruye ambos agujeros interventriculares (de Monro) y produce cefalea súbita posicional por hidrocefalia intermitente, que puede ser grave."
   ],
   "why": [
    "Si obstruyera el acueducto, el III ventrículo estaría dilatado.",
@@ -1782,7 +1837,8 @@
   ],
   "exp": [
    "El **seno sagital inferior** va en el borde libre de la hoz del cerebro. Al llegar a la tienda del cerebelo recibe la **vena cerebral magna** (drenaje venoso profundo) y forma el **seno recto**, que corre en la línea de unión hoz–tienda hasta la **confluencia de los senos**.",
-   "Desde la confluencia la sangre sigue por los senos transversos y sigmoideos a la yugular interna."
+   "Desde la confluencia la sangre sigue por los senos transversos y sigmoideos a la yugular interna.",
+   "**Para profundizar:** El seno recto se forma por la unión del seno sagital inferior y la vena cerebral magna, y confluye con el sagital superior en la confluencia de los senos. Los senos son canales venosos entre las capas de la duramadre."
   ],
   "why": [
    "El borde libre inferior de la hoz contiene el seno sagital inferior; el superior va en el borde adherido.",
@@ -1814,7 +1870,8 @@
   ],
   "exp": [
    "El **seno sigmoideo** deja un surco en S en la cara endocraneal de la porción mastoidea del temporal; una infección mastoidea puede extenderse a su pared y trombosarlo. Este seno continúa el transverso y sale por el **agujero yugular** como **vena yugular interna**.",
-   "La trombosis puede extenderse a la yugular y causar émbolos sépticos."
+   "La trombosis puede extenderse a la yugular y causar émbolos sépticos.",
+   "**Para profundizar:** La otitis media crónica puede complicarse con trombosis del seno sigmoideo, que drena a la yugular interna. Hay fiebre, cefalea y edema retroauricular (signo de Griesinger)."
   ],
   "why": [
    "",
@@ -1846,7 +1903,8 @@
   ],
   "exp": [
    "Las venas faciales comunican con las **venas oftálmicas**, que drenan al **seno cavernoso** y no tienen válvulas eficaces; por eso una infección nasal puede producir tromboflebitis del seno.",
-   "El **abducens** atraviesa el interior del seno, bañado en sangre junto a la carótida interna, por lo que suele ser el **primero** en afectarse. Los demás nervios (III, IV, V1, V2) están protegidos en el espesor de la pared lateral."
+   "El **abducens** atraviesa el interior del seno, bañado en sangre junto a la carótida interna, por lo que suele ser el **primero** en afectarse. Los demás nervios (III, IV, V1, V2) están protegidos en el espesor de la pared lateral.",
+   "**Para profundizar:** En la trombosis del seno cavernoso por infección facial (triángulo de peligro), el VI par va por dentro del seno junto a la carótida interna y se afecta primero. Los demás pares van en la pared lateral."
   ],
   "why": [
    "El VI par no está en la pared lateral; allí van III, IV, V1 y V2.",
@@ -1878,7 +1936,8 @@
   ],
   "exp": [
    "El **seno sagital superior** recibe las venas corticales de ambos hemisferios y alberga las granulaciones aracnoideas. Su trombosis aumenta la presión venosa (infartos hemorrágicos parasagitales, convulsiones) y reduce la reabsorción de LCR (hipertensión intracraneal, papiledema).",
-   "En la TC con contraste, el trombo no capta y la pared dural sí: **signo del delta vacío**. El tratamiento es anticoagulación, incluso si hay hemorragia."
+   "En la TC con contraste, el trombo no capta y la pared dural sí: **signo del delta vacío**. El tratamiento es anticoagulación, incluso si hay hemorragia.",
+   "**Para profundizar:** En el puerperio hay hipercoagulabilidad, y la cefalea con vómitos y papiledema sugiere trombosis del seno sagital superior (hipertensión intracraneal)."
   ],
   "why": [
    "La HSA da cefalea súbita en trueno con sangre en cisternas, no delta vacío ni infartos venosos parasagitales.",
@@ -1910,7 +1969,8 @@
   ],
   "exp": [
    "La **tienda del cerebelo** separa los lóbulos occipitales del cerebelo y deja una **incisura** por la que pasa el mesencéfalo. Una masa temporal empuja el **uncus** por esa abertura y comprime el **nervio oculomotor** del mismo lado, cuyas fibras pupilomotoras son periféricas: primero **midriasis**, luego ptosis y oftalmoplejía.",
-   "Trampa: la pupila dilatada suele estar del **mismo lado** que la lesión."
+   "Trampa: la pupila dilatada suele estar del **mismo lado** que la lesión.",
+   "**Para profundizar:** En la herniación uncal el uncus del lóbulo temporal pasa por la incisura de la tienda del cerebelo y comprime el III par: midriasis arreactiva ipsilateral y luego hemiparesia."
   ],
   "why": [
    "El VI par se puede afectar por hipertensión intracraneal, pero no es el comprimido por el uncus ni explica midriasis.",
@@ -1942,7 +2002,8 @@
   ],
   "exp": [
    "La duramadre de la fosa anterior y media y la tienda reciben ramas meníngeas del **trigémino** (V1, V2, V3); por eso el dolor se refiere a la frente y la órbita. La duramadre de la **fosa posterior** recibe ramas de los **nervios cervicales superiores** y del **vago**, y el dolor se siente en el occipucio y la nuca.",
-   "Esta distribución explica también la rigidez y el dolor nucal de la irritación meníngea de la fosa posterior."
+   "Esta distribución explica también la rigidez y el dolor nucal de la irritación meníngea de la fosa posterior.",
+   "**Para profundizar:** La duramadre supratentorial se inerva por el trigémino (V) y la infratentorial por ramas de C2-C3 y vago. Por eso un tumor de la fosa posterior da dolor occipital y nucal."
   ],
   "why": [
    "",
@@ -1974,7 +2035,8 @@
   ],
   "exp": [
    "La **piamadre** está adherida a la superficie de la médula. A cada lado, entre las raíces anteriores y posteriores, forma extensiones triangulares que atraviesan la aracnoides y se fijan a la duramadre: los **ligamentos dentados**.",
-   "Por debajo del cono medular continúa como **filum terminale**, que se ancla al cóccix."
+   "Por debajo del cono medular continúa como **filum terminale**, que se ancla al cóccix.",
+   "**Para profundizar:** Los ligamentos dentados son prolongaciones laterales de la piamadre que fijan la médula a la duramadre y dan estabilidad a la médula en el conducto."
   ],
   "why": [
    "La aracnoides es avascular y laxa; no forma los ligamentos dentados (estos la atraviesan).",
@@ -2006,7 +2068,8 @@
   ],
   "exp": [
    "Las bacterias y los neutrófilos consumen glucosa y alteran su transporte, y la inflamación rompe la barrera hematolicuoral, elevando las proteínas. El resultado típico es **pleocitosis neutrofílica**, **hipoglucorraquia** e **hiperproteinorraquia**.",
-   "El LCR linfocitario con glucosa baja es la trampa: corresponde a TBC, frecuente en el Perú."
+   "El LCR linfocitario con glucosa baja es la trampa: corresponde a TBC, frecuente en el Perú.",
+   "**Para profundizar:** En la meningitis bacteriana el LCR muestra neutrofilia (miles de células), glucosa baja y proteínas altas. La meningitis viral tiene linfocitos con glucosa normal."
   ],
   "why": [
    "",
@@ -2038,7 +2101,8 @@
   ],
   "exp": [
    "El LCR se forma por **secreción activa** del epitelio coroideo, y la glucosa entra por transportadores GLUT1, alcanzando un **60-70% del valor plasmático**. En hiperglucemia la glucorraquia sube en paralelo.",
-   "Trampa: tomar 180 mg/dL como \"alto\" sin compararlo con la glucemia. Aquí la relación es 0,6, con células y proteínas normales: LCR normal."
+   "Trampa: tomar 180 mg/dL como \"alto\" sin compararlo con la glucemia. Aquí la relación es 0,6, con células y proteínas normales: LCR normal.",
+   "**Para profundizar:** La glucosa del LCR se interpreta con la glucemia simultánea (normal ~60%). Con glucemia de 300, una glucosa de LCR ~180 es normal y no indica meningitis bacteriana."
   ],
   "why": [
    "Si la barrera estuviera rota, las proteínas estarían altas; aquí son normales y la relación LCR/plasma es fisiológica.",
@@ -2070,7 +2134,8 @@
   ],
   "exp": [
    "Las **granulaciones aracnoideas** son evaginaciones de la aracnoides que perforan la pared de los senos durales, especialmente el **sagital superior** y sus lagunas laterales. Funcionan como válvulas unidireccionales que dejan pasar LCR a la sangre cuando la presión del LCR supera la venosa.",
-   "Si el seno se trombosa, la presión venosa sube, cesa la reabsorción y aparece **hipertensión intracraneal** con papiledema."
+   "Si el seno se trombosa, la presión venosa sube, cesa la reabsorción y aparece **hipertensión intracraneal** con papiledema.",
+   "**Para profundizar:** La trombosis del seno sagital superior eleva la presión venosa y bloquea la reabsorción de LCR en las granulaciones aracnoideas, con hipertensión intracraneal."
   ],
   "why": [
    "Los plexos coroideos producen el LCR; la trombosis del seno no los bloquea ni aumenta su producción.",
@@ -2102,7 +2167,8 @@
   ],
   "exp": [
    "Si hay una masa supratentorial o de fosa posterior, existe un gradiente de presión entre compartimentos. Extraer LCR por la vía lumbar lo aumenta y puede desplazar las **amígdalas cerebelosas** por el **agujero magno**, comprimiendo el bulbo.",
-   "Por eso el primer paso es la **imagen**; si hay sospecha de meningitis bacteriana, se inician antibióticos empíricos sin esperar la punción."
+   "Por eso el primer paso es la **imagen**; si hay sospecha de meningitis bacteriana, se inician antibióticos empíricos sin esperar la punción.",
+   "**Para profundizar:** Con cefalea progresiva, vómitos, somnolencia y papiledema, hay que hacer TC cerebral antes de la punción lumbar para descartar lesión ocupante y evitar herniación."
   ],
   "why": [
    "Con papiledema y foco neurológico, la punción sin imagen puede precipitar una herniación.",
@@ -2134,7 +2200,8 @@
   ],
   "exp": [
    "El plexo coroideo tiene un núcleo de capilares **fenestrados** rodeado de estroma y cubierto por **epitelio coroideo**, un epéndimo modificado. Las células epiteliales están unidas en su borde apical por **uniones estrechas**, que son la verdadera barrera entre sangre y LCR.",
-   "Trampa: aplicar el modelo de la BHE (sello endotelial) al plexo coroideo."
+   "Trampa: aplicar el modelo de la BHE (sello endotelial) al plexo coroideo.",
+   "**Para profundizar:** La barrera sangre-LCR está en las uniones estrechas del epitelio coroideo, no en el endotelio fenestrado del plexo coroideo. Las proteínas no pasan libremente al LCR."
   ],
   "why": [
    "Precisamente el endotelio coroideo es fenestrado; no forma barrera (a diferencia de la BHE).",
@@ -2166,7 +2233,8 @@
   ],
   "exp": [
    "El techo del **IV ventrículo** tiene una **abertura media (Magendie)** que desemboca en la cisterna cerebelobulbar (cisterna magna) y dos **aberturas laterales (Luschka)** en los extremos de los recesos laterales, cerca del ángulo pontocerebeloso.",
-   "Regla mnemotécnica: Magendie = medial; Luschka = lateral."
+   "Regla mnemotécnica: Magendie = medial; Luschka = lateral.",
+   "**Para profundizar:** El LCR sale del IV ventrículo al espacio subaracnoideo por la abertura media (Magendie) y las dos aberturas laterales (Luschka). Su obstrucción causa hidrocefalia."
   ],
   "why": [
    "Los agujeros de Monro comunican los ventrículos laterales con el III ventrículo.",
@@ -2198,7 +2266,8 @@
   ],
   "exp": [
    "El **corpúsculo de Pacini** tiene una cápsula en capas de cebolla que filtra la presión sostenida: solo responde a **cambios rápidos**, por eso es el receptor de la **vibración** (palestesia).",
-   "La palestesia viaja por fibras Aβ y luego por los **cordones posteriores**; por eso se pierde precozmente en la neuropatía diabética."
+   "La palestesia viaja por fibras Aβ y luego por los **cordones posteriores**; por eso se pierde precozmente en la neuropatía diabética.",
+   "**Para profundizar:** Los corpúsculos de Pacini detectan vibración (128 Hz) y presión profunda y se adaptan rápido. En neuropatía diabética se pierde antes la sensibilidad vibratoria distal."
   ],
   "why": [
    "",
@@ -2229,7 +2298,8 @@
   ],
   "exp": [
    "El dolor tiene **dos componentes**: el rápido, por **fibras Aδ** finamente mielinizadas (glutamato), y el lento, por **fibras C amielínicas**, que conducen muy despacio (glutamato + **sustancia P**).",
-   "El dolor lento es difuso y tiene más carga afectiva porque proyecta ampliamente a la formación reticular y al sistema límbico (vía paleoespinotalámica)."
+   "El dolor lento es difuso y tiene más carga afectiva porque proyecta ampliamente a la formación reticular y al sistema límbico (vía paleoespinotalámica).",
+   "**Para profundizar:** El primer dolor agudo lo llevan fibras Aδ y el dolor sordo posterior lo llevan fibras C amielínicas, más lentas. Es el 'doble dolor' tras un golpe."
   ],
   "why": [
    "Las Aδ conducen el dolor rápido (primer dolor), punzante y bien localizado.",
@@ -2260,7 +2330,8 @@
   ],
   "exp": [
    "Los **nociceptores** son **terminaciones libres** que prácticamente **no se adaptan**: tiene sentido, porque el dolor avisa de un daño que sigue ocurriendo.",
-   "Además, los mediadores de la inflamación (bradicinina, prostaglandinas, sustancia P) **bajan su umbral** (sensibilización periférica): por eso hay **hiperalgesia**."
+   "Además, los mediadores de la inflamación (bradicinina, prostaglandinas, sustancia P) **bajan su umbral** (sensibilización periférica): por eso hay **hiperalgesia**.",
+   "**Para profundizar:** Los nociceptores casi no se adaptan y pueden sensibilizarse (hiperalgesia) por mediadores inflamatorios (prostaglandinas, bradicinina), de modo que el dolor aumenta con el tiempo."
   ],
   "why": [
    "Son terminaciones libres, no encapsuladas, y se adaptan muy poco.",
@@ -2291,7 +2362,8 @@
   ],
   "exp": [
    "El **TRPV1** es un canal catiónico de las terminaciones libres (fibras C y Aδ) que se abre con **calor nocivo** y también con **capsaicina**. Por eso el cerebro interpreta el ají como \"quemadura\".",
-   "Análogamente, el **mentol** activa **TRPM8** y se percibe como frío."
+   "Análogamente, el **mentol** activa **TRPM8** y se percibe como frío.",
+   "**Para profundizar:** La capsaicina activa el canal TRPV1 de las fibras nociceptivas, que también responde al calor, por eso el ají produce sensación de quemazón sin lesión térmica."
   ],
   "why": [
    "El ardor no es gustativo ni se debe a destrucción de receptores.",
@@ -2322,7 +2394,8 @@
   ],
   "exp": [
    "La **agudeza táctil** depende de la **densidad de receptores** (sobre todo Merkel y Meissner) y del **tamaño de su campo receptivo**. En la yema los campos son pequeños y numerosos, y la corteza dedica mucha superficie a la mano (**homúnculo**).",
-   "La discriminación de dos puntos viaja por el sistema **cordones posteriores–lemnisco medial**."
+   "La discriminación de dos puntos viaja por el sistema **cordones posteriores–lemnisco medial**.",
+   "**Para profundizar:** La discriminación de dos puntos es mejor en la yema porque hay más receptores con campos receptores pequeños, con mayor densidad y representación cortical."
   ],
   "why": [
    "La diferencia no se debe al tipo de receptor sino a su densidad y al tamaño del campo receptivo.",
@@ -2354,7 +2427,8 @@
   ],
   "exp": [
    "El estímulo abre canales en la terminal sensitiva y produce un **potencial de receptor graduado y local**: más estímulo, más despolarización.",
-   "Si alcanza el umbral en la zona gatillo se disparan **potenciales de acción**, que son de **todo o nada**; por eso la intensidad se codifica en la **frecuencia** de descarga y en el **reclutamiento** de más receptores."
+   "Si alcanza el umbral en la zona gatillo se disparan **potenciales de acción**, que son de **todo o nada**; por eso la intensidad se codifica en la **frecuencia** de descarga y en el **reclutamiento** de más receptores.",
+   "**Para profundizar:** El potencial de receptor es graduado: su amplitud aumenta con la intensidad del estímulo y, si supera el umbral, genera potenciales de acción en frecuencia. No sigue la ley del todo o nada."
   ],
   "why": [
    "",
@@ -2385,7 +2459,8 @@
   ],
   "exp": [
    "Las **motoneuronas γ** inervan los **polos contráctiles de las fibras intrafusales**. Cuando el músculo se contrae (α), el huso quedaría flojo y \"mudo\"; la activación simultánea de γ (**coactivación α-γ**) lo mantiene tenso y sensible al estiramiento.",
-   "Por eso la actividad γ regula la **ganancia del reflejo miotático**: si está aumentada (lesión de motoneurona superior) hay hiperreflexia."
+   "Por eso la actividad γ regula la **ganancia del reflejo miotático**: si está aumentada (lesión de motoneurona superior) hay hiperreflexia.",
+   "**Para profundizar:** Las motoneuronas gamma contraen los extremos de las fibras intrafusales, lo que mantiene tenso el huso y sensible al estiramiento incluso con el músculo acortado."
   ],
   "why": [
    "Eso lo hacen las motoneuronas alfa.",
@@ -2417,7 +2492,8 @@
   ],
   "exp": [
    "El **órgano tendinoso de Golgi** está en la unión musculotendinosa, **en serie** con las fibras musculares; por eso detecta la **tensión** que genera la contracción.",
-   "El **huso** está **en paralelo**: se estira cuando el músculo se alarga y se \"descarga\" cuando el músculo se acorta (salvo que γ lo tense)."
+   "El **huso** está **en paralelo**: se estira cuando el músculo se alarga y se \"descarga\" cuando el músculo se acorta (salvo que γ lo tense).",
+   "**Para profundizar:** El huso está en paralelo con las fibras extrafusales y mide longitud; el órgano tendinoso de Golgi está en serie con el músculo y mide tensión. La afirmación falsa invierte esta disposición."
   ],
   "why": [
    "Es verdadera: las fibras Ia informan cambio de longitud (dinámico) y las II la longitud (estático).",
@@ -2449,7 +2525,8 @@
   ],
   "exp": [
    "El golpe estira el cuádriceps y su **huso**. Las fibras **Ia** entran por la raíz posterior y hacen **una sola sinapsis** (glutamato) con la **motoneurona α** del mismo músculo, que se contrae.",
-   "En paralelo, colaterales de la Ia excitan una **interneurona inhibitoria** que relaja a los isquiotibiales (inervación recíproca)."
+   "En paralelo, colaterales de la Ia excitan una **interneurona inhibitoria** que relaja a los isquiotibiales (inervación recíproca).",
+   "**Para profundizar:** El reflejo rotuliano es monosináptico: la fibra Ia del huso hace sinapsis directa con la motoneurona alfa del mismo músculo. Es el único reflejo miotático sin interneurona."
   ],
   "why": [
    "",
@@ -2480,7 +2557,8 @@
   ],
   "exp": [
    "Las neuronas sensitivas primarias siempre liberan **glutamato** (excitan). Para relajar al antagonista, la fibra Ia activa una **interneurona inhibitoria Ia** que libera **glicina** sobre la motoneurona α de los isquiotibiales.",
-   "Esta parte del reflejo es **disináptica**. La estricnina y la toxina tetánica (que bloquean glicina) producen contracción simultánea de agonistas y antagonistas: rigidez."
+   "Esta parte del reflejo es **disináptica**. La estricnina y la toxina tetánica (que bloquean glicina) producen contracción simultánea de agonistas y antagonistas: rigidez.",
+   "**Para profundizar:** La inhibición recíproca de los antagonistas se logra con una interneurona inhibitoria glicinérgica activada por la fibra Ia, que relaja los isquiotibiales mientras se contrae el cuádriceps."
   ],
   "why": [
    "El Golgi inhibe a su propio músculo cuando este genera tensión, no al antagonista estirado.",
@@ -2511,7 +2589,8 @@
   ],
   "exp": [
    "Cuando la **tensión** del tendón es muy alta, el **órgano tendinoso de Golgi** descarga por fibras **Ib**, que activan **interneuronas inhibitorias** sobre la motoneurona α del mismo músculo: el músculo se relaja y el tendón se protege.",
-   "Es un reflejo **disináptico** (polisináptico) y se conoce como **miotático inverso** o reacción de alargamiento."
+   "Es un reflejo **disináptico** (polisináptico) y se conoce como **miotático inverso** o reacción de alargamiento.",
+   "**Para profundizar:** La inhibición autógena (reflejo miotático inverso) ocurre cuando el órgano tendinoso de Golgi detecta tensión excesiva y relaja el mismo músculo, protegiéndolo de lesión."
   ],
   "why": [
    "El huso del bíceps, al activarse, excita (no relaja) al propio bíceps.",
@@ -2542,7 +2621,8 @@
   ],
   "exp": [
    "El estímulo **nociceptivo** activa interneuronas que excitan a los **flexores** del mismo lado (retirada) e inhiben a sus extensores. Otras interneuronas **cruzan** la línea media y hacen lo contrario en el otro lado: **extensión** para sostener el peso.",
-   "Al involucrar varios segmentos e interneuronas, es **polisináptico** y su latencia es mayor que la del miotático."
+   "Al involucrar varios segmentos e interneuronas, es **polisináptico** y su latencia es mayor que la del miotático.",
+   "**Para profundizar:** El reflejo flexor de retirada es polisináptico y cruza la médula por interneuronas para extender la pierna contraria (extensor cruzado), lo que mantiene el equilibrio."
   ],
   "why": [
    "Lo inician nociceptores y necesita varias interneuronas.",
@@ -2573,7 +2653,8 @@
   ],
   "exp": [
    "El arco reflejo tiene **receptor (huso) → aferente Ia → centro medular → motoneurona α → músculo**. Si la fuerza es normal, el brazo eferente funciona.",
-   "La polineuropatía diabética afecta primero las fibras sensitivas largas y gruesas (Ia y Aβ): por eso se pierden el **aquíleo** y la **palestesia** distal."
+   "La polineuropatía diabética afecta primero las fibras sensitivas largas y gruesas (Ia y Aβ): por eso se pierden el **aquíleo** y la **palestesia** distal.",
+   "**Para profundizar:** En la neuropatía diabética el reflejo aquíleo se pierde porque se daña la vía aferente (fibras sensitivas largas del huso), mientras la fuerza motora se conserva. El arco reflejo se interrumpe en su rama sensitiva."
   ],
   "why": [
    "Si fallara la motoneurona habría debilidad y atrofia.",
@@ -2605,7 +2686,8 @@
   ],
   "exp": [
    "El **tricipital** depende de **C7** (nervio radial), igual que la extensión del codo. El dermatoma C7 incluye el **dedo medio**.",
-   "Una hernia C6–C7 comprime habitualmente la raíz **C7** (la raíz cervical sale por encima de la vértebra del mismo número)."
+   "Una hernia C6–C7 comprime habitualmente la raíz **C7** (la raíz cervical sale por encima de la vértebra del mismo número).",
+   "**Para profundizar:** El reflejo tricipital y la extensión del codo dependen de C7, y la hernia C6-C7 comprime la raíz C7. Otros reflejos: bicipital C5-C6, estilorradial C6, rotuliano L3-L4, aquíleo S1."
   ],
   "why": [
    "C5 da el reflejo bicipital y la abducción del hombro.",
@@ -2636,7 +2718,8 @@
   ],
   "exp": [
    "La raíz **L4** inerva el cuádriceps (vía femoral) y su dermatoma cubre la **cara medial de la pierna**. El **reflejo rotuliano** depende de L3–L4, con predominio de L4.",
-   "Trampa: L5 también duele en la pierna, pero no altera el rotuliano."
+   "Trampa: L5 también duele en la pierna, pero no altera el rotuliano.",
+   "**Para profundizar:** Dolor anterior del muslo, debilidad del cuádriceps y reflejo rotuliano disminuido indican radiculopatía L4 (con L3). El rotuliano es el reflejo de L3-L4."
   ],
   "why": [
    "",
@@ -2667,7 +2750,8 @@
   ],
   "exp": [
    "El poliovirus destruye las **motoneuronas α del asta anterior**: es la **vía final común** de todos los reflejos y movimientos. Su pérdida produce un cuadro de **motoneurona inferior**: flacidez, arreflexia y atrofia.",
-   "La sensibilidad se conserva porque las vías sensitivas no se afectan."
+   "La sensibilidad se conserva porque las vías sensitivas no se afectan.",
+   "**Para profundizar:** La poliomielitis destruye selectivamente las motoneuronas del asta anterior, con parálisis flácida asimétrica, arreflexia y atrofia, sin pérdida sensitiva. Es una lesión de motoneurona inferior."
   ],
   "why": [
    "Su lesión daría pérdida sensitiva, que aquí está ausente.",
@@ -2698,7 +2782,8 @@
   ],
   "exp": [
    "Las aferentes del corazón entran a la médula en **T1–T4**, los mismos segmentos que reciben la piel de la cara medial del brazo (T1–T2). Ambas **convergen** en neuronas del asta posterior, y la corteza interpreta el dolor como si viniera de la piel, que es lo habitual.",
-   "Es la teoría de **convergencia-proyección**."
+   "Es la teoría de **convergencia-proyección**.",
+   "**Para profundizar:** El dolor referido ocurre por convergencia viscerosomática: aferentes viscerales y somáticas del mismo dermatoma (T1-T4) hacen sinapsis en las mismas neuronas del asta posterior, por lo que el cerebro lo atribuye a la cara medial del brazo."
   ],
   "why": [
    "El plexo no está isquémico; el dolor es referido, no local.",
@@ -2729,7 +2814,8 @@
   ],
   "exp": [
    "En la **sustancia gelatinosa (lámina II de Rexed)** hay interneuronas inhibitorias (encefalinas, GABA). Las fibras táctiles **Aβ** las activan y estas reducen la transmisión del dolor hacia la neurona de proyección del sistema anterolateral.",
-   "Es la base del **TENS** y del gesto de frotarse."
+   "Es la base del **TENS** y del gesto de frotarse.",
+   "**Para profundizar:** Según la teoría de la compuerta, las fibras Aβ del roce activan interneuronas inhibitorias de la sustancia gelatinosa que bloquean la transmisión nociceptiva de las fibras Aδ y C."
   ],
   "why": [
    "Las fibras C casi no se adaptan.",
@@ -2761,7 +2847,8 @@
   ],
   "exp": [
    "El potencial de acción baja por el **túbulo T**; el **receptor de dihidropiridina** (canal de Ca²⁺ tipo L que funciona como sensor de voltaje) cambia de forma y **tira mecánicamente** del **receptor de rianodina (RyR1)** del retículo, que libera Ca²⁺.",
-   "En el **corazón**, en cambio, el Ca²⁺ que entra por el canal L dispara la liberación del retículo (Ca²⁺ inducido por Ca²⁺)."
+   "En el **corazón**, en cambio, el Ca²⁺ que entra por el canal L dispara la liberación del retículo (Ca²⁺ inducido por Ca²⁺).",
+   "**Para profundizar:** En el músculo esquelético el receptor de dihidropiridina del túbulo T se acopla mecánicamente al receptor de rianodina del retículo sarcoplásmico y libera Ca²⁺ sin necesitar entrada de calcio extracelular."
   ],
   "why": [
    "",
@@ -2792,7 +2879,8 @@
   ],
   "exp": [
    "En el ciclo, la cabeza de miosina queda unida a la actina tras el golpe de fuerza. **La unión de un nuevo ATP** es lo que la **desprende**.",
-   "Al morir se agota el ATP y el Ca²⁺ sale del retículo: los puentes se forman pero no se pueden soltar → **rigor mortis**."
+   "Al morir se agota el ATP y el Ca²⁺ sale del retículo: los puentes se forman pero no se pueden soltar → **rigor mortis**.",
+   "**Para profundizar:** El rigor mortis ocurre porque sin ATP no se separan la miosina y la actina, y los puentes quedan fijos. El ATP es necesario para soltar la cabeza de miosina, no para formarla."
   ],
   "why": [
    "El calcio está alto en el rigor; el problema no es su unión.",
@@ -2823,7 +2911,8 @@
   ],
   "exp": [
    "Al terminar el estímulo, la **SERCA** (Ca²⁺-ATPasa del retículo sarcoplásmico) devuelve el calcio al retículo. El Ca²⁺ se separa de la **troponina C**, la **tropomiosina** vuelve a tapar los sitios de la actina y el músculo se relaja.",
-   "Dentro del retículo, la **calsecuestrina** almacena el calcio."
+   "Dentro del retículo, la **calsecuestrina** almacena el calcio.",
+   "**Para profundizar:** La contracción termina cuando la SERCA recapta Ca²⁺ al retículo sarcoplásmico, lo que libera la troponina C y permite que la tropomiosina tape de nuevo los sitios de unión de la actina."
   ],
   "why": [
    "El RyR libera calcio hacia el citosol; no lo retira.",
@@ -2854,7 +2943,8 @@
   ],
   "exp": [
    "Según la **teoría de los filamentos deslizantes**, ni la actina ni la miosina cambian de longitud: solo se deslizan entre sí. La **banda A** corresponde a todo el largo del filamento grueso (miosina), por eso es constante.",
-   "Las zonas donde no hay solapamiento (**banda I** y **zona H**) son las que se acortan."
+   "Las zonas donde no hay solapamiento (**banda I** y **zona H**) son las que se acortan.",
+   "**Para profundizar:** Durante la contracción la banda A (longitud de la miosina) no cambia, mientras la banda I y la zona H se acortan y el sarcómero se reduce."
   ],
   "why": [
    "La banda I se acorta porque los filamentos finos se deslizan hacia el centro.",
@@ -2885,7 +2975,8 @@
   ],
   "exp": [
    "La tensión activa depende del **número de puentes cruzados** posibles. Con el sarcómero muy estirado hay poco solapamiento y la fuerza cae; con el sarcómero muy acortado los filamentos chocan y también cae.",
-   "Trampa: la **tensión pasiva** (titina, tejido conectivo) sí aumenta con el estiramiento, pero no es fuerza contráctil."
+   "Trampa: la **tensión pasiva** (titina, tejido conectivo) sí aumenta con el estiramiento, pero no es fuerza contráctil.",
+   "**Para profundizar:** Según la relación longitud-tensión, con casi nada de solapamiento se forman pocos puentes cruzados y la fuerza activa disminuye. La fuerza máxima se logra con solapamiento óptimo."
   ],
   "why": [
    "La tensión total puede ser alta por la titina, pero la activa cae.",
@@ -2916,7 +3007,8 @@
   ],
   "exp": [
    "El potencial de acción esquelético dura ~2 ms, pero la sacudida dura decenas de ms. Si llega un nuevo estímulo antes de que se recapte el calcio, el Ca²⁺ citosólico se mantiene alto y los puentes siguen activos: **sumación** hasta el **tétanos completo**.",
-   "Por eso el músculo cardíaco, con un período refractario largo, **no** se tetaniza."
+   "Por eso el músculo cardíaco, con un período refractario largo, **no** se tetaniza.",
+   "**Para profundizar:** A frecuencias altas el Ca²⁺ no alcanza a recaptarse entre estímulos y se mantiene alto, por lo que las sacudidas se fusionan en un tétanos. Es la sumación de frecuencia."
   ],
   "why": [
    "",
@@ -2947,7 +3039,8 @@
   ],
   "exp": [
    "Las motoneuronas pequeñas tienen **mayor resistencia de entrada**: con la misma corriente sináptica alcanzan antes el umbral. Inervan pocas fibras **tipo I** (lentas, oxidativas, resistentes a la fatiga).",
-   "Al aumentar la fuerza se suman las motoneuronas grandes, que inervan fibras **tipo II** rápidas y fatigables. Así se logra un control fino a baja fuerza."
+   "Al aumentar la fuerza se suman las motoneuronas grandes, que inervan fibras **tipo II** rápidas y fatigables. Así se logra un control fino a baja fuerza.",
+   "**Para profundizar:** El principio del tamaño de Henneman: se reclutan primero las unidades motoras pequeñas y lentas (tipo I) y luego las grandes y rápidas conforme aumenta la carga."
   ],
   "why": [
    "El orden es el contrario: de menor a mayor.",
@@ -2979,7 +3072,8 @@
   ],
   "exp": [
    "Las **fibras tipo I** son \"rojas\" por su **mioglobina** y su rica capilarización; producen ATP por fosforilación oxidativa en sus numerosas **mitocondrias**, por lo que resisten la fatiga.",
-   "Predominan en músculos posturales como el **sóleo** y aumentan relativamente con el entrenamiento aeróbico."
+   "Predominan en músculos posturales como el **sóleo** y aumentan relativamente con el entrenamiento aeróbico.",
+   "**Para profundizar:** Las fibras rojas (tipo I, oxidativas lentas) tienen abundantes mitocondrias y mioglobina y metabolismo aeróbico, resistentes a la fatiga, como en el corredor de maratón."
   ],
   "why": [
    "",
@@ -3011,7 +3105,8 @@
   ],
   "exp": [
    "El músculo liso **carece de troponina**. El Ca²⁺ (del exterior y del retículo vía IP3) se une a la **calmodulina**; el complejo activa la **cinasa de la cadena ligera de miosina (MLCK)**, que fosforila la miosina y permite los puentes cruzados.",
-   "La **fosfatasa** de la cadena ligera revierte el proceso; el estado de \"cerrojo\" (latch) permite mantener el tono con poco ATP."
+   "La **fosfatasa** de la cadena ligera revierte el proceso; el estado de \"cerrojo\" (latch) permite mantener el tono con poco ATP.",
+   "**Para profundizar:** En el músculo liso el Ca²⁺ se une a calmodulina, activa la cinasa de la cadena ligera de miosina (MLCK) y esta fosforila la miosina para iniciar la contracción. No hay troponina."
   ],
   "why": [
    "El músculo liso no tiene troponina.",
@@ -3042,7 +3137,8 @@
   ],
   "exp": [
    "En la hemisección se cortan tres vías: la **corticoespinal lateral** y los **cordones posteriores** (ambos ya cruzados o aún sin cruzar → déficit **ipsilateral**) y el **espinotalámico lateral**, que lleva fibras que **cruzaron** en la comisura blanca anterior → déficit **contralateral**.",
-   "Al nivel de la lesión puede haber una franja de anestesia ipsilateral por daño de la raíz y del asta posterior."
+   "Al nivel de la lesión puede haber una franja de anestesia ipsilateral por daño de la raíz y del asta posterior.",
+   "**Para profundizar:** En una hemisección medular (Brown-Séquard) hay pérdida ipsilateral de motor y de vibración/propiocepción bajo la lesión, y pérdida contralateral de dolor y temperatura, que se cruza en la médula."
   ],
   "why": [
    "La vibración viaja por cordones posteriores, que no cruzan en la médula: se pierde en la pierna derecha.",
@@ -3073,7 +3169,8 @@
   ],
   "exp": [
    "La **siringe** se expande desde el conducto central y primero daña las fibras del dolor y la temperatura que **cruzan por la comisura blanca anterior** en esos segmentos. Las demás vías siguen intactas: **disociación sensitiva** suspendida \"en capa\".",
-   "Si crece hacia el asta anterior aparece atrofia de las manos (motoneurona inferior)."
+   "Si crece hacia el asta anterior aparece atrofia de las manos (motoneurona inferior).",
+   "**Para profundizar:** La siringomielia cervical daña la comisura blanca anterior donde cruzan las fibras espinotalámicas, con pérdida bilateral de dolor y temperatura 'en capa' y tacto conservado (disociación sensitiva)."
   ],
   "why": [
    "Su lesión quitaría vibración y propiocepción, que están normales.",
@@ -3105,7 +3202,8 @@
   ],
   "exp": [
    "La **arteria espinal anterior** irriga los **dos tercios anteriores** de la médula. Su isquemia produce paraplejia, pérdida termoalgésica y disfunción de esfínteres, con **cordones posteriores preservados** (irrigados por las espinales posteriores).",
-   "En la médula toracolumbar depende mucho de la **arteria radicular magna (Adamkiewicz)**, que puede comprometerse al pinzar la aorta."
+   "En la médula toracolumbar depende mucho de la **arteria radicular magna (Adamkiewicz)**, que puede comprometerse al pinzar la aorta.",
+   "**Para profundizar:** La arteria espinal anterior irriga los 2/3 anteriores de la médula, y su infarto causa paraplejia y pérdida de dolor y temperatura con vibración y propiocepción conservadas (cordones posteriores)."
   ],
   "why": [
    "Irrigan los cordones posteriores, que aquí están intactos.",
@@ -3136,7 +3234,8 @@
   ],
   "exp": [
    "La primera neurona (ganglio de la raíz dorsal) hace sinapsis en el **asta posterior** (láminas I, II y V). El axón de la **segunda neurona** **cruza** por la comisura blanca anterior y asciende en el cordón anterolateral contrario hasta el **VPL del tálamo**.",
-   "Contrasta con los cordones posteriores, cuya segunda neurona está en los núcleos grácil y cuneiforme del bulbo."
+   "Contrasta con los cordones posteriores, cuya segunda neurona está en los núcleos grácil y cuneiforme del bulbo.",
+   "**Para profundizar:** En la vía espinotalámica la primera neurona está en el ganglio dorsal y la segunda en el asta posterior, y su axón cruza por la comisura blanca anterior y asciende contralateral."
   ],
   "why": [
    "Ahí está la primera neurona (seudomonopolar).",
@@ -3168,7 +3267,8 @@
   ],
   "exp": [
    "Los **cordones posteriores** se organizan con las fibras sacras más mediales: el **grácil** (medial) lleva las piernas y el **cuneiforme** (lateral, solo por encima de T6) lleva los brazos.",
-   "Las fibras ascienden **sin cruzar** hasta los núcleos del bulbo; por eso la lesión medular da déficit **ipsilateral**."
+   "Las fibras ascienden **sin cruzar** hasta los núcleos del bulbo; por eso la lesión medular da déficit **ipsilateral**.",
+   "**Para profundizar:** En C4 el fascículo cuneiforme (miembro superior) y el grácil (inferior) llevan vibración y posición ipsilaterales. Una lesión derecha pierde ambos del lado derecho."
   ],
   "why": [
    "",
@@ -3199,7 +3299,8 @@
   ],
   "exp": [
    "Los axones de la segunda neurona (núcleos **grácil y cuneiforme**) forman las **fibras arcuatas internas**, que **cruzan** en el bulbo caudal y ascienden como **lemnisco medial** contralateral hasta el VPL del tálamo.",
-   "Por eso, una lesión por encima del bulbo produce pérdida táctil fina **contralateral**."
+   "Por eso, una lesión por encima del bulbo produce pérdida táctil fina **contralateral**.",
+   "**Para profundizar:** La columna dorsal-lemnisco medial cruza en el bulbo como fibras arcuatas internas, formando el lemnisco medial contralateral. Antes de eso la vía es ipsilateral."
   ],
   "why": [
    "Ahí cruzan las fibras del dolor y la temperatura.",
@@ -3230,7 +3331,8 @@
   ],
   "exp": [
    "Las fibras corticoespinales bajan por corona radiada, **brazo posterior de la cápsula interna**, pedúnculo cerebral, protuberancia y **pirámides bulbares**, donde la mayoría **decusa** y forma el **corticoespinal lateral**.",
-   "Por eso una lesión por encima del bulbo produce hemiparesia **contralateral**, y una lesión medular, **ipsilateral**."
+   "Por eso una lesión por encima del bulbo produce hemiparesia **contralateral**, y una lesión medular, **ipsilateral**.",
+   "**Para profundizar:** El 85-90 % de las fibras corticoespinales cruza en la decusación de las pirámides (bulbo caudal), formando el tracto corticoespinal lateral. El resto baja directo como anterior."
   ],
   "why": [
    "En la cápsula interna las fibras aún son ipsilaterales a su corteza.",
@@ -3261,7 +3363,8 @@
   ],
   "exp": [
    "La **ELA** degenera las motoneuronas del **asta anterior** (atrofia, fasciculaciones) y la **vía corticoespinal** (hiperreflexia, Babinski). La combinación de signos de **ambas motoneuronas** en el mismo segmento, con **sensibilidad normal**, es la clave.",
-   "Tampoco suele afectar los movimientos oculares ni los esfínteres."
+   "Tampoco suele afectar los movimientos oculares ni los esfínteres.",
+   "**Para profundizar:** La esclerosis lateral amiotrófica combina signos de motoneurona inferior (atrofia, fasciculaciones) y superior (hiperreflexia, espasticidad), sin déficit sensitivo. Es una degeneración progresiva."
   ],
   "why": [
    "Afecta cordones posteriores: habría pérdida de vibración y propiocepción.",
@@ -3292,7 +3395,8 @@
   ],
   "exp": [
    "Las **fasciculaciones** son descargas espontáneas de unidades motoras enfermas: aparecen cuando el daño está en la **motoneurona del asta anterior** o su axón.",
-   "Babinski, clonus y espasticidad reflejan la pérdida del control descendente sobre circuitos medulares intactos (motoneurona superior)."
+   "Babinski, clonus y espasticidad reflejan la pérdida del control descendente sobre circuitos medulares intactos (motoneurona superior).",
+   "**Para profundizar:** Las fasciculaciones son propias de lesión de motoneurona inferior (descarga espontánea de unidades motoras), junto con atrofia, hipotonía y arreflexia. La superior da espasticidad e hiperreflexia."
   ],
   "why": [
    "",
@@ -3324,7 +3428,8 @@
   ],
   "exp": [
    "En el adulto la médula termina en **L1–L2** (cono medular). Una hernia **L4–L5** solo puede comprimir **raíces**: por eso hay dolor radicular, signos de motoneurona inferior y asimetría. La retención urinaria indica compromiso de S2–S4 y es una **urgencia quirúrgica**.",
-   "El cono medular produce un cuadro más simétrico, con disfunción de esfínteres temprana y anestesia en silla de montar."
+   "El cono medular produce un cuadro más simétrico, con disfunción de esfínteres temprana y anestesia en silla de montar.",
+   "**Para profundizar:** El síndrome de cola de caballo (compresión de raíces lumbosacras) da dolor radicular asimétrico, debilidad flácida, arreflexia, anestesia en silla de montar y disfunción esfinteriana. Es una lesión periférica."
   ],
   "why": [
    "El cono da un cuadro simétrico, con esfínteres afectados temprano y poco dolor radicular; además está en L1–L2.",
@@ -3356,7 +3461,8 @@
   ],
   "exp": [
    "Entre L2 y S2 la **cisterna lumbar** contiene LCR y las raíces de la **cola de caballo**, que se apartan de la aguja. Por eso se punza por **debajo del cono** (L1–L2).",
-   "El punto de referencia es la línea entre las **crestas ilíacas** (L4)."
+   "El punto de referencia es la línea entre las **crestas ilíacas** (L4).",
+   "**Para profundizar:** La médula termina en L1-L2 (cono medular) y debajo solo hay cola de caballo y LCR, por lo que la punción lumbar en L3-L4 o L4-L5 es segura."
   ],
   "why": [
    "",
@@ -3387,7 +3493,8 @@
   ],
   "exp": [
    "Los dermatomas del tronco tienen referencias fijas: **T4** en la **línea de las tetillas**, T6 en la xifoides, **T10** en el **ombligo** y L1 en el ligamento inguinal.",
-   "El nivel sensitivo marca el último segmento sano; la lesión medular suele estar a ese nivel o algo por encima."
+   "El nivel sensitivo marca el último segmento sano; la lesión medular suele estar a ese nivel o algo por encima.",
+   "**Para profundizar:** La línea de las tetillas corresponde al dermatoma T4, el apéndice xifoides a T6 y el ombligo a T10. Un nivel sensitivo T4 indica compromiso medular a ese nivel."
   ],
   "why": [
    "T10 corresponde al ombligo.",
@@ -3419,7 +3526,8 @@
   ],
   "exp": [
    "En la columna lumbar la raíz de un nivel sale por el agujero de conjunción bajo su vértebra, por encima del disco. Una hernia **posterolateral L4–L5** comprime la raíz que pasa por ahí hacia abajo: **L5**.",
-   "La raíz **L5** inerva el extensor largo del dedo gordo y su dermatoma cubre el **dorso del pie**; no tiene reflejo osteotendinoso clásico, por eso rotuliano y aquíleo están normales."
+   "La raíz **L5** inerva el extensor largo del dedo gordo y su dermatoma cubre el **dorso del pie**; no tiene reflejo osteotendinoso clásico, por eso rotuliano y aquíleo están normales.",
+   "**Para profundizar:** Dolor irradiado al dorso del pie y debilidad de la dorsiflexión del dedo gordo es raíz L5, típica de hernia L4-L5 (sale la raíz L5). La hernia suele comprimir la raíz que sale en el nivel inferior."
   ],
   "why": [
    "Una hernia posterolateral L5–S1 comprime la raíz S1: aquíleo disminuido y flexión plantar débil.",
@@ -3450,7 +3558,8 @@
   ],
   "exp": [
    "Si la lesión está por debajo del **núcleo rojo** (mesencéfalo bajo-protuberancia alta), se pierde el **rubroespinal** (facilitador de flexores de brazo) y predominan los **vestibuloespinales** y reticuloespinales pontinos, extensores: **descerebración**.",
-   "Si la lesión es más alta, el rubroespinal sigue flexionando los brazos: **decorticación**."
+   "Si la lesión es más alta, el rubroespinal sigue flexionando los brazos: **decorticación**.",
+   "**Para profundizar:** La rigidez de descerebración (extensión y rotación interna de brazos y piernas) indica lesión del tronco por debajo del núcleo rojo, que libera el tracto vestibuloespinal y reticuloespinal. La decorticación es por encima del rojo."
   ],
   "why": [
    "",
@@ -3481,7 +3590,8 @@
   ],
   "exp": [
    "Los husos y órganos de Golgi del miembro inferior y del tronco llegan al **núcleo dorsal de Clarke** (C8–L3). Desde ahí asciende el **espinocerebeloso dorsal**, **sin cruzar**, por el cordón lateral y entra por el **pedúnculo cerebeloso inferior**.",
-   "Por eso las lesiones cerebelosas producen signos **ipsilaterales**."
+   "Por eso las lesiones cerebelosas producen signos **ipsilaterales**.",
+   "**Para profundizar:** El tracto espinocerebeloso dorsal lleva propiocepción inconsciente ipsilateral desde el núcleo dorsal de Clarke (C8-L2) al cerebelo por el pedúnculo cerebeloso inferior, sin cruzar."
   ],
   "why": [
    "El dorsal no cruza: es ipsilateral.",
@@ -3512,7 +3622,8 @@
   ],
   "exp": [
    "En el tracto espinotalámico las fibras que entran en cada nivel se agregan por el lado medial, empujando a las de abajo hacia fuera: las **sacras quedan más laterales**.",
-   "Una lesión **intramedular** que crece desde el centro afecta primero las fibras mediales (cervicales y torácicas) y **respeta las sacras**; una compresión **extramedular** hace lo contrario."
+   "Una lesión **intramedular** que crece desde el centro afecta primero las fibras mediales (cervicales y torácicas) y **respeta las sacras**; una compresión **extramedular** hace lo contrario.",
+   "**Para profundizar:** En el tracto espinotalámico las fibras sacras son las más laterales y las cervicales las mediales, por eso un tumor intramedular central afecta primero los segmentos superiores y respeta los sacros (preservación sacra)."
   ],
   "why": [
    "Es al revés: las cervicales son mediales y las sacras laterales.",
@@ -3543,7 +3654,8 @@
   ],
   "exp": [
    "En la **tabes dorsal** se dañan las raíces posteriores y los **cordones posteriores**: se pierde la propiocepción consciente. El paciente compensa con la vista, por eso **se cae al cerrar los ojos** (**Romberg positivo**) y camina taloneando.",
-   "En la ataxia cerebelosa el desequilibrio existe con ojos abiertos y cerrados."
+   "En la ataxia cerebelosa el desequilibrio existe con ojos abiertos y cerrados.",
+   "**Para profundizar:** La tabes dorsal (neurosífilis) daña los cordones posteriores y causa ataxia sensitiva: marcha de talones y signo de Romberg positivo al cerrar los ojos por falta de propiocepción."
   ],
   "why": [
    "La ataxia cerebelosa no empeora claramente al cerrar los ojos (Romberg negativo).",
@@ -3574,7 +3686,8 @@
   ],
   "exp": [
    "La hiperextensión comprime la médula cervical estrecha y daña sobre todo su **parte central**. Como en el corticoespinal lateral las fibras de los **brazos son mediales**, la debilidad predomina en los miembros superiores.",
-   "Es el síndrome medular incompleto más frecuente."
+   "Es el síndrome medular incompleto más frecuente.",
+   "**Para profundizar:** El síndrome medular central (hiperextensión cervical con espondilosis) afecta más los miembros superiores que los inferiores, por la posición medial de las fibras cervicales del tracto corticoespinal."
   ],
   "why": [
    "Daría paraplejia o tetraplejia con disociación, sin predominio braquial.",
@@ -3605,7 +3718,8 @@
   ],
   "exp": [
    "La **sustancia gelatinosa (lámina II)** contiene interneuronas, muchas encefalinérgicas, que **modulan** la entrada nociceptiva (compuerta del dolor, analgesia descendente).",
-   "La **lámina IX** del asta anterior aloja las **motoneuronas α y γ**, y el **asta lateral** (simpática) se limita a T1–L2."
+   "La **lámina IX** del asta anterior aloja las **motoneuronas α y γ**, y el **asta lateral** (simpática) se limita a T1–L2.",
+   "**Para profundizar:** La lámina II de Rexed (sustancia gelatinosa) modula la información nociceptiva de las fibras Aδ y C en el asta posterior. Es clave en la teoría de la compuerta."
   ],
   "why": [
    "",
@@ -3636,7 +3750,8 @@
   ],
   "exp": [
    "Las neuronas preganglionares simpáticas están en la **columna intermediolateral** (asta lateral) de **T1 a L2**. Sus axones salen por la raíz anterior y los **ramos comunicantes blancos** hacia la cadena paravertebral.",
-   "Por eso una lesión medular alta (sobre T1) desconecta todo el simpático del control encefálico."
+   "Por eso una lesión medular alta (sobre T1) desconecta todo el simpático del control encefálico.",
+   "**Para profundizar:** Las neuronas preganglionares simpáticas están en el asta lateral (columna intermediolateral) de T1-L2, por eso el simpático se llama toracolumbar."
   ],
   "why": [
    "S2–S4 es el origen del parasimpático sacro, y está en la zona intermedia, no en el asta anterior.",
@@ -3667,7 +3782,8 @@
   ],
   "exp": [
    "En ambos sistemas, la neurona **preganglionar** es **colinérgica** y actúa sobre **receptores nicotínicos neuronales** (canales iónicos) de la neurona posganglionar.",
-   "La diferencia está en la posganglionar: parasimpática → ACh sobre **muscarínicos**; simpática → casi siempre **noradrenalina** sobre α o β."
+   "La diferencia está en la posganglionar: parasimpática → ACh sobre **muscarínicos**; simpática → casi siempre **noradrenalina** sobre α o β.",
+   "**Para profundizar:** En todos los ganglios autonómicos (simpáticos y parasimpáticos) la neurona preganglionar libera acetilcolina sobre receptores nicotínicos (Nn) de la posganglionar."
   ],
   "why": [
    "La noradrenalina es el transmisor de la mayoría de las posganglionares simpáticas, no de los ganglios.",
@@ -3698,7 +3814,8 @@
   ],
   "exp": [
    "La gran excepción del simpático: las **glándulas sudoríparas ecrinas** reciben fibras **posganglionares simpáticas que liberan acetilcolina** sobre receptores **muscarínicos**. Al bloquearlos, la atropina impide sudar y el niño no puede disipar calor (hipertermia, piel seca y roja).",
-   "El resto del cuadro (midriasis, taquicardia, delirio, retención urinaria, íleo) también es antimuscarínico."
+   "El resto del cuadro (midriasis, taquicardia, delirio, retención urinaria, íleo) también es antimuscarínico.",
+   "**Para profundizar:** La atropina bloquea receptores muscarínicos, y las glándulas sudoríparas reciben fibras simpáticas colinérgicas, por lo que el niño no suda y se pone rojo, caliente y seco (hipertermia, midriasis)."
   ],
   "why": [
    "Las glándulas sudoríparas no tienen inervación parasimpática.",
@@ -3729,7 +3846,8 @@
   ],
   "exp": [
    "La micción depende de que el **parasimpático sacro** (nervios esplácnicos pélvicos) contraiga el **detrusor** vía **M3**. Un fármaco antimuscarínico la impide y aparece **retención urinaria**, sobre todo en adultos mayores.",
-   "El simpático (T11–L2, nervio hipogástrico) favorece el llenado: relaja el detrusor (β3) y contrae el esfínter interno (α1)."
+   "El simpático (T11–L2, nervio hipogástrico) favorece el llenado: relaja el detrusor (β3) y contrae el esfínter interno (α1).",
+   "**Para profundizar:** Un antimuscarínico bloquea los receptores M3 del detrusor, con retención urinaria, especialmente en ancianos con hiperplasia prostática. También causa sequedad y estreñimiento."
   ],
   "why": [
    "",
@@ -3760,7 +3878,8 @@
   ],
   "exp": [
    "Las **células cromafines** derivan de la cresta neural, como las neuronas posganglionares. Reciben directamente axones **preganglionares** de los nervios esplácnicos (ACh sobre receptores nicotínicos) y, en lugar de un axón, vierten sus catecolaminas (**80 % adrenalina**) a la sangre.",
-   "La enzima PNMT, inducida por el cortisol de la corteza, convierte la noradrenalina en adrenalina."
+   "La enzima PNMT, inducida por el cortisol de la corteza, convierte la noradrenalina en adrenalina.",
+   "**Para profundizar:** La médula suprarrenal es un ganglio simpático modificado, porque sus células cromafines reciben fibras preganglionares colinérgicas y liberan adrenalina directamente a la sangre."
   ],
   "why": [
    "Reciben fibras preganglionares colinérgicas, sin ganglio intermedio.",
@@ -3791,7 +3910,8 @@
   ],
   "exp": [
    "La **fenilefrina** es un **agonista α1**: contrae el **músculo dilatador** (radial) del iris y produce midriasis **sin afectar la acomodación**.",
-   "El esfínter del iris y el músculo ciliar son **parasimpáticos** (III par, ganglio ciliar, M3)."
+   "El esfínter del iris y el músculo ciliar son **parasimpáticos** (III par, ganglio ciliar, M3).",
+   "**Para profundizar:** La fenilefrina es agonista α1 que contrae el músculo dilatador de la pupila (simpático) y produce midriasis sin cicloplejía."
   ],
   "why": [
    "El esfínter es parasimpático (M3); la fenilefrina es agonista α1.",
@@ -3822,7 +3942,8 @@
   ],
   "exp": [
    "Para ver de cerca, el **músculo ciliar** (parasimpático, M3) se contrae, relaja la zónula y el cristalino se abomba. La **tropicamida** bloquea los receptores **muscarínicos** del esfínter (midriasis) y del ciliar (**cicloplejía**): se pierde la acomodación.",
-   "Se usa justamente para medir la refracción sin la interferencia de la acomodación."
+   "Se usa justamente para medir la refracción sin la interferencia de la acomodación.",
+   "**Para profundizar:** La tropicamida bloquea receptores muscarínicos: dilata la pupila (paraliza el esfínter) y paraliza el músculo ciliar (cicloplejía), por lo que no se acomoda para ver de cerca."
   ],
   "why": [
    "La tropicamida es antimuscarínica, no agonista α1.",
@@ -3854,7 +3975,8 @@
   ],
   "exp": [
    "El vago libera **ACh** sobre receptores **M2** del nodo sinusal y AV. La proteína **Gi** inhibe la adenilato ciclasa (menos AMPc, menos corriente If) y sus subunidades βγ abren canales **GIRK** de K⁺: la célula se hiperpolariza y tarda más en llegar al umbral.",
-   "Resultado: **bradicardia** y conducción AV más lenta."
+   "Resultado: **bradicardia** y conducción AV más lenta.",
+   "**Para profundizar:** La ACh vagal actúa sobre receptores M2 acoplados a Gi en el nodo sinusal, que baja el AMPc y aumenta la corriente de K⁺, con hiperpolarización y disminución de la frecuencia."
   ],
   "why": [
    "Ese es el mecanismo del músculo liso y las glándulas, no del corazón.",
@@ -3885,7 +4007,8 @@
   ],
   "exp": [
    "Los **barorreceptores del seno carotídeo** envían su información por el **nervio del seno carotídeo**, rama del **glosofaríngeo (IX)**, al **núcleo del tracto solitario** del bulbo.",
-   "El NTS activa las neuronas vagales cardioinhibidoras e inhibe el centro vasomotor simpático: baja la frecuencia cardíaca."
+   "El NTS activa las neuronas vagales cardioinhibidoras e inhibe el centro vasomotor simpático: baja la frecuencia cardíaca.",
+   "**Para profundizar:** El masaje del seno carotídeo estimula barorreceptores cuya aferente es el glosofaríngeo hacia el núcleo del tracto solitario, y la eferente es el vago que reduce la frecuencia cardíaca."
   ],
   "why": [
    "El vago es la vía eferente del reflejo (y aferente del arco aórtico, no del seno carotídeo).",
@@ -3916,7 +4039,8 @@
   ],
   "exp": [
    "Al ponerse de pie se acumula sangre en las piernas; los barorreceptores detectan la caída y el reflejo normal **aumenta el tono simpático** (taquicardia y vasoconstricción).",
-   "En la **falla autonómica** (Parkinson, diabetes, atrofia multisistémica) la eferencia simpática no responde: la PA cae y la frecuencia **no sube**, a diferencia de la hipovolemia, donde sí hay taquicardia."
+   "En la **falla autonómica** (Parkinson, diabetes, atrofia multisistémica) la eferencia simpática no responde: la PA cae y la frecuencia **no sube**, a diferencia de la hipovolemia, donde sí hay taquicardia.",
+   "**Para profundizar:** En la falla autonómica de Parkinson se pierde la eferencia simpática hacia corazón y vasos, y no hay vasoconstricción compensadora al ponerse de pie, lo que causa hipotensión ortostática."
   ],
   "why": [
    "",
@@ -3947,7 +4071,8 @@
   ],
   "exp": [
    "Las fibras parasimpáticas del **núcleo salival superior** viajan con el **facial**, salen por el **nervio petroso mayor** y hacen sinapsis en el **ganglio pterigopalatino**, desde donde van a la **glándula lagrimal** y a las glándulas nasales y palatinas.",
-   "Por eso su lesión produce **xeroftalmía** ipsilateral."
+   "Por eso su lesión produce **xeroftalmía** ipsilateral.",
+   "**Para profundizar:** El nervio petroso mayor (parasimpático del facial) va al ganglio pterigopalatino, que inerva la glándula lagrimal y las glándulas nasales y palatinas. Su lesión causa ojo seco."
   ],
   "why": [
    "El ótico (fibras del IX) inerva la parótida.",
@@ -3978,7 +4103,8 @@
   ],
   "exp": [
    "Las preganglionares nacen en el **núcleo salival inferior**, viajan con el **glosofaríngeo** (nervio timpánico) y salen como **petroso menor** hacia el **ganglio ótico**.",
-   "Las posganglionares \"se suben\" al **nervio auriculotemporal** (V3) para llegar a la parótida: trampa clásica, el V solo las transporta."
+   "Las posganglionares \"se suben\" al **nervio auriculotemporal** (V3) para llegar a la parótida: trampa clásica, el V solo las transporta.",
+   "**Para profundizar:** Las fibras preganglionares del ganglio ótico (secreción parotídea) vienen del glosofaríngeo (IX) por el nervio timpánico y el petroso menor. La posganglionar viaja con el auriculotemporal (V3)."
   ],
   "why": [
    "",
@@ -4010,7 +4136,8 @@
   ],
   "exp": [
    "La **neurona preganglionar (2° orden)** sale de la médula en T1, pasa sobre el **vértice pulmonar** y asciende por la cadena simpática hasta el **ganglio cervical superior**. Un **tumor de Pancoast** la comprime, junto con el tronco inferior del plexo braquial (dolor cubital).",
-   "Las lesiones de 1° y 2° orden producen anhidrosis de toda la hemicara; las de 3° orden (carótida interna) suelen respetarla porque las fibras sudomotoras siguen a la carótida externa."
+   "Las lesiones de 1° y 2° orden producen anhidrosis de toda la hemicara; las de 3° orden (carótida interna) suelen respetarla porque las fibras sudomotoras siguen a la carótida externa.",
+   "**Para profundizar:** En el tumor de Pancoast que causa síndrome de Horner, la fibra afectada es la preganglionar (segunda neurona) a su paso por el ápex pulmonar y el ganglio estrellado. También hay dolor cubital por C8-T1."
   ],
   "why": [
    "El primer orden baja por el tronco y la médula; un tumor pulmonar no la alcanza.",
@@ -4042,7 +4169,8 @@
   ],
   "exp": [
    "Bajo una lesión **por encima de T6**, un estímulo como la **distensión vesical** desencadena una descarga simpática masiva sobre el lecho esplácnico que el encéfalo no puede frenar: **crisis hipertensiva**. Los barorreceptores responden con **bradicardia vagal** y vasodilatación por encima de la lesión (rubor y sudor facial).",
-   "El tratamiento inicial es **sentar** al paciente y **eliminar el estímulo**: vaciar la vejiga (es la causa más frecuente) o el recto."
+   "El tratamiento inicial es **sentar** al paciente y **eliminar el estímulo**: vaciar la vejiga (es la causa más frecuente) o el recto.",
+   "**Para profundizar:** La disreflexia autonómica (lesión sobre T6) ocurre por un estímulo nocivo bajo la lesión, como vejiga distendida. El tratamiento inicial es sentar al paciente, aflojar ropa y desobstruir o cambiar la sonda."
   ],
   "why": [
    "La bradicardia es una respuesta compensatoria al alza de presión; tratarla no elimina la causa.",
@@ -4074,7 +4202,8 @@
   ],
   "exp": [
    "El **plexo mientérico (de Auerbach)**, entre las capas musculares, coordina el **peristaltismo**, incluida la relajación descendente (óxido nítrico, VIP). Sin él, el segmento queda **tónicamente contraído** y actúa como obstrucción funcional.",
-   "El **plexo submucoso (de Meissner)** regula sobre todo la secreción y el flujo sanguíneo local."
+   "El **plexo submucoso (de Meissner)** regula sobre todo la secreción y el flujo sanguíneo local.",
+   "**Para profundizar:** La enfermedad de Hirschsprung (ausencia de ganglios del plexo mientérico) impide la relajación coordinada del peristaltismo, por lo que el segmento aganglionar queda contraído y hay megacolon proximal."
   ],
   "why": [
    "El externo es somático y no depende de células ganglionares.",
@@ -4105,7 +4234,8 @@
   ],
   "exp": [
    "La **erección** depende de los **nervios esplácnicos pélvicos (S2–S4)**, que liberan ACh y **óxido nítrico** → GMPc → relajación del músculo liso cavernoso (base del sildenafilo).",
-   "La **emisión** del semen la produce el **simpático** (α1), y la **expulsión** rítmica, el nervio **pudendo** (somático)."
+   "La **emisión** del semen la produce el **simpático** (α1), y la **expulsión** rítmica, el nervio **pudendo** (somático).",
+   "**Para profundizar:** En la respuesta sexual masculina la erección es parasimpática (S2-S4, nervios erectores) y la eyaculación es simpática (T10-L2), con la emisión y expulsión somática (pudendo)."
   ],
   "why": [
    "",
@@ -4137,7 +4267,8 @@
   ],
   "exp": [
    "La principal forma de terminar la acción de la noradrenalina es su **recaptación** por el **transportador NET** de la terminal presináptica (luego MAO o reempaquetado). La **cocaína** lo bloquea: la noradrenalina se acumula en la sinapsis.",
-   "Pista diferencial: el cuadro **simpaticomimético** cursa con **sudoración** (sudoríparas colinérgicas intactas), mientras que el **anticolinérgico** da piel seca."
+   "Pista diferencial: el cuadro **simpaticomimético** cursa con **sudoración** (sudoríparas colinérgicas intactas), mientras que el **anticolinérgico** da piel seca.",
+   "**Para profundizar:** La cocaína bloquea la recaptación de noradrenalina en la terminal simpática, con exceso de catecolaminas, taquicardia, hipertensión y midriasis. También bloquea la de dopamina."
   ],
   "why": [
    "Eso produce un cuadro colinérgico, con miosis y bradicardia.",
@@ -4168,7 +4299,8 @@
   ],
   "exp": [
    "La **tirosina hidroxilasa** es la enzima **limitante** y se regula por retroalimentación negativa con la propia noradrenalina y por fosforilación ante la actividad nerviosa.",
-   "La dopamina entra a la vesícula, donde la **dopamina β-hidroxilasa** la convierte en noradrenalina; la **PNMT** solo está en la médula suprarrenal (y algunas neuronas centrales)."
+   "La dopamina entra a la vesícula, donde la **dopamina β-hidroxilasa** la convierte en noradrenalina; la **PNMT** solo está en la médula suprarrenal (y algunas neuronas centrales).",
+   "**Para profundizar:** El paso limitante de la síntesis de catecolaminas es la tirosina hidroxilasa (tirosina → L-DOPA), que se regula por retroalimentación negativa por la noradrenalina."
   ],
   "why": [
    "Ocurre dentro de la vesícula, pero no es el paso limitante.",
@@ -4199,7 +4331,8 @@
   ],
   "exp": [
    "El tono broncomotor dominante es **parasimpático (vagal)**: la ACh sobre **M3** contrae el músculo liso y aumenta la secreción de moco. El **ipratropio** los bloquea.",
-   "Los bronquios casi no reciben fibras simpáticas directas: la broncodilatación β2 depende sobre todo de la **adrenalina circulante** y de fármacos."
+   "Los bronquios casi no reciben fibras simpáticas directas: la broncodilatación β2 depende sobre todo de la **adrenalina circulante** y de fármacos.",
+   "**Para profundizar:** El ipratropio inhalado bloquea receptores M3 del músculo liso bronquial y de las glándulas, produciendo broncodilatación y menos moco en la EPOC."
   ],
   "why": [
    "Ese es el mecanismo del salbutamol, no del ipratropio.",
@@ -4230,7 +4363,8 @@
   ],
   "exp": [
    "La mayoría de los órganos tiene **doble inervación**, pero algunos efectores dependen **solo del simpático**: el **músculo erector del pelo** (piel de gallina, α1), las **glándulas sudoríparas**, la **médula suprarrenal** y casi todos los **vasos sanguíneos**.",
-   "Por eso el tono vascular se regula subiendo o bajando la descarga simpática, no con un \"freno\" parasimpático."
+   "Por eso el tono vascular se regula subiendo o bajando la descarga simpática, no con un \"freno\" parasimpático.",
+   "**Para profundizar:** El músculo erector del pelo, la mayoría de los vasos y las glándulas sudoríparas ecrinas solo reciben inervación simpática, sin componente parasimpático."
   ],
   "why": [
    "Recibe simpático (β1) y parasimpático (vago, M2).",
@@ -4261,7 +4395,8 @@
   ],
   "exp": [
    "Los ganglios **simpáticos** están cerca de la médula (cadena paravertebral y ganglios prevertebrales): **preganglionar corta**, posganglionar larga.",
-   "Los ganglios **parasimpáticos** están **cerca o dentro del órgano** (ciliar, ótico, plexos murales): la **preganglionar es larga** y la posganglionar muy corta. La afirmación falsa invierte esa regla."
+   "Los ganglios **parasimpáticos** están **cerca o dentro del órgano** (ciliar, ótico, plexos murales): la **preganglionar es larga** y la posganglionar muy corta. La afirmación falsa invierte esa regla.",
+   "**Para profundizar:** Los ganglios parasimpáticos están cerca o dentro del órgano blanco (fibra preganglionar larga y posganglionar corta), y los simpáticos paravertebrales están cerca de la médula. La falsa invierte esto."
   ],
   "why": [
    "",
@@ -4292,7 +4427,8 @@
   ],
   "exp": [
    "Los síntomas adrenérgicos de la hipoglucemia (**palpitaciones, temblor**, ansiedad) dependen de receptores **β**, y el propranolol los suprime.",
-   "La **sudoración**, en cambio, es una respuesta del simpático **colinérgico** (ACh → muscarínicos) y se mantiene: es el principal signo de alarma que le queda al paciente."
+   "La **sudoración**, en cambio, es una respuesta del simpático **colinérgico** (ACh → muscarínicos) y se mantiene: es el principal signo de alarma que le queda al paciente.",
+   "**Para profundizar:** Con propranolol la hipoglucemia se enmascara porque bloquea los síntomas adrenérgicos (taquicardia, temblor); la sudoración se conserva porque es simpática colinérgica (muscarínica)."
   ],
   "why": [
    "El propranolol es antagonista β, sin acción muscarínica.",
@@ -4323,7 +4459,8 @@
   ],
   "exp": [
    "El **hipotálamo** integra información visceral, endocrina y límbica y la envía al tronco (NTS, núcleo dorsal del vago, centros vasomotores) y a la columna intermediolateral.",
-   "Su región **anterior** promueve respuestas parasimpáticas y de **pérdida de calor**; la **posterior**, respuestas simpáticas y de **conservación de calor**."
+   "Su región **anterior** promueve respuestas parasimpáticas y de **pérdida de calor**; la **posterior**, respuestas simpáticas y de **conservación de calor**.",
+   "**Para profundizar:** El hipotálamo es el principal centro integrador del sistema autónomo y regula temperatura, sed, hambre y ritmo circadiano. Su parte anterior se asocia a parasimpático y la posterior a simpático."
   ],
   "why": [
    "El cerebelo coordina el movimiento, no el autónomo.",
@@ -4355,7 +4492,8 @@
   ],
   "exp": [
    "Por el **agujero yugular** salen el **glosofaríngeo**, el **vago** y el **accesorio**, junto con la vena yugular interna. Su lesión combina disfagia y pérdida del reflejo nauseoso (IX, X), disfonía (X) y debilidad del trapecio y del esternocleidomastoideo (XI): **síndrome de Vernet**.",
-   "Si el XII también se afecta, la lesión es más baja (espacio retroestíleo o condíleo), no solo el agujero yugular."
+   "Si el XII también se afecta, la lesión es más baja (espacio retroestíleo o condíleo), no solo el agujero yugular.",
+   "**Para profundizar:** El agujero yugular transmite IX, X y XI y la yugular interna. Un tumor glómico yugular da disfagia, voz bitonal, reflejo nauseoso disminuido y debilidad del trapecio y ECM."
   ],
   "why": [
    "Por ahí pasa solo el XII; la lengua es normal.",
@@ -4386,7 +4524,8 @@
   ],
   "exp": [
    "La **arteria meníngea media**, rama de la maxilar, entra al cráneo por el **agujero espinoso** y corre bajo el **pterion**, donde el hueso es delgado. Su ruptura produce un **hematoma epidural** biconvexo con el clásico **intervalo lúcido**.",
-   "En la fosa media, de medial a lateral y adelante a atrás: redondo (V2) → oval (V3) → espinoso (meníngea media)."
+   "En la fosa media, de medial a lateral y adelante a atrás: redondo (V2) → oval (V3) → espinoso (meníngea media).",
+   "**Para profundizar:** La arteria meníngea media entra por el agujero espinoso, y su rotura en el pterion causa un hematoma epidural con intervalo lúcido."
   ],
   "why": [
    "Por el oval pasa el nervio mandibular (V3).",
@@ -4417,7 +4556,8 @@
   ],
   "exp": [
    "El **nervio maxilar (V2)**, solo sensitivo, sale de la fosa media por el **agujero redondo** hacia la fosa pterigopalatina. Su lesión deja **hipoestesia de la mejilla, el ala nasal, el labio superior, el paladar y los dientes superiores**.",
-   "El V3, que sí tiene componente motor (masticadores), sale por el oval."
+   "El V3, que sí tiene componente motor (masticadores), sale por el oval.",
+   "**Para profundizar:** El agujero redondo transmite el maxilar (V2): una lesión causa hipoestesia de la mejilla y el labio superior (territorio infraorbitario)."
   ],
   "why": [
    "",
@@ -4448,7 +4588,8 @@
   ],
   "exp": [
    "La infección del **triángulo peligroso de la cara** drena por la vena oftálmica al **seno cavernoso**. En su **pared lateral** van el **III, IV, V1 y V2**; **dentro**, junto a la **carótida interna**, va el **VI**, por eso suele ser el primero en afectarse.",
-   "El **V3** sale directamente del ganglio trigeminal por el agujero oval y no atraviesa el seno."
+   "El **V3** sale directamente del ganglio trigeminal por el agujero oval y no atraviesa el seno.",
+   "**Para profundizar:** En la trombosis del seno cavernoso hay oftalmoplejía y pérdida sensitiva V1 y V2, pero el mandibular (V3) no pasa por el seno, sino por el agujero oval, y se conserva."
   ],
   "why": [
    "Pasa dentro del seno junto a la carótida y suele afectarse primero.",
@@ -4479,7 +4620,8 @@
   ],
   "exp": [
    "El **conducto óptico** atraviesa el **ala menor del esfenoides** y contiene el **nervio óptico (II)** y la **arteria oftálmica**. Su fractura produce **amaurosis** ipsilateral con **defecto pupilar aferente** (ninguna pupila responde al iluminar ese ojo).",
-   "Los nervios oculomotores pasan por la **fisura orbitaria superior**, que está por fuera y debajo del conducto."
+   "Los nervios oculomotores pasan por la **fisura orbitaria superior**, que está por fuera y debajo del conducto.",
+   "**Para profundizar:** El conducto óptico transmite el nervio óptico y la arteria oftálmica. Una lesión produce ceguera ipsilateral con defecto pupilar aferente (la pupila no responde al estimular ese ojo)."
   ],
   "why": [
    "",
@@ -4510,7 +4652,8 @@
   ],
   "exp": [
    "El facial da sus ramas en orden: **petroso mayor** (lagrimeo) en el ganglio geniculado, **nervio del estapedio** (hiperacusia si se pierde), **cuerda del tímpano** (gusto y salivación) y finalmente sale por el **agujero estilomastoideo** como nervio solo motor.",
-   "Si solo falla la mímica (con frente incluida, es periférica), la lesión está **en o después del agujero estilomastoideo**, por ejemplo por un tumor de parótida o un traumatismo."
+   "Si solo falla la mímica (con frente incluida, es periférica), la lesión está **en o después del agujero estilomastoideo**, por ejemplo por un tumor de parótida o un traumatismo.",
+   "**Para profundizar:** Una parálisis facial periférica que afecta frente y gusto conservado indica lesión en o después del agujero estilomastoideo, distal al origen de la cuerda del tímpano."
   ],
   "why": [
    "Ahí se afectaría también el VIII y todas las ramas del VII.",
@@ -4541,7 +4684,8 @@
   ],
   "exp": [
    "Por el **agujero magno** continúa el **bulbo** con la médula; entran las **arterias vertebrales**, que se unirán para formar la basilar, y **suben las raíces espinales del nervio accesorio**, que luego sale por el agujero yugular.",
-   "También salen las arterias espinales anterior y posteriores."
+   "También salen las arterias espinales anterior y posteriores.",
+   "**Para profundizar:** El agujero magno transmite el bulbo, las arterias vertebrales y la raíz espinal del accesorio (XI), además de meninges y ligamentos."
   ],
   "why": [
    "Las yugulares salen por el agujero yugular y el XII por su propio conducto.",
@@ -4573,7 +4717,8 @@
   ],
   "exp": [
    "Al retirar LCR por debajo, se crea un gradiente de presión que empuja las **amígdalas cerebelosas** a través del **agujero magno**. Comprimen el **bulbo**, donde están los centros **respiratorio** y **cardiovascular**: bradicardia, respiración irregular y paro.",
-   "Por eso, ante papiledema o masa en la fosa posterior, la punción lumbar está **contraindicada** hasta descartar efecto de masa."
+   "Por eso, ante papiledema o masa en la fosa posterior, la punción lumbar está **contraindicada** hasta descartar efecto de masa.",
+   "**Para profundizar:** Con tumor de fosa posterior e hipertensión intracraneal, la punción lumbar puede producir herniación amigdalina por el agujero magno con compresión bulbar y paro respiratorio."
   ],
   "why": [
    "Comprime el III y el mesencéfalo: midriasis y hemiparesia, no paro respiratorio inmediato.",
@@ -4604,7 +4749,8 @@
   ],
   "exp": [
    "Las fracturas **transversales** del peñasco, típicas de golpes occipitales, cruzan el **laberinto** y el **conducto auditivo interno**: hipoacusia **neurosensorial**, vértigo y parálisis facial frecuente e inmediata.",
-   "Las **longitudinales** (las más frecuentes) suelen lesionar el oído medio: hipoacusia de **conducción** y otorragia."
+   "Las **longitudinales** (las más frecuentes) suelen lesionar el oído medio: hipoacusia de **conducción** y otorragia.",
+   "**Para profundizar:** Una fractura transversal del peñasco atraviesa el laberinto y el conducto auditivo interno, con hipoacusia neurosensorial, vértigo y a menudo parálisis facial. La longitudinal conduce a hipoacusia de conducción."
   ],
   "why": [
    "Suele respetar el laberinto y dar hipoacusia de conducción; la parálisis facial es menos frecuente.",
@@ -4636,7 +4782,8 @@
   ],
   "exp": [
    "En el **bulbo medial** están la **pirámide** (aún sin cruzar), el **lemnisco medial** (ya cruzado) y el **núcleo o las fibras del XII**. Por eso hay hemiparesia y pérdida de la propiocepción **contralaterales** y paresia lingual **ipsilateral**.",
-   "El geniogloso empuja la lengua hacia adelante y al lado opuesto; si uno falla, la lengua se desvía **hacia el lado débil**."
+   "El geniogloso empuja la lengua hacia adelante y al lado opuesto; si uno falla, la lengua se desvía **hacia el lado débil**.",
+   "**Para profundizar:** El infarto del bulbo medial (arteria espinal anterior) causa hemiparesia contralateral que respeta la cara (pirámide), pérdida de vibración (lemnisco medial) y desviación lingual ipsilateral (XII)."
   ],
   "why": [
    "El bulbo lateral (Wallenberg) no afecta pirámide ni lemnisco medial ni XII.",
@@ -4667,7 +4814,8 @@
   ],
   "exp": [
    "El **síndrome de Weber** afecta la base del **mesencéfalo**: las fibras del **III** que atraviesan el pedúnculo y el **pedúnculo cerebral** (corticoespinal aún sin cruzar). Resultado: **III par ipsilateral** y **hemiparesia contralateral**.",
-   "Su irrigación depende de las **ramas paramedianas** de la **cerebral posterior** y de la punta de la basilar."
+   "Su irrigación depende de las **ramas paramedianas** de la **cerebral posterior** y de la punta de la basilar.",
+   "**Para profundizar:** El síndrome de Weber (infarto paramediano del mesencéfalo por ramas de la cerebral posterior) lesiona el III y el pedúnculo cerebral: ojo en 'abajo y afuera', ptosis y midriasis con hemiparesia contralateral."
   ],
   "why": [
    "",
@@ -4698,7 +4846,8 @@
   ],
   "exp": [
    "En la **protuberancia caudal ventral** pasan las fibras del **VI** y del **VII** y las fibras **corticoespinales** antes de cruzar. Su lesión produce **parálisis del recto lateral** y **facial periférica** ipsilaterales con **hemiparesia contralateral**: síndrome alterno de **Millard-Gubler**.",
-   "Regla de los síndromes alternos: par craneal **ipsilateral** + vía larga **contralateral** ubica la lesión en el tronco."
+   "Regla de los síndromes alternos: par craneal **ipsilateral** + vía larga **contralateral** ubica la lesión en el tronco.",
+   "**Para profundizar:** La lesión de la protuberancia ventrocaudal afecta el VI y el VII, con parálisis de abducción y parálisis facial ipsilateral y hemiparesia contralateral (síndrome de Millard-Gubler)."
   ],
   "why": [
    "Daría III par, no VI y VII.",
@@ -4729,7 +4878,8 @@
   ],
   "exp": [
    "La lesión de la **base de la protuberancia** destruye las vías **corticoespinales y corticobulbares** bilaterales y los mecanismos de la mirada horizontal, pero respeta el **tegmento** (sistema reticular activador): el paciente está **consciente**.",
-   "La mirada vertical y el parpadeo dependen del **mesencéfalo**, que está intacto: por eso se comunica así."
+   "La mirada vertical y el parpadeo dependen del **mesencéfalo**, que está intacto: por eso se comunica así.",
+   "**Para profundizar:** El síndrome de enclaustramiento (locked-in) por lesión pontina ventral bilateral deja al paciente consciente, con tetraplejía y mirada horizontal paralizada, y solo mueve los ojos en vertical."
   ],
   "why": [
    "En el estado vegetativo no hay conciencia ni comunicación.",
@@ -4760,7 +4910,8 @@
   ],
   "exp": [
    "El **XII** es un nervio motor somático, de la columna medial, y sus raíces salen del bulbo por el **surco preolivar** (anterolateral), entre la pirámide y la oliva.",
-   "Los nervios de los arcos faríngeos (IX, X, XI) salen más laterales, por el **surco retroolivar**."
+   "Los nervios de los arcos faríngeos (IX, X, XI) salen más laterales, por el **surco retroolivar**.",
+   "**Para profundizar:** El hipogloso (XII) emerge por el surco preolivar, entre la pirámide y la oliva. Los demás pares bulbares (IX, X, XI) emergen por el surco retroolivar."
   ],
   "why": [
    "Por ahí emergen IX, X y XI.",
@@ -4791,7 +4942,8 @@
   ],
   "exp": [
    "El **núcleo ambiguo**, en el bulbo lateral, da las fibras motoras para los músculos **faríngeos, laríngeos y del paladar**. Su lesión (por ejemplo en el síndrome de Wallenberg) produce **disfagia, disfonía** y pérdida del reflejo nauseoso.",
-   "El **núcleo dorsal motor del vago** es la fuente del parasimpático visceral."
+   "El **núcleo dorsal motor del vago** es la fuente del parasimpático visceral.",
+   "**Para profundizar:** El núcleo ambiguo contiene las motoneuronas de los músculos de la faringe y laringe (IX, X y XI craneal), de origen branquial. Su lesión causa disfagia y disfonía."
   ],
   "why": [
    "",
@@ -4822,7 +4974,8 @@
   ],
   "exp": [
    "El **núcleo del tracto solitario** recibe toda la sensibilidad **visceral especial (gusto)** del VII, IX y X en su parte rostral (núcleo gustativo) y la **visceral general** en su parte caudal: barorreceptores, quimiorreceptores y aferencias de las vísceras.",
-   "Es la puerta de entrada del **barorreflejo** y de los reflejos respiratorios y digestivos."
+   "Es la puerta de entrada del **barorreflejo** y de los reflejos respiratorios y digestivos.",
+   "**Para profundizar:** El núcleo del tracto solitario recibe el gusto (VII, IX, X) y las aferentes viscerales, como el barorreflejo del IX. Su lesión pierde el gusto y el control de la presión."
   ],
   "why": [
    "El corneal usa el núcleo espinal del trigémino, no el solitario.",
@@ -4854,7 +5007,8 @@
   ],
   "exp": [
    "Igual que en la médula, en el tronco la **placa basal** (motora) queda **medial** al **surco limitante** y la **placa alar** (sensitiva) **lateral**. De medial a lateral: motor somático (III, IV, VI, XII), motor branquial, motor visceral, sensitivo visceral y sensitivo somático.",
-   "Por eso las lesiones paramedianas afectan los nervios motores (III, VI, XII) y las laterales, los núcleos sensitivos (trigémino espinal, solitario, vestibulares)."
+   "Por eso las lesiones paramedianas afectan los nervios motores (III, VI, XII) y las laterales, los núcleos sensitivos (trigémino espinal, solitario, vestibulares).",
+   "**Para profundizar:** En el tronco los núcleos motores están mediales al surco limitante y los sensitivos laterales, a diferencia de la médula, porque el IV ventrículo abre la placa alar y la lleva lateral."
   ],
   "why": [
    "Es al revés: la placa basal (motora) es medial y la alar (sensitiva) lateral.",
@@ -4885,7 +5039,8 @@
   ],
   "exp": [
    "Las fibras del **troclear** rodean la sustancia gris periacueductal, **decusan** en el velo medular superior y salen por la cara **posterior** del tronco. Por eso el **núcleo derecho** inerva el **oblicuo superior izquierdo**.",
-   "En cambio, una lesión del **nervio** ya formado (por ejemplo, en un TEC) afecta el ojo del mismo lado."
+   "En cambio, una lesión del **nervio** ya formado (por ejemplo, en un TEC) afecta el ojo del mismo lado.",
+   "**Para profundizar:** El troclear cruza y emerge dorsalmente, de modo que el núcleo troclear derecho inerva el oblicuo superior del ojo izquierdo. Su lesión causa diplopía y compromete el ojo contralateral."
   ],
   "why": [
    "Las fibras del IV cruzan antes de salir: el núcleo derecho inerva el oblicuo superior izquierdo.",
@@ -4916,7 +5071,8 @@
   ],
   "exp": [
    "La porción del **núcleo facial** que controla la **frente** recibe fibras **corticobulbares de ambos hemisferios**; la porción de la parte inferior de la cara, solo del hemisferio **contralateral**.",
-   "Por eso una lesión supranuclear (corteza, cápsula interna) paraliza solo la **mitad inferior contralateral** de la cara."
+   "Por eso una lesión supranuclear (corteza, cápsula interna) paraliza solo la **mitad inferior contralateral** de la cara.",
+   "**Para profundizar:** El núcleo facial de la frente recibe fibras corticonucleares bilaterales, por lo que una lesión supranuclear unilateral respeta la frente y solo paraliza la parte inferior contralateral de la cara."
   ],
   "why": [
    "El trigémino da la sensibilidad de la frente; el frontal es inervado por el facial.",
@@ -4947,7 +5103,8 @@
   ],
   "exp": [
    "A nivel de los **colículos superiores** (vía visual refleja) el corte muestra el **complejo nuclear del oculomotor** (con el Edinger-Westphal), el **núcleo rojo** y la sustancia negra.",
-   "A nivel de los **colículos inferiores** (vía auditiva) se ven el **núcleo del troclear** y la **decusación de los pedúnculos cerebelosos superiores**."
+   "A nivel de los **colículos inferiores** (vía auditiva) se ven el **núcleo del troclear** y la **decusación de los pedúnculos cerebelosos superiores**.",
+   "**Para profundizar:** En el mesencéfalo a nivel de los colículos superiores están el núcleo del oculomotor, el núcleo rojo y la sustancia negra, además de la sustancia gris periacueductal y los pedúnculos cerebrales."
   ],
   "why": [
    "Se ven a nivel de los colículos inferiores.",

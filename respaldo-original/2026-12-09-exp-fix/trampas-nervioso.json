@@ -1,0 +1,193 @@
+[
+ {
+  "id": "trn-001",
+  "trampa": true,
+  "sis": "nervioso",
+  "sem": 6,
+  "tema": "Sistema nervioso autónomo",
+  "sub": "Sudoración simpática",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Qué neurotransmisor liberan las fibras posganglionares simpáticas que inervan las glándulas sudoríparas ecrinas?",
+  "o": [
+   "Noradrenalina",
+   "Acetilcolina",
+   "Adrenalina",
+   "Dopamina"
+  ],
+  "a": 1,
+  "pepa": [
+   "Excepción clásica: sudoríparas ecrinas = simpático **colinérgico** (receptor muscarínico)."
+  ],
+  "exp": [
+   "La trampa: \"simpático = noradrenalina\". Casi siempre es cierto, pero las **glándulas sudoríparas** reciben fibras simpáticas posganglionares que liberan **acetilcolina**.",
+   "Por eso la atropina (antimuscarínico) reduce la sudoración."
+  ],
+  "why": [
+   "Es lo que libera la mayoría de posganglionares simpáticas, pero no estas.",
+   "",
+   "La adrenalina viene de la médula suprarrenal, no de fibras posganglionares.",
+   "La dopamina no es el neurotransmisor de estas fibras."
+  ]
+ },
+ {
+  "id": "trn-002",
+  "trampa": true,
+  "sis": "nervioso",
+  "sem": 9,
+  "tema": "Visión y vía óptica",
+  "sub": "Quiasma",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un adenoma hipofisario comprime la parte central del quiasma óptico. ¿Qué defecto campimétrico produce?",
+  "o": [
+   "Hemianopsia homónima derecha",
+   "Cuadrantopsia superior",
+   "Hemianopsia bitemporal",
+   "Ceguera monocular"
+  ],
+  "a": 2,
+  "pepa": [
+   "Quiasma central = fibras **nasales** (campo temporal) de ambos ojos = hemianopsia **bitemporal**."
+  ],
+  "exp": [
+   "En el quiasma cruzan las fibras de la retina **nasal** de cada ojo, que ven el campo **temporal**. Si se comprime el centro, se pierden ambos campos temporales.",
+   "La homónima aparece con lesiones **retroquiasmáticas**."
+  ],
+  "why": [
+   "Es de lesión posterior al quiasma, no del centro.",
+   "Es típica de lesión parcial de radiaciones ópticas.",
+   "",
+   "Ceguera de un solo ojo sería lesión del nervio óptico antes del quiasma."
+  ]
+ },
+ {
+  "id": "trn-003",
+  "trampa": true,
+  "sis": "nervioso",
+  "sem": 5,
+  "tema": "Síndromes medulares y plexos",
+  "sub": "Brown-Séquard",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "En una hemisección medular izquierda a nivel T10, ¿en qué pierna se pierde la sensibilidad de dolor y temperatura?",
+  "o": [
+   "Pierna derecha",
+   "Pierna izquierda",
+   "Ambas piernas",
+   "Ninguna pierna"
+  ],
+  "a": 0,
+  "pepa": [
+   "Brown-Séquard: **motor y propiocepción ipsilaterales**, **dolor y temperatura contralaterales**."
+  ],
+  "exp": [
+   "La vía espinotalámica **cruza** a los pocos segmentos de entrar a la médula, por eso el dolor y la temperatura se pierden del lado **contrario** a la lesión.",
+   "La vía corticoespinal y las columnas posteriores ya cruzaron más arriba: sus déficits son **ipsilaterales**."
+  ],
+  "why": [
+   "",
+   "Es el lado de la lesión: ahí fallan motor y propiocepción.",
+   "Eso ocurriría en una sección completa, no en una hemisección.",
+   "Sí hay pérdida, pero contralateral."
+  ]
+ },
+ {
+  "id": "trn-004",
+  "trampa": true,
+  "sis": "nervioso",
+  "sem": 10,
+  "tema": "Oculomotores y pupila",
+  "sub": "Compresión del III par",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un aneurisma de la comunicante posterior comprime el III par craneal. ¿Qué signo suele aparecer primero?",
+  "o": [
+   "Ptosis completa",
+   "Diplopía vertical",
+   "Estrabismo divergente",
+   "Midriasis con pupila poco reactiva"
+  ],
+  "a": 3,
+  "pepa": [
+   "Las fibras parasimpáticas viajan en la **periferia** del III: la compresión externa afecta primero la **pupila**."
+  ],
+  "exp": [
+   "Las fibras pupilomotoras van por fuera del nervio, así que una compresión (aneurisma) las daña antes que a las motoras: **midriasis**.",
+   "En la isquemia (diabetes) pasa lo contrario: la **pupila se respeta**."
+  ],
+  "why": [
+   "Aparece después, cuando se afecta el elevador del párpado.",
+   "La diplopía vertical sugiere IV par.",
+   "Se desarrolla con la parálisis completa, no es lo primero.",
+   ""
+  ]
+ },
+ {
+  "id": "trn-005",
+  "trampa": true,
+  "sis": "nervioso",
+  "sem": 3,
+  "tema": "Meninges, ventrículos y LCR",
+  "sub": "Reabsorción del LCR",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Por dónde se reabsorbe el líquido cefalorraquídeo hacia la sangre venosa?",
+  "o": [
+   "Plexos coroideos",
+   "Granulaciones aracnoideas",
+   "Acueducto cerebral",
+   "Espacio epidural"
+  ],
+  "a": 1,
+  "pepa": [
+   "Plexos coroideos = **producción**. Granulaciones aracnoideas = **reabsorción** hacia el seno sagital superior."
+  ],
+  "exp": [
+   "Los plexos coroideos **producen** el LCR; este circula por los ventrículos y el espacio subaracnoideo y se **reabsorbe** en las granulaciones aracnoideas que protruyen en el seno sagital superior."
+  ],
+  "why": [
+   "Es donde se produce, no donde se reabsorbe.",
+   "",
+   "Es un conducto de paso entre III y IV ventrículo.",
+   "El espacio epidural no contiene LCR."
+  ]
+ },
+ {
+  "id": "trn-006",
+  "trampa": true,
+  "sis": "nervioso",
+  "sem": 7,
+  "tema": "Tronco encefálico y pares craneales",
+  "sub": "Wallenberg",
+  "tipo": "Trampa",
+  "ex": "final",
+  "dif": 2,
+  "q": "En el síndrome bulbar lateral (Wallenberg), ¿cómo es la pérdida de dolor y temperatura?",
+  "o": [
+   "Cara y cuerpo ipsilaterales",
+   "Cara y cuerpo contralaterales",
+   "Cara ipsilateral y cuerpo contralateral",
+   "Cara contralateral y cuerpo ipsilateral"
+  ],
+  "a": 2,
+  "pepa": [
+   "Wallenberg: **cara ipsilateral** (núcleo espinal del V) y **cuerpo contralateral** (espinotalámico)."
+  ],
+  "exp": [
+   "El núcleo espinal del trigémino aún no cruzó: afecta la **cara del mismo lado**. La vía espinotalámica ya cruzó: afecta el **cuerpo del lado opuesto**.",
+   "Recuerda: *cara ipsi, cuerpo contra*."
+  ],
+  "why": [
+   "El cuerpo es contralateral, porque la vía espinotalámica ya cruzó.",
+   "Nada es totalmente contralateral en este síndrome.",
+   "",
+   "Es al revés: la cara es ipsilateral."
+  ]
+ }
+]

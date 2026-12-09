@@ -22,7 +22,8 @@
   ],
   "exp": [
    "La trampa: \"simpático = noradrenalina\". Casi siempre es cierto, pero las **glándulas sudoríparas** reciben fibras simpáticas posganglionares que liberan **acetilcolina**.",
-   "Por eso la atropina (antimuscarínico) reduce la sudoración."
+   "Por eso la atropina (antimuscarínico) reduce la sudoración.",
+   "**Para profundizar:** Las fibras posganglionares simpáticas son noradrenérgicas casi siempre, pero las que van a las glándulas sudoríparas ecrinas (y a algunos vasos del músculo esquelético) son colinérgicas: sus ganglios usan acetilcolina con receptor nicotínico y el efector con receptor muscarínico. Por eso la sudoración de la hiperhidrosis se trata con anticolinérgicos y no con bloqueadores adrenérgicos. Las glándulas apocrinas, en cambio, responden a catecolaminas."
   ],
   "why": [
    "Es lo que libera la mayoría de posganglionares simpáticas, pero no estas.",
@@ -54,7 +55,8 @@
   ],
   "exp": [
    "En el quiasma cruzan las fibras de la retina **nasal** de cada ojo, que ven el campo **temporal**. Si se comprime el centro, se pierden ambos campos temporales.",
-   "La homónima aparece con lesiones **retroquiasmáticas**."
+   "La homónima aparece con lesiones **retroquiasmáticas**.",
+   "**Para profundizar:** Regla para campimetría: lesión antes del quiasma = déficit de un solo ojo; en el quiasma = bitemporal; después del quiasma = homónima contralateral. Un adenoma hipofisario crece desde abajo, por lo que suele afectar primero el cuadrante temporal superior (fibras nasales inferiores) y luego avanza a hemianopsia completa. El craneofaringioma, que comprime desde arriba, empieza por el cuadrante inferior."
   ],
   "why": [
    "Es de lesión posterior al quiasma, no del centro.",
@@ -86,7 +88,8 @@
   ],
   "exp": [
    "La vía espinotalámica **cruza** a los pocos segmentos de entrar a la médula, por eso el dolor y la temperatura se pierden del lado **contrario** a la lesión.",
-   "La vía corticoespinal y las columnas posteriores ya cruzaron más arriba: sus déficits son **ipsilaterales**."
+   "La vía corticoespinal y las columnas posteriores ya cruzaron más arriba: sus déficits son **ipsilaterales**.",
+   "**Para profundizar:** En Brown-Séquard la lesión es de un lado, pero cada vía tiene su cruce: columnas posteriores (propiocepción y tacto fino) cruzan en el bulbo y la corticoespinal en la decusación piramidal, así que ambas se pierden ipsilateral; la espinotalámica cruza en la médula, 1-2 segmentos por encima de donde entra, y se pierde contralateral. A nivel de la lesión puede haber una banda ipsilateral de anestesia por daño de la raíz y la asta posterior."
   ],
   "why": [
    "",
@@ -118,7 +121,8 @@
   ],
   "exp": [
    "Las fibras pupilomotoras van por fuera del nervio, así que una compresión (aneurisma) las daña antes que a las motoras: **midriasis**.",
-   "En la isquemia (diabetes) pasa lo contrario: la **pupila se respeta**."
+   "En la isquemia (diabetes) pasa lo contrario: la **pupila se respeta**.",
+   "**Para profundizar:** Las fibras parasimpáticas pupilomotoras ocupan la periferia superficial del III par y su irrigación viene de los vasos piales externos; por eso una compresión (aneurisma de la comunicante posterior, herniación uncal) da midriasis arreflética antes que el resto. Una isquemia del tronco del nervio (diabetes, hipertensión) daña el centro, respeta la pupila y causa ojo 'abajo y afuera' con ptosis. Ante un III par con pupila afectada hay que descartar aneurisma con angiografía de urgencia."
   ],
   "why": [
    "Aparece después, cuando se afecta el elevador del párpado.",
@@ -149,7 +153,8 @@
    "Plexos coroideos = **producción**. Granulaciones aracnoideas = **reabsorción** hacia el seno sagital superior."
   ],
   "exp": [
-   "Los plexos coroideos **producen** el LCR; este circula por los ventrículos y el espacio subaracnoideo y se **reabsorbe** en las granulaciones aracnoideas que protruyen en el seno sagital superior."
+   "Los plexos coroideos **producen** el LCR; este circula por los ventrículos y el espacio subaracnoideo y se **reabsorbe** en las granulaciones aracnoideas que protruyen en el seno sagital superior.",
+   "**Para profundizar:** Circuito del LCR: plexos coroideos de los ventrículos laterales → agujeros de Monro → III ventrículo → acueducto de Silvio → IV ventrículo → agujeros de Luschka y Magendie → espacio subaracnoideo → granulaciones aracnoideas → seno sagital superior. Se producen unos 500 mL al día, con un volumen total de 150 mL. Si se bloquea en cualquier punto aparece hidrocefalia obstructiva (no comunicante); si falla la reabsorción, hidrocefalia comunicante."
   ],
   "why": [
    "Es donde se produce, no donde se reabsorbe.",
@@ -181,7 +186,8 @@
   ],
   "exp": [
    "El núcleo espinal del trigémino aún no cruzó: afecta la **cara del mismo lado**. La vía espinotalámica ya cruzó: afecta el **cuerpo del lado opuesto**.",
-   "Recuerda: *cara ipsi, cuerpo contra*."
+   "Recuerda: *cara ipsi, cuerpo contra*.",
+   "**Para profundizar:** El síndrome de Wallenberg se produce por oclusión de la arteria cerebelosa posteroinferior (PICA) o de la vertebral. Además de la pérdida sensitiva cruzada, causa síndrome de Horner ipsilateral, disfagia y disfonía (núcleo ambiguo), vértigo y nistagmo (núcleos vestibulares) y ataxia ipsilateral. Respeta la motricidad de los miembros porque la pirámide está en la parte medial del bulbo, que irriga la arteria espinal anterior."
   ],
   "why": [
    "El cuerpo es contralateral, porque la vía espinotalámica ya cruzó.",
