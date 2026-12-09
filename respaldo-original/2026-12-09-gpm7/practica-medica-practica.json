@@ -1,0 +1,2972 @@
+[
+ {
+  "id": "pmg4-001",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Linfedema",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 58 años fue operada de cáncer de mama con vaciamiento axilar derecho y recibió radioterapia hace dos años. Desde hace tres meses el brazo derecho está aumentado de volumen, duro, sin dolor ni calor, y al presionar no deja fóvea. ¿Qué tipo de edema presenta?",
+  "o": [
+   "Edema inflamatorio",
+   "Edema venoso",
+   "Mixedema",
+   "Linfedema",
+   "Lipedema"
+  ],
+  "a": 3,
+  "pepa": [
+   "Linfedema = edema **duro, sin fóvea**, tras obliteración linfática (cirugía, radioterapia, neoplasia)."
+  ],
+  "exp": [
+   "Tras el vaciamiento ganglionar y la radioterapia el drenaje linfático queda obliterado. El resultado es un edema **duro y sin signo de Godet**, que es el sello del **linfedema**.",
+   "**Para profundizar:** El linfedema secundario aparece tras vaciamiento ganglionar o radioterapia, por daño de los linfáticos. Es edema **duro, sin fóvea en fases avanzadas**, con signo de Stemmer positivo (no se pellizca la piel del dorso del dedo). Se maneja con drenaje linfático, compresión y cuidado de la piel; evita punciones y presión arterial en ese brazo."
+  ],
+  "why": [
+   "Sería doloroso, caliente y rojo; aquí no hay dolor ni calor.",
+   "Es blando, deja fóvea y se asocia a insuficiencia venosa o trombosis; no es duro.",
+   "También carece de fóvea, pero se acompaña de piel pálido-amarillenta, fría y seca por hipotiroidismo, y no sigue a una cirugía axilar.",
+   "",
+   "Es una lipodistrofia bilateral de miembros inferiores que deja fóvea leve; no es unilateral en el brazo."
+  ]
+ },
+ {
+  "id": "pmg4-002",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Edema cardiogénico",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Un varón de 66 años consulta por disnea al esfuerzo cada vez menor y edema en ambos tobillos, frío, indoloro y de tinte azulado, que aumenta durante el día. Al examen tiene ingurgitación yugular y estertores bibasales. ¿Qué tipo de edema sospechas?",
+  "o": [
+   "Edema por insuficiencia cardíaca",
+   "Edema nefrótico",
+   "Edema cirrótico",
+   "Edema inflamatorio",
+   "Linfedema"
+  ],
+  "a": 0,
+  "pepa": [
+   "Edema cardíaco: simétrico, frío, indoloro, cianótico, **vespertino**, con yugulares ingurgitadas y estertores bibasales."
+  ],
+  "exp": [
+   "La disnea de esfuerzo, la ingurgitación yugular y los estertores bibasales señalan congestión por **insuficiencia cardíaca**; el edema resultante es simétrico, frío, indoloro y cianótico, y aumenta a lo largo del día.",
+   "**Para profundizar:** En el edema cardiogénico el aumento de presión venosa lo hace **bilateral, vespertino, de declive y con fóvea**. Suele acompañarse de ortopnea, disnea y ganglios o ingurgitación yugular. Contrasta con el nefrótico (periorbitario) y el cirrótico (con ascitis)."
+  ],
+  "why": [
+   "",
+   "El nefrótico es pálido, blando y simétrico, con proteinuria; no explica yugulares ni estertores.",
+   "El cirrótico se acompaña de hepatomegalia dura, eritema palmar, arañas vasculares y ascitis.",
+   "Sería rojo, caliente y doloroso, y suele ser asimétrico.",
+   "No deja fóvea, es duro y suele ser unilateral."
+  ]
+ },
+ {
+  "id": "pmg4-003",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Grados de Godet",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "Al presionar la cara anterior de la tibia de un paciente edematoso, queda una depresión de unos 5 mm que recupera su forma en aproximadamente un minuto. ¿Qué grado de edema (Godet) corresponde?",
+  "o": [
+   "Grado 1",
+   "Grado 2",
+   "Grado 3",
+   "Grado 4",
+   "No hay fóvea"
+  ],
+  "a": 2,
+  "pepa": [
+   "Godet: G1 sin distorsión e inmediata; G2 hasta 4 mm y 15 s; **G3 hasta 6 mm y 1 min**; G4 hasta 1 cm y 2-5 min."
+  ],
+  "exp": [
+   "Se mide la profundidad de la depresión y el tiempo de recuperación. Una depresión de hasta 6 mm que vuelve en cerca de **1 minuto** corresponde al **grado 3**.",
+   "**Para profundizar:** Godet: **+1** (2 mm, desaparece rápido), **+2** (4 mm, <15 s), **+3** (6 mm, 1 a 2 min) y **+4** (8 mm, >2 min). Presta atención al criterio del enunciado sobre la profundidad y el tiempo de recuperación, porque diferentes fuentes los dividen de forma ligeramente distinta."
+  ],
+  "why": [
+   "Es una depresión leve, sin distorsión visible, que desaparece al instante.",
+   "Llega a 4 mm y se recupera en 15 segundos; aquí es más profunda y más lenta.",
+   "",
+   "Es profunda, de hasta 1 cm, y persiste de 2 a 5 minutos.",
+   "Hay fóvea evidente; la ausencia de fóvea sugiere linfedema o mixedema."
+  ]
+ },
+ {
+  "id": "pmg4-004",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Infarto lacunar",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 70 años, hipertenso y diabético, presenta de forma súbita debilidad de cara, brazo y pierna derechos. Habla con normalidad, no tiene pérdida de campo visual ni apraxia y no hay alteración sensitiva. La TC muestra una pequeña lesión hipodensa en los ganglios basales izquierdos. ¿Qué tipo de infarto es el más probable?",
+  "o": [
+   "Cardioembólico",
+   "Aterotrombótico de carótida",
+   "Trombosis venosa cerebral",
+   "Disección carotídea",
+   "Lacunar"
+  ],
+  "a": 4,
+  "pepa": [
+   "Lacunar = oclusión de arterias perforantes, lesión pequeña subcortical, **sin síntomas corticales** (afasia, hemianopsia, apraxia)."
+  ],
+  "exp": [
+   "El déficit motor puro sin signos corticales y la pequeña lesión subcortical en un paciente con HTA y diabetes corresponden a un infarto **lacunar** (hemiparesia pura).",
+   "**Para profundizar:** Un déficit **motor puro** de cara, brazo y pierna sin signos corticales (afasia, negligencia, campo visual) sugiere un **infarto lacunar** de la cápsula interna por oclusión de una arteria perforante, secundario a HTA y diabetes. Se previene con control de presión, glucemia y antiagregantes."
+  ],
+  "why": [
+   "Suele dar afasia o hemianopsia aislada por afectación cortical, de inicio muy brusco.",
+   "Suele ser progresivo o fluctuante y precedido de amaurosis fugax; compromete corteza.",
+   "Se asocia a hipercoagulabilidad y cursa con cefalea, crisis y vómitos.",
+   "Típica de jóvenes, con dolor cervical o periocular y síndrome de Horner ipsilateral.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg4-005",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Ventana terapéutica",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 72 años con fibrilación auricular es encontrada por su hija a las 7:00 a. m. con afasia y hemiparesia derecha. La habían visto bien por última vez a las 10:00 p. m. del día anterior. ¿Qué hora se debe considerar como inicio de los síntomas para decidir el tratamiento?",
+  "o": [
+   "7:00 a. m., cuando fue encontrada",
+   "10:00 p. m., cuando fue vista bien por última vez",
+   "4:00 a. m., el punto medio",
+   "La hora en que la hija llamó a emergencias",
+   "La hora de llegada a urgencias"
+  ],
+  "a": 1,
+  "pepa": [
+   "Si la hora de inicio es incierta, se toma la **última vez que el paciente fue visto bien**."
+  ],
+  "exp": [
+   "La hora de inicio define si el paciente entra en la ventana de tratamientos como la fibrinólisis. Cuando no se conoce, se considera la **última hora en que estaba asintomático**, es decir 10:00 p. m.",
+   "**Para profundizar:** La ventana se cuenta desde la **última vez que el paciente fue visto sano**, no desde que se lo encuentra. Si pasaron >4,5 h para trombólisis (o >24 h para trombectomía), hay que valorar con imagen de perfusión. En FA, también se debe pensar en la causa cardioembólica."
+  ],
+  "why": [
+   "Es la hora del hallazgo, no del inicio; subestimaría el tiempo transcurrido.",
+   "",
+   "Es una estimación arbitraria que no se usa.",
+   "Marca el aviso a emergencias, no el inicio del déficit.",
+   "Marca la llegada al hospital, no el inicio del déficit."
+  ]
+ },
+ {
+  "id": "pmg4-006",
+  "sis": "pm",
+  "sem": 14,
+  "tema": "Alteración de la consciencia",
+  "sub": "Escala de Glasgow",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente con traumatismo craneal abre los ojos solo cuando se le aplica presión dolorosa, emite palabras sueltas inapropiadas y localiza el estímulo doloroso con la mano. ¿Cuál es su puntaje en la escala de Glasgow?",
+  "o": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "a": 3,
+  "pepa": [
+   "Glasgow = ocular (1-4) + verbal (1-5) + motora (1-6). Localiza el dolor = 5; palabras inapropiadas = 3; ojos al dolor = 2."
+  ],
+  "exp": [
+   "Respuesta ocular al dolor: **2**. Verbal con palabras inapropiadas: **3**. Motora que localiza el dolor: **5**. Suma: 2 + 3 + 5 = **10**.",
+   "**Para profundizar:** Glasgow = ocular + verbal + motor. Aquí: ojos al dolor (2), palabras inapropiadas (3) y la respuesta motora que describa el enunciado. Recuerda: ocular 1-4, verbal 1-5, motor 1-6; el rango es de 3 a 15, y ≤8 indica coma con indicación de proteger la vía aérea."
+  ],
+  "why": [
+   "Resulta de subestimar la respuesta motora (localizar vale 5).",
+   "Resulta de puntuar la motora como 4 y no 5.",
+   "Resulta de puntuar la verbal como 2 (sonidos incomprensibles).",
+   "",
+   "Resulta de puntuar la ocular como 3 (apertura a la voz) en lugar de 2."
+  ]
+ },
+ {
+  "id": "pmg4-007",
+  "sis": "pm",
+  "sem": 6,
+  "tema": "Semiología de la piel",
+  "sub": "Configuración zosteriforme",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una mujer de 63 años tiene desde hace cuatro días vesículas agrupadas y dolorosas en una banda unilateral que sigue el trayecto de un dermatoma torácico y no cruza la línea media. ¿Qué configuración de las lesiones describe este cuadro?",
+  "o": [
+   "Anular",
+   "Zosteriforme",
+   "Corimbiforme",
+   "Numular",
+   "Serpiginosa"
+  ],
+  "a": 1,
+  "pepa": [
+   "Zosteriforme = siguiendo un dermatoma (herpes zóster). Serpiginosa = larva migrans."
+  ],
+  "exp": [
+   "Las lesiones dispuestas a lo largo de un dermatoma, unilaterales y que respetan la línea media, tienen configuración **zosteriforme**, típica del herpes zóster.",
+   "**Para profundizar:** **Zosteriforme** es la distribución en banda unilateral siguiendo un dermatoma. Otras configuraciones: **herpetiforme** (agrupadas, como en el herpes simple), **anular**, **lineal**, **serpiginosa**, **reticulada**. Es una pista diagnóstica que suma a la morfología."
+  ],
+  "why": [
+   "Forma anillos con centro claro, como el granuloma anular.",
+   "",
+   "Es una lesión central con lesiones satélite alrededor, como en las verrugas.",
+   "Son lesiones en forma de moneda, como el eccema numular.",
+   "Es un trayecto sinuoso en la piel, como en la larva migrans."
+  ]
+ },
+ {
+  "id": "pmg4-008",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña con aura",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una mujer de 26 años tiene desde hace 12 horas cefalea pulsátil hemicraneal con náuseas, fotofobia y fonofobia que empeora al subir escaleras. Antes del dolor vio luces en zigzag durante unos 20 minutos. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Cefalea tensional",
+   "Migraña con aura",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino",
+   "Hemorragia subaracnoidea"
+  ],
+  "a": 1,
+  "pepa": [
+   "Migraña: pulsátil, unilateral, náuseas, foto/fonofobia, **empeora con la actividad**; el aura visual dura ~20-60 min."
+  ],
+  "exp": [
+   "Dolor pulsátil hemicraneal con síntomas asociados, agravado por la actividad y precedido de un aura visual reversible, define la **migraña con aura**.",
+   "**Para profundizar:** La migraña con aura tiene síntomas neurológicos reversibles (visuales, sensitivos o del lenguaje) que se instalan de forma gradual en 5 a 20 minutos y duran menos de 60. Si hay aura, evita los anticonceptivos con estrógenos por el riesgo de ACV."
+  ],
+  "why": [
+   "Es opresiva, bilateral, leve a moderada y no empeora con la actividad ni lleva aura.",
+   "",
+   "Son crisis breves, estrictamente unilaterales y periorbitarias, con lagrimeo y rinorrea.",
+   "Son descargas eléctricas breves en el territorio de una rama del trigémino.",
+   "Sería de inicio súbito y explosivo, no de aparición gradual con aura."
+  ]
+ },
+ {
+  "id": "pmg4-009",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Hemorragia subaracnoidea",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 48 años presenta, mientras hace ejercicio, una cefalea súbita y explosiva, \"la peor de su vida\", con náuseas y rigidez de nuca, sin déficit focal. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Migraña",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Meningitis bacteriana",
+   "Hemorragia subaracnoidea"
+  ],
+  "a": 4,
+  "pepa": [
+   "Cefalea **súbita explosiva** + rigidez de nuca = pensar en HSA hasta demostrar lo contrario."
+  ],
+  "exp": [
+   "La cefalea en trueno con signos meníngeos sin foco neurológico es el cuadro clásico de **hemorragia subaracnoidea**, por la sangre en el espacio subaracnoideo.",
+   "**Para profundizar:** Ante sospecha de HSA hay que hacer TC sin contraste dentro de las 6 primeras horas (sensibilidad cercana al 100 %); si es negativa, punción lumbar. Luego angio-TC o angiografía para buscar el aneurisma. Complicaciones: resangrado, vasoespasmo e hidrocefalia."
+  ],
+  "why": [
+   "Se instala en minutos a horas, no de forma explosiva.",
+   "Es opresiva y gradual, sin rigidez de nuca.",
+   "Son crisis recurrentes con signos autonómicos ipsilaterales, no un evento único explosivo.",
+   "Cursa con fiebre y se instala en horas o días.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg4-010",
+  "sis": "pm",
+  "sem": 10,
+  "tema": "Epilepsia",
+  "sub": "Crisis parcial compleja",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 19 años, mientras cocina, deja de responder, mira fijamente, chasquea los labios y repite movimientos automáticos con las manos durante un minuto. Después queda confusa varios minutos y no recuerda lo sucedido. ¿Qué tipo de crisis presentó?",
+  "o": [
+   "Crisis parcial compleja",
+   "Crisis de ausencia",
+   "Crisis parcial simple",
+   "Crisis tónico-clónica generalizada",
+   "Crisis mioclónica"
+  ],
+  "a": 0,
+  "pepa": [
+   "Parcial compleja: alteración de consciencia + **automatismos** + **confusión postictal**. La ausencia dura segundos y no tiene postictal."
+  ],
+  "exp": [
+   "Los automatismos orales y manuales con pérdida de contacto, seguidos de confusión y amnesia, son una crisis **parcial (focal) compleja**.",
+   "**Para profundizar:** La crisis parcial compleja (focal con alteración de la conciencia) implica **automatismos** (chasquido, masticación) y amnesia del episodio, con frecuencia de origen en el lóbulo temporal. Se trata con carbamazepina, lamotrigina o levetiracetam, y se pide EEG y RM."
+  ],
+  "why": [
+   "",
+   "Duran segundos, sin automatismos prolongados ni confusión posterior.",
+   "Conserva la consciencia; aquí no respondía y no recuerda.",
+   "Habría rigidez y sacudidas de las cuatro extremidades.",
+   "Son sacudidas breves, como descargas, sin alteración de consciencia."
+  ]
+ },
+ {
+  "id": "pmg4-011",
+  "sis": "pm",
+  "sem": 11,
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "sub": "Parálisis facial central",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un paciente tiene debilidad solo de la mitad inferior de la cara derecha: pliegue nasolabial borrado y comisura desviada hacia la izquierda. Arruga la frente de forma simétrica y cierra ambos ojos con normalidad. ¿Dónde está la lesión?",
+  "o": [
+   "Nervio facial derecho (parálisis de Bell)",
+   "Núcleo del facial derecho en la protuberancia",
+   "Nervio facial derecho en el conducto de Falopio",
+   "Nervio trigémino derecho",
+   "Corteza o vía corticonuclear del hemisferio izquierdo"
+  ],
+  "a": 4,
+  "pepa": [
+   "Frente **respetada** = lesión **central** (la parte superior recibe inervación bilateral). Frente afectada = periférica."
+  ],
+  "exp": [
+   "La porción superior del núcleo facial recibe fibras de ambos hemisferios, por eso una lesión central respeta la frente y solo debilita la mitad inferior contralateral. Debilidad inferior derecha implica lesión del hemisferio **izquierdo**.",
+   "**Para profundizar:** En la parálisis facial **central** se afecta solo la parte inferior (la frente se respeta por inervación bilateral de la corteza). La lesión está en el hemisferio **contralateral** al lado débil; por eso, una debilidad derecha ubica la lesión en el hemisferio izquierdo. La periférica compromete toda la hemicara."
+  ],
+  "why": [
+   "Una lesión periférica afecta toda la hemicara, incluida la frente.",
+   "Una lesión nuclear también paraliza toda la hemicara ipsilateral.",
+   "Una lesión en el trayecto del nervio paraliza toda la hemicara, con frente y cierre ocular comprometidos.",
+   "Es un nervio sensitivo de la cara; no explica la debilidad motora.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg4-012",
+  "sis": "pm",
+  "sem": 12,
+  "tema": "Vértigo y cerebelo",
+  "sub": "Enfermedad de Ménière",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 55 años refiere crisis de vértigo de dos a tres horas, con disminución fluctuante de la audición izquierda, acúfenos y sensación de plenitud en el oído. Entre las crisis queda asintomática. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Vértigo posicional paroxístico benigno",
+   "Neuritis vestibular",
+   "Schwannoma vestibular",
+   "Enfermedad de Ménière",
+   "Migraña vestibular"
+  ],
+  "a": 3,
+  "pepa": [
+   "Ménière = **tríada**: vértigo episódico (20 min a horas) + hipoacusia fluctuante + acúfenos/plenitud ótica."
+  ],
+  "exp": [
+   "La combinación de vértigo recurrente de horas con hipoacusia neurosensorial fluctuante, acúfenos y plenitud ótica corresponde a la **enfermedad de Ménière**.",
+   "**Para profundizar:** La tríada de Ménière: **vértigo episódico** (20 min a horas), **hipoacusia neurosensorial fluctuante** y **acúfenos** con plenitud ótica, por hidrops endolinfático. Trata con dieta baja en sal, diuréticos y betahistina; en las crisis, sedantes vestibulares."
+  ],
+  "why": [
+   "Dura segundos, se desencadena con cambios de posición de la cabeza y no cursa con hipoacusia.",
+   "Es un episodio único y prolongado de días, sin síntomas auditivos.",
+   "Da hipoacusia progresiva y unilateral con vértigo leve, no crisis recurrentes de horas con fluctuación.",
+   "",
+   "Se asocia a cefalea o antecedente migrañoso y no suele dar hipoacusia fluctuante."
+  ]
+ },
+ {
+  "id": "pmg4-013",
+  "sis": "pm",
+  "sem": 13,
+  "tema": "Demencias y funciones superiores",
+  "sub": "Enfermedad de Alzheimer",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 74 años lleva dos años con pérdida progresiva de la memoria reciente: repite preguntas y olvida citas. Ahora se pierde en lugares conocidos y necesita ayuda para manejar su dinero. La marcha y el examen motor son normales y no hay fluctuaciones de la atención. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Enfermedad de Alzheimer",
+   "Demencia vascular",
+   "Enfermedad de Parkinson",
+   "Delirium",
+   "Depresión mayor"
+  ],
+  "a": 0,
+  "pepa": [
+   "Alzheimer: inicio **insidioso**, amnesia anterógrada, luego desorientación y pérdida de funcionalidad, con examen motor normal al inicio."
+  ],
+  "exp": [
+   "El deterioro gradual de la memoria reciente que ya afecta la funcionalidad, sin signos motores, es lo típico de la **enfermedad de Alzheimer**.",
+   "**Para profundizar:** El Alzheimer comienza con pérdida de **memoria reciente** y desorientación espacial, y avanza con alteración de funciones ejecutivas y lenguaje. Se confirma con clínica, RM (atrofia del hipocampo) y biomarcadores. Los inhibidores de colinesterasa (donepezilo) y la memantina mejoran los síntomas, no la evolución."
+  ],
+  "why": [
+   "",
+   "Suele tener inicio escalonado, antecedentes vasculares y signos focales.",
+   "Predominan temblor, rigidez y bradicinesia; la demencia llega tarde.",
+   "Es de inicio agudo, con atención fluctuante.",
+   "Puede simular deterioro, pero no explica la desorientación progresiva y el curso de dos años."
+  ]
+ },
+ {
+  "id": "pmg5-001",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Lesiones de la piel",
+  "sub": "Mácula",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una niña de 8 años tiene manchas hipopigmentadas de 5 mm en la cara, planas, sin relieve ni descamación, que no se palpan al pasar el dedo. ¿Qué lesión elemental describe este hallazgo?",
+  "o": [
+   "Pápula",
+   "Placa",
+   "Mácula",
+   "Vesícula",
+   "Nódulo"
+  ],
+  "a": 2,
+  "pepa": [
+   "Mácula = cambio de color **plano**, no palpable, <1 cm."
+  ],
+  "exp": [
+   "Un cambio de color circunscrito, sin relieve y que no se palpa, es una **mácula** (lesión primaria).",
+   "**Para profundizar:** La **mácula** es un cambio de color **sin relieve ni textura** (no se palpa). Si fuera hipopigmentada en una niña de rostro, piensa en pitiriasis alba (descamación fina, frecuente en atópicos). Es una lesión primaria, <1 cm; si es >1 cm se llama **mancha**."
+  ],
+  "why": [
+   "Es elevada y palpable.",
+   "Es elevada y mayor de 1 cm, de superficie plana.",
+   "",
+   "Es elevada y con contenido líquido claro.",
+   "Es sólida, profunda y palpable."
+  ]
+ },
+ {
+  "id": "pmg5-002",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Lesiones de la piel",
+  "sub": "Ampolla",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Un caminante de 30 años desarrolla en el talón, tras una larga marcha con zapatos nuevos, una lesión elevada de 2 cm con contenido líquido claro. ¿Qué lesión primaria es?",
+  "o": [
+   "Vesícula",
+   "Pústula",
+   "Habón",
+   "Quiste",
+   "Ampolla"
+  ],
+  "a": 4,
+  "pepa": [
+   "Contenido líquido: vesícula <1 cm, **ampolla >1 cm**."
+  ],
+  "exp": [
+   "Es una lesión elevada de contenido seroso; al superar 1 cm se denomina **ampolla**.",
+   "**Para profundizar:** La **ampolla** es una lesión **>1 cm** con líquido claro; la **vesícula** es <1 cm. Las ampollas por fricción son de origen mecánico, con techo intacto. Se deben proteger y no drenar de rutina; solo se drena de forma estéril si son grandes y tensas."
+  ],
+  "why": [
+   "Tiene el mismo contenido, pero mide menos de 1 cm.",
+   "Tendría contenido purulento, no claro.",
+   "Es edema dérmico transitorio sin cavidad.",
+   "Tiene pared propia y contenido semisólido o líquido, de evolución crónica.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-003",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Lesiones de la piel",
+  "sub": "Costra",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una lactante tiene sobre las mejillas placas amarillo-amarronadas, adheridas y secas, que aparecieron tras romperse unas vesículas. ¿Qué lesión secundaria es?",
+  "o": [
+   "Escama",
+   "Costra",
+   "Erosión",
+   "Cicatriz",
+   "Liquenificación"
+  ],
+  "a": 1,
+  "pepa": [
+   "Costra = **exudado seco** (suero, pus o sangre) sobre la piel."
+  ],
+  "exp": [
+   "Cuando el exudado de vesículas rotas se seca queda adherido: es una **costra** (lesión secundaria).",
+   "**Para profundizar:** La costra es una lesión **secundaria** formada por exudado seco (suero, pus o sangre). Color miel sugiere impétigo; en una lactante con vesículas que se rompieron, piensa también en dermatitis atópica sobreinfectada o herpes."
+  ],
+  "why": [
+   "Es epidermis queratinizada que se desprende, no exudado.",
+   "",
+   "Es pérdida superficial de epidermis, húmeda y sin material adherido.",
+   "Es tejido fibroso que reemplaza la dermis dañada.",
+   "Es engrosamiento con pliegues marcados por rascado."
+  ]
+ },
+ {
+  "id": "pmg5-004",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Lesiones de la piel",
+  "sub": "Liquenificación",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 35 años con prurito crónico en la fosa poplítea se rasca de forma constante. La piel está engrosada, con pliegues exagerados y aspecto cuadriculado. ¿Qué lesión secundaria es?",
+  "o": [
+   "Escama",
+   "Costra",
+   "Atrofia",
+   "Liquenificación",
+   "Excoriación"
+  ],
+  "a": 3,
+  "pepa": [
+   "Liquenificación = **engrosamiento** con exageración de los pliegues por rascado crónico."
+  ],
+  "exp": [
+   "El rascado repetido engruesa la epidermis y acentúa los surcos: **liquenificación**.",
+   "**Para profundizar:** La liquenificación resulta del rascado crónico y es típica del **liquen simple crónico** y la dermatitis atópica, sobre todo en pliegues (poplíteo, antecubital). Trata cortando el ciclo prurito-rascado con corticoides potentes y antihistamínicos."
+  ],
+  "why": [
+   "Son láminas de queratina que se desprenden.",
+   "Es exudado seco adherido.",
+   "Es adelgazamiento de la piel, lo contrario a lo descrito.",
+   "",
+   "Es la pérdida lineal de epidermis por rascado agudo, sin engrosamiento."
+  ]
+ },
+ {
+  "id": "pmg5-005",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Lesiones de la piel",
+  "sub": "Habón",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 28 años presenta, tras comer mariscos, lesiones rojizas y elevadas muy pruriginosas que cambian de sitio y desaparecen en menos de 24 horas sin dejar marca. ¿Qué lesión elemental es?",
+  "o": [
+   "Habón",
+   "Pápula",
+   "Nódulo",
+   "Placa psoriásica",
+   "Pústula"
+  ],
+  "a": 0,
+  "pepa": [
+   "Habón = elevación por **edema dérmico**, pruriginosa y evanescente (<24 h)."
+  ],
+  "exp": [
+   "El edema dérmico transitorio y migratorio caracteriza al **habón**, lesión de la urticaria.",
+   "**Para profundizar:** El habón es una pápula o placa **edematosa, evanescente** (<24 h) y pruriginosa, por vasodilatación y edema dérmico de histamina. Es la lesión de la **urticaria**; si afecta labios, lengua o hay disnea, es angioedema (urgencia)."
+  ],
+  "why": [
+   "",
+   "Es persistente y no cambia de sitio en horas.",
+   "Es una lesión sólida, profunda y persistente.",
+   "Es una placa descamativa crónica.",
+   "Tiene contenido purulento."
+  ]
+ },
+ {
+  "id": "pmg5-006",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Lesiones de la piel",
+  "sub": "Nódulo",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente consulta por una lesión sólida de 2 cm, profunda, palpable bajo la piel de la espalda, de superficie normal. ¿Cuál es la lesión elemental?",
+  "o": [
+   "Pápula",
+   "Mácula",
+   "Nódulo",
+   "Vesícula",
+   "Escama"
+  ],
+  "a": 2,
+  "pepa": [
+   "Nódulo = lesión **sólida, profunda**, >1 cm."
+  ],
+  "exp": [
+   "Una lesión sólida y profunda de más de 1 cm es un **nódulo**; la pápula es superficial y menor de 1 cm.",
+   "**Para profundizar:** Nódulo = lesión **sólida, profunda, de 1 a 2 cm** (dermis o hipodermis). Algunos ejemplos son un quiste epidérmico o un lipoma (de partes blandas). Si crece rápido, es duro, fijo o ulcerado, hay que biopsiarlo."
+  ],
+  "why": [
+   "Es superficial y mide menos de 1 cm.",
+   "No es palpable.",
+   "",
+   "Tiene contenido líquido.",
+   "Es un desprendimiento de queratina."
+  ]
+ },
+ {
+  "id": "pmg5-007",
+  "sis": "pm",
+  "sem": 6,
+  "tema": "Infecciones de la piel",
+  "sub": "Herpes zóster",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un hombre de 72 años con vesículas zosteriformes en el V1 derecho presenta vesículas en la punta de la nariz. ¿Qué implica este hallazgo?",
+  "o": [
+   "Compromiso del nervio facial",
+   "Sobreinfección bacteriana de la nariz",
+   "Compromiso de la rama maxilar (V2)",
+   "Diseminación hematógena del virus",
+   "Compromiso de la rama nasociliar con riesgo de afección ocular"
+  ],
+  "a": 4,
+  "pepa": [
+   "Vesículas en la **punta de la nariz** (signo de Hutchinson) = rama nasociliar de V1, riesgo de queratitis/uveítis."
+  ],
+  "exp": [
+   "El nervio nasociliar inerva la punta nasal y el globo ocular, por lo que el signo de Hutchinson anticipa **afección ocular**.",
+   "**Para profundizar:** Es el **signo de Hutchinson**: afectar la punta o el lado de la nariz (inervada por la rama nasociliar del V1) predice compromiso del globo ocular. Requiere valoración oftalmológica urgente por riesgo de queratitis, uveítis y glaucoma, además de antivirales."
+  ],
+  "why": [
+   "El facial es motor; no inerva la piel de la nariz.",
+   "No predice sobreinfección, sino afección del globo ocular.",
+   "V2 inerva mejilla y labio superior, no la punta de la nariz.",
+   "El zóster es una reactivación local del ganglio, no una diseminación hematógena.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-008",
+  "sis": "pm",
+  "sem": 6,
+  "tema": "Vías sensoriales y neuropatías",
+  "sub": "Neuralgia postherpética",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 74 años tuvo un herpes zóster torácico hace cuatro meses. Las lesiones cicatrizaron, pero persiste un dolor ardiente y lancinante, y el roce de la ropa le duele. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Herpes zóster activo",
+   "Neuralgia postherpética",
+   "Neuralgia del trigémino",
+   "Polineuropatía diabética",
+   "Radiculopatía por hernia discal"
+  ],
+  "a": 1,
+  "pepa": [
+   "Dolor **que persiste >3 meses** tras el zóster = neuralgia postherpética; hay alodinia."
+  ],
+  "exp": [
+   "El dolor neuropático con alodinia que persiste después de la curación cutánea es **neuralgia postherpética**.",
+   "**Para profundizar:** Se define como dolor que persiste **más de 3 meses** (o 1 a 3 meses, según el criterio) tras el zóster. Es neuropático, con alodinia. Trata con gabapentina, pregabalina, antidepresivos tricíclicos o lidocaína/capsaicina tópica; la vacuna reduce el riesgo."
+  ],
+  "why": [
+   "Ya no hay lesiones activas.",
+   "",
+   "Afecta el territorio facial con descargas breves, no un dermatoma torácico.",
+   "Es simétrica, distal, en guante y calcetín.",
+   "No sigue el antecedente de lesiones cutáneas en el mismo dermatoma."
+  ]
+ },
+ {
+  "id": "pmg5-009",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Neuralgia del trigémino",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 62 años refiere descargas eléctricas muy intensas de segundos en la mejilla izquierda, desencadenadas al lavarse los dientes o masticar. Entre las crisis no tiene dolor. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Cefalea en racimos",
+   "Migraña",
+   "Arteritis de células gigantes",
+   "Neuralgia del trigémino",
+   "Cefalea tensional"
+  ],
+  "a": 3,
+  "pepa": [
+   "Neuralgia trigeminal: dolor **eléctrico, de segundos**, con **zona gatillo**."
+  ],
+  "exp": [
+   "Las descargas breves en una rama del trigémino con zonas gatillo son típicas de la **neuralgia del trigémino**.",
+   "**Para profundizar:** La neuralgia del trigémino produce **dolor lancinante de segundos**, desencadenado por estímulos leves en zonas gatillo. Se trata con **carbamazepina** (primera línea). En jóvenes o con anomalías neurológicas, pide RM por posible esclerosis múltiple o compresión vascular."
+  ],
+  "why": [
+   "Dura de 15 a 180 minutos, con lagrimeo y rinorrea.",
+   "Es pulsátil, de horas, con náuseas y fotofobia.",
+   "Se da en mayores de 50 con dolor temporal y claudicación mandibular.",
+   "",
+   "Es opresiva y bilateral, sin descargas."
+  ]
+ },
+ {
+  "id": "pmg5-010",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefalea en racimos",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 34 años fumador tiene crisis de dolor periorbitario derecho muy intenso, de 45 minutos, con lagrimeo, rinorrea y ptosis ipsilaterales. Aparecen todas las noches durante tres semanas. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Cefalea en racimos",
+   "Migraña con aura",
+   "Cefalea tensional",
+   "Neuralgia del trigémino",
+   "Sinusitis aguda"
+  ],
+  "a": 0,
+  "pepa": [
+   "Racimos: unilateral periorbitario, 15-180 min, **signos autonómicos ipsilaterales**, en rachas."
+  ],
+  "exp": [
+   "El dolor orbitario breve y recurrente con lagrimeo, rinorrea y ptosis es **cefalea en racimos**.",
+   "**Para profundizar:** En fumadores y varones jóvenes los racimos son más frecuentes. Ataque: **oxígeno 100 %** o sumatriptán SC. Profilaxis: **verapamilo**. Se acompañan de inquietud, ojo rojo, lagrimeo y ptosis ipsilaterales. Puede haber alcohol como desencadenante durante el periodo activo."
+  ],
+  "why": [
+   "",
+   "Dura horas, es pulsátil y se acompaña de aura y náuseas.",
+   "Es opresiva, bilateral y sin signos autonómicos.",
+   "Son descargas de segundos, no de 45 minutos.",
+   "Cursa con fiebre, secreción purulenta y dolor a la presión sinusal."
+  ]
+ },
+ {
+  "id": "pmg5-011",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefalea tensional",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una oficinista de 32 años tiene dolor holocraneal opresivo, como una banda, de intensidad leve a moderada, que dura todo el día. No tiene náuseas ni fotofobia y puede trabajar. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Migraña sin aura",
+   "Cefalea en racimos",
+   "Cefalea tensional",
+   "Hemorragia subaracnoidea",
+   "Neuralgia del trigémino"
+  ],
+  "a": 2,
+  "pepa": [
+   "Tensional: **opresiva, bilateral**, leve-moderada, sin náuseas ni empeora con actividad."
+  ],
+  "exp": [
+   "El dolor bilateral en banda, leve y sin síntomas asociados es una **cefalea tensional**.",
+   "**Para profundizar:** Cefalea bilateral, opresiva, leve a moderada, sin náuseas, ni empeoramiento por la actividad. Trata con analgésico simple, medidas de relajación y, si es crónica, amitriptilina. Distínguela de la migraña por la ausencia de los rasgos pulsátil, unilateral e incapacitante."
+  ],
+  "why": [
+   "Es pulsátil, unilateral e incapacitante, con náuseas.",
+   "Es estrictamente unilateral, orbitaria y con signos autonómicos.",
+   "",
+   "Sería explosiva y súbita.",
+   "Son descargas eléctricas breves en una hemicara."
+  ]
+ },
+ {
+  "id": "pmg5-012",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Arteritis de células gigantes",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Una mujer de 70 años consulta por cefalea temporal derecha de dos semanas, dolor al peinarse y dolor mandibular al masticar. La arteria temporal está engrosada y dolorosa, y la VHS es de 95 mm/h. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Migraña",
+   "Neuralgia del trigémino",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Arteritis de células gigantes"
+  ],
+  "a": 4,
+  "pepa": [
+   "Edad >50, cefalea temporal, **claudicación mandibular**, VHS alta = arteritis de células gigantes (riesgo de ceguera)."
+  ],
+  "exp": [
+   "La edad, la arteria temporal dolorosa, la claudicación mandibular y la VHS elevada orientan a **arteritis de células gigantes**.",
+   "**Para profundizar:** En mayores de 50 con cefalea temporal, **claudicación mandibular** y VSG alta, piensa en arteritis de células gigantes. Inicia **corticoides sin esperar la biopsia** para prevenir la **ceguera** (neuropatía óptica isquémica). Confirma con biopsia de arteria temporal; se asocia con polimialgia reumática."
+  ],
+  "why": [
+   "Suele iniciar antes de los 40 y no eleva la VHS.",
+   "Son descargas de segundos con zona gatillo.",
+   "No se acompaña de arteria dolorosa ni de VHS alta.",
+   "Se da en varones jóvenes con signos autonómicos.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-013",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Signos meníngeos",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un joven de 19 años con fiebre y cefalea intensa está en decúbito dorsal durante el examen. Al flexionar pasivamente su cuello, flexiona involuntariamente las rodillas y las caderas. ¿Cómo se llama este signo?",
+  "o": [
+   "Signo de Kernig",
+   "Signo de Brudzinski",
+   "Signo de Babinski",
+   "Signo de Romberg",
+   "Signo de Lasègue"
+  ],
+  "a": 1,
+  "pepa": [
+   "Brudzinski: flexión del cuello → **flexión de rodillas y caderas**. Kernig: la extensión de rodilla con cadera flexionada duele."
+  ],
+  "exp": [
+   "La flexión pasiva del cuello que provoca flexión de las piernas es el **signo de Brudzinski**, de irritación meníngea.",
+   "**Para profundizar:** **Brudzinski**: al flexionar el cuello, flexionan las rodillas y caderas. **Kernig**: con la cadera flexionada, no se puede extender la rodilla por dolor. Ambos indican irritación meníngea (meningitis, HSA). Ante meningitis, antibiótico urgente tras hemocultivos y punción lumbar."
+  ],
+  "why": [
+   "Se explora con la cadera flexionada y es dolor o resistencia a extender la rodilla.",
+   "",
+   "Es la extensión del dedo gordo al rascar la planta, por lesión piramidal.",
+   "Es inestabilidad al cerrar los ojos, por lesión de columna posterior.",
+   "Es dolor al elevar la pierna extendida, por radiculopatía."
+  ]
+ },
+ {
+  "id": "pmg5-014",
+  "sis": "pm",
+  "sem": 11,
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "sub": "Parálisis facial periférica",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un hombre de 40 años amanece con la hemicara derecha caída: no puede cerrar el ojo ni elevar la comisura. ¿Qué hallazgo orienta a una lesión periférica del facial y no a una central?",
+  "o": [
+   "Respeto de la frente",
+   "Hemiparesia ipsilateral de brazo y pierna",
+   "Afasia asociada",
+   "Compromiso de la frente",
+   "Desviación de la mirada conjugada"
+  ],
+  "a": 3,
+  "pepa": [
+   "Frente afectada = **periférica** (neurona motora inferior); frente respetada = central."
+  ],
+  "exp": [
+   "La mitad superior de la cara tiene inervación bilateral. Si la frente está afectada, la lesión es **periférica**.",
+   "**Para profundizar:** En la periférica (lesión del VII par) se afecta la **frente**: no puede arrugarla ni cerrar el ojo (signo de Bell). En la central se respeta. La **parálisis de Bell** es la causa más frecuente; trata con prednisona temprana, protección ocular y valora aciclovir."
+  ],
+  "why": [
+   "Es el hallazgo que sugiere lesión central.",
+   "Orientaría a una lesión cortical o capsular, no del nervio.",
+   "Indica afección hemisférica dominante.",
+   "",
+   "Es un signo cortical o troncal, no del nervio facial."
+  ]
+ },
+ {
+  "id": "pmg5-015",
+  "sis": "pm",
+  "sem": 12,
+  "tema": "Vértigo y cerebelo",
+  "sub": "Vértigo posicional paroxístico benigno",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 60 años siente un giro intenso de 20 segundos cada vez que se acuesta o se gira hacia la derecha en la cama. No tiene hipoacusia ni acúfenos. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Vértigo posicional paroxístico benigno",
+   "Neuritis vestibular",
+   "Enfermedad de Ménière",
+   "Accidente vascular cerebelar",
+   "Migraña vestibular"
+  ],
+  "a": 0,
+  "pepa": [
+   "VPPB: crisis de **segundos** con cambios de posición; se confirma con maniobra de Dix-Hallpike."
+  ],
+  "exp": [
+   "El vértigo breve y desencadenado por la posición de la cabeza, sin síntomas auditivos, es un **VPPB**.",
+   "**Para profundizar:** El VPPB es el vértigo más común: episodios breves (<1 min) provocados por **cambios de posición**, por otolitos en el canal semicircular posterior. Se diagnostica con la **maniobra de Dix-Hallpike** y se trata con la **maniobra de Epley**, sin depender de fármacos."
+  ],
+  "why": [
+   "",
+   "Es un vértigo continuo de días, no posicional.",
+   "Dura horas y cursa con hipoacusia y acúfenos.",
+   "Daría ataxia, cefalea y signos neurológicos asociados.",
+   "Dura de minutos a horas y se asocia a cefalea migrañosa."
+  ]
+ },
+ {
+  "id": "pmg5-016",
+  "sis": "pm",
+  "sem": 12,
+  "tema": "Vértigo y cerebelo",
+  "sub": "Neuritis vestibular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 35 años tuvo un resfriado hace una semana. Hoy presenta vértigo intenso continuo, náuseas y vómitos, con nistagmo horizontal. No tiene hipoacusia ni déficit neurológico. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Vértigo posicional paroxístico benigno",
+   "Enfermedad de Ménière",
+   "Neuritis vestibular",
+   "Schwannoma del acústico",
+   "Infarto de tronco"
+  ],
+  "a": 2,
+  "pepa": [
+   "Neuritis vestibular: vértigo **agudo, continuo, de días**, post-viral, **sin síntomas auditivos**."
+  ],
+  "exp": [
+   "El vértigo agudo y sostenido tras una infección viral, sin hipoacusia, indica **neuritis vestibular**.",
+   "**Para profundizar:** La neuritis vestibular causa vértigo continuo de días con **audición normal** y nistagmo horizontal-rotatorio unidireccional, tras un cuadro viral. Si hay hipoacusia, piensa en laberintitis. Trata con sedantes vestibulares a corto plazo y rehabilitación vestibular."
+  ],
+  "why": [
+   "Dura segundos y depende de la posición.",
+   "Cursa con hipoacusia y acúfenos en crisis recurrentes.",
+   "",
+   "Da hipoacusia progresiva y no un cuadro agudo.",
+   "Se acompañaría de otros signos de tronco, como disartria o diplopía."
+  ]
+ },
+ {
+  "id": "pmg5-017",
+  "sis": "pm",
+  "sem": 12,
+  "tema": "Ojo y oído",
+  "sub": "Hipoacusia conductiva",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un paciente refiere hipoacusia en el oído derecho. En la prueba de Weber, el sonido lateraliza al oído derecho, y en la de Rinne derecha la conducción ósea es mejor que la aérea. ¿Qué tipo de hipoacusia presenta?",
+  "o": [
+   "Neurosensorial derecha",
+   "Neurosensorial izquierda",
+   "Mixta izquierda",
+   "Normal",
+   "Conductiva derecha"
+  ],
+  "a": 4,
+  "pepa": [
+   "**Conductiva**: Weber hacia el oído enfermo, Rinne **negativo** (hueso > aire). Neurosensorial: Weber al oído sano, Rinne positivo."
+  ],
+  "exp": [
+   "Un Weber que lateraliza al oído afectado con Rinne negativo indica hipoacusia **conductiva** de ese oído (por ejemplo, tapón o otitis).",
+   "**Para profundizar:** En la hipoacusia **conductiva**, el Weber **lateraliza al oído enfermo** y el Rinne es **negativo** (conducción ósea > aérea) en ese oído. En la neurosensorial, el Weber lateraliza al oído sano y el Rinne es positivo en ambos (con disminución)."
+  ],
+  "why": [
+   "En la neurosensorial el Weber lateraliza al oído sano y el Rinne es positivo.",
+   "Ni la lateralización ni el lado coinciden con este caso.",
+   "No hay datos de afección del oído izquierdo.",
+   "La hipoacusia se objetiva con las pruebas.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-018",
+  "sis": "pm",
+  "sem": 11,
+  "tema": "Ojo y oído",
+  "sub": "Glaucoma agudo",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Una mujer de 66 años hipermétrope presenta de forma brusca dolor intenso en el ojo izquierdo, cefalea, náuseas, visión borrosa con halos alrededor de las luces, ojo rojo y pupila en midriasis media poco reactiva. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Conjuntivitis bacteriana",
+   "Glaucoma agudo de ángulo cerrado",
+   "Uveítis anterior",
+   "Migraña con aura",
+   "Queratitis herpética"
+  ],
+  "a": 1,
+  "pepa": [
+   "Glaucoma agudo: **dolor ocular, halos, ojo rojo, pupila mediodilatada**, náuseas."
+  ],
+  "exp": [
+   "El cierre angular eleva bruscamente la presión intraocular y produce este cuadro: **glaucoma agudo de ángulo cerrado**.",
+   "**Para profundizar:** El glaucoma agudo de ángulo cerrado es una urgencia: ojo rojo, dolor intenso, **pupila media fija**, córnea turbia, halos y presión alta. Se da **acetazolamida y timolol**, pilocarpina y luego **iridotomía láser**. Evita midriáticos y anticolinérgicos."
+  ],
+  "why": [
+   "Cursa con secreción y sin dolor intenso ni midriasis.",
+   "",
+   "Suele causar miosis y fotofobia.",
+   "El aura no causa ojo rojo ni dolor ocular.",
+   "Causaría lesiones corneales y antecedente herpético."
+  ]
+ },
+ {
+  "id": "pmg5-019",
+  "sis": "pm",
+  "sem": 11,
+  "tema": "Ojo y oído",
+  "sub": "Hemianopsia homónima",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un varón de 68 años tras un infarto occipital derecho no ve nada en la mitad izquierda del campo visual de ambos ojos. ¿Cómo se denomina este defecto?",
+  "o": [
+   "Hemianopsia bitemporal",
+   "Amaurosis fugax",
+   "Hemianopsia homónima derecha",
+   "Hemianopsia homónima izquierda",
+   "Escotoma central"
+  ],
+  "a": 3,
+  "pepa": [
+   "Lesión **retroquiasmática** → hemianopsia homónima **contralateral**."
+  ],
+  "exp": [
+   "La lesión occipital derecha produce pérdida del campo visual **izquierdo** en ambos ojos: hemianopsia homónima izquierda.",
+   "**Para profundizar:** La hemianopsia homónima izquierda se produce por una lesión de la vía óptica **derecha** posterior al quiasma (tracto, radiaciones o corteza occipital). Con infarto de la ACP, hay respeto macular. Es una pérdida del mismo lado en ambos ojos."
+  ],
+  "why": [
+   "Es la pérdida de los campos temporales, por lesión del quiasma.",
+   "Es la pérdida monocular transitoria.",
+   "Correspondería a una lesión occipital izquierda.",
+   "",
+   "Es la pérdida de la visión central, típica de la neuritis óptica o la degeneración macular."
+  ]
+ },
+ {
+  "id": "pmg5-020",
+  "sis": "pm",
+  "sem": 11,
+  "tema": "Ojo y oído",
+  "sub": "Hemianopsia bitemporal",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Una mujer de 40 años con amenorrea y galactorrea consulta porque choca con objetos laterales. Tiene pérdida de los campos temporales en ambos ojos. ¿Dónde está la lesión que explica el defecto visual?",
+  "o": [
+   "Quiasma óptico",
+   "Nervio óptico derecho",
+   "Tracto óptico izquierdo",
+   "Corteza occipital derecha",
+   "Radiación óptica izquierda"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hemianopsia **bitemporal** = compresión del **quiasma** (adenoma hipofisario)."
+  ],
+  "exp": [
+   "La compresión del quiasma por un adenoma hipofisario secretor de prolactina interrumpe las fibras nasales cruzadas y causa hemianopsia **bitemporal**.",
+   "**Para profundizar:** La hemianopsia **bitemporal** indica compresión del **quiasma** (fibras nasales cruzadas), típica del **adenoma hipofisario** o craneofaringioma. Aquí, la amenorrea con galactorrea sugiere prolactinoma, tratado con agonistas dopaminérgicos (cabergolina)."
+  ],
+  "why": [
+   "",
+   "Daría ceguera monocular.",
+   "Daría hemianopsia homónima derecha.",
+   "Daría hemianopsia homónima izquierda.",
+   "Daría hemianopsia homónima contralateral."
+  ]
+ },
+ {
+  "id": "pmg5-021",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Hematoma epidural",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un joven de 22 años recibe un golpe en la sien en un partido de fútbol, se desmaya unos minutos y luego queda lúcido. Dos horas después tiene cefalea intensa, vómitos y somnolencia progresiva. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Hematoma subdural crónico",
+   "Hemorragia subaracnoidea aneurismática",
+   "Hematoma epidural",
+   "Infarto isquémico",
+   "Contusión cerebral leve"
+  ],
+  "a": 2,
+  "pepa": [
+   "Epidural: traumatismo temporal, **intervalo lúcido**, TC en lente biconvexa (arteria meníngea media)."
+  ],
+  "exp": [
+   "El traumatismo temporal con intervalo lúcido y deterioro posterior es típico del **hematoma epidural**.",
+   "**Para profundizar:** El hematoma epidural suele producirse por rotura de la **arteria meníngea media** tras fractura temporal; clásico **intervalo lúcido** y TC con lente biconvexa. Es una emergencia neuroquirúrgica: la evacuación urgente es curativa."
+  ],
+  "why": [
+   "Afecta a ancianos, con evolución de semanas.",
+   "Es súbita y explosiva, sin intervalo lúcido tras trauma.",
+   "",
+   "No explica el curso con trauma previo.",
+   "No cursa con deterioro progresivo tras un intervalo libre."
+  ]
+ },
+ {
+  "id": "pmg5-022",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Hematoma subdural crónico",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un anciano de 80 años en tratamiento con anticoagulantes sufrió una caída leve hace tres semanas. Ahora tiene cefalea, confusión progresiva y lentitud. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Hematoma epidural",
+   "Enfermedad de Alzheimer",
+   "Hemorragia subaracnoidea",
+   "Migraña",
+   "Hematoma subdural crónico"
+  ],
+  "a": 4,
+  "pepa": [
+   "Subdural crónico: **anciano, anticoagulado, trauma menor**, curso de semanas; TC en semiluna."
+  ],
+  "exp": [
+   "La edad avanzada, el trauma menor previo y el deterioro progresivo orientan a **hematoma subdural crónico**.",
+   "**Para profundizar:** El subdural crónico aparece en ancianos y anticoagulados por rotura de venas puente, con síntomas subagudos (cefalea, confusión, hemiparesia). La TC muestra **colección en semiluna**, hipo o isodensa. El tratamiento es el drenaje quirúrgico (trépano) si es sintomático."
+  ],
+  "why": [
+   "Es un cuadro agudo tras traumatismo temporal, con intervalo lúcido.",
+   "La relación temporal con la caída y la cefalea orientan a causa estructural.",
+   "Se presenta de forma súbita y explosiva.",
+   "No explica la confusión progresiva tras el traumatismo.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-023",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Accidente isquémico transitorio",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 65 años hipertenso tuvo hace una hora debilidad del brazo izquierdo y dificultad para hablar por 20 minutos. Ahora está asintomático y la TC es normal. ¿Qué diagnóstico corresponde?",
+  "o": [
+   "Infarto cerebral establecido",
+   "Accidente isquémico transitorio",
+   "Crisis epiléptica focal",
+   "Migraña con aura",
+   "Hemorragia intraparenquimatosa"
+  ],
+  "a": 1,
+  "pepa": [
+   "AIT: déficit focal **que se resuelve por completo** (típico <1 h), sin infarto en imagen."
+  ],
+  "exp": [
+   "El déficit focal reversible sin lesión en la imagen define un **AIT**, con alto riesgo de ACV posterior.",
+   "**Para profundizar:** Un AIT es una emergencia: estudia causa (carótidas, FA) y da antiagregación; valora el riesgo con ABCD2. Los síntomas del AIT son transitorios, y si hay déficit persistente corresponde manejo como ACV agudo con evaluación para trombólisis."
+  ],
+  "why": [
+   "Habría déficit persistente o lesión en la imagen.",
+   "",
+   "Daría síntomas positivos como sacudidas, no pérdida de función.",
+   "El aura se extiende gradualmente y va seguida de cefalea.",
+   "La TC mostraría sangre."
+  ]
+ },
+ {
+  "id": "pmg5-024",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Amaurosis fugax",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un varón de 70 años describe que ayer perdió la visión del ojo derecho \"como una cortina\" durante cinco minutos, con recuperación total. ¿A qué se asocia más probablemente este episodio?",
+  "o": [
+   "Desprendimiento de retina",
+   "Migraña con aura",
+   "Hemorragia subaracnoidea",
+   "Estenosis de la carótida interna derecha",
+   "Neuritis óptica"
+  ],
+  "a": 3,
+  "pepa": [
+   "Amaurosis fugax = isquemia retiniana transitoria, por **estenosis carotídea ipsilateral**."
+  ],
+  "exp": [
+   "La pérdida monocular transitoria se debe a microembolias desde la carótida interna del mismo lado.",
+   "**Para profundizar:** **Amaurosis fugax** = pérdida monocular transitoria \"en cortina\", por embolia de la arteria oftálmica desde la **carótida interna ipsilateral**. Pide eco-Doppler de carótidas; si la estenosis es >70 % sintomática, considera endarterectomía. También descarta arteritis de células gigantes en >50 años."
+  ],
+  "why": [
+   "Es persistente, con destellos y cortina que no se resuelve.",
+   "El aura es binocular y positiva.",
+   "Cursa con cefalea súbita.",
+   "",
+   "Es persistente y con dolor al movimiento ocular."
+  ]
+ },
+ {
+  "id": "pmg5-025",
+  "sis": "pm",
+  "sem": 11,
+  "tema": "Semiología neurológica",
+  "sub": "Síndrome de Horner",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un paciente presenta ptosis leve del párpado derecho, miosis ipsilateral y disminución de la sudoración en esa hemicara. ¿Qué síndrome describe este cuadro?",
+  "o": [
+   "Síndrome de Horner",
+   "Parálisis del tercer par",
+   "Parálisis facial periférica",
+   "Síndrome de Wallenberg completo",
+   "Neuralgia del trigémino"
+  ],
+  "a": 0,
+  "pepa": [
+   "Horner: **ptosis + miosis + anhidrosis** por lesión de la vía simpática."
+  ],
+  "exp": [
+   "La tríada de ptosis, miosis y anhidrosis ipsilaterales caracteriza al **síndrome de Horner**.",
+   "**Para profundizar:** El Horner: **ptosis leve, miosis, anhidrosis** y enoftalmos aparente, por lesión de la vía simpática. Causas: disección carotídea, tumor de Pancoast, síndrome de Wallenberg. Si es agudo y doloroso, descarta disección carotídea de inmediato."
+  ],
+  "why": [
+   "",
+   "Causa ptosis con midriasis y desviación ocular, no miosis.",
+   "Causa debilidad de toda la hemicara sin miosis.",
+   "Incluye ataxia y alteración sensitiva cruzada, no solo la tríada descrita.",
+   "Es un dolor, no tiene signos autonómicos oculares."
+  ]
+ },
+ {
+  "id": "pmg5-026",
+  "sis": "pm",
+  "sem": 13,
+  "tema": "Demencias y funciones superiores",
+  "sub": "Afasia de Broca",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Tras un ictus, un paciente comprende órdenes complejas, pero habla con esfuerzo, frases cortas y entrecortadas, y se frustra al no poder expresarse. Tiene debilidad del brazo derecho. ¿Qué afasia presenta?",
+  "o": [
+   "Afasia de Wernicke",
+   "Afasia de conducción",
+   "Afasia de Broca",
+   "Afasia global",
+   "Afasia anómica"
+  ],
+  "a": 2,
+  "pepa": [
+   "Broca: **no fluente, comprensión conservada**, lesión frontal inferior izquierda."
+  ],
+  "exp": [
+   "El habla no fluente con comprensión conservada y hemiparesia derecha corresponde a una afasia **de Broca**.",
+   "**Para profundizar:** **Broca**: habla **no fluente**, esfuerzo, agramatismo, **comprensión conservada** y repetición alterada. Se debe a lesión del giro frontal inferior izquierdo (ACM superior). A menudo se acompaña de hemiparesia derecha de predominio facio-braquial."
+  ],
+  "why": [
+   "Es fluente y sin sentido, con mala comprensión.",
+   "Cursa con repetición alterada y comprensión y fluidez conservadas.",
+   "",
+   "Alteraría también la comprensión.",
+   "Solo causa dificultad para nombrar, con habla fluida."
+  ]
+ },
+ {
+  "id": "pmg5-027",
+  "sis": "pm",
+  "sem": 13,
+  "tema": "Demencias y funciones superiores",
+  "sub": "Afasia de Wernicke",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 75 años tiene tras un ictus un habla fluida y bien articulada, pero llena de palabras inventadas, sin sentido, y no comprende lo que se le dice. No tiene debilidad. ¿Qué afasia presenta?",
+  "o": [
+   "Afasia de Broca",
+   "Afasia global",
+   "Disartria",
+   "Afasia transcortical motora",
+   "Afasia de Wernicke"
+  ],
+  "a": 4,
+  "pepa": [
+   "Wernicke: **fluente, sin sentido, mala comprensión**; lesión temporal posterior izquierda."
+  ],
+  "exp": [
+   "El habla fluida con parafasias y mala comprensión, sin déficit motor, es una afasia **de Wernicke**.",
+   "**Para profundizar:** **Wernicke**: habla **fluida con parafasias y jerga**, comprensión alterada, sin hemiparesia. La lesión está en la región temporal posterior superior izquierda. Contrasta con la **de conducción** (comprensión y fluidez conservadas, pero no repite)."
+  ],
+  "why": [
+   "Es no fluente y con comprensión conservada.",
+   "Alteraría también la fluidez.",
+   "Es un trastorno de la articulación, no del lenguaje.",
+   "Cursa con habla escasa y buena repetición.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-028",
+  "sis": "pm",
+  "sem": 13,
+  "tema": "Demencias y funciones superiores",
+  "sub": "Demencia con cuerpos de Lewy",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un varón de 76 años presenta deterioro cognitivo con fluctuaciones marcadas de la atención durante el día, alucinaciones visuales de niños y animales, y rigidez con lentitud de movimientos. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Enfermedad de Alzheimer",
+   "Demencia con cuerpos de Lewy",
+   "Demencia frontotemporal",
+   "Demencia vascular",
+   "Delirium"
+  ],
+  "a": 1,
+  "pepa": [
+   "Lewy: **fluctuaciones + alucinaciones visuales + parkinsonismo**."
+  ],
+  "exp": [
+   "La triada de fluctuaciones, alucinaciones visuales y parkinsonismo es característica de la **demencia con cuerpos de Lewy**.",
+   "**Para profundizar:** La demencia por cuerpos de Lewy se reconoce por **fluctuaciones, alucinaciones visuales bien formadas, parkinsonismo** y trastorno de conducta del sueño REM. Es muy **sensible a los neurolépticos típicos**: evítalos. Usa inhibidores de colinesterasa."
+  ],
+  "why": [
+   "Predomina la amnesia progresiva, sin parkinsonismo temprano.",
+   "",
+   "Predominan los cambios de conducta y lenguaje.",
+   "Tiene inicio escalonado con focalidad neurológica.",
+   "Es agudo y asociado a causa médica; no explica el parkinsonismo."
+  ]
+ },
+ {
+  "id": "pmg5-029",
+  "sis": "pm",
+  "sem": 13,
+  "tema": "Demencias y funciones superiores",
+  "sub": "Demencia frontotemporal",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un varón de 58 años presenta en un año desinhibición, comentarios groseros, apatía, ingesta compulsiva de dulces y pérdida de empatía. La memoria y la orientación están relativamente conservadas. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Enfermedad de Alzheimer",
+   "Demencia con cuerpos de Lewy",
+   "Hidrocefalia normotensiva",
+   "Demencia frontotemporal",
+   "Delirium"
+  ],
+  "a": 3,
+  "pepa": [
+   "Frontotemporal: **cambios de conducta** y personalidad tempranos, memoria conservada al inicio."
+  ],
+  "exp": [
+   "Los cambios de personalidad y conducta con memoria conservada orientan a **demencia frontotemporal**.",
+   "**Para profundizar:** La demencia frontotemporal (variante conductual) comienza antes de los 65 con **cambios de conducta y personalidad**, desinhibición, apatía, hiperoralidad y pérdida de empatía, con memoria relativamente conservada al inicio. La RM muestra atrofia frontal y temporal."
+  ],
+  "why": [
+   "Inicia con amnesia reciente.",
+   "Se acompaña de alucinaciones visuales y fluctuaciones.",
+   "Cursa con la tríada de alteración de la marcha, demencia e incontinencia.",
+   "",
+   "Es agudo y fluctuante con inatención."
+  ]
+ },
+ {
+  "id": "pmg5-030",
+  "sis": "pm",
+  "sem": 14,
+  "tema": "Demencias y funciones superiores",
+  "sub": "Delirium",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un anciano de 82 años ingresado por neumonía comienza en 24 horas con desorientación, agitación nocturna y atención que fluctúa durante el día. Hace una semana vivía solo y autónomo. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Delirium",
+   "Enfermedad de Alzheimer",
+   "Demencia vascular",
+   "Depresión mayor",
+   "Demencia frontotemporal"
+  ],
+  "a": 0,
+  "pepa": [
+   "Delirium: **inicio agudo**, atención fluctuante, causa médica subyacente."
+  ],
+  "exp": [
+   "El inicio en horas, la inatención fluctuante y la enfermedad aguda indican **delirium**, no demencia.",
+   "**Para profundizar:** El delirium es un cuadro **agudo**, fluctuante, con inatención y desorganización, secundario a una causa orgánica (infección, fármacos, metabólica). Trata la causa, orienta, evita sujeciones y usa haloperidol a dosis bajas solo si hay agitación peligrosa. Es una urgencia médica; se confirma con CAM."
+  ],
+  "why": [
+   "",
+   "Evoluciona durante años.",
+   "Es escalonada y evoluciona en meses.",
+   "No explica el estado confusional agudo con atención alterada.",
+   "Evoluciona durante meses o años."
+  ]
+ },
+ {
+  "id": "pmg5-031",
+  "sis": "pm",
+  "sem": 10,
+  "tema": "Epilepsia",
+  "sub": "Crisis de ausencia",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una niña de 8 años tiene episodios de segundos en que se queda con la mirada fija, parpadea y deja de responder, sin caer. Se recupera de inmediato y no recuerda el episodio. Se desencadenan con la hiperventilación. ¿Qué tipo de crisis es?",
+  "o": [
+   "Crisis parcial compleja",
+   "Crisis tónico-clónica",
+   "Crisis de ausencia",
+   "Crisis mioclónica",
+   "Síncope vasovagal"
+  ],
+  "a": 2,
+  "pepa": [
+   "Ausencia: **segundos**, sin postictal, desencadenada por hiperventilación, EEG punta-onda 3 Hz."
+  ],
+  "exp": [
+   "Los episodios breves con mirada fija, recuperación inmediata y sin confusión son crisis **de ausencia**.",
+   "**Para profundizar:** La ausencia típica de la infancia tiene **punta-onda de 3 Hz** en el EEG, se desencadena con **hiperventilación** y dura segundos, sin aura ni confusión posterior. Se trata con **etosuximida** o ácido valproico (si hay también tónico-clónicas)."
+  ],
+  "why": [
+   "Dura más, con automatismos y confusión posterior.",
+   "Hay caída, rigidez y sacudidas.",
+   "",
+   "Son sacudidas breves, sin alteración de la consciencia.",
+   "Se desencadena por bipedestación y se acompaña de palidez, sin mirada fija repetida."
+  ]
+ },
+ {
+  "id": "pmg5-032",
+  "sis": "pm",
+  "sem": 10,
+  "tema": "Epilepsia",
+  "sub": "Crisis tónico-clónica",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Un joven de 20 años cae al suelo con pérdida de consciencia, rigidez generalizada de 20 segundos seguida de sacudidas rítmicas de las cuatro extremidades durante un minuto. Luego queda somnoliento y confuso. ¿Qué tipo de crisis presentó?",
+  "o": [
+   "Crisis de ausencia",
+   "Crisis parcial simple",
+   "Crisis mioclónica",
+   "Crisis atónica",
+   "Crisis tónico-clónica generalizada"
+  ],
+  "a": 4,
+  "pepa": [
+   "Tónico-clónica: rigidez → sacudidas → **fase postictal**."
+  ],
+  "exp": [
+   "La fase tónica, la fase clónica y la confusión posterior definen la crisis **tónico-clónica generalizada**.",
+   "**Para profundizar:** Fases: **tónica** (rigidez), **clónica** (sacudidas) y **posictal** (confusión). Pide EEG, RM y descarta causas desencadenantes. Ante convulsión >5 minutos (estatus), da benzodiacepina IV de inmediato (lorazepam o diazepam) y protege la vía aérea."
+  ],
+  "why": [
+   "Dura segundos y sin postictal.",
+   "Es focal y con consciencia conservada.",
+   "Son sacudidas breves sin fase tónica.",
+   "Es una pérdida súbita del tono, sin sacudidas.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-033",
+  "sis": "pm",
+  "sem": 14,
+  "tema": "Alteración de la consciencia",
+  "sub": "Escala de Glasgow",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente abre los ojos al llamarlo, está desorientado y confuso, y obedece órdenes simples. ¿Cuál es su puntaje en la escala de Glasgow?",
+  "o": [
+   "11",
+   "13",
+   "12",
+   "14",
+   "15"
+  ],
+  "a": 1,
+  "pepa": [
+   "Ocular a la voz = 3; verbal confusa = 4; motora obedece = 6."
+  ],
+  "exp": [
+   "Ojos a la voz: 3. Verbal confusa: 4. Motora obedece órdenes: 6. Suma: 3 + 4 + 6 = **13**.",
+   "**Para profundizar:** Glasgow: ojos a la voz = 3; verbal confuso = 4; motor obedece órdenes = 6. **3 + 4 + 6 = 13**. Un puntaje de 13 a 15 es TEC leve; 9 a 12, moderado; ≤8, grave."
+  ],
+  "why": [
+   "Resulta de puntuar la motora como 4.",
+   "",
+   "Resulta de puntuar la verbal como 3.",
+   "Resulta de puntuar la ocular como 4 (espontánea).",
+   "Corresponde a un paciente completamente orientado con ojos abiertos."
+  ]
+ },
+ {
+  "id": "pmg5-034",
+  "sis": "pm",
+  "sem": 14,
+  "tema": "Alteración de la consciencia",
+  "sub": "Escala de Glasgow",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un paciente grave no abre los ojos ni con dolor, emite sonidos incomprensibles y responde al dolor con extensión anormal de brazos y piernas. ¿Cuál es su puntaje en la escala de Glasgow?",
+  "o": [
+   "3",
+   "4",
+   "6",
+   "5",
+   "7"
+  ],
+  "a": 3,
+  "pepa": [
+   "Ocular ninguna = 1; verbal sonidos incomprensibles = 2; motora extensión (descerebración) = 2."
+  ],
+  "exp": [
+   "Ocular: 1. Verbal: 2. Motora con extensión anormal: 2. Suma: 1 + 2 + 2 = **5**.",
+   "**Para profundizar:** Ojos ausentes = 1; sonidos incomprensibles = 2; extensión anormal (descerebración) = 2. **1 + 2 + 2 = 5**. La respuesta motora de descerebración indica lesión del tronco. Con GCS ≤8, hay que asegurar la vía aérea."
+  ],
+  "why": [
+   "Es el mínimo, con respuestas nulas en todas las áreas.",
+   "Resulta de puntuar la motora como 1.",
+   "Resulta de puntuar la motora como 3 (flexión anormal).",
+   "",
+   "Resulta de puntuar la ocular como 2."
+  ]
+ },
+ {
+  "id": "pmg5-035",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Trombosis venosa profunda",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 45 años, tras un vuelo de 12 horas, desarrolla edema unilateral de la pantorrilla izquierda con dolor, calor y venas superficiales dilatadas. ¿Qué tipo de edema es el más probable?",
+  "o": [
+   "Edema venoso por trombosis venosa profunda",
+   "Edema cardiogénico",
+   "Edema nefrótico",
+   "Linfedema primario",
+   "Mixedema"
+  ],
+  "a": 0,
+  "pepa": [
+   "Edema **unilateral, doloroso**, tras inmovilización = TVP."
+  ],
+  "exp": [
+   "El edema asimétrico, doloroso y con calor tras inmovilización prolongada se debe a una **trombosis venosa profunda**.",
+   "**Para profundizar:** Para TVP aplica la **escala de Wells** y el dímero D; el diagnóstico se confirma con **eco-Doppler venoso**. Trata con anticoagulación (HBPM o anticoagulantes orales directos) al menos 3 meses. La tríada de Virchow: estasis, hipercoagulabilidad y daño endotelial."
+  ],
+  "why": [
+   "",
+   "Es bilateral, simétrico y frío.",
+   "Es bilateral, pálido y periorbitario.",
+   "Es crónico, duro y sin dolor.",
+   "No deja fóvea y es generalizado."
+  ]
+ },
+ {
+  "id": "pmg5-036",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Edema nefrótico",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un niño de 6 años amanece con párpados hinchados, que mejoran durante el día. Tiene piel pálida y edema blando, simétrico, en las piernas. La orina es espumosa. ¿Qué tipo de edema es?",
+  "o": [
+   "Edema cardiogénico",
+   "Edema inflamatorio",
+   "Edema nefrótico",
+   "Linfedema",
+   "Edema cirrótico"
+  ],
+  "a": 2,
+  "pepa": [
+   "Nefrótico: **periorbitario, matutino, pálido**, blando y simétrico, con proteinuria."
+  ],
+  "exp": [
+   "El edema periorbitario matutino, pálido y simétrico, con orina espumosa, es **nefrótico**.",
+   "**Para profundizar:** En síndrome nefrótico (proteinuria >3,5 g/día en adultos; >40 mg/m²/h en niños) la hipoalbuminemia baja la presión oncótica y el edema es **blando, generalizado y matutino/periorbitario**. En niños la causa más frecuente es la **enfermedad de cambios mínimos**, que responde a corticoides."
+  ],
+  "why": [
+   "Es vespertino, frío y cianótico, con yugulares ingurgitadas.",
+   "Es rojo, caliente y doloroso.",
+   "",
+   "Es duro y sin fóvea.",
+   "Se asocia con ascitis y estigmas hepáticos."
+  ]
+ },
+ {
+  "id": "pmg5-037",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Edema cirrótico",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 55 años alcohólico tiene edema de piernas y abdomen distendido por ascitis, eritema palmar, arañas vasculares y un hígado duro. ¿Qué tipo de edema presenta?",
+  "o": [
+   "Edema nefrótico",
+   "Edema cardiogénico",
+   "Linfedema",
+   "Edema inflamatorio",
+   "Edema cirrótico"
+  ],
+  "a": 4,
+  "pepa": [
+   "Cirrótico: edema + **ascitis**, eritema palmar, arañas vasculares, hígado duro."
+  ],
+  "exp": [
+   "El edema con ascitis y los estigmas de hepatopatía crónica indican un edema **cirrótico**.",
+   "**Para profundizar:** En la cirrosis, la hipertensión portal y la hipoalbuminemia producen **ascitis y edema**. Busca estigmas: arañas vasculares, eritema palmar, ginecomastia. Trata con restricción de sodio, espironolactona (± furosemida) y paracentesis si es tensa."
+  ],
+  "why": [
+   "Es periorbitario, matutino y sin estigmas hepáticos.",
+   "Se asocia a ingurgitación yugular y estertores.",
+   "Es duro y localizado en una extremidad.",
+   "Es localizado, rojo, caliente y doloroso.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg5-038",
+  "sis": "pm",
+  "sem": 5,
+  "tema": "Vías sensoriales y neuropatías",
+  "sub": "Columna posterior",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un varón de 60 años con sífilis tardía no tratada camina con base amplia y golpea los talones. Pierde el equilibrio al cerrar los ojos. ¿Qué esperas encontrar en el examen?",
+  "o": [
+   "Pérdida de dolor y temperatura en un lado del cuerpo",
+   "Pérdida de vibración y propiocepción en los miembros inferiores",
+   "Debilidad espástica con hiperreflexia",
+   "Atrofia muscular con fasciculaciones",
+   "Pérdida del olfato"
+  ],
+  "a": 1,
+  "pepa": [
+   "Lesión de **columna posterior** (tabes dorsal): pérdida de vibración y propiocepción, Romberg positivo, marcha atáxica sensitiva."
+  ],
+  "exp": [
+   "La tabes dorsal daña las columnas posteriores; por eso se pierde la propiocepción y el equilibrio empeora sin la vista (Romberg positivo).",
+   "**Para profundizar:** La **tabes dorsal** (neurosífilis) afecta los cordones posteriores: pérdida de **vibración y propiocepción**, ataxia sensitiva con **signo de Romberg positivo**, marcha de talones y pupilas de Argyll Robertson. Se trata con penicilina G IV."
+  ],
+  "why": [
+   "Corresponde a la vía espinotalámica.",
+   "",
+   "Sugiere lesión piramidal.",
+   "Sugiere afección de la neurona motora inferior.",
+   "Es una alteración del par I."
+  ]
+ },
+ {
+  "id": "pmg5-039",
+  "sis": "pm",
+  "sem": 5,
+  "tema": "Vías sensoriales y neuropatías",
+  "sub": "Síndrome de Brown-Séquard",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Tras una herida por arma blanca en el hemicuerpo derecho de la médula torácica, un paciente tiene debilidad y pérdida de vibración en la pierna derecha y pérdida de dolor y temperatura en la pierna izquierda. ¿Qué síndrome presenta?",
+  "o": [
+   "Síndrome de cordón anterior",
+   "Síndrome centromedular",
+   "Síndrome de cola de caballo",
+   "Síndrome de Brown-Séquard",
+   "Siringomielia"
+  ],
+  "a": 3,
+  "pepa": [
+   "Hemisección medular: **ipsilateral** motor y propioceptivo; **contralateral** dolor y temperatura."
+  ],
+  "exp": [
+   "La hemisección derecha causa déficit motor y de columna posterior del mismo lado y déficit espinotalámico contralateral: **Brown-Séquard**.",
+   "**Para profundizar:** Brown-Séquard (hemisección medular): **del mismo lado de la lesión**, pérdida motora y de vibración/propiocepción (cordones posteriores y haz piramidal); **del lado contrario**, pérdida de dolor y temperatura (espinotalámico, que cruza al entrar)."
+  ],
+  "why": [
+   "Pierde motor y dolor/temperatura bilateral, con propiocepción conservada.",
+   "Afecta más los brazos, con pérdida disociada en capa.",
+   "Es un déficit de raíces lumbosacras con arreflexia.",
+   "",
+   "Pierde dolor y temperatura en capa, por lesión central."
+  ]
+ },
+ {
+  "id": "pmg5-040",
+  "sis": "pm",
+  "sem": 5,
+  "tema": "Vías sensoriales y neuropatías",
+  "sub": "Polineuropatía diabética",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 58 años con diabetes de 15 años refiere hormigueo y quemazón en ambos pies, con pérdida de sensibilidad hasta los tobillos. ¿Qué patrón de afección sensitiva espera encontrar?",
+  "o": [
+   "Distal, simétrica, en calcetín",
+   "Unilateral en un dermatoma",
+   "Hemicuerpo izquierdo",
+   "Solo los tres primeros dedos de una mano",
+   "Cara y cuello"
+  ],
+  "a": 0,
+  "pepa": [
+   "Polineuropatía diabética: **distal, simétrica**, en guante y calcetín."
+  ],
+  "exp": [
+   "La neuropatía diabética afecta primero los nervios más largos: patrón **distal y simétrico** en calcetín.",
+   "**Para profundizar:** La polineuropatía diabética es **sensitiva distal, simétrica, en calcetín y guante** y progresa de forma ascendente. Evalúa con monofilamento y diapasón. El dolor se trata con duloxetina o pregabalina, y se previene con buen control glucémico."
+  ],
+  "why": [
+   "",
+   "Corresponde a una radiculopatía.",
+   "Corresponde a una lesión central.",
+   "Es el patrón del túnel carpiano.",
+   "No se explica por una polineuropatía distal."
+  ]
+ },
+ {
+  "id": "pmg5-041",
+  "sis": "pm",
+  "sem": 5,
+  "tema": "Vías sensoriales y neuropatías",
+  "sub": "Túnel carpiano",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una costurera de 45 años despierta de noche con hormigueo y dolor en el pulgar, el índice y el dedo medio de la mano derecha, que mejora al sacudirla. El signo de Phalen es positivo. ¿Qué nervio está comprimido?",
+  "o": [
+   "Nervio cubital",
+   "Nervio radial",
+   "Nervio mediano",
+   "Nervio axilar",
+   "Raíz C8"
+  ],
+  "a": 2,
+  "pepa": [
+   "Túnel carpiano: **nervio mediano**, 1.º-3.º dedos, síntomas nocturnos, Phalen y Tinel."
+  ],
+  "exp": [
+   "Las parestesias nocturnas en los tres primeros dedos con Phalen positivo se deben a compresión del **nervio mediano** en la muñeca.",
+   "**Para profundizar:** El mediano da sensibilidad a los **tres primeros dedos y la mitad radial del cuarto** (cara palmar) y motoriza la oposición del pulgar. Los síntomas nocturnos y el movimiento repetitivo apuntan a **túnel carpiano**. Pruebas de Tinel y Phalen; trata con férula y, si falla, cirugía."
+  ],
+  "why": [
+   "Inerva el 4.º y 5.º dedos.",
+   "Causa muñeca caída.",
+   "",
+   "Afecta el hombro.",
+   "Causaría dolor cervical con déficit en el 4.º y 5.º dedos."
+  ]
+ },
+ {
+  "id": "pmg6-001",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones primarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Un varón de 25 años presenta en el tronco lesiones elevadas, sólidas, de 4 mm de diámetro, bien delimitadas, palpables. ¿Qué lesión primaria describe?",
+  "o": [
+   "Pápula",
+   "Mácula",
+   "Vesícula",
+   "Placa",
+   "Nódulo"
+  ],
+  "a": 0,
+  "pepa": [
+   "Pápula: elevada, sólida, <1 cm. Placa: >1 cm y superficie plana."
+  ],
+  "exp": [
+   "Una lesión elevada, sólida y menor de 1 cm es una **pápula**.",
+   "**Para profundizar:** Pápula: lesión **elevada y sólida <1 cm**. Si es >1 cm y plana en la superficie, se llama placa; si es profunda, nódulo. Las pápulas pueden ser rojizas (inflamatorias) o color piel (verrugas, molusco)."
+  ],
+  "why": [
+   "",
+   "Es plana, no palpable.",
+   "Tiene contenido líquido.",
+   "Supera 1 cm y es aplanada.",
+   "Es mayor de 1 cm y más profunda."
+  ]
+ },
+ {
+  "id": "pmg6-002",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones primarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 40 años consulta por lesiones sobreelevadas, pruriginosas, de color rosado, que aparecen tras comer mariscos y desaparecen en menos de 24 horas sin dejar marca. ¿Qué lesión primaria predomina?",
+  "o": [
+   "Pústula",
+   "Pápula",
+   "Vesícula",
+   "Habón",
+   "Nódulo"
+  ],
+  "a": 3,
+  "pepa": [
+   "Habón: edema dérmico, pruriginoso y **evanescente** (<24 h)."
+  ],
+  "exp": [
+   "El edema dérmico transitorio que desaparece en horas es un **habón** (urticaria).",
+   "**Para profundizar:** Habón = pápula o placa edematosa, evanescente y pruriginosa. Si se prolonga más de 6 semanas, es una urticaria crónica. En una reacción alimentaria con compromiso respiratorio o hipotensión, hay anafilaxia: adrenalina IM inmediata."
+  ],
+  "why": [
+   "Tendría contenido purulento.",
+   "Persistiría más de 24 h.",
+   "Tiene contenido líquido claro.",
+   "",
+   "Es profunda y persistente."
+  ]
+ },
+ {
+  "id": "pmg6-003",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones primarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un adolescente de 16 años tiene en la cara lesiones elevadas de 3 mm con contenido blanquecino-amarillento y base eritematosa. ¿Cuál es la lesión primaria?",
+  "o": [
+   "Vesícula",
+   "Pústula",
+   "Habón",
+   "Quiste",
+   "Mácula"
+  ],
+  "a": 1,
+  "pepa": [
+   "Pústula = elevación con contenido **purulento**."
+  ],
+  "exp": [
+   "El contenido purulento define la **pústula**.",
+   "**Para profundizar:** La pústula es una lesión elevada con **pus** (acné, foliculitis, impétigo). Distínguela de la vesícula (líquido claro). En el acné, la pústula nace del folículo pilosebáceo con *Cutibacterium acnes* y reacción inflamatoria."
+  ],
+  "why": [
+   "Su contenido es líquido claro.",
+   "",
+   "Es edema transitorio.",
+   "Tiene pared propia y contenido semisólido profundo.",
+   "Es plana."
+  ]
+ },
+ {
+  "id": "pmg6-004",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones secundarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con dermatitis crónica presenta piel engrosada, con acentuación de los surcos cutáneos por rascado crónico. ¿Cómo se denomina esta lesión secundaria?",
+  "o": [
+   "Escama",
+   "Costra",
+   "Atrofia",
+   "Erosión",
+   "Liquenificación"
+  ],
+  "a": 4,
+  "pepa": [
+   "Liquenificación: engrosamiento con **surcos marcados** por rascado."
+  ],
+  "exp": [
+   "El rascado crónico causa engrosamiento y acentuación de los pliegues: **liquenificación**.",
+   "**Para profundizar:** La liquenificación es secundaria a rascado o frotamiento crónico: la piel se engruesa con **marcas cutáneas exageradas**. Se ve en la atopia y en el liquen simple crónico. Responde a corticoides tópicos de potencia alta y a romper el hábito de rascado."
+  ],
+  "why": [
+   "Es láminas de epidermis desprendida.",
+   "Es secreción seca.",
+   "Es adelgazamiento de la piel.",
+   "Es pérdida superficial de epidermis.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-005",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones secundarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Tras la rotura de unas vesículas, un niño presenta lesiones cubiertas por material amarillo-melicérico seco. ¿Qué lesión secundaria es?",
+  "o": [
+   "Escama",
+   "Úlcera",
+   "Costra",
+   "Cicatriz",
+   "Fisura"
+  ],
+  "a": 2,
+  "pepa": [
+   "Costra = **exudado seco** (seroso, hemático o purulento)."
+  ],
+  "exp": [
+   "La desecación de exudado forma una **costra**.",
+   "**Para profundizar:** Costra melicérica = exudado seco color miel, típico del **impétigo**. La costra hemática se ve tras erosiones o excoriaciones. Es una lesión secundaria que se origina de lesiones primarias previas (vesícula o pústula)."
+  ],
+  "why": [
+   "Es desprendimiento laminar de queratina.",
+   "Es pérdida que alcanza la dermis.",
+   "",
+   "Es tejido fibroso de reparación.",
+   "Es una grieta lineal."
+  ]
+ },
+ {
+  "id": "pmg6-006",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones secundarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Un paciente tiene una lesión con pérdida de epidermis y dermis, bordes definidos y fondo con tejido de granulación que cura dejando cicatriz. ¿Qué lesión secundaria es?",
+  "o": [
+   "Úlcera",
+   "Erosión",
+   "Excoriación",
+   "Fisura",
+   "Escama"
+  ],
+  "a": 0,
+  "pepa": [
+   "Erosión: solo epidermis, cura sin cicatriz. Úlcera: **dermis** y deja cicatriz."
+  ],
+  "exp": [
+   "La pérdida que llega a la dermis y cicatriza es una **úlcera**.",
+   "**Para profundizar:** La **úlcera** compromete epidermis y dermis (a veces hipodermis) y **deja cicatriz**. La **erosión** solo compromete la epidermis y no deja cicatriz. Las úlceras venosas (maléolo medial), arteriales y neuropáticas (planta) tienen características distintas."
+  ],
+  "why": [
+   "",
+   "Solo afecta epidermis y no deja cicatriz.",
+   "Es lesión lineal por rascado.",
+   "Es una grieta lineal.",
+   "Es desprendimiento de queratina."
+  ]
+ },
+ {
+  "id": "pmg6-007",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Comunicación",
+  "sub": "Anamnesis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Durante la entrevista, la estudiante pregunta: «¿Cuénteme qué le trae hoy por aquí?». ¿Qué tipo de pregunta usó?",
+  "o": [
+   "Cerrada",
+   "Sugestiva",
+   "De opción múltiple",
+   "Abierta",
+   "Dirigida"
+  ],
+  "a": 3,
+  "pepa": [
+   "Pregunta abierta: no sugiere respuesta y permite **narrar libremente**."
+  ],
+  "exp": [
+   "Invita a relatar con sus propias palabras: pregunta **abierta**.",
+   "**Para profundizar:** Pregunta **abierta** = permite relatar libremente (\"Cuénteme…\"); **cerrada** = respuesta corta (sí/no). Inicia siempre con preguntas abiertas y luego pasa a las cerradas para precisar. Evita las preguntas sugestivas o múltiples en una sola."
+  ],
+  "why": [
+   "Se respondería con sí/no.",
+   "Induciría la respuesta.",
+   "Ofrecería alternativas.",
+   "",
+   "Orientaría hacia un dato concreto."
+  ]
+ },
+ {
+  "id": "pmg6-008",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Comunicación",
+  "sub": "Comunicación",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente relata con voz temblorosa su diagnóstico reciente. La estudiante responde: «Entiendo que esto le asuste, debe ser muy difícil». ¿Qué habilidad aplicó?",
+  "o": [
+   "Parafraseo",
+   "Empatía",
+   "Cierre",
+   "Reasegurar falsamente",
+   "Interrupción"
+  ],
+  "a": 1,
+  "pepa": [
+   "Empatía: **reconocer y validar** la emoción del paciente."
+  ],
+  "exp": [
+   "Nombrar y validar la emoción es **empatía**.",
+   "**Para profundizar:** Empatía = **reconocer y nombrar la emoción** del paciente (\"entiendo que esto le asuste\"). No es lástima (compadecer) ni simpatía. Mejora la alianza, la adherencia y la precisión diagnóstica. Evita el reaseguramiento prematuro."
+  ],
+  "why": [
+   "Sería repetir con otras palabras lo dicho.",
+   "",
+   "Sería finalizar la entrevista.",
+   "Sería prometer una evolución favorable.",
+   "Cortaría el relato del paciente."
+  ]
+ },
+ {
+  "id": "pmg6-009",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Facies",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 60 años con insuficiencia renal crónica presenta rostro pálido, abotagado, con edema palpebral. ¿Qué facies describe?",
+  "o": [
+   "Mixedematosa",
+   "Cushingoide",
+   "Parkinsoniana",
+   "Acromegálica",
+   "Renal"
+  ],
+  "a": 4,
+  "pepa": [
+   "Facies renal: palidez y **edema palpebral**."
+  ],
+  "exp": [
+   "Palidez y edema periorbitario en insuficiencia renal: facies **renal**.",
+   "**Para profundizar:** Facies **renal**: pálida, abotagada, con edema palpebral. Otras: **cushingoide** (redonda, pletórica), **mixedematosa** (inexpresiva, edema periorbitario, cejas ralas), **acromegálica** (prognatismo), **parkinsoniana** (inexpresiva, en máscara), **hipocrática** (abdomen agudo)."
+  ],
+  "why": [
+   "Cursa con piel seca, cejas ralas e hipotiroidismo.",
+   "Es redonda en «luna llena» con hipercortisolismo.",
+   "Es inexpresiva con hipomimia.",
+   "Tiene prognatismo y rasgos toscos.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-010",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Facies",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 45 años tiene cara redonda en «luna llena», rubicundez y acné con vello facial. ¿Qué facies es?",
+  "o": [
+   "Mixedematosa",
+   "Renal",
+   "Cushingoide",
+   "Basedowiana",
+   "Febril"
+  ],
+  "a": 2,
+  "pepa": [
+   "Cushingoide: cara **redonda** y rubicunda por exceso de glucocorticoides."
+  ],
+  "exp": [
+   "Cara en luna llena con rubicundez y hirsutismo: **cushingoide**.",
+   "**Para profundizar:** Facies cushingoide: cara de **luna llena**, plétora, acné e hirsutismo por exceso de cortisol. Además, giba de búfalo, estrías violáceas, obesidad central y debilidad proximal. La causa más frecuente es la **iatrogénica** por corticoides."
+  ],
+  "why": [
+   "Tiene edema duro y cejas ralas.",
+   "Es pálida con edema palpebral.",
+   "",
+   "Se asocia a exoftalmos.",
+   "Es rubicunda por fiebre sin cambio morfológico."
+  ]
+ },
+ {
+  "id": "pmg6-011",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Turgencia y elasticidad",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un lactante con diarrea de 3 días presenta mucosas secas y, al pellizcar la piel del abdomen, el pliegue tarda en volver a su lugar. ¿Qué signo describe?",
+  "o": [
+   "Disminución de la turgencia",
+   "Aumento de la elasticidad",
+   "Edema con fóvea",
+   "Esclerodermia",
+   "Cianosis"
+  ],
+  "a": 0,
+  "pepa": [
+   "Pliegue que persiste = **turgencia disminuida** (deshidratación)."
+  ],
+  "exp": [
+   "El signo del pliegue positivo indica pérdida de turgencia por deshidratación.",
+   "**Para profundizar:** Un pliegue cutáneo que **tarda en recuperarse** indica **deshidratación**, con turgencia disminuida. En ancianos, la piel pierde elasticidad por el envejecimiento, así que se evalúa mejor en la cara anterior del tórax. En lactantes, también evalúa fontanela y mucosas."
+  ],
+  "why": [
+   "",
+   "No es el hallazgo descrito.",
+   "Dejaría un hundimiento al presionar.",
+   "Sería piel endurecida y tensa.",
+   "Es coloración azulada."
+  ]
+ },
+ {
+  "id": "pmg6-012",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Color de la piel",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Un paciente con enfermedad hepática presenta coloración amarillenta de la piel y la esclerótica. ¿Qué alteración del color describe?",
+  "o": [
+   "Cianosis",
+   "Palidez",
+   "Eritema",
+   "Ictericia",
+   "Melanodermia"
+  ],
+  "a": 3,
+  "pepa": [
+   "Ictericia: bilirrubina >2–3 mg/dL; se ve primero en **esclerótica**."
+  ],
+  "exp": [
+   "El tinte amarillo en piel y escleras es **ictericia**.",
+   "**Para profundizar:** La ictericia se aprecia cuando la bilirrubina es **>2 a 3 mg/dl**, en esclerótica y mucosas. Pregunta por orina oscura y heces claras (colestasis). Orígenes: prehepático (hemólisis), hepático (hepatitis, cirrosis) y poshepático (obstrucción biliar)."
+  ],
+  "why": [
+   "Es azulada por hipoxemia.",
+   "Es pérdida de color por anemia.",
+   "Es enrojecimiento por vasodilatación.",
+   "",
+   "Es aumento de melanina."
+  ]
+ },
+ {
+  "id": "pmg6-013",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefaleas trigémino-autonómicas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 35 años refiere dolor punzante intenso periorbitario derecho de 45 minutos, 2 veces al día por semanas, con lagrimeo, congestión nasal ipsilateral e inquietud motora. ¿Diagnóstico más probable?",
+  "o": [
+   "Migraña con aura",
+   "Cefalea en racimos",
+   "Cefalea tensional",
+   "Neuralgia del trigémino",
+   "Hemicránea continua"
+  ],
+  "a": 1,
+  "pepa": [
+   "Racimos: **15–180 min**, periorbitaria, síntomas autonómicos, inquietud."
+  ],
+  "exp": [
+   "El dolor orbitario breve y severo con signos autonómicos y agitación es **cefalea en racimos**.",
+   "**Para profundizar:** Racimos: dolor periorbitario unilateral, 15 a 180 minutos, 1 a 8 veces al día, con lagrimeo, rinorrea y ptosis ipsilateral. A diferencia de la migraña, hay **agitación**. Trata con oxígeno al 100 % o triptanes inyectables, y verapamilo como profilaxis."
+  ],
+  "why": [
+   "Dura 4–72 h con náusea y fotofobia.",
+   "",
+   "Es opresiva bilateral sin síntomas autonómicos.",
+   "Son descargas de segundos.",
+   "Es continua y responde a indometacina."
+  ]
+ },
+ {
+  "id": "pmg6-014",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefaleas trigémino-autonómicas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una mujer de 38 años tiene crisis de dolor orbitario derecho de 10 minutos, unas 12 veces al día, con ptosis y lagrimeo ipsilateral. ¿Qué tratamiento tiene respuesta absoluta típica?",
+  "o": [
+   "Sumatriptán",
+   "Oxígeno al 100 %",
+   "Ibuprofeno",
+   "Amitriptilina",
+   "Indometacina"
+  ],
+  "a": 4,
+  "pepa": [
+   "Hemicránea paroxística: crisis **2–30 min**, frecuentes, respuesta a **indometacina**."
+  ],
+  "exp": [
+   "Crisis cortas y muy frecuentes con respuesta a indometacina: hemicránea paroxística.",
+   "**Para profundizar:** Una crisis frecuente (>5 al día) y corta (2 a 30 minutos) con síntomas autonómicos es **hemicránea paroxística**, y responde de forma absoluta a **indometacina**. Es la prueba terapéutica diagnóstica. La hemicránea continua también responde."
+  ],
+  "why": [
+   "Sirve en racimos, no es la respuesta absoluta.",
+   "Es para racimos.",
+   "No tiene respuesta absoluta.",
+   "Es profiláctico de tensional/migraña.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-015",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefalea en racimos",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con cefalea en racimos inicia una crisis intensa. ¿Cuál es el tratamiento agudo de primera línea?",
+  "o": [
+   "Paracetamol oral",
+   "Propranolol",
+   "Oxígeno al 100 % por mascarilla",
+   "Amitriptilina",
+   "Ibuprofeno oral"
+  ],
+  "a": 2,
+  "pepa": [
+   "Racimos agudo: **O₂ 100 %** o triptán subcutáneo; profilaxis: verapamilo."
+  ],
+  "exp": [
+   "El oxígeno a alto flujo es el tratamiento agudo de elección.",
+   "**Para profundizar:** En la crisis de racimos, el tratamiento de primera línea es **oxígeno al 100 % (12 a 15 l/min) por 15 minutos** con mascarilla, o sumatriptán 6 mg SC. Los analgésicos orales actúan demasiado lento. La profilaxis es con verapamilo, y prednisona como puente."
+  ],
+  "why": [
+   "Es poco eficaz por el inicio lento.",
+   "Es profilaxis de migraña.",
+   "",
+   "Es profilaxis de tensional.",
+   "Su inicio es demasiado lento."
+  ]
+ },
+ {
+  "id": "pmg6-016",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Signos de alarma",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 62 años refiere cefalea de inicio reciente, progresiva, con claudicación mandibular y dolor al peinarse, VSG de 85 mm/h. ¿Qué diagnóstico debe descartarse primero?",
+  "o": [
+   "Arteritis de células gigantes",
+   "Migraña",
+   "Neuralgia del trigémino",
+   "Cefalea tensional",
+   "Cefalea en racimos"
+  ],
+  "a": 0,
+  "pepa": [
+   "Cefalea nueva >50 años + VSG alta: pensar en **arteritis temporal**."
+  ],
+  "exp": [
+   "Inicio >50 años con claudicación mandibular y VSG alta orienta a arteritis de células gigantes.",
+   "**Para profundizar:** Mayor de 50 años, cefalea nueva con claudicación mandibular, dolor al peinarse y VSG muy elevada: **arteritis de células gigantes**. Corticoides de inmediato (sin esperar la biopsia) para prevenir la **ceguera**. La biopsia de la arteria temporal confirma."
+  ],
+  "why": [
+   "",
+   "No inicia después de los 50 años.",
+   "Es lancinante, de segundos.",
+   "No cursa con VSG alta.",
+   "Es periorbitaria con signos autonómicos."
+  ]
+ },
+ {
+  "id": "pmg6-017",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Signos de alarma",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una mujer de 28 años refiere la peor cefalea de su vida, de inicio súbito en trueno durante el ejercicio. ¿Cuál es la conducta inicial?",
+  "o": [
+   "Iniciar triptán",
+   "Radiografía de cráneo",
+   "Alta con analgésicos",
+   "TAC de cráneo sin contraste",
+   "Resonancia con gadolinio programada"
+  ],
+  "a": 3,
+  "pepa": [
+   "Cefalea en trueno: descartar **hemorragia subaracnoidea** con TAC."
+  ],
+  "exp": [
+   "La cefalea súbita y severa exige TAC sin contraste urgente.",
+   "**Para profundizar:** Cefalea \"en trueno\" = hemorragia subaracnoidea hasta demostrar lo contrario. La **TAC sin contraste** es el primer estudio; si es normal y pasaron >6 horas, se hace punción lumbar o angio-TC. Mantén control de la presión arterial y nimodipino."
+  ],
+  "why": [
+   "Está contraindicado ante sospecha vascular.",
+   "No descarta hemorragia.",
+   "Es peligroso.",
+   "",
+   "No es urgente."
+  ]
+ },
+ {
+  "id": "pmg6-018",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefalea tensional",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Una oficinista de 30 años tiene dolor opresivo bilateral, leve a moderado, sin náuseas ni fotofobia, que no empeora con la actividad. ¿Diagnóstico más probable?",
+  "o": [
+   "Migraña sin aura",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino",
+   "Hemicránea paroxística"
+  ],
+  "a": 1,
+  "pepa": [
+   "Tensional: **bilateral, opresiva**, leve-moderada, sin náuseas."
+  ],
+  "exp": [
+   "Cefalea bilateral opresiva leve sin síntomas asociados: tensional.",
+   "**Para profundizar:** Cefalea tensional: bilateral, opresiva, leve a moderada, no empeora con la actividad y sin náuseas. El tratamiento agudo es paracetamol o AINE; si es crónica, la profilaxis es con amitriptilina. Se asocia a estrés y mala postura."
+  ],
+  "why": [
+   "Es unilateral pulsátil con náusea.",
+   "",
+   "Es periorbitaria con signos autonómicos.",
+   "Son descargas eléctricas.",
+   "Son crisis breves con síntomas autonómicos."
+  ]
+ },
+ {
+  "id": "pmg6-019",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Neuralgia del trigémino",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 60 años refiere descargas eléctricas de 2 segundos en la mejilla derecha desencadenadas al lavarse los dientes. ¿Cuál es el tratamiento de primera línea?",
+  "o": [
+   "Sumatriptán",
+   "Amitriptilina",
+   "Ibuprofeno",
+   "Oxígeno",
+   "Carbamazepina"
+  ],
+  "a": 4,
+  "pepa": [
+   "Neuralgia del trigémino: **carbamazepina**; zona gatillo."
+  ],
+  "exp": [
+   "El dolor lancinante con zona gatillo se trata con carbamazepina.",
+   "**Para profundizar:** En la neuralgia del trigémino, **carbamazepina** es la primera línea (alternativa: oxcarbazepina). Si falla o hay intolerancia, se consideran cirugía (descompresión microvascular) o procedimientos percutáneos. Los analgésicos comunes y opioides no son eficaces."
+  ],
+  "why": [
+   "Es de migraña aguda.",
+   "Es de profilaxis tensional.",
+   "Es poco eficaz.",
+   "Es para racimos.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-020",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Radiografía de cráneo",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con traumatismo craneal leve presenta cefalea. Para valorar una fractura de calota en una proyección lateral, ¿qué hallazgo se busca?",
+  "o": [
+   "Calcificación de la hoz",
+   "Aumento de la silla turca",
+   "Línea radiolúcida lineal que interrumpe la tabla ósea",
+   "Impresiones digitales difusas",
+   "Calcificación pineal central"
+  ],
+  "a": 2,
+  "pepa": [
+   "Fractura lineal: **línea radiolúcida** nítida, no ramificada."
+  ],
+  "exp": [
+   "La fractura se ve como una línea radiolúcida que interrumpe el hueso.",
+   "**Para profundizar:** En una radiografía lateral de cráneo, la fractura aparece como una **línea radiolúcida lineal** que interrumpe la tabla ósea; no confundir con suturas (que son bilaterales y serpiginosas) ni con surcos vasculares. La TC es el estudio de elección ante un TEC con signos de alarma."
+  ],
+  "why": [
+   "Es hallazgo normal.",
+   "Sugiere patología hipofisaria.",
+   "",
+   "Sugiere hipertensión intracraneal en niños.",
+   "Es hallazgo normal."
+  ]
+ },
+ {
+  "id": "pmg6-021",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 26 años presenta cefalea hemicraneal pulsátil de 12 horas, intensidad 8/10, con náuseas, fotofobia y empeora al caminar, precedida por luces centelleantes. ¿Diagnóstico más probable?",
+  "o": [
+   "Migraña con aura",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino",
+   "Cefalea por abuso de analgésicos"
+  ],
+  "a": 0,
+  "pepa": [
+   "Migraña: 4–72 h, pulsátil, unilateral, náusea/fotofobia; **aura** visual."
+  ],
+  "exp": [
+   "El cuadro con aura visual corresponde a migraña con aura.",
+   "**Para profundizar:** Cefalea unilateral, pulsátil, de 4 a 72 horas, con náuseas y fotofobia que empeora con el movimiento: migraña. Si hubo **aura previa** (visual, sensitiva), es migraña **con aura**. Trata la crisis con AINE o triptán y evita el abuso de analgésicos."
+  ],
+  "why": [
+   "",
+   "Es bilateral opresiva.",
+   "Dura <3 h con inquietud.",
+   "Son descargas breves.",
+   "Requiere uso frecuente de analgésicos."
+  ]
+ },
+ {
+  "id": "pmg6-022",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una mujer de 30 años con migraña de 5 crisis al mes incapacitantes desea profilaxis y tiene hipertensión leve. ¿Qué fármaco es adecuado?",
+  "o": [
+   "Sumatriptán diario",
+   "Ergotamina diaria",
+   "Ibuprofeno diario",
+   "Propranolol",
+   "Oxígeno diario"
+  ],
+  "a": 3,
+  "pepa": [
+   "Profilaxis migraña: **propranolol**, topiramato, amitriptilina."
+  ],
+  "exp": [
+   "El betabloqueador sirve para profilaxis y trata la hipertensión.",
+   "**Para profundizar:** Profilaxis de migraña: **propranolol** (útil en HTA), **topiramato**, **amitriptilina**, **candesartán**, y anticuerpos anti-CGRP. Elige según comorbilidades: propranolol si hay HTA, y evítalo en asma. El topiramato es teratogénico."
+  ],
+  "why": [
+   "Es tratamiento agudo.",
+   "Favorece abuso de medicación.",
+   "Favorece abuso de medicación.",
+   "",
+   "Es tratamiento de racimos."
+  ]
+ },
+ {
+  "id": "pmg6-023",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una paciente con migraña tiene crisis leves a moderadas, sin vómitos incapacitantes. ¿Qué tratamiento agudo de primera línea es razonable?",
+  "o": [
+   "Opiáceos",
+   "AINE",
+   "Ergotamina diaria",
+   "Benzodiacepinas",
+   "Corticoides diarios"
+  ],
+  "a": 1,
+  "pepa": [
+   "Migraña leve-moderada: **AINE**; severa: triptán."
+  ],
+  "exp": [
+   "Para crisis leves a moderadas se inicia con AINE.",
+   "**Para profundizar:** En crisis leves a moderadas, **AINE** (ibuprofeno, naproxeno) o paracetamol son la primera línea; los triptanes se reservan para crisis moderadas a intensas o que no respondieron a AINE. Añade antiemético si hay náuseas, y evita opioides."
+  ],
+  "why": [
+   "Se evitan por riesgo de abuso.",
+   "",
+   "Favorece cefalea por abuso.",
+   "No son tratamiento específico.",
+   "No son tratamiento de elección."
+  ]
+ },
+ {
+  "id": "pmg6-024",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña infantil",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un niño de 8 años tiene episodios de cefalea bilateral frontal de 2 horas con náuseas, palidez y fotofobia que mejoran al dormir. ¿Diagnóstico más probable?",
+  "o": [
+   "Tumor cerebral",
+   "Cefalea tensional",
+   "Sinusitis crónica",
+   "Hidrocefalia",
+   "Migraña infantil"
+  ],
+  "a": 4,
+  "pepa": [
+   "Migraña infantil: **más breve y bilateral**; mejora con el sueño."
+  ],
+  "exp": [
+   "Episodios recurrentes con náusea y mejoría con sueño: migraña infantil.",
+   "**Para profundizar:** En niños, la migraña es más corta (2 a 72 h) y bilateral, con palidez y náuseas. Mejora al dormir. Trata con ibuprofeno o paracetamol, y valora la higiene del sueño y la hidratación. Se pide neuroimagen solo ante banderas rojas."
+  ],
+  "why": [
+   "Tendría signos de alarma progresivos.",
+   "Sin náuseas ni palidez.",
+   "Tendría fiebre y secreción.",
+   "Tendría signos de hipertensión intracraneal.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-025",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Cefalea por abuso de medicación",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 40 años con migraña toma analgésicos 20 días al mes durante 4 meses y ahora tiene cefalea casi diaria. ¿Cuál es el manejo?",
+  "o": [
+   "Aumentar la dosis",
+   "Añadir opiáceos",
+   "Suspender el analgésico y dar profilaxis",
+   "Solicitar TAC urgente",
+   "Iniciar oxígeno"
+  ],
+  "a": 2,
+  "pepa": [
+   "Abuso de medicación: **>15 días/mes** de analgésicos simples."
+  ],
+  "exp": [
+   "Se retira el fármaco sobreusado y se inicia profilaxis.",
+   "**Para profundizar:** La cefalea por abuso de analgésicos mejora al **suspenderlos** (educación + puente) y comenzar **profilaxis** de la migraña de base. Se define por el consumo ≥15 días/mes de analgésicos simples o ≥10 días/mes de triptanes o combinados, durante más de 3 meses."
+  ],
+  "why": [
+   "Perpetúa la cefalea.",
+   "Empeora el cuadro.",
+   "",
+   "No indicado sin alarma.",
+   "Es para racimos."
+  ]
+ },
+ {
+  "id": "pmg6-026",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Uñas",
+  "sub": "Uñas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con psoriasis presenta en las uñas pequeñas depresiones puntiformes y una mancha amarilla bajo la lámina. ¿Qué hallazgo es característico?",
+  "o": [
+   "Pitting",
+   "Línea de Beau",
+   "Coiloniquia",
+   "Líneas de Muehrcke",
+   "Uña de Terry"
+  ],
+  "a": 0,
+  "pepa": [
+   "Psoriasis ungueal: **pitting** y mancha en «gota de aceite»."
+  ],
+  "exp": [
+   "El punteado ungueal es típico de la psoriasis.",
+   "**Para profundizar:** El **pitting** (depresiones puntiformes) y la **mancha en gota de aceite** son típicos de la psoriasis ungueal. Pueden asociarse a onicólisis e hiperqueratosis subungueal. La afección ungueal es predictora de artritis psoriásica."
+  ],
+  "why": [
+   "",
+   "Es surco transversal tras enfermedad grave.",
+   "Uña en cuchara por ferropenia.",
+   "Bandas blancas por hipoalbuminemia.",
+   "Uña blanca con banda distal por cirrosis."
+  ]
+ },
+ {
+  "id": "pmg6-027",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Uñas",
+  "sub": "Uñas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer con anemia ferropénica presenta uñas delgadas con forma cóncava, en «cuchara». ¿Cómo se llama?",
+  "o": [
+   "Onicólisis",
+   "Platoniquia",
+   "Hipocratismo",
+   "Coiloniquia",
+   "Leuconiquia"
+  ],
+  "a": 3,
+  "pepa": [
+   "Coiloniquia = uña en **cuchara**; ferropenia."
+  ],
+  "exp": [
+   "La uña cóncava se asocia a anemia ferropénica.",
+   "**Para profundizar:** **Coiloniquia** (uñas en cuchara) sugiere **anemia ferropénica**, y también se ve en hemocromatosis. Otras alteraciones: **líneas de Beau** (surcos transversales tras enfermedad grave), **líneas de Mees** (arsénico) y **leuconiquia** (hipoalbuminemia)."
+  ],
+  "why": [
+   "Es separación de la lámina.",
+   "Es uña plana.",
+   "Es en vidrio de reloj.",
+   "",
+   "Es uña blanca."
+  ]
+ },
+ {
+  "id": "pmg6-028",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Psoriasis",
+  "sub": "Psoriasis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 35 años presenta placas eritematosas bien delimitadas con escamas plateadas en codos y rodillas; al raspar aparecen puntos sangrantes. ¿Qué signo describe?",
+  "o": [
+   "Signo de Nikolsky",
+   "Signo de Auspitz",
+   "Signo de Darier",
+   "Fenómeno de Koebner",
+   "Signo de Wickham"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Auspitz**: sangrado puntiforme al retirar la escama."
+  ],
+  "exp": [
+   "Los puntos sangrantes tras retirar la escama son el signo de Auspitz.",
+   "**Para profundizar:** El **signo de Auspitz**: al desprender la escama aparecen puntos hemorrágicos. Se debe a la dilatación de capilares de las papilas dérmicas. Es muy específico de la psoriasis; la escama es plateada y las placas bien delimitadas."
+  ],
+  "why": [
+   "Es despegamiento de epidermis al frotar.",
+   "",
+   "Es urticación al frotar mastocitosis.",
+   "Es aparición de lesiones en zona de trauma.",
+   "Son estrías blancas del liquen plano."
+  ]
+ },
+ {
+  "id": "pmg6-029",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Psoriasis",
+  "sub": "Psoriasis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Un paciente con psoriasis desarrolla placas nuevas en la cicatriz de una cirugía reciente. ¿Qué fenómeno es?",
+  "o": [
+   "Signo de Auspitz",
+   "Signo de Nikolsky",
+   "Signo de Darier",
+   "Signo de Asboe-Hansen",
+   "Fenómeno de Koebner"
+  ],
+  "a": 4,
+  "pepa": [
+   "**Koebner**: lesiones en zona de trauma."
+  ],
+  "exp": [
+   "La aparición de lesiones sobre piel traumatizada es el fenómeno de Koebner.",
+   "**Para profundizar:** El **fenómeno de Koebner** (isomórfico) es la aparición de lesiones sobre piel traumatizada o cicatrices; se ve en psoriasis, liquen plano y vitíligo. No lo confundas con el fenómeno de Raynaud ni con el de Nikolsky."
+  ],
+  "why": [
+   "Es sangrado puntiforme.",
+   "Es despegamiento al frotar.",
+   "Es urticación de mastocitosis.",
+   "Es extensión de ampolla al presionar.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-030",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Pelo y alopecias",
+  "sub": "Efluvio telógeno",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 32 años pierde pelo de forma difusa 3 meses después de un parto, con prueba de tracción positiva. ¿Diagnóstico?",
+  "o": [
+   "Alopecia areata",
+   "Tricotilomanía",
+   "Efluvio telógeno",
+   "Alopecia androgenética",
+   "Tiña del cuero cabelludo"
+  ],
+  "a": 2,
+  "pepa": [
+   "Efluvio telógeno: caída difusa **2–3 meses** tras estrés o parto; reversible."
+  ],
+  "exp": [
+   "La caída difusa tras el parto es efluvio telógeno.",
+   "**Para profundizar:** El efluvio telógeno aparece **2 a 3 meses** después de un estrés (parto, fiebre, cirugía, dieta). La **prueba de tracción** es positiva y el pelo vuelve a crecer solo en 6 meses. Si persiste, pide ferritina y TSH."
+  ],
+  "why": [
+   "Cursa con placas bien delimitadas.",
+   "Cursa con pelos rotos por arrancamiento.",
+   "",
+   "Es progresiva con miniaturización.",
+   "Cursa con descamación y pelos rotos."
+  ]
+ },
+ {
+  "id": "pmg6-031",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Pelo y alopecias",
+  "sub": "Alopecia areata",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un joven de 22 años presenta una placa redonda sin pelo, de piel lisa y sin cicatriz, con pelos cortos y afinados hacia la base en el borde. ¿Diagnóstico?",
+  "o": [
+   "Alopecia areata",
+   "Tiña capitis",
+   "Alopecia androgenética",
+   "Efluvio telógeno",
+   "Lupus discoide"
+  ],
+  "a": 0,
+  "pepa": [
+   "Areata: placa lisa, **pelos en signo de exclamación**; autoinmune."
+  ],
+  "exp": [
+   "Placas sin cicatriz con pelos en signo de exclamación: alopecia areata.",
+   "**Para profundizar:** En la alopecia areata la piel es lisa y sin cicatriz, y los **pelos en signo de exclamación** en el borde confirman la actividad. Es autoinmune y puede coexistir con vitíligo o tiroiditis. Trata con corticoides intralesionales o tópicos de alta potencia."
+  ],
+  "why": [
+   "",
+   "Tendría descamación.",
+   "Es difusa y patrón de entradas.",
+   "Es difusa.",
+   "Dejaría cicatriz atrófica."
+  ]
+ },
+ {
+  "id": "pmg6-032",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Úlceras por presión",
+  "sub": "Úlceras por presión",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un anciano postrado presenta en el sacro una úlcera con pérdida de espesor total y exposición de tejido graso, sin llegar a fascia ni hueso. ¿Qué estadio es?",
+  "o": [
+   "Estadio I",
+   "Estadio II",
+   "Estadio IV",
+   "Estadio III",
+   "No clasificable"
+  ],
+  "a": 3,
+  "pepa": [
+   "UPP III: pérdida total de piel con **grasa visible**; IV: músculo/hueso."
+  ],
+  "exp": [
+   "Pérdida de espesor total con grasa visible: estadio III.",
+   "**Para profundizar:** Estadios de úlceras por presión: **I** eritema que no blanquea, **II** pérdida parcial de dermis, **III** pérdida total de piel con grasa visible, sin fascia ni hueso, y **IV** exposición de músculo, tendón o hueso. Previene con cambios posturales y superficies especiales."
+  ],
+  "why": [
+   "Es eritema que no blanquea.",
+   "Es pérdida parcial con ampolla o dermis.",
+   "Expone músculo o hueso.",
+   "",
+   "El lecho está cubierto de escara."
+  ]
+ },
+ {
+  "id": "pmg6-033",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Lupus cutáneo",
+  "sub": "Lupus cutáneo",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 30 años presenta eritema en «alas de mariposa» sobre mejillas y puente nasal, respetando los pliegues nasolabiales, que empeora con el sol. ¿Qué lesión es?",
+  "o": [
+   "Rosácea",
+   "Eritema malar del lupus",
+   "Dermatitis seborreica",
+   "Dermatomiositis",
+   "Erisipela"
+  ],
+  "a": 1,
+  "pepa": [
+   "Eritema malar: respeta **pliegues nasolabiales**; fotosensible."
+  ],
+  "exp": [
+   "El eritema en alas de mariposa con fotosensibilidad es lupus.",
+   "**Para profundizar:** El eritema malar del LES respeta los **pliegues nasolabiales** (a diferencia de la rosácea o la dermatitis seborreica) y se agrava con el sol. Pide ANA, anti-dsDNA, complemento y orina. El tratamiento base es hidroxicloroquina y fotoprotección."
+  ],
+  "why": [
+   "Tiene pústulas y telangiectasias.",
+   "",
+   "Compromete pliegues nasolabiales.",
+   "Tiene pápulas de Gottron.",
+   "Es doloroso con fiebre y borde indurado."
+  ]
+ },
+ {
+  "id": "pmg6-034",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Melanoma",
+  "sub": "Melanoma",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un varón de 55 años consulta por un lunar que creció, con bordes irregulares, varios colores y 8 mm. ¿Qué parámetro predice mejor el pronóstico?",
+  "o": [
+   "Tamaño del nevo",
+   "Localización",
+   "Edad",
+   "Color",
+   "Índice de Breslow"
+  ],
+  "a": 4,
+  "pepa": [
+   "Breslow = **espesor** en mm; principal factor pronóstico."
+  ],
+  "exp": [
+   "El espesor tumoral (Breslow) determina el pronóstico.",
+   "**Para profundizar:** El pronóstico del melanoma depende del **espesor de Breslow** (en mm), que además decide el margen de resección y el ganglio centinela. Ulceración y mitosis también pesan. El Clark (niveles de invasión) es menos usado hoy."
+  ],
+  "why": [
+   "No es el factor principal.",
+   "Influye menos.",
+   "Influye menos.",
+   "Es criterio diagnóstico, no pronóstico.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-035",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Leishmaniasis",
+  "sub": "Leishmaniasis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un agricultor de la selva peruana presenta una úlcera indolora de bordes elevados y fondo limpio en el brazo, de 2 meses. ¿Diagnóstico más probable?",
+  "o": [
+   "Pioderma gangrenoso",
+   "Úlcera por presión",
+   "Leishmaniasis cutánea",
+   "Carcinoma basocelular",
+   "Esporotricosis"
+  ],
+  "a": 2,
+  "pepa": [
+   "Leishmaniasis: úlcera **indolora** de bordes en «volcán» tras picadura de Lutzomyia."
+  ],
+  "exp": [
+   "Úlcera crónica indolora en zona endémica: leishmaniasis cutánea.",
+   "**Para profundizar:** La leishmaniasis cutánea produce una **úlcera indolora de bordes elevados e indurados** con fondo granulomatoso, en áreas expuestas, tras la picadura del flebótomo (*Lutzomyia*). Confirma con frotis, cultivo o PCR; trata con antimoniales, miltefosina o anfotericina según el caso."
+  ],
+  "why": [
+   "Es dolorosa y rápida.",
+   "Se da en zonas de presión.",
+   "",
+   "Es perlado con telangiectasias.",
+   "Tiene lesiones en cadena linfática."
+  ]
+ },
+ {
+  "id": "pmg6-036",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Hirsutismo",
+  "sub": "Hirsutismo",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 24 años con ciclos irregulares y obesidad presenta vello terminal en mentón y abdomen. ¿Causa más frecuente?",
+  "o": [
+   "Síndrome de ovario poliquístico",
+   "Tumor suprarrenal",
+   "Hiperplasia suprarrenal",
+   "Síndrome de Cushing",
+   "Tumor ovárico"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hirsutismo: causa más frecuente **SOP**."
+  ],
+  "exp": [
+   "Ciclos irregulares, obesidad e hirsutismo orientan a SOP.",
+   "**Para profundizar:** El **SOP** es la causa más frecuente de hirsutismo (~70 %): hiperandrogenismo, oligo-anovulación y ovarios poliquísticos (2 de 3 criterios de Rotterdam). Asocia resistencia a la insulina y obesidad. Trata con ACO, espironolactona y metformina."
+  ],
+  "why": [
+   "",
+   "Es poco frecuente y de inicio rápido.",
+   "Menos frecuente.",
+   "Menos frecuente.",
+   "Es de inicio brusco."
+  ]
+ }
+]
