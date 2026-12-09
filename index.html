@@ -409,6 +409,10 @@ button.mini:hover{border-color:var(--line2)}
 .qnav{position:relative;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .ctrb{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:700;font-size:14.5px;font-variant-numeric:tabular-nums}
 .ctrb:hover{border-color:var(--line2)}
+.qnav{position:sticky;top:10px;z-index:30;width:max-content;max-width:100%}
+.ctrb{min-height:34px;padding:0 12px;gap:5px;font-size:13.5px;box-shadow:var(--sh3);backdrop-filter:blur(8px)}
+.ctrb b{font-size:15px}.ctot{color:var(--mut);font-weight:600;font-size:12px}
+.jump{top:42px}
 .qscore{font-weight:700;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}.qscore .g{color:var(--ok)}.qscore .w{color:var(--bad)}
 .jump{position:absolute;top:48px;left:0;width:min(380px,calc(100vw - 32px));max-height:56vh;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r3);padding:14px;box-shadow:var(--sh3);display:grid;grid-template-columns:repeat(6,1fr);gap:6px;z-index:9}
 .jump button{height:42px;border-radius:10px;background:var(--surface2);font-weight:700;font-size:14px;position:relative;font-variant-numeric:tabular-nums}
@@ -616,11 +620,11 @@ mark.czok{background:var(--okbg);color:var(--ok);font-weight:800;padding:0 4px;b
 /* ================= Stellar noche · capa de diseño =================
    Mismo lenguaje que inicio.html: cielo, oro, tipografía grande, brillo.
    Solo estilos: no cambia datos ni claves de almacenamiento. */
-#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:none}
+#sky{position:fixed;top:0;left:0;will-change:transform;transform:translateZ(0);z-index:0;pointer-events:none;display:none}
 html.nite #sky{display:block}
 .main{position:relative;z-index:1}
 html.nite{--bg:#0a0b11;--surface:#151722;--surface2:#1c1f2d;--surface3:#272b3c;--line:rgba(236,238,242,.09);--line2:rgba(236,238,242,.18);--btn:#f5d26b;--btnInk:#17160f;--glow:rgba(245,210,107,.28)}
-html.nite body{background:radial-gradient(1100px 620px at 78% -10%,rgba(107,149,255,.13),transparent 60%),radial-gradient(900px 560px at 8% 4%,rgba(224,48,154,.08),transparent 60%),var(--bg);background-attachment:fixed}
+html.nite body{background:radial-gradient(1100px 620px at 78% -10%,rgba(107,149,255,.13),transparent 60%),radial-gradient(900px 560px at 8% 4%,rgba(224,48,154,.08),transparent 60%),var(--bg)}
 body{letter-spacing:-.003em}
 /* marco */
 .side{background:color-mix(in srgb,var(--surface) 82%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
@@ -1208,7 +1212,7 @@ if(!sh&&t>nextSh){sh={x:Math.random()*W*.8+W*.1,y:Math.random()*H*.3,v:0,l:0};ne
 if(sh){sh.l+=1;const k=sh.l/38;x.globalAlpha=Math.max(0,1-k);const gx=x.createLinearGradient(sh.x,sh.y,sh.x-90,sh.y-45);gx.addColorStop(0,"#f5d26b");gx.addColorStop(1,"rgba(245,210,107,0)");x.strokeStyle=gx;x.lineWidth=1.6;x.beginPath();x.moveTo(sh.x,sh.y);x.lineTo(sh.x-90,sh.y-45);x.stroke();sh.x+=7;sh.y+=3.5;if(k>=1)sh=null}
 x.globalAlpha=1;raf=requestAnimationFrame(draw)}
 function go(){if(!raf)raf=requestAnimationFrame(draw)}
-size();addEventListener("resize",()=>{size();go()});document.addEventListener("visibilitychange",go);
+size();cv.style.width=W+"px";cv.style.height=H+"px";addEventListener("resize",()=>{if(innerWidth===W&&innerHeight<=H)return;size();cv.style.width=W+"px";cv.style.height=H+"px";go()});document.addEventListener("visibilitychange",go);
 new MutationObserver(go).observe(document.documentElement,{attributes:true,attributeFilter:["class","data-theme"]});go()})();
 const setTheme=t=>{pf.theme=t;savePf();applyTheme()};
 $("themeSeg").onclick=e=>{const b=e.target.closest("button");if(b)setTheme(b.dataset.th)};
@@ -1889,8 +1893,8 @@ function render(first){
   const nAns=S.ids.filter(id=>S.ans[id]!=null).length;
   $("qbar").style.width=((S.mode==="practica"||S.done?S.i+1:nAns)/S.ids.length*100)+"%";
   {const sp=$("qsp");let h="";if(S.mode==="practica"&&S.ids.length<=60){const n=S.ids.length;let run=0,rs=0;S.ids.forEach((id,ix)=>{const x=byId(id),an=S.ans[id];const ok=an!=null&&x&&an===x.a;if(ok){if(!run)rs=ix;run++;h+=`<u class="${anim&&id===q.id?"new":""}" style="left:${(ix+1)/n*100}%">★</u>`}else{if(run>1)h+=`<s style="left:${rs/n*100}%;width:${run/n*100}%"></s>`;run=0}});if(run>1)h+=`<s style="left:${rs/n*100}%;width:${run/n*100}%"></s>`}sp.innerHTML=h}
-  $("ctrBtn").innerHTML=`Pregunta <b>${S.i+1}</b> de ${S.ids.length} <span aria-hidden="true">▾</span>`;
-  if(S.mode==="practica"||S.done){let g=0,w=0;for(const id of S.ids){const x=byId(id),an=S.ans[id];if(an!=null&&x){if(an===x.a)g++;else w++}}$("qscore").innerHTML=`<span class="g">✓ ${g}</span> · <span class="w">✕ ${w}</span>`}
+  $("ctrBtn").innerHTML=`P<b>${S.i+1}</b><span class="ctot">/${S.ids.length}</span> <span aria-hidden="true">▾</span>`;$("ctrBtn").setAttribute("aria-label",`Pregunta ${S.i+1} de ${S.ids.length}. Ir a otra pregunta`);
+  if(S.mode==="practica"&&!S.done)$("qscore").textContent="";else if(S.done){let g=0,w=0;for(const id of S.ids){const x=byId(id),an=S.ans[id];if(an!=null&&x){if(an===x.a)g++;else w++}}$("qscore").innerHTML=`<span class="g">✓ ${g}</span> · <span class="w">✕ ${w}</span>`}
   else $("qscore").textContent=`${nAns} de ${S.ids.length} respondidas`;
   const fl=!!st.flags[q.id];$("flag").setAttribute("aria-pressed",String(fl));$("flag").setAttribute("aria-label",fl?"Quitar marca (M)":"Marcar pregunta (M)");$("flagT").textContent=fl?"Marcada":"Marcar";
   $("qt").textContent=q.q;

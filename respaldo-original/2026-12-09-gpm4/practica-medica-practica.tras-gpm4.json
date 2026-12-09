@@ -1,0 +1,418 @@
+[
+ {
+  "id": "pmg4-001",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Linfedema",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 58 años fue operada de cáncer de mama con vaciamiento axilar derecho y recibió radioterapia hace dos años. Desde hace tres meses el brazo derecho está aumentado de volumen, duro, sin dolor ni calor, y al presionar no deja fóvea. ¿Qué tipo de edema presenta?",
+  "o": [
+   "Edema inflamatorio",
+   "Edema venoso",
+   "Mixedema",
+   "Linfedema",
+   "Lipedema"
+  ],
+  "a": 3,
+  "pepa": [
+   "Linfedema = edema **duro, sin fóvea**, tras obliteración linfática (cirugía, radioterapia, neoplasia)."
+  ],
+  "exp": [
+   "Tras el vaciamiento ganglionar y la radioterapia el drenaje linfático queda obliterado. El resultado es un edema **duro y sin signo de Godet**, que es el sello del **linfedema**."
+  ],
+  "why": [
+   "Sería doloroso, caliente y rojo; aquí no hay dolor ni calor.",
+   "Es blando, deja fóvea y se asocia a insuficiencia venosa o trombosis; no es duro.",
+   "También carece de fóvea, pero se acompaña de piel pálido-amarillenta, fría y seca por hipotiroidismo, y no sigue a una cirugía axilar.",
+   "",
+   "Es una lipodistrofia bilateral de miembros inferiores que deja fóvea leve; no es unilateral en el brazo."
+  ]
+ },
+ {
+  "id": "pmg4-002",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Edema cardiogénico",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Un varón de 66 años consulta por disnea al esfuerzo cada vez menor y edema en ambos tobillos, frío, indoloro y de tinte azulado, que aumenta durante el día. Al examen tiene ingurgitación yugular y estertores bibasales. ¿Qué tipo de edema sospechas?",
+  "o": [
+   "Edema por insuficiencia cardíaca",
+   "Edema nefrótico",
+   "Edema cirrótico",
+   "Edema inflamatorio",
+   "Linfedema"
+  ],
+  "a": 0,
+  "pepa": [
+   "Edema cardíaco: simétrico, frío, indoloro, cianótico, **vespertino**, con yugulares ingurgitadas y estertores bibasales."
+  ],
+  "exp": [
+   "La disnea de esfuerzo, la ingurgitación yugular y los estertores bibasales señalan congestión por **insuficiencia cardíaca**; el edema resultante es simétrico, frío, indoloro y cianótico, y aumenta a lo largo del día."
+  ],
+  "why": [
+   "",
+   "El nefrótico es pálido, blando y simétrico, con proteinuria; no explica yugulares ni estertores.",
+   "El cirrótico se acompaña de hepatomegalia dura, eritema palmar, arañas vasculares y ascitis.",
+   "Sería rojo, caliente y doloroso, y suele ser asimétrico.",
+   "No deja fóvea, es duro y suele ser unilateral."
+  ]
+ },
+ {
+  "id": "pmg4-003",
+  "sis": "pm",
+  "sem": 9,
+  "tema": "Semiología vascular y edema",
+  "sub": "Grados de Godet",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "Al presionar la cara anterior de la tibia de un paciente edematoso, queda una depresión de unos 5 mm que recupera su forma en aproximadamente un minuto. ¿Qué grado de edema (Godet) corresponde?",
+  "o": [
+   "Grado 1",
+   "Grado 2",
+   "Grado 3",
+   "Grado 4",
+   "No hay fóvea"
+  ],
+  "a": 2,
+  "pepa": [
+   "Godet: G1 sin distorsión e inmediata; G2 hasta 4 mm y 15 s; **G3 hasta 6 mm y 1 min**; G4 hasta 1 cm y 2-5 min."
+  ],
+  "exp": [
+   "Se mide la profundidad de la depresión y el tiempo de recuperación. Una depresión de hasta 6 mm que vuelve en cerca de **1 minuto** corresponde al **grado 3**."
+  ],
+  "why": [
+   "Es una depresión leve, sin distorsión visible, que desaparece al instante.",
+   "Llega a 4 mm y se recupera en 15 segundos; aquí es más profunda y más lenta.",
+   "",
+   "Es profunda, de hasta 1 cm, y persiste de 2 a 5 minutos.",
+   "Hay fóvea evidente; la ausencia de fóvea sugiere linfedema o mixedema."
+  ]
+ },
+ {
+  "id": "pmg4-004",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Infarto lacunar",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 70 años, hipertenso y diabético, presenta de forma súbita debilidad de cara, brazo y pierna derechos. Habla con normalidad, no tiene pérdida de campo visual ni apraxia y no hay alteración sensitiva. La TC muestra una pequeña lesión hipodensa en los ganglios basales izquierdos. ¿Qué tipo de infarto es el más probable?",
+  "o": [
+   "Cardioembólico",
+   "Aterotrombótico de carótida",
+   "Trombosis venosa cerebral",
+   "Disección carotídea",
+   "Lacunar"
+  ],
+  "a": 4,
+  "pepa": [
+   "Lacunar = oclusión de arterias perforantes, lesión pequeña subcortical, **sin síntomas corticales** (afasia, hemianopsia, apraxia)."
+  ],
+  "exp": [
+   "El déficit motor puro sin signos corticales y la pequeña lesión subcortical en un paciente con HTA y diabetes corresponden a un infarto **lacunar** (hemiparesia pura)."
+  ],
+  "why": [
+   "Suele dar afasia o hemianopsia aislada por afectación cortical, de inicio muy brusco.",
+   "Suele ser progresivo o fluctuante y precedido de amaurosis fugax; compromete corteza.",
+   "Se asocia a hipercoagulabilidad y cursa con cefalea, crisis y vómitos.",
+   "Típica de jóvenes, con dolor cervical o periocular y síndrome de Horner ipsilateral.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg4-005",
+  "sis": "pm",
+  "sem": 7,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Ventana terapéutica",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 72 años con fibrilación auricular es encontrada por su hija a las 7:00 a. m. con afasia y hemiparesia derecha. La habían visto bien por última vez a las 10:00 p. m. del día anterior. ¿Qué hora se debe considerar como inicio de los síntomas para decidir el tratamiento?",
+  "o": [
+   "7:00 a. m., cuando fue encontrada",
+   "10:00 p. m., cuando fue vista bien por última vez",
+   "4:00 a. m., el punto medio",
+   "La hora en que la hija llamó a emergencias",
+   "La hora de llegada a urgencias"
+  ],
+  "a": 1,
+  "pepa": [
+   "Si la hora de inicio es incierta, se toma la **última vez que el paciente fue visto bien**."
+  ],
+  "exp": [
+   "La hora de inicio define si el paciente entra en la ventana de tratamientos como la fibrinólisis. Cuando no se conoce, se considera la **última hora en que estaba asintomático**, es decir 10:00 p. m."
+  ],
+  "why": [
+   "Es la hora del hallazgo, no del inicio; subestimaría el tiempo transcurrido.",
+   "",
+   "Es una estimación arbitraria que no se usa.",
+   "Marca el aviso a emergencias, no el inicio del déficit.",
+   "Marca la llegada al hospital, no el inicio del déficit."
+  ]
+ },
+ {
+  "id": "pmg4-006",
+  "sis": "pm",
+  "sem": 14,
+  "tema": "Alteración de la consciencia",
+  "sub": "Escala de Glasgow",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente con traumatismo craneal abre los ojos solo cuando se le aplica presión dolorosa, emite palabras sueltas inapropiadas y localiza el estímulo doloroso con la mano. ¿Cuál es su puntaje en la escala de Glasgow?",
+  "o": [
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "a": 3,
+  "pepa": [
+   "Glasgow = ocular (1-4) + verbal (1-5) + motora (1-6). Localiza el dolor = 5; palabras inapropiadas = 3; ojos al dolor = 2."
+  ],
+  "exp": [
+   "Respuesta ocular al dolor: **2**. Verbal con palabras inapropiadas: **3**. Motora que localiza el dolor: **5**. Suma: 2 + 3 + 5 = **10**."
+  ],
+  "why": [
+   "Resulta de subestimar la respuesta motora (localizar vale 5).",
+   "Resulta de puntuar la motora como 4 y no 5.",
+   "Resulta de puntuar la verbal como 2 (sonidos incomprensibles).",
+   "",
+   "Resulta de puntuar la ocular como 3 (apertura a la voz) en lugar de 2."
+  ]
+ },
+ {
+  "id": "pmg4-007",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Semiología de la piel",
+  "sub": "Configuración zosteriforme",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una mujer de 63 años tiene desde hace cuatro días vesículas agrupadas y dolorosas en una banda unilateral que sigue el trayecto de un dermatoma torácico y no cruza la línea media. ¿Qué configuración de las lesiones describe este cuadro?",
+  "o": [
+   "Anular",
+   "Zosteriforme",
+   "Corimbiforme",
+   "Numular",
+   "Serpiginosa"
+  ],
+  "a": 1,
+  "pepa": [
+   "Zosteriforme = siguiendo un dermatoma (herpes zóster). Serpiginosa = larva migrans."
+  ],
+  "exp": [
+   "Las lesiones dispuestas a lo largo de un dermatoma, unilaterales y que respetan la línea media, tienen configuración **zosteriforme**, típica del herpes zóster."
+  ],
+  "why": [
+   "Forma anillos con centro claro, como el granuloma anular.",
+   "",
+   "Es una lesión central con lesiones satélite alrededor, como en las verrugas.",
+   "Son lesiones en forma de moneda, como el eccema numular.",
+   "Es un trayecto sinuoso en la piel, como en la larva migrans."
+  ]
+ },
+ {
+  "id": "pmg4-008",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas y dolor facial",
+  "sub": "Migraña con aura",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una mujer de 26 años tiene desde hace 12 horas cefalea pulsátil hemicraneal con náuseas, fotofobia y fonofobia que empeora al subir escaleras. Antes del dolor vio luces en zigzag durante unos 20 minutos. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Cefalea tensional",
+   "Migraña con aura",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino",
+   "Hemorragia subaracnoidea"
+  ],
+  "a": 1,
+  "pepa": [
+   "Migraña: pulsátil, unilateral, náuseas, foto/fonofobia, **empeora con la actividad**; el aura visual dura ~20-60 min."
+  ],
+  "exp": [
+   "Dolor pulsátil hemicraneal con síntomas asociados, agravado por la actividad y precedido de un aura visual reversible, define la **migraña con aura**."
+  ],
+  "why": [
+   "Es opresiva, bilateral, leve a moderada y no empeora con la actividad ni lleva aura.",
+   "",
+   "Son crisis breves, estrictamente unilaterales y periorbitarias, con lagrimeo y rinorrea.",
+   "Son descargas eléctricas breves en el territorio de una rama del trigémino.",
+   "Sería de inicio súbito y explosivo, no de aparición gradual con aura."
+  ]
+ },
+ {
+  "id": "pmg4-009",
+  "sis": "pm",
+  "sem": 14,
+  "tema": "ACV, HSA y trauma",
+  "sub": "Hemorragia subaracnoidea",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 48 años presenta, mientras hace ejercicio, una cefalea súbita y explosiva, \"la peor de su vida\", con náuseas y rigidez de nuca, sin déficit focal. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Migraña",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Meningitis bacteriana",
+   "Hemorragia subaracnoidea"
+  ],
+  "a": 4,
+  "pepa": [
+   "Cefalea **súbita explosiva** + rigidez de nuca = pensar en HSA hasta demostrar lo contrario."
+  ],
+  "exp": [
+   "La cefalea en trueno con signos meníngeos sin foco neurológico es el cuadro clásico de **hemorragia subaracnoidea**, por la sangre en el espacio subaracnoideo."
+  ],
+  "why": [
+   "Se instala en minutos a horas, no de forma explosiva.",
+   "Es opresiva y gradual, sin rigidez de nuca.",
+   "Son crisis recurrentes con signos autonómicos ipsilaterales, no un evento único explosivo.",
+   "Cursa con fiebre y se instala en horas o días.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg4-010",
+  "sis": "pm",
+  "sem": 10,
+  "tema": "Epilepsia",
+  "sub": "Crisis parcial compleja",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 19 años, mientras cocina, deja de responder, mira fijamente, chasquea los labios y repite movimientos automáticos con las manos durante un minuto. Después queda confusa varios minutos y no recuerda lo sucedido. ¿Qué tipo de crisis presentó?",
+  "o": [
+   "Crisis parcial compleja",
+   "Crisis de ausencia",
+   "Crisis parcial simple",
+   "Crisis tónico-clónica generalizada",
+   "Crisis mioclónica"
+  ],
+  "a": 0,
+  "pepa": [
+   "Parcial compleja: alteración de consciencia + **automatismos** + **confusión postictal**. La ausencia dura segundos y no tiene postictal."
+  ],
+  "exp": [
+   "Los automatismos orales y manuales con pérdida de contacto, seguidos de confusión y amnesia, son una crisis **parcial (focal) compleja**."
+  ],
+  "why": [
+   "",
+   "Duran segundos, sin automatismos prolongados ni confusión posterior.",
+   "Conserva la consciencia; aquí no respondía y no recuerda.",
+   "Habría rigidez y sacudidas de las cuatro extremidades.",
+   "Son sacudidas breves, como descargas, sin alteración de consciencia."
+  ]
+ },
+ {
+  "id": "pmg4-011",
+  "sis": "pm",
+  "sem": 11,
+  "tema": "Pares craneales, ojo y parálisis facial",
+  "sub": "Parálisis facial central",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un paciente tiene debilidad solo de la mitad inferior de la cara derecha: pliegue nasolabial borrado y comisura desviada hacia la izquierda. Arruga la frente de forma simétrica y cierra ambos ojos con normalidad. ¿Dónde está la lesión?",
+  "o": [
+   "Nervio facial derecho (parálisis de Bell)",
+   "Núcleo del facial derecho en la protuberancia",
+   "Nervio facial derecho en el conducto de Falopio",
+   "Nervio trigémino derecho",
+   "Corteza o vía corticonuclear del hemisferio izquierdo"
+  ],
+  "a": 4,
+  "pepa": [
+   "Frente **respetada** = lesión **central** (la parte superior recibe inervación bilateral). Frente afectada = periférica."
+  ],
+  "exp": [
+   "La porción superior del núcleo facial recibe fibras de ambos hemisferios, por eso una lesión central respeta la frente y solo debilita la mitad inferior contralateral. Debilidad inferior derecha implica lesión del hemisferio **izquierdo**."
+  ],
+  "why": [
+   "Una lesión periférica afecta toda la hemicara, incluida la frente.",
+   "Una lesión nuclear también paraliza toda la hemicara ipsilateral.",
+   "Una lesión en el trayecto del nervio paraliza toda la hemicara, con frente y cierre ocular comprometidos.",
+   "Es un nervio sensitivo de la cara; no explica la debilidad motora.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg4-012",
+  "sis": "pm",
+  "sem": 12,
+  "tema": "Vértigo y cerebelo",
+  "sub": "Enfermedad de Ménière",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer de 55 años refiere crisis de vértigo de dos a tres horas, con disminución fluctuante de la audición izquierda, acúfenos y sensación de plenitud en el oído. Entre las crisis queda asintomática. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Vértigo posicional paroxístico benigno",
+   "Neuritis vestibular",
+   "Schwannoma vestibular",
+   "Enfermedad de Ménière",
+   "Migraña vestibular"
+  ],
+  "a": 3,
+  "pepa": [
+   "Ménière = **tríada**: vértigo episódico (20 min a horas) + hipoacusia fluctuante + acúfenos/plenitud ótica."
+  ],
+  "exp": [
+   "La combinación de vértigo recurrente de horas con hipoacusia neurosensorial fluctuante, acúfenos y plenitud ótica corresponde a la **enfermedad de Ménière**."
+  ],
+  "why": [
+   "Dura segundos, se desencadena con cambios de posición de la cabeza y no cursa con hipoacusia.",
+   "Es un episodio único y prolongado de días, sin síntomas auditivos.",
+   "Da hipoacusia progresiva y unilateral con vértigo leve, no crisis recurrentes de horas con fluctuación.",
+   "",
+   "Se asocia a cefalea o antecedente migrañoso y no suele dar hipoacusia fluctuante."
+  ]
+ },
+ {
+  "id": "pmg4-013",
+  "sis": "pm",
+  "sem": 13,
+  "tema": "Demencias y funciones superiores",
+  "sub": "Enfermedad de Alzheimer",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un varón de 74 años lleva dos años con pérdida progresiva de la memoria reciente: repite preguntas y olvida citas. Ahora se pierde en lugares conocidos y necesita ayuda para manejar su dinero. La marcha y el examen motor son normales y no hay fluctuaciones de la atención. ¿Cuál es el diagnóstico más probable?",
+  "o": [
+   "Enfermedad de Alzheimer",
+   "Demencia vascular",
+   "Enfermedad de Parkinson",
+   "Delirium",
+   "Depresión mayor"
+  ],
+  "a": 0,
+  "pepa": [
+   "Alzheimer: inicio **insidioso**, amnesia anterógrada, luego desorientación y pérdida de funcionalidad, con examen motor normal al inicio."
+  ],
+  "exp": [
+   "El deterioro gradual de la memoria reciente que ya afecta la funcionalidad, sin signos motores, es lo típico de la **enfermedad de Alzheimer**."
+  ],
+  "why": [
+   "",
+   "Suele tener inicio escalonado, antecedentes vasculares y signos focales.",
+   "Predominan temblor, rigidez y bradicinesia; la demencia llega tarde.",
+   "Es de inicio agudo, con atención fluctuante.",
+   "Puede simular deterioro, pero no explica la desorientación progresiva y el curso de dos años."
+  ]
+ }
+]
