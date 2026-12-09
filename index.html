@@ -409,7 +409,7 @@ button.mini:hover{border-color:var(--line2)}
 .qnav{position:relative;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .ctrb{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:700;font-size:14.5px;font-variant-numeric:tabular-nums}
 .ctrb:hover{border-color:var(--line2)}
-.qnav{position:sticky;top:10px;z-index:30;width:max-content;max-width:100%}
+.qnav{position:sticky;top:calc(var(--qtopH,60px) + 8px);z-index:6;width:max-content;max-width:100%}
 .ctrb{min-height:34px;padding:0 12px;gap:5px;font-size:13.5px;box-shadow:var(--sh3);backdrop-filter:blur(8px)}
 .ctrb b{font-size:15px}.ctot{color:var(--mut);font-weight:600;font-size:12px}
 .jump{top:42px}
@@ -1893,14 +1893,14 @@ function render(first){
   const nAns=S.ids.filter(id=>S.ans[id]!=null).length;
   $("qbar").style.width=((S.mode==="practica"||S.done?S.i+1:nAns)/S.ids.length*100)+"%";
   {const sp=$("qsp");let h="";if(S.mode==="practica"&&S.ids.length<=60){const n=S.ids.length;let run=0,rs=0;S.ids.forEach((id,ix)=>{const x=byId(id),an=S.ans[id];const ok=an!=null&&x&&an===x.a;if(ok){if(!run)rs=ix;run++;h+=`<u class="${anim&&id===q.id?"new":""}" style="left:${(ix+1)/n*100}%">★</u>`}else{if(run>1)h+=`<s style="left:${rs/n*100}%;width:${run/n*100}%"></s>`;run=0}});if(run>1)h+=`<s style="left:${rs/n*100}%;width:${run/n*100}%"></s>`}sp.innerHTML=h}
-  $("ctrBtn").innerHTML=`P<b>${S.i+1}</b><span class="ctot">/${S.ids.length}</span> <span aria-hidden="true">▾</span>`;$("ctrBtn").setAttribute("aria-label",`Pregunta ${S.i+1} de ${S.ids.length}. Ir a otra pregunta`);
+  {const t=document.querySelector("#vQuiz .qtop");if(t)document.documentElement.style.setProperty("--qtopH",t.offsetHeight+"px")}$("ctrBtn").innerHTML=`P<b>${S.i+1}</b><span class="ctot">/${S.ids.length}</span> <span aria-hidden="true">▾</span>`;$("ctrBtn").setAttribute("aria-label",`Pregunta ${S.i+1} de ${S.ids.length}. Ir a otra pregunta`);
   if(S.mode==="practica"&&!S.done)$("qscore").textContent="";else if(S.done){let g=0,w=0;for(const id of S.ids){const x=byId(id),an=S.ans[id];if(an!=null&&x){if(an===x.a)g++;else w++}}$("qscore").innerHTML=`<span class="g">✓ ${g}</span> · <span class="w">✕ ${w}</span>`}
   else $("qscore").textContent=`${nAns} de ${S.ids.length} respondidas`;
   const fl=!!st.flags[q.id];$("flag").setAttribute("aria-pressed",String(fl));$("flag").setAttribute("aria-label",fl?"Quitar marca (M)":"Marcar pregunta (M)");$("flagT").textContent=fl?"Marcada":"Marcar";
   $("qt").textContent=q.q;
   {let im=$("qimg");if(!im){im=document.createElement("figure");im.id="qimg";im.className="qimg";$("qt").after(im)}const src=typeof q.img==="string"&&/^(img\/|data:image\/)/.test(q.img)?q.img:"";im.hidden=!src;im.innerHTML=src?`<img src="${esc(src)}" alt="Imagen de la pregunta" decoding="async"><figcaption>Toca para ampliar</figcaption>`:"";im.onclick=src?()=>im.classList.toggle("big"):null}
   const n=semOf(q);
-  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">${FLAME}${q.sis==="tegumentario"?"Trampa Ingrid":"Trampa"}</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip tp">${esc(q.tipo)}</span>`:""}`;
+  $("qmeta").innerHTML=`${q.trampa?`<span class="chip trap">${FLAME}${q.sis==="tegumentario"?"Trampa Ingrid":"Trampa"}</span>`:""}${q.real?(temaOf(q)?`<span class="chip real">${starH(q,"in")} Este tema${rv?` (${esc(temaOf(q).t)})`:""} salió en ${temaOf(q).e.length} exámenes · ${esc(temaOf(q).e.join(" · "))}</span>`:`<span class="chip real">${starH(q,"in")} ${exsOf(q).length>1?`Salió en ${exsOf(q).length} exámenes`:"Salió en examen"}${exsOf(q).length?` · ${esc(exsOf(q).sort().join(" · "))}`:""}</span>`):""}${!q.real&&!q.trampa&&q.id&&!/^c\d/.test(q.id)?`<span class="chip" title="Pregunta de práctica, no salió en un examen">Práctica</span>`:""}${n&&SEMS[q.sis]?`<span class="chip">S${n}</span>`:""}${rv?`<span class="chip">${esc(q.sub||q.tema||"")}</span>`:""}${q.tipo?`<span class="chip tp">${esc(q.tipo)}</span>`:""}`;
   $("opts").className="opts"+(rv?" lock":"");
   $("opts").innerHTML=P.map((k,pos)=>{const t=q.o[k];let c="";if(rv){if(k===q.a)c="ok";else if(k===a)c="bad"}else if(k===a||(S.pend&&S.pend.id===q.id&&S.pend.k===k))c="pick";
     const w=rv&&k!==q.a&&q.why&&q.why[k]?`<span class="ow">${fmt(q.why[k])}</span>`:"";

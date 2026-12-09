@@ -1,1 +1,1562 @@
-[]
+[
+ {
+  "id": "pbg1-001",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Contracción muscular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "En una fibra muscular esquelética, el potencial de acción libera Ca²⁺ desde el retículo sarcoplásmico. ¿Qué proteína une directamente este Ca²⁺ para iniciar la contracción?",
+  "o": [
+   "Troponina",
+   "Tropomiosina",
+   "Miosina",
+   "Actina"
+  ],
+  "a": 0,
+  "pepa": [
+   "Ca²⁺ → **troponina** → desplaza tropomiosina → se expone el sitio activo de la actina."
+  ],
+  "exp": [
+   "La troponina se une al Ca²⁺ y cambia de forma, desplazando la tropomiosina."
+  ],
+  "why": [
+   "",
+   "Es desplazada por la troponina, no une Ca²⁺.",
+   "Es la que usa ATP, no une Ca²⁺.",
+   "Es el filamento fino cuyo sitio activo se expone."
+  ]
+ },
+ {
+  "id": "pbg1-002",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Contracción muscular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente fallecido presenta rigidez cadavérica generalizada. ¿Qué evento molecular explica la rigidez?",
+  "o": [
+   "Exceso de Ca²⁺ que bloquea a la troponina",
+   "Ausencia de tropomiosina",
+   "Hidrólisis excesiva de ATP",
+   "Falta de ATP que impide separar la miosina de la actina"
+  ],
+  "a": 3,
+  "pepa": [
+   "Un **nuevo ATP** une la miosina y debilita su unión a la actina; sin ATP queda pegada."
+  ],
+  "exp": [
+   "Sin ATP, la cabeza de miosina permanece unida a actina: rigidez."
+  ],
+  "why": [
+   "El Ca²⁺ permite la unión; no la bloquea.",
+   "La tropomiosina sigue en su sitio.",
+   "Sin ATP no hay hidrólisis.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-003",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Citoesqueleto",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente con síndrome de cilios inmóviles tiene sinusitis crónica e infertilidad por espermatozoides inmóviles. ¿Qué proteína está defectuosa?",
+  "o": [
+   "Queratina",
+   "Actina",
+   "Dineína",
+   "Cinetocoro"
+  ],
+  "a": 2,
+  "pepa": [
+   "La **dineína** mueve cilios y flagelos (microtúbulos)."
+  ],
+  "exp": [
+   "El defecto de dineína impide el movimiento ciliar y flagelar."
+  ],
+  "why": [
+   "Es filamento intermedio estructural.",
+   "Mueve pseudópodos, no cilios.",
+   "",
+   "No es una proteína motora."
+  ]
+ },
+ {
+  "id": "pbg1-004",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Citoesqueleto",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "En una biopsia de piel se observa que las células epiteliales pierden resistencia mecánica y se separan al mínimo roce. ¿Qué componente del citoesqueleto está alterado?",
+  "o": [
+   "Microtúbulos de tubulina",
+   "Filamentos intermedios de queratina",
+   "Microfilamentos de actina",
+   "Centriolos"
+  ],
+  "a": 1,
+  "pepa": [
+   "Los **filamentos intermedios** dan resistencia a la tensión."
+  ],
+  "exp": [
+   "La queratina forma los filamentos más resistentes y se ancla en desmosomas."
+  ],
+  "why": [
+   "Sirven para transporte y huso.",
+   "",
+   "Dan forma y motilidad, menos resistencia.",
+   "Organizan el huso mitótico."
+  ]
+ },
+ {
+  "id": "pbg1-005",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Citoesqueleto",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Qué subunidades forman los microtúbulos?",
+  "o": [
+   "α y β tubulina",
+   "Actina G",
+   "Queratinas",
+   "Miosina y tropomiosina"
+  ],
+  "a": 0,
+  "pepa": [
+   "Microtúbulos = **dímeros α/β tubulina**."
+  ],
+  "exp": [
+   "Los microtúbulos son tubos huecos de α y β tubulina."
+  ],
+  "why": [
+   "",
+   "Forman microfilamentos.",
+   "Forman filamentos intermedios.",
+   "Forman el aparato contráctil."
+  ]
+ },
+ {
+  "id": "pbg1-006",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Uniones intercelulares",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un fármaco rompe las proteínas que sellan las células epiteliales del intestino y permite el paso libre de moléculas entre ellas. ¿Qué proteínas se afectaron?",
+  "o": [
+   "Conexinas",
+   "Cadherinas",
+   "Integrinas",
+   "Claudinas y ocludinas"
+  ],
+  "a": 3,
+  "pepa": [
+   "Uniones estrechas = **claudinas y ocludinas**."
+  ],
+  "exp": [
+   "Sellan el espacio paracelular y mantienen la polaridad apical-basal."
+  ],
+  "why": [
+   "Forman uniones comunicantes (gap).",
+   "Forman uniones adherentes y desmosomas.",
+   "Unen la célula con la lámina basal.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-007",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Uniones intercelulares",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Las células cardíacas se contraen de forma sincrónica porque pasan iones directamente de una célula a otra. ¿Qué estructura lo permite?",
+  "o": [
+   "Desmosomas",
+   "Hemidesmosomas",
+   "Uniones comunicantes con conexones",
+   "Uniones estrechas"
+  ],
+  "a": 2,
+  "pepa": [
+   "Unión gap: **conexones** → acoplamiento eléctrico y metabólico."
+  ],
+  "exp": [
+   "Los conexones forman canales entre dos citoplasmas."
+  ],
+  "why": [
+   "Anclan filamentos intermedios, no pasan iones.",
+   "Anclan células a la lámina basal.",
+   "",
+   "Sellan, no comunican."
+  ]
+ },
+ {
+  "id": "pbg1-008",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Uniones intercelulares",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "En una enfermedad ampollar, hay autoanticuerpos contra proteínas que anclan la queratina de las células basales a la lámina basal. ¿Qué unión se afecta?",
+  "o": [
+   "Desmosoma (cadherinas)",
+   "Hemidesmosoma (integrinas–laminina)",
+   "Unión adherente (actina)",
+   "Unión estrecha"
+  ],
+  "a": 1,
+  "pepa": [
+   "Hemidesmosoma: **integrinas** ↔ laminina, filamentos intermedios."
+  ],
+  "exp": [
+   "Une célula con matriz mediante integrinas."
+  ],
+  "why": [
+   "Une célula con célula.",
+   "",
+   "Une célula con célula vía actina.",
+   "Sella el espacio intercelular."
+  ]
+ },
+ {
+  "id": "pbg1-009",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Pared celular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un antibiótico actúa sobre una bacteria que se tiñe de morado y posee una pared gruesa de peptidoglucano. ¿Cómo se clasifica?",
+  "o": [
+   "Gram positiva",
+   "Gram negativa con membrana externa",
+   "Hongo con quitina",
+   "Arquea sin pared"
+  ],
+  "a": 0,
+  "pepa": [
+   "Gram +: **mucho peptidoglucano**, color morado."
+  ],
+  "exp": [
+   "Pared gruesa sin membrana externa: Gram positiva."
+  ],
+  "why": [
+   "",
+   "Se tiñe de rosado.",
+   "La quitina es de hongos.",
+   "No es la tinción descrita."
+  ]
+ },
+ {
+  "id": "pbg1-010",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una célula absorbe glucosa a favor de gradiente mediante una proteína transportadora saturable y sin gasto de ATP. ¿Qué transporte es?",
+  "o": [
+   "Difusión simple",
+   "Transporte activo primario",
+   "Endocitosis",
+   "Difusión facilitada"
+  ],
+  "a": 3,
+  "pepa": [
+   "Difusión facilitada: **a favor del gradiente**, proteína, sin ATP, saturable."
+  ],
+  "exp": [
+   "Usa carrier, sin energía."
+  ],
+  "why": [
+   "No requiere proteínas ni se satura.",
+   "Requiere ATP contra gradiente.",
+   "Usa vesículas.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-011",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un paciente con intoxicación digitálica inhibe la bomba Na⁺/K⁺-ATPasa. ¿Qué ocurre con el transporte de iones por esta bomba normalmente?",
+  "o": [
+   "Sale 2 Na⁺ y entran 3 K⁺",
+   "Entran 3 Na⁺ y salen 2 K⁺",
+   "Sale 3 Na⁺ y entran 2 K⁺ por ciclo",
+   "Salen 3 K⁺ y entran 2 Na⁺"
+  ],
+  "a": 2,
+  "pepa": [
+   "Bomba Na/K: **3 Na⁺ fuera, 2 K⁺ dentro**, gasta ATP."
+  ],
+  "exp": [
+   "Es transporte activo primario."
+  ],
+  "why": [
+   "Invierte la estequiometría.",
+   "Va a favor de gradiente de Na⁺.",
+   "",
+   "Invierte los iones."
+  ]
+ },
+ {
+  "id": "pbg1-012",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Osmosis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un glóbulo rojo se coloca en solución hipotónica. ¿Qué le ocurrirá?",
+  "o": [
+   "Sale agua y se crenaza",
+   "Entra agua y se hincha hasta lisarse",
+   "No hay cambio",
+   "Entra soluto y se contrae"
+  ],
+  "a": 1,
+  "pepa": [
+   "Hipotónica: el agua **entra** a la célula."
+  ],
+  "exp": [
+   "La célula animal sin pared se lisa."
+  ],
+  "why": [
+   "Eso ocurre en hipertónica.",
+   "",
+   "Solo en isotónica.",
+   "El agua se mueve, no el soluto."
+  ]
+ },
+ {
+  "id": "pbg1-013",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Membrana",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una dieta rica en grasas saturadas aumenta la rigidez de las membranas. ¿Qué componente de la membrana disminuye su fluidez a alta temperatura y la aumenta a baja?",
+  "o": [
+   "Colesterol",
+   "Proteínas integrales",
+   "Glucocálix",
+   "Fosfolípidos insaturados"
+  ],
+  "a": 0,
+  "pepa": [
+   "El colesterol actúa como **amortiguador de fluidez**."
+  ],
+  "exp": [
+   "Regula la fluidez según temperatura."
+  ],
+  "why": [
+   "",
+   "No regulan fluidez de forma bidireccional.",
+   "Participa en reconocimiento.",
+   "Aumentan fluidez solo."
+  ]
+ },
+ {
+  "id": "pbg1-014",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte vesicular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una célula incorpora LDL mediante receptores agrupados en fosas recubiertas de clatrina. ¿Qué proceso ocurre?",
+  "o": [
+   "Fagocitosis",
+   "Pinocitosis inespecífica",
+   "Exocitosis",
+   "Endocitosis mediada por receptor"
+  ],
+  "a": 3,
+  "pepa": [
+   "Receptor + clatrina = **endocitosis mediada por receptor**."
+  ],
+  "exp": [
+   "Es específica y usa clatrina."
+  ],
+  "why": [
+   "Engloba partículas grandes.",
+   "No usa receptor específico.",
+   "Es salida.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-015",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un transportista cotransporta glucosa con Na⁺ al interior del enterocito gracias al gradiente creado por la bomba Na⁺/K⁺. ¿Cómo se llama este transporte?",
+  "o": [
+   "Transporte activo primario",
+   "Difusión simple",
+   "Transporte activo secundario",
+   "Uniporte"
+  ],
+  "a": 2,
+  "pepa": [
+   "Activo secundario: usa **gradiente de otro ion** (indirecto)."
+  ],
+  "exp": [
+   "El ATP lo gasta la bomba, no el cotransportador."
+  ],
+  "why": [
+   "Hidroliza ATP directamente.",
+   "No requiere proteína.",
+   "",
+   "Mueve un solo soluto."
+  ]
+ },
+ {
+  "id": "pbg1-016",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál de estas moléculas atraviesa la bicapa lipídica por difusión simple con mayor facilidad?",
+  "o": [
+   "Glucosa",
+   "O₂",
+   "Na⁺",
+   "Proteínas"
+  ],
+  "a": 1,
+  "pepa": [
+   "Pequeñas y apolares cruzan **sin ayuda**."
+  ],
+  "exp": [
+   "El O₂ es pequeño y apolar."
+  ],
+  "why": [
+   "Es polar y grande.",
+   "",
+   "Es un ion cargado.",
+   "Son macromoléculas."
+  ]
+ },
+ {
+  "id": "pbg1-017",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Replicación",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "En la replicación del ADN, ¿qué enzima sintetiza los cebadores de ARN que permiten iniciar la síntesis?",
+  "o": [
+   "Primasa",
+   "ADN polimerasa III",
+   "Helicasa",
+   "Ligasa"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Primasa** sintetiza el cebador ARN."
+  ],
+  "exp": [
+   "La ADN polimerasa necesita un extremo 3'-OH previo."
+  ],
+  "why": [
+   "",
+   "Extiende la cadena desde el cebador.",
+   "Separa las hebras.",
+   "Une los fragmentos de Okazaki."
+  ]
+ },
+ {
+  "id": "pbg1-018",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Replicación",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "En la cadena rezagada, la síntesis es discontinua. ¿Cómo se llaman los fragmentos y qué enzima los une?",
+  "o": [
+   "Cebadores; primasa",
+   "Fragmentos de Okazaki; helicasa",
+   "Exones; ligasa",
+   "Fragmentos de Okazaki; ADN ligasa"
+  ],
+  "a": 3,
+  "pepa": [
+   "Cadena rezagada: **Okazaki** → unidos por ligasa."
+  ],
+  "exp": [
+   "La ligasa sella las muescas."
+  ],
+  "why": [
+   "La primasa no los une.",
+   "La helicasa abre la doble hélice.",
+   "Los exones son del ARN.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-019",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Transcripción",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una toxina de hongo inhibe la ARN polimerasa II. ¿Qué síntesis se bloquea?",
+  "o": [
+   "ARNr 28S",
+   "ARNt",
+   "ARNm",
+   "Replicación del ADN"
+  ],
+  "a": 2,
+  "pepa": [
+   "ARN pol II → **ARNm**."
+  ],
+  "exp": [
+   "Es la polimerasa de genes que codifican proteínas."
+  ],
+  "why": [
+   "Es de ARN pol I.",
+   "Es de ARN pol III.",
+   "",
+   "Es de ADN polimerasa."
+  ]
+ },
+ {
+  "id": "pbg1-020",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Procesamiento del ARNm",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un ARNm eucariota recién transcrito sufre varios cambios antes de salir del núcleo. ¿Cuál NO forma parte del procesamiento?",
+  "o": [
+   "Caperuza de 7-metilguanosina en 5'",
+   "Adición de la secuencia Shine-Dalgarno",
+   "Cola poli-A en 3'",
+   "Empalme de intrones"
+  ],
+  "a": 1,
+  "pepa": [
+   "Procesamiento: **caperuza, poli-A, splicing**."
+  ],
+  "exp": [
+   "Shine-Dalgarno es procariota."
+  ],
+  "why": [
+   "Sí forma parte.",
+   "",
+   "Sí forma parte.",
+   "Sí forma parte."
+  ]
+ },
+ {
+  "id": "pbg1-021",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Traducción",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "En la traducción, ¿qué molécula lleva el aminoácido y reconoce el codón por el anticodón?",
+  "o": [
+   "ARNt",
+   "ARNm",
+   "ARNr",
+   "ARNsn"
+  ],
+  "a": 0,
+  "pepa": [
+   "**ARNt** tiene anticodón y aminoácido."
+  ],
+  "exp": [
+   "Es el adaptador."
+  ],
+  "why": [
+   "",
+   "Lleva el codón.",
+   "Forma el ribosoma.",
+   "Participa en el empalme."
+  ]
+ },
+ {
+  "id": "pbg1-022",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Mutaciones",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un cambio de una base en el ADN reemplaza un codón por un codón de parada prematuro. ¿Qué tipo de mutación es?",
+  "o": [
+   "Silenciosa",
+   "Con cambio de sentido",
+   "Cambio de marco de lectura",
+   "Sin sentido"
+  ],
+  "a": 3,
+  "pepa": [
+   "Codón de parada = **sin sentido (nonsense)**."
+  ],
+  "exp": [
+   "Se trunca la proteína."
+  ],
+  "why": [
+   "No cambia el aminoácido.",
+   "Cambia un aminoácido por otro.",
+   "Es por inserción o deleción.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-023",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Mutaciones",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "La inserción de un solo nucleótido en la región codificante de un gen altera todos los codones siguientes. ¿Qué mutación es?",
+  "o": [
+   "Silenciosa",
+   "Con cambio de sentido",
+   "Cambio del marco de lectura",
+   "Sin sentido"
+  ],
+  "a": 2,
+  "pepa": [
+   "Inserción/deleción no múltiplo de 3 = **frameshift**."
+  ],
+  "exp": [
+   "Desplaza la lectura."
+  ],
+  "why": [
+   "No altera el aminoácido.",
+   "Afecta un único aminoácido.",
+   "",
+   "Introduce parada en un punto."
+  ]
+ },
+ {
+  "id": "pbg1-024",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Transporte de proteínas",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una proteína sintetizada en ribosomas libres tiene una señal de localización nuclear. ¿Dónde irá?",
+  "o": [
+   "Al retículo endoplásmico rugoso",
+   "Al núcleo por los poros nucleares",
+   "A la mitocondria",
+   "Al exterior de la célula"
+  ],
+  "a": 1,
+  "pepa": [
+   "NLS → **núcleo**."
+  ],
+  "exp": [
+   "Se transporta a través del poro."
+  ],
+  "why": [
+   "Requiere péptido señal del RE.",
+   "",
+   "Requiere secuencia mitocondrial.",
+   "Requiere vía secretora."
+  ]
+ },
+ {
+  "id": "pbg1-025",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Potencial de acción",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Durante la fase de despolarización de un potencial de acción neuronal, ¿qué canal se abre?",
+  "o": [
+   "Canales de Na⁺ dependientes de voltaje",
+   "Canales de K⁺ dependientes de voltaje",
+   "Canales de Cl⁻",
+   "Bomba Na⁺/K⁺"
+  ],
+  "a": 0,
+  "pepa": [
+   "Despolarización = **entrada de Na⁺**."
+  ],
+  "exp": [
+   "Al llegar al umbral se abren los canales de Na⁺."
+  ],
+  "why": [
+   "",
+   "Provocan repolarización.",
+   "No son los principales.",
+   "No genera el cambio rápido."
+  ]
+ },
+ {
+  "id": "pbg1-026",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Potencial de acción",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un anestésico local bloquea los canales de sodio dependientes de voltaje. ¿Qué efecto tiene?",
+  "o": [
+   "Aumenta la repolarización",
+   "Abre los canales de K⁺",
+   "Prolonga el potencial",
+   "Impide la despolarización y la conducción del impulso"
+  ],
+  "a": 3,
+  "pepa": [
+   "Sin Na⁺ no hay **fase ascendente**."
+  ],
+  "exp": [
+   "El bloqueo evita generar el potencial."
+  ],
+  "why": [
+   "No es el efecto principal.",
+   "No los abre.",
+   "Lo bloquea.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-027",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Receptores",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una hormona se une a un receptor acoplado a proteína G. ¿Qué ocurre en la proteína G al activarse?",
+  "o": [
+   "Se une a ATP",
+   "Fosforila tirosinas",
+   "Cambia GDP por GTP",
+   "Abre un canal iónico directamente"
+  ],
+  "a": 2,
+  "pepa": [
+   "Activación = **GDP → GTP**."
+  ],
+  "exp": [
+   "La subunidad α se activa."
+  ],
+  "why": [
+   "No es el ciclo de la proteína G.",
+   "Es de receptores tirosina cinasa.",
+   "",
+   "Es de canales ionotrópicos."
+  ]
+ },
+ {
+  "id": "pbg1-028",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Segundos mensajeros",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál de estas moléculas es un segundo mensajero?",
+  "o": [
+   "Insulina",
+   "AMPc",
+   "Receptor tirosina cinasa",
+   "Proteína G"
+  ],
+  "a": 1,
+  "pepa": [
+   "Segundos mensajeros: **AMPc, IP₃, DAG, Ca²⁺**."
+  ],
+  "exp": [
+   "El AMPc amplifica la señal."
+  ],
+  "why": [
+   "Es el primer mensajero.",
+   "",
+   "Es un receptor.",
+   "Es un transductor."
+  ]
+ },
+ {
+  "id": "pbg1-029",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Receptores",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Las hormonas esteroideas, a diferencia de las peptídicas, atraviesan la membrana. ¿Dónde están sus receptores?",
+  "o": [
+   "En el citoplasma o núcleo",
+   "En la membrana plasmática",
+   "En el retículo",
+   "En la matriz mitocondrial"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hormonas liposolubles: receptores **intracelulares**."
+  ],
+  "exp": [
+   "Actúan como factores de transcripción."
+  ],
+  "why": [
+   "",
+   "Son para hidrosolubles.",
+   "No es el sitio.",
+   "No es el sitio."
+  ]
+ },
+ {
+  "id": "pbg1-030",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Ciclo celular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una célula cumple su división, pero antes se verifica que el ADN se replicó correctamente. ¿En qué fase termina esta replicación?",
+  "o": [
+   "G1",
+   "M",
+   "G0",
+   "S"
+  ],
+  "a": 3,
+  "pepa": [
+   "Replicación del ADN = **fase S**."
+  ],
+  "exp": [
+   "Se duplica el ADN y se sintetizan histonas."
+  ],
+  "why": [
+   "Es crecimiento.",
+   "Es mitosis.",
+   "Es quiescencia.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-031",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Ciclo celular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una neurona madura no se divide nunca. ¿En qué fase del ciclo permanece?",
+  "o": [
+   "G1",
+   "G2",
+   "G0",
+   "S"
+  ],
+  "a": 2,
+  "pepa": [
+   "**G0** = quiescencia permanente."
+  ],
+  "exp": [
+   "No vuelve al ciclo."
+  ],
+  "why": [
+   "Sigue en el ciclo.",
+   "Sigue en el ciclo.",
+   "",
+   "Sigue en el ciclo."
+  ]
+ },
+ {
+  "id": "pbg1-032",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Mitosis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "En un cultivo se observan células con los cromosomas alineados en el centro de la célula formando la placa. ¿En qué fase están?",
+  "o": [
+   "Profase",
+   "Metafase",
+   "Anafase",
+   "Telofase"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Metafase**: placa ecuatorial."
+  ],
+  "exp": [
+   "Es la etapa más larga de la mitosis."
+  ],
+  "why": [
+   "Se condensa la cromatina.",
+   "",
+   "Se separan las cromátides.",
+   "Se forman los núcleos hijos."
+  ]
+ },
+ {
+  "id": "pbg1-033",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Regulación",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Una ciclina se acumula en G2 y alcanza su máximo, activando su CdK. ¿Qué complejo promueve la entrada en mitosis?",
+  "o": [
+   "MPF",
+   "p53",
+   "Ras",
+   "Bcl-2"
+  ],
+  "a": 0,
+  "pepa": [
+   "**MPF** = ciclina-CdK de G2/M."
+  ],
+  "exp": [
+   "Promueve la mitosis."
+  ],
+  "why": [
+   "",
+   "Es supresor de tumores.",
+   "Es protooncogén.",
+   "Es antiapoptótico."
+  ]
+ },
+ {
+  "id": "pbg1-034",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Cáncer",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mutación en p53 impide detener el ciclo ante daño del ADN. ¿Qué tipo de gen es p53?",
+  "o": [
+   "Protooncogén",
+   "Oncogén",
+   "Gen constitutivo",
+   "Supresor de tumores"
+  ],
+  "a": 3,
+  "pepa": [
+   "p53 = **supresor de tumores**; activa p21."
+  ],
+  "exp": [
+   "Detiene el ciclo para reparar."
+  ],
+  "why": [
+   "Estimula la división.",
+   "Es la forma mutada de un protooncogén.",
+   "No es la clasificación.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-035",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Cáncer",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un tumor tiene una proteína Ras hiperactiva que estimula continuamente la división. ¿Cómo se denomina el gen mutado?",
+  "o": [
+   "Gen supresor",
+   "Pseudogén",
+   "Oncogén",
+   "Gen housekeeping"
+  ],
+  "a": 2,
+  "pepa": [
+   "Ras mutado = **oncogén**."
+  ],
+  "exp": [
+   "Es la forma alterada del protooncogén."
+  ],
+  "why": [
+   "Frena la división.",
+   "No es el caso.",
+   "",
+   "No es el caso."
+  ]
+ },
+ {
+  "id": "pbg1-036",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Apoptosis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "En la vía intrínseca de la apoptosis, el citocromo c se une a Apaf-1. ¿Qué estructura forma y qué activa?",
+  "o": [
+   "Inflamasoma; caspasa 1",
+   "Apoptosoma; procaspasa 9",
+   "Apoptosoma; Bcl-2",
+   "Cinetocoro; procaspasa 3"
+  ],
+  "a": 1,
+  "pepa": [
+   "Citocromo c + Apaf-1 = **apoptosoma** → caspasa 9."
+  ],
+  "exp": [
+   "Inicia la cascada."
+  ],
+  "why": [
+   "No es la vía descrita.",
+   "",
+   "Bcl-2 es antiapoptótico.",
+   "No participa."
+  ]
+ },
+ {
+  "id": "pbg1-037",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Apoptosis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Qué proteína de la familia Bcl-2 es proapoptótica?",
+  "o": [
+   "Bax",
+   "Bcl-2",
+   "Bcl-xL",
+   "Ciclina B"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Bax y Bak** activan; Bcl-2 inhibe."
+  ],
+  "exp": [
+   "Bax favorece la liberación de citocromo c."
+  ],
+  "why": [
+   "",
+   "Es antiapoptótica.",
+   "Es antiapoptótica.",
+   "No es de la familia."
+  ]
+ },
+ {
+  "id": "pbg1-038",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Apoptosis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál es la diferencia principal entre apoptosis y necrosis?",
+  "o": [
+   "La necrosis es programada",
+   "La apoptosis rompe la membrana",
+   "La necrosis usa caspasas",
+   "La apoptosis es ordenada y no genera inflamación"
+  ],
+  "a": 3,
+  "pepa": [
+   "Apoptosis: **limpia**; necrosis: lesión, **inflamación**."
+  ],
+  "exp": [
+   "La célula se retrae sin dañar vecinas."
+  ],
+  "why": [
+   "Es por lesión.",
+   "Se mantiene la membrana.",
+   "Usa caspasas la apoptosis.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-039",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Glucólisis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál es el balance neto de la glucólisis por una molécula de glucosa?",
+  "o": [
+   "38 ATP",
+   "2 ATP y 2 acetil-CoA",
+   "2 ATP, 2 NADH y 2 piruvatos",
+   "4 FADH₂"
+  ],
+  "a": 2,
+  "pepa": [
+   "Glucólisis: **2 ATP, 2 NADH, 2 piruvato** (citosol)."
+  ],
+  "exp": [
+   "Ocurre en el citosol."
+  ],
+  "why": [
+   "Es el rendimiento total.",
+   "El acetil-CoA viene después.",
+   "",
+   "No produce FADH₂."
+  ]
+ },
+ {
+  "id": "pbg1-040",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Respiración celular",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "El piruvato es convertido en acetil-CoA antes de ingresar al ciclo de Krebs. ¿Qué complejo cataliza esta reacción?",
+  "o": [
+   "Lactato deshidrogenasa",
+   "Piruvato deshidrogenasa",
+   "Citrato sintasa",
+   "ATP sintasa"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Piruvato deshidrogenasa** une glucólisis y Krebs."
+  ],
+  "exp": [
+   "Libera CO₂ y NADH."
+  ],
+  "why": [
+   "Forma lactato.",
+   "",
+   "Inicia el ciclo.",
+   "Sintetiza ATP."
+  ]
+ },
+ {
+  "id": "pbg1-041",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Ciclo de Krebs",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Dónde ocurre el ciclo del ácido cítrico?",
+  "o": [
+   "En la matriz mitocondrial",
+   "En el citosol",
+   "En la membrana interna",
+   "En el espacio intermembrana"
+  ],
+  "a": 0,
+  "pepa": [
+   "Krebs = **matriz mitocondrial**."
+  ],
+  "exp": [
+   "Allí están sus enzimas."
+  ],
+  "why": [
+   "",
+   "Es de glucólisis.",
+   "Es de la cadena de electrones.",
+   "No es el sitio."
+  ]
+ },
+ {
+  "id": "pbg1-042",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Fosforilación oxidativa",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "El cianuro bloquea la cadena transportadora de electrones. ¿Qué ocurre con la síntesis de ATP mitocondrial?",
+  "o": [
+   "Aumenta",
+   "No cambia",
+   "Se vuelve independiente de O₂",
+   "Se detiene porque no se mantiene el gradiente de protones"
+  ],
+  "a": 3,
+  "pepa": [
+   "Sin transporte no hay **gradiente H⁺** → no hay ATP."
+  ],
+  "exp": [
+   "La ATP sintasa depende del gradiente."
+  ],
+  "why": [
+   "Disminuye.",
+   "Se afecta.",
+   "Depende de O₂.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-043",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Fosforilación oxidativa",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "¿En qué complejo de la cadena transportadora entra el FADH₂?",
+  "o": [
+   "Complejo I",
+   "Complejo IV",
+   "Complejo II",
+   "ATP sintasa"
+  ],
+  "a": 2,
+  "pepa": [
+   "NADH → **I**; FADH₂ → **II**."
+  ],
+  "exp": [
+   "Por eso rinde menos ATP."
+  ],
+  "why": [
+   "Recibe NADH.",
+   "Transfiere a O₂.",
+   "",
+   "No es parte de la cadena."
+  ]
+ },
+ {
+  "id": "pbg1-044",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Energía",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una reacción tiene ΔG negativo. ¿Cómo se clasifica?",
+  "o": [
+   "Endergónica",
+   "Exergónica y espontánea",
+   "Anabólica obligatoria",
+   "Imposible"
+  ],
+  "a": 1,
+  "pepa": [
+   "ΔG < 0 = **exergónica**."
+  ],
+  "exp": [
+   "Libera energía."
+  ],
+  "why": [
+   "ΔG > 0.",
+   "",
+   "No es lo que define.",
+   "Sí ocurre."
+  ]
+ },
+ {
+  "id": "pbg1-045",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Meiosis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿En qué fase de la meiosis se separan los cromosomas homólogos?",
+  "o": [
+   "Anafase I",
+   "Anafase II",
+   "Metafase II",
+   "Profase II"
+  ],
+  "a": 0,
+  "pepa": [
+   "Meiosis I separa **homólogos**; II, cromátides."
+  ],
+  "exp": [
+   "Es la división reduccional."
+  ],
+  "why": [
+   "",
+   "Separa cromátides.",
+   "No separa.",
+   "No separa."
+  ]
+ },
+ {
+  "id": "pbg1-046",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Meiosis",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "El entrecruzamiento (crossing over) ocurre durante:",
+  "o": [
+   "Leptonema",
+   "Metafase II",
+   "Anafase I",
+   "Paquinema de la profase I"
+  ],
+  "a": 3,
+  "pepa": [
+   "Crossing over = **paquinema**."
+  ],
+  "exp": [
+   "Se intercambian segmentos."
+  ],
+  "why": [
+   "Es condensación.",
+   "No ocurre.",
+   "No ocurre.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-047",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Aneuploidías",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un recién nacido presenta cariotipo 47,XX,+21, defectos cardíacos y facies aplanada. ¿Qué ocurrió?",
+  "o": [
+   "Monosomía X",
+   "Trisomía sexual XXY",
+   "Trisomía 21 por no disyunción",
+   "Translocación balanceada"
+  ],
+  "a": 2,
+  "pepa": [
+   "Down = **trisomía 21**."
+  ],
+  "exp": [
+   "Se debe a no disyunción."
+  ],
+  "why": [
+   "Es Turner.",
+   "Es Klinefelter.",
+   "",
+   "No explica 47 cromosomas."
+  ]
+ },
+ {
+  "id": "pbg1-048",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Aneuploidías",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una niña con cuello alado, baja estatura e infertilidad. ¿Cuál es su cariotipo?",
+  "o": [
+   "47,XXY",
+   "45,X0",
+   "47,XX,+21",
+   "46,XX"
+  ],
+  "a": 1,
+  "pepa": [
+   "Turner = **45,X0**."
+  ],
+  "exp": [
+   "Monosomía X."
+  ],
+  "why": [
+   "Es Klinefelter.",
+   "",
+   "Es Down.",
+   "Es normal."
+  ]
+ },
+ {
+  "id": "pbg1-049",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Genética",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Se cruzan dos plantas heterocigotas Aa × Aa. ¿Qué proporción fenotípica se espera con dominancia completa?",
+  "o": [
+   "3 dominantes : 1 recesivo",
+   "1 : 1",
+   "1 : 2 : 1",
+   "Todos dominantes"
+  ],
+  "a": 0,
+  "pepa": [
+   "Aa × Aa = **3:1**."
+  ],
+  "exp": [
+   "Segregación de alelos."
+  ],
+  "why": [
+   "",
+   "Es de prueba.",
+   "Es genotípica.",
+   "Es de homocigotos."
+  ]
+ },
+ {
+  "id": "pbg1-050",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Genética",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Una planta roja se cruza con una blanca y toda la descendencia es rosada. ¿Qué tipo de herencia es?",
+  "o": [
+   "Codominancia",
+   "Dominancia completa",
+   "Herencia ligada al sexo",
+   "Dominancia incompleta"
+  ],
+  "a": 3,
+  "pepa": [
+   "Fenotipo **intermedio** = incompleta."
+  ],
+  "exp": [
+   "Ningún alelo domina."
+  ],
+  "why": [
+   "Ambos se expresan.",
+   "Sería roja.",
+   "No aplica.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg1-051",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Genética",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una persona AB expresa a la vez antígenos A y B en sus eritrocitos. ¿Qué tipo de herencia es?",
+  "o": [
+   "Dominancia incompleta",
+   "Recesiva",
+   "Codominancia",
+   "Epistasis"
+  ],
+  "a": 2,
+  "pepa": [
+   "Grupo AB = **codominancia**."
+  ],
+  "exp": [
+   "Ambos alelos visibles."
+  ],
+  "why": [
+   "Sería intermedio.",
+   "No aplica.",
+   "",
+   "No aplica."
+  ]
+ },
+ {
+  "id": "pbg1-052",
+  "sis": "pb1",
+  "sem": 15,
+  "tema": "Meiosis y herencia",
+  "sub": "Genética",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una pareja desconoce que ambos son portadores de un alelo recesivo. ¿Cuál es la probabilidad de que un hijo exprese el rasgo?",
+  "o": [
+   "50 %",
+   "25 %",
+   "75 %",
+   "0 %"
+  ],
+  "a": 1,
+  "pepa": [
+   "Aa × Aa → **1/4 aa**."
+  ],
+  "exp": [
+   "Probabilidad = 25 %."
+  ],
+  "why": [
+   "Sería con un padre afectado.",
+   "",
+   "Es la probabilidad de no afectado.",
+   "Es posible."
+  ]
+ }
+]
