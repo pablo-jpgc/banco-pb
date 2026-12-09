@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "pmg6-001",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones primarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Un varón de 25 años presenta en el tronco lesiones elevadas, sólidas, de 4 mm de diámetro, bien delimitadas, palpables. ¿Qué lesión primaria describe?",
+  "o": [
+   "Pápula",
+   "Mácula",
+   "Vesícula",
+   "Placa",
+   "Nódulo"
+  ],
+  "a": 0,
+  "pepa": [
+   "Pápula: elevada, sólida, <1 cm. Placa: >1 cm y superficie plana."
+  ],
+  "exp": [
+   "Una lesión elevada, sólida y menor de 1 cm es una **pápula**."
+  ],
+  "why": [
+   "",
+   "Es plana, no palpable.",
+   "Tiene contenido líquido.",
+   "Supera 1 cm y es aplanada.",
+   "Es mayor de 1 cm y más profunda."
+  ]
+ },
+ {
+  "id": "pmg6-002",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones primarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 40 años consulta por lesiones sobreelevadas, pruriginosas, de color rosado, que aparecen tras comer mariscos y desaparecen en menos de 24 horas sin dejar marca. ¿Qué lesión primaria predomina?",
+  "o": [
+   "Pústula",
+   "Pápula",
+   "Vesícula",
+   "Habón",
+   "Nódulo"
+  ],
+  "a": 3,
+  "pepa": [
+   "Habón: edema dérmico, pruriginoso y **evanescente** (<24 h)."
+  ],
+  "exp": [
+   "El edema dérmico transitorio que desaparece en horas es un **habón** (urticaria)."
+  ],
+  "why": [
+   "Tendría contenido purulento.",
+   "Persistiría más de 24 h.",
+   "Tiene contenido líquido claro.",
+   "",
+   "Es profunda y persistente."
+  ]
+ },
+ {
+  "id": "pmg6-003",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones primarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un adolescente de 16 años tiene en la cara lesiones elevadas de 3 mm con contenido blanquecino-amarillento y base eritematosa. ¿Cuál es la lesión primaria?",
+  "o": [
+   "Vesícula",
+   "Pústula",
+   "Habón",
+   "Quiste",
+   "Mácula"
+  ],
+  "a": 1,
+  "pepa": [
+   "Pústula = elevación con contenido **purulento**."
+  ],
+  "exp": [
+   "El contenido purulento define la **pústula**."
+  ],
+  "why": [
+   "Su contenido es líquido claro.",
+   "",
+   "Es edema transitorio.",
+   "Tiene pared propia y contenido semisólido profundo.",
+   "Es plana."
+  ]
+ },
+ {
+  "id": "pmg6-004",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones secundarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con dermatitis crónica presenta piel engrosada, con acentuación de los surcos cutáneos por rascado crónico. ¿Cómo se denomina esta lesión secundaria?",
+  "o": [
+   "Escama",
+   "Costra",
+   "Atrofia",
+   "Erosión",
+   "Liquenificación"
+  ],
+  "a": 4,
+  "pepa": [
+   "Liquenificación: engrosamiento con **surcos marcados** por rascado."
+  ],
+  "exp": [
+   "El rascado crónico causa engrosamiento y acentuación de los pliegues: **liquenificación**."
+  ],
+  "why": [
+   "Es láminas de epidermis desprendida.",
+   "Es secreción seca.",
+   "Es adelgazamiento de la piel.",
+   "Es pérdida superficial de epidermis.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-005",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones secundarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Tras la rotura de unas vesículas, un niño presenta lesiones cubiertas por material amarillo-melicérico seco. ¿Qué lesión secundaria es?",
+  "o": [
+   "Escama",
+   "Úlcera",
+   "Costra",
+   "Cicatriz",
+   "Fisura"
+  ],
+  "a": 2,
+  "pepa": [
+   "Costra = **exudado seco** (seroso, hemático o purulento)."
+  ],
+  "exp": [
+   "La desecación de exudado forma una **costra**."
+  ],
+  "why": [
+   "Es desprendimiento laminar de queratina.",
+   "Es pérdida que alcanza la dermis.",
+   "",
+   "Es tejido fibroso de reparación.",
+   "Es una grieta lineal."
+  ]
+ },
+ {
+  "id": "pmg6-006",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología dermatológica",
+  "sub": "Lesiones secundarias",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Un paciente tiene una lesión con pérdida de epidermis y dermis, bordes definidos y fondo con tejido de granulación que cura dejando cicatriz. ¿Qué lesión secundaria es?",
+  "o": [
+   "Úlcera",
+   "Erosión",
+   "Excoriación",
+   "Fisura",
+   "Escama"
+  ],
+  "a": 0,
+  "pepa": [
+   "Erosión: solo epidermis, cura sin cicatriz. Úlcera: **dermis** y deja cicatriz."
+  ],
+  "exp": [
+   "La pérdida que llega a la dermis y cicatriza es una **úlcera**."
+  ],
+  "why": [
+   "",
+   "Solo afecta epidermis y no deja cicatriz.",
+   "Es lesión lineal por rascado.",
+   "Es una grieta lineal.",
+   "Es desprendimiento de queratina."
+  ]
+ },
+ {
+  "id": "pmg6-007",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Comunicación",
+  "sub": "Anamnesis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Durante la entrevista, la estudiante pregunta: «¿Cuénteme qué le trae hoy por aquí?». ¿Qué tipo de pregunta usó?",
+  "o": [
+   "Cerrada",
+   "Sugestiva",
+   "De opción múltiple",
+   "Abierta",
+   "Dirigida"
+  ],
+  "a": 3,
+  "pepa": [
+   "Pregunta abierta: no sugiere respuesta y permite **narrar libremente**."
+  ],
+  "exp": [
+   "Invita a relatar con sus propias palabras: pregunta **abierta**."
+  ],
+  "why": [
+   "Se respondería con sí/no.",
+   "Induciría la respuesta.",
+   "Ofrecería alternativas.",
+   "",
+   "Orientaría hacia un dato concreto."
+  ]
+ },
+ {
+  "id": "pmg6-008",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Comunicación",
+  "sub": "Comunicación",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente relata con voz temblorosa su diagnóstico reciente. La estudiante responde: «Entiendo que esto le asuste, debe ser muy difícil». ¿Qué habilidad aplicó?",
+  "o": [
+   "Parafraseo",
+   "Empatía",
+   "Cierre",
+   "Reasegurar falsamente",
+   "Interrupción"
+  ],
+  "a": 1,
+  "pepa": [
+   "Empatía: **reconocer y validar** la emoción del paciente."
+  ],
+  "exp": [
+   "Nombrar y validar la emoción es **empatía**."
+  ],
+  "why": [
+   "Sería repetir con otras palabras lo dicho.",
+   "",
+   "Sería finalizar la entrevista.",
+   "Sería prometer una evolución favorable.",
+   "Cortaría el relato del paciente."
+  ]
+ },
+ {
+  "id": "pmg6-009",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Facies",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 60 años con insuficiencia renal crónica presenta rostro pálido, abotagado, con edema palpebral. ¿Qué facies describe?",
+  "o": [
+   "Mixedematosa",
+   "Cushingoide",
+   "Parkinsoniana",
+   "Acromegálica",
+   "Renal"
+  ],
+  "a": 4,
+  "pepa": [
+   "Facies renal: palidez y **edema palpebral**."
+  ],
+  "exp": [
+   "Palidez y edema periorbitario en insuficiencia renal: facies **renal**."
+  ],
+  "why": [
+   "Cursa con piel seca, cejas ralas e hipotiroidismo.",
+   "Es redonda en «luna llena» con hipercortisolismo.",
+   "Es inexpresiva con hipomimia.",
+   "Tiene prognatismo y rasgos toscos.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-010",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Facies",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 45 años tiene cara redonda en «luna llena», rubicundez y acné con vello facial. ¿Qué facies es?",
+  "o": [
+   "Mixedematosa",
+   "Renal",
+   "Cushingoide",
+   "Basedowiana",
+   "Febril"
+  ],
+  "a": 2,
+  "pepa": [
+   "Cushingoide: cara **redonda** y rubicunda por exceso de glucocorticoides."
+  ],
+  "exp": [
+   "Cara en luna llena con rubicundez y hirsutismo: **cushingoide**."
+  ],
+  "why": [
+   "Tiene edema duro y cejas ralas.",
+   "Es pálida con edema palpebral.",
+   "",
+   "Se asocia a exoftalmos.",
+   "Es rubicunda por fiebre sin cambio morfológico."
+  ]
+ },
+ {
+  "id": "pmg6-011",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Turgencia y elasticidad",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un lactante con diarrea de 3 días presenta mucosas secas y, al pellizcar la piel del abdomen, el pliegue tarda en volver a su lugar. ¿Qué signo describe?",
+  "o": [
+   "Disminución de la turgencia",
+   "Aumento de la elasticidad",
+   "Edema con fóvea",
+   "Esclerodermia",
+   "Cianosis"
+  ],
+  "a": 0,
+  "pepa": [
+   "Pliegue que persiste = **turgencia disminuida** (deshidratación)."
+  ],
+  "exp": [
+   "El signo del pliegue positivo indica pérdida de turgencia por deshidratación."
+  ],
+  "why": [
+   "",
+   "No es el hallazgo descrito.",
+   "Dejaría un hundimiento al presionar.",
+   "Sería piel endurecida y tensa.",
+   "Es coloración azulada."
+  ]
+ },
+ {
+  "id": "pmg6-012",
+  "sis": "pm",
+  "sem": 1,
+  "tema": "Semiología general",
+  "sub": "Color de la piel",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Un paciente con enfermedad hepática presenta coloración amarillenta de la piel y la esclerótica. ¿Qué alteración del color describe?",
+  "o": [
+   "Cianosis",
+   "Palidez",
+   "Eritema",
+   "Ictericia",
+   "Melanodermia"
+  ],
+  "a": 3,
+  "pepa": [
+   "Ictericia: bilirrubina >2–3 mg/dL; se ve primero en **esclerótica**."
+  ],
+  "exp": [
+   "El tinte amarillo en piel y escleras es **ictericia**."
+  ],
+  "why": [
+   "Es azulada por hipoxemia.",
+   "Es pérdida de color por anemia.",
+   "Es enrojecimiento por vasodilatación.",
+   "",
+   "Es aumento de melanina."
+  ]
+ },
+ {
+  "id": "pmg6-013",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefaleas trigémino-autonómicas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 35 años refiere dolor punzante intenso periorbitario derecho de 45 minutos, 2 veces al día por semanas, con lagrimeo, congestión nasal ipsilateral e inquietud motora. ¿Diagnóstico más probable?",
+  "o": [
+   "Migraña con aura",
+   "Cefalea en racimos",
+   "Cefalea tensional",
+   "Neuralgia del trigémino",
+   "Hemicránea continua"
+  ],
+  "a": 1,
+  "pepa": [
+   "Racimos: **15–180 min**, periorbitaria, síntomas autonómicos, inquietud."
+  ],
+  "exp": [
+   "El dolor orbitario breve y severo con signos autonómicos y agitación es **cefalea en racimos**."
+  ],
+  "why": [
+   "Dura 4–72 h con náusea y fotofobia.",
+   "",
+   "Es opresiva bilateral sin síntomas autonómicos.",
+   "Son descargas de segundos.",
+   "Es continua y responde a indometacina."
+  ]
+ },
+ {
+  "id": "pmg6-014",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefaleas trigémino-autonómicas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una mujer de 38 años tiene crisis de dolor orbitario derecho de 10 minutos, unas 12 veces al día, con ptosis y lagrimeo ipsilateral. ¿Qué tratamiento tiene respuesta absoluta típica?",
+  "o": [
+   "Sumatriptán",
+   "Oxígeno al 100 %",
+   "Ibuprofeno",
+   "Amitriptilina",
+   "Indometacina"
+  ],
+  "a": 4,
+  "pepa": [
+   "Hemicránea paroxística: crisis **2–30 min**, frecuentes, respuesta a **indometacina**."
+  ],
+  "exp": [
+   "Crisis cortas y muy frecuentes con respuesta a indometacina: hemicránea paroxística."
+  ],
+  "why": [
+   "Sirve en racimos, no es la respuesta absoluta.",
+   "Es para racimos.",
+   "No tiene respuesta absoluta.",
+   "Es profiláctico de tensional/migraña.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-015",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefalea en racimos",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con cefalea en racimos inicia una crisis intensa. ¿Cuál es el tratamiento agudo de primera línea?",
+  "o": [
+   "Paracetamol oral",
+   "Propranolol",
+   "Oxígeno al 100 % por mascarilla",
+   "Amitriptilina",
+   "Ibuprofeno oral"
+  ],
+  "a": 2,
+  "pepa": [
+   "Racimos agudo: **O₂ 100 %** o triptán subcutáneo; profilaxis: verapamilo."
+  ],
+  "exp": [
+   "El oxígeno a alto flujo es el tratamiento agudo de elección."
+  ],
+  "why": [
+   "Es poco eficaz por el inicio lento.",
+   "Es profilaxis de migraña.",
+   "",
+   "Es profilaxis de tensional.",
+   "Su inicio es demasiado lento."
+  ]
+ },
+ {
+  "id": "pmg6-016",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Signos de alarma",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 62 años refiere cefalea de inicio reciente, progresiva, con claudicación mandibular y dolor al peinarse, VSG de 85 mm/h. ¿Qué diagnóstico debe descartarse primero?",
+  "o": [
+   "Arteritis de células gigantes",
+   "Migraña",
+   "Neuralgia del trigémino",
+   "Cefalea tensional",
+   "Cefalea en racimos"
+  ],
+  "a": 0,
+  "pepa": [
+   "Cefalea nueva >50 años + VSG alta: pensar en **arteritis temporal**."
+  ],
+  "exp": [
+   "Inicio >50 años con claudicación mandibular y VSG alta orienta a arteritis de células gigantes."
+  ],
+  "why": [
+   "",
+   "No inicia después de los 50 años.",
+   "Es lancinante, de segundos.",
+   "No cursa con VSG alta.",
+   "Es periorbitaria con signos autonómicos."
+  ]
+ },
+ {
+  "id": "pmg6-017",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Signos de alarma",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una mujer de 28 años refiere la peor cefalea de su vida, de inicio súbito en trueno durante el ejercicio. ¿Cuál es la conducta inicial?",
+  "o": [
+   "Iniciar triptán",
+   "Radiografía de cráneo",
+   "Alta con analgésicos",
+   "TAC de cráneo sin contraste",
+   "Resonancia con gadolinio programada"
+  ],
+  "a": 3,
+  "pepa": [
+   "Cefalea en trueno: descartar **hemorragia subaracnoidea** con TAC."
+  ],
+  "exp": [
+   "La cefalea súbita y severa exige TAC sin contraste urgente."
+  ],
+  "why": [
+   "Está contraindicado ante sospecha vascular.",
+   "No descarta hemorragia.",
+   "Es peligroso.",
+   "",
+   "No es urgente."
+  ]
+ },
+ {
+  "id": "pmg6-018",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Cefalea tensional",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 1,
+  "q": "Una oficinista de 30 años tiene dolor opresivo bilateral, leve a moderado, sin náuseas ni fotofobia, que no empeora con la actividad. ¿Diagnóstico más probable?",
+  "o": [
+   "Migraña sin aura",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino",
+   "Hemicránea paroxística"
+  ],
+  "a": 1,
+  "pepa": [
+   "Tensional: **bilateral, opresiva**, leve-moderada, sin náuseas."
+  ],
+  "exp": [
+   "Cefalea bilateral opresiva leve sin síntomas asociados: tensional."
+  ],
+  "why": [
+   "Es unilateral pulsátil con náusea.",
+   "",
+   "Es periorbitaria con signos autonómicos.",
+   "Son descargas eléctricas.",
+   "Son crisis breves con síntomas autonómicos."
+  ]
+ },
+ {
+  "id": "pmg6-019",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Neuralgia del trigémino",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 60 años refiere descargas eléctricas de 2 segundos en la mejilla derecha desencadenadas al lavarse los dientes. ¿Cuál es el tratamiento de primera línea?",
+  "o": [
+   "Sumatriptán",
+   "Amitriptilina",
+   "Ibuprofeno",
+   "Oxígeno",
+   "Carbamazepina"
+  ],
+  "a": 4,
+  "pepa": [
+   "Neuralgia del trigémino: **carbamazepina**; zona gatillo."
+  ],
+  "exp": [
+   "El dolor lancinante con zona gatillo se trata con carbamazepina."
+  ],
+  "why": [
+   "Es de migraña aguda.",
+   "Es de profilaxis tensional.",
+   "Es poco eficaz.",
+   "Es para racimos.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-020",
+  "sis": "pm",
+  "sem": 2,
+  "tema": "Cefaleas",
+  "sub": "Radiografía de cráneo",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con traumatismo craneal leve presenta cefalea. Para valorar una fractura de calota en una proyección lateral, ¿qué hallazgo se busca?",
+  "o": [
+   "Calcificación de la hoz",
+   "Aumento de la silla turca",
+   "Línea radiolúcida lineal que interrumpe la tabla ósea",
+   "Impresiones digitales difusas",
+   "Calcificación pineal central"
+  ],
+  "a": 2,
+  "pepa": [
+   "Fractura lineal: **línea radiolúcida** nítida, no ramificada."
+  ],
+  "exp": [
+   "La fractura se ve como una línea radiolúcida que interrumpe el hueso."
+  ],
+  "why": [
+   "Es hallazgo normal.",
+   "Sugiere patología hipofisaria.",
+   "",
+   "Sugiere hipertensión intracraneal en niños.",
+   "Es hallazgo normal."
+  ]
+ },
+ {
+  "id": "pmg6-021",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 26 años presenta cefalea hemicraneal pulsátil de 12 horas, intensidad 8/10, con náuseas, fotofobia y empeora al caminar, precedida por luces centelleantes. ¿Diagnóstico más probable?",
+  "o": [
+   "Migraña con aura",
+   "Cefalea tensional",
+   "Cefalea en racimos",
+   "Neuralgia del trigémino",
+   "Cefalea por abuso de analgésicos"
+  ],
+  "a": 0,
+  "pepa": [
+   "Migraña: 4–72 h, pulsátil, unilateral, náusea/fotofobia; **aura** visual."
+  ],
+  "exp": [
+   "El cuadro con aura visual corresponde a migraña con aura."
+  ],
+  "why": [
+   "",
+   "Es bilateral opresiva.",
+   "Dura <3 h con inquietud.",
+   "Son descargas breves.",
+   "Requiere uso frecuente de analgésicos."
+  ]
+ },
+ {
+  "id": "pmg6-022",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una mujer de 30 años con migraña de 5 crisis al mes incapacitantes desea profilaxis y tiene hipertensión leve. ¿Qué fármaco es adecuado?",
+  "o": [
+   "Sumatriptán diario",
+   "Ergotamina diaria",
+   "Ibuprofeno diario",
+   "Propranolol",
+   "Oxígeno diario"
+  ],
+  "a": 3,
+  "pepa": [
+   "Profilaxis migraña: **propranolol**, topiramato, amitriptilina."
+  ],
+  "exp": [
+   "El betabloqueador sirve para profilaxis y trata la hipertensión."
+  ],
+  "why": [
+   "Es tratamiento agudo.",
+   "Favorece abuso de medicación.",
+   "Favorece abuso de medicación.",
+   "",
+   "Es tratamiento de racimos."
+  ]
+ },
+ {
+  "id": "pmg6-023",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una paciente con migraña refiere que tomar el triptán durante la fase de aura no evita la cefalea. ¿Qué tratamiento agudo de primera línea inicial es razonable en crisis leve-moderada?",
+  "o": [
+   "Opiáceos",
+   "AINE",
+   "Ergotamina diaria",
+   "Benzodiacepinas",
+   "Corticoides diarios"
+  ],
+  "a": 1,
+  "pepa": [
+   "Migraña leve-moderada: **AINE**; severa: triptán."
+  ],
+  "exp": [
+   "Para crisis leves a moderadas se inicia con AINE."
+  ],
+  "why": [
+   "Se evitan por riesgo de abuso.",
+   "",
+   "Favorece cefalea por abuso.",
+   "No son tratamiento específico.",
+   "No son tratamiento de elección."
+  ]
+ },
+ {
+  "id": "pmg6-024",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Migraña infantil",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un niño de 8 años tiene episodios de cefalea bilateral frontal de 2 horas con náuseas, palidez y fotofobia que mejoran al dormir. ¿Diagnóstico más probable?",
+  "o": [
+   "Tumor cerebral",
+   "Cefalea tensional",
+   "Sinusitis crónica",
+   "Hidrocefalia",
+   "Migraña infantil"
+  ],
+  "a": 4,
+  "pepa": [
+   "Migraña infantil: **más breve y bilateral**; mejora con el sueño."
+  ],
+  "exp": [
+   "Episodios recurrentes con náusea y mejoría con sueño: migraña infantil."
+  ],
+  "why": [
+   "Tendría signos de alarma progresivos.",
+   "Sin náuseas ni palidez.",
+   "Tendría fiebre y secreción.",
+   "Tendría signos de hipertensión intracraneal.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-025",
+  "sis": "pm",
+  "sem": 3,
+  "tema": "Cefaleas",
+  "sub": "Cefalea por abuso de medicación",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 40 años con migraña toma analgésicos 20 días al mes durante 4 meses y ahora tiene cefalea casi diaria. ¿Cuál es el manejo?",
+  "o": [
+   "Aumentar la dosis",
+   "Añadir opiáceos",
+   "Suspender el analgésico y dar profilaxis",
+   "Solicitar TAC urgente",
+   "Iniciar oxígeno"
+  ],
+  "a": 2,
+  "pepa": [
+   "Abuso de medicación: **>15 días/mes** de analgésicos simples."
+  ],
+  "exp": [
+   "Se retira el fármaco sobreusado y se inicia profilaxis."
+  ],
+  "why": [
+   "Perpetúa la cefalea.",
+   "Empeora el cuadro.",
+   "",
+   "No indicado sin alarma.",
+   "Es para racimos."
+  ]
+ },
+ {
+  "id": "pmg6-026",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Uñas",
+  "sub": "Uñas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un paciente con psoriasis presenta en las uñas pequeñas depresiones puntiformes y una mancha amarilla bajo la lámina. ¿Qué hallazgo es característico?",
+  "o": [
+   "Pitting",
+   "Línea de Beau",
+   "Coiloniquia",
+   "Líneas de Muehrcke",
+   "Uña de Terry"
+  ],
+  "a": 0,
+  "pepa": [
+   "Psoriasis ungueal: **pitting** y mancha en «gota de aceite»."
+  ],
+  "exp": [
+   "El punteado ungueal es típico de la psoriasis."
+  ],
+  "why": [
+   "",
+   "Es surco transversal tras enfermedad grave.",
+   "Uña en cuchara por ferropenia.",
+   "Bandas blancas por hipoalbuminemia.",
+   "Uña blanca con banda distal por cirrosis."
+  ]
+ },
+ {
+  "id": "pmg6-027",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Uñas",
+  "sub": "Uñas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer con anemia ferropénica presenta uñas delgadas con forma cóncava, en «cuchara». ¿Cómo se llama?",
+  "o": [
+   "Onicólisis",
+   "Platoniquia",
+   "Hipocratismo",
+   "Coiloniquia",
+   "Leuconiquia"
+  ],
+  "a": 3,
+  "pepa": [
+   "Coiloniquia = uña en **cuchara**; ferropenia."
+  ],
+  "exp": [
+   "La uña cóncava se asocia a anemia ferropénica."
+  ],
+  "why": [
+   "Es separación de la lámina.",
+   "Es uña plana.",
+   "Es en vidrio de reloj.",
+   "",
+   "Es uña blanca."
+  ]
+ },
+ {
+  "id": "pmg6-028",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Psoriasis",
+  "sub": "Psoriasis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un hombre de 35 años presenta placas eritematosas bien delimitadas con escamas plateadas en codos y rodillas; al raspar aparecen puntos sangrantes. ¿Qué signo describe?",
+  "o": [
+   "Signo de Nikolsky",
+   "Signo de Auspitz",
+   "Signo de Darier",
+   "Fenómeno de Koebner",
+   "Signo de Wickham"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Auspitz**: sangrado puntiforme al retirar la escama."
+  ],
+  "exp": [
+   "Los puntos sangrantes tras retirar la escama son el signo de Auspitz."
+  ],
+  "why": [
+   "Es despegamiento de epidermis al frotar.",
+   "",
+   "Es urticación al frotar mastocitosis.",
+   "Es aparición de lesiones en zona de trauma.",
+   "Son estrías blancas del liquen plano."
+  ]
+ },
+ {
+  "id": "pmg6-029",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Psoriasis",
+  "sub": "Psoriasis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Un paciente con psoriasis desarrolla placas nuevas en la cicatriz de una cirugía reciente. ¿Qué fenómeno es?",
+  "o": [
+   "Signo de Auspitz",
+   "Signo de Nikolsky",
+   "Signo de Darier",
+   "Signo de Asboe-Hansen",
+   "Fenómeno de Koebner"
+  ],
+  "a": 4,
+  "pepa": [
+   "**Koebner**: lesiones en zona de trauma."
+  ],
+  "exp": [
+   "La aparición de lesiones sobre piel traumatizada es el fenómeno de Koebner."
+  ],
+  "why": [
+   "Es sangrado puntiforme.",
+   "Es despegamiento al frotar.",
+   "Es urticación de mastocitosis.",
+   "Es extensión de ampolla al presionar.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-030",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Pelo y alopecias",
+  "sub": "Efluvio telógeno",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 32 años pierde pelo de forma difusa 3 meses después de un parto, con prueba de tracción positiva. ¿Diagnóstico?",
+  "o": [
+   "Alopecia areata",
+   "Tricotilomanía",
+   "Efluvio telógeno",
+   "Alopecia androgenética",
+   "Tiña del cuero cabelludo"
+  ],
+  "a": 2,
+  "pepa": [
+   "Efluvio telógeno: caída difusa **2–3 meses** tras estrés o parto; reversible."
+  ],
+  "exp": [
+   "La caída difusa tras el parto es efluvio telógeno."
+  ],
+  "why": [
+   "Cursa con placas bien delimitadas.",
+   "Cursa con pelos rotos por arrancamiento.",
+   "",
+   "Es progresiva con miniaturización.",
+   "Cursa con descamación y pelos rotos."
+  ]
+ },
+ {
+  "id": "pmg6-031",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Pelo y alopecias",
+  "sub": "Alopecia areata",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un joven de 22 años presenta una placa redonda sin pelo, de piel lisa, con pelos en «signo de exclamación» en el borde. ¿Diagnóstico?",
+  "o": [
+   "Alopecia areata",
+   "Tiña capitis",
+   "Alopecia androgenética",
+   "Efluvio telógeno",
+   "Lupus discoide"
+  ],
+  "a": 0,
+  "pepa": [
+   "Areata: placa lisa, **pelos en signo de exclamación**; autoinmune."
+  ],
+  "exp": [
+   "Placas sin cicatriz con pelos en signo de exclamación: alopecia areata."
+  ],
+  "why": [
+   "",
+   "Tendría descamación.",
+   "Es difusa y patrón de entradas.",
+   "Es difusa.",
+   "Dejaría cicatriz atrófica."
+  ]
+ },
+ {
+  "id": "pmg6-032",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Úlceras por presión",
+  "sub": "Úlceras por presión",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un anciano postrado presenta en el sacro una úlcera con pérdida de espesor total y exposición de tejido graso, sin llegar a fascia ni hueso. ¿Qué estadio es?",
+  "o": [
+   "Estadio I",
+   "Estadio II",
+   "Estadio IV",
+   "Estadio III",
+   "No clasificable"
+  ],
+  "a": 3,
+  "pepa": [
+   "UPP III: pérdida total de piel con **grasa visible**; IV: músculo/hueso."
+  ],
+  "exp": [
+   "Pérdida de espesor total con grasa visible: estadio III."
+  ],
+  "why": [
+   "Es eritema que no blanquea.",
+   "Es pérdida parcial con ampolla o dermis.",
+   "Expone músculo o hueso.",
+   "",
+   "El lecho está cubierto de escara."
+  ]
+ },
+ {
+  "id": "pmg6-033",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Lupus cutáneo",
+  "sub": "Lupus cutáneo",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 30 años presenta eritema en «alas de mariposa» sobre mejillas y puente nasal, respetando los pliegues nasolabiales, que empeora con el sol. ¿Qué lesión es?",
+  "o": [
+   "Rosácea",
+   "Eritema malar del lupus",
+   "Dermatitis seborreica",
+   "Dermatomiositis",
+   "Erisipela"
+  ],
+  "a": 1,
+  "pepa": [
+   "Eritema malar: respeta **pliegues nasolabiales**; fotosensible."
+  ],
+  "exp": [
+   "El eritema en alas de mariposa con fotosensibilidad es lupus."
+  ],
+  "why": [
+   "Tiene pústulas y telangiectasias.",
+   "",
+   "Compromete pliegues nasolabiales.",
+   "Tiene pápulas de Gottron.",
+   "Es doloroso con fiebre y borde indurado."
+  ]
+ },
+ {
+  "id": "pmg6-034",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Melanoma",
+  "sub": "Melanoma",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un varón de 55 años consulta por un lunar que creció, con bordes irregulares, varios colores y 8 mm. ¿Qué parámetro predice mejor el pronóstico?",
+  "o": [
+   "Tamaño del nevo",
+   "Localización",
+   "Edad",
+   "Color",
+   "Índice de Breslow"
+  ],
+  "a": 4,
+  "pepa": [
+   "Breslow = **espesor** en mm; principal factor pronóstico."
+  ],
+  "exp": [
+   "El espesor tumoral (Breslow) determina el pronóstico."
+  ],
+  "why": [
+   "No es el factor principal.",
+   "Influye menos.",
+   "Influye menos.",
+   "Es criterio diagnóstico, no pronóstico.",
+   ""
+  ]
+ },
+ {
+  "id": "pmg6-035",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Leishmaniasis",
+  "sub": "Leishmaniasis",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un agricultor de la selva peruana presenta una úlcera indolora de bordes elevados y fondo limpio en el brazo, de 2 meses. ¿Diagnóstico más probable?",
+  "o": [
+   "Pioderma gangrenoso",
+   "Úlcera por presión",
+   "Leishmaniasis cutánea",
+   "Carcinoma basocelular",
+   "Esporotricosis"
+  ],
+  "a": 2,
+  "pepa": [
+   "Leishmaniasis: úlcera **indolora** de bordes en «volcán» tras picadura de Lutzomyia."
+  ],
+  "exp": [
+   "Úlcera crónica indolora en zona endémica: leishmaniasis cutánea."
+  ],
+  "why": [
+   "Es dolorosa y rápida.",
+   "Se da en zonas de presión.",
+   "",
+   "Es perlado con telangiectasias.",
+   "Tiene lesiones en cadena linfática."
+  ]
+ },
+ {
+  "id": "pmg6-036",
+  "sis": "pm",
+  "sem": 4,
+  "tema": "Hirsutismo",
+  "sub": "Hirsutismo",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una mujer de 24 años con ciclos irregulares y obesidad presenta vello terminal en mentón y abdomen. ¿Causa más frecuente?",
+  "o": [
+   "Síndrome de ovario poliquístico",
+   "Tumor suprarrenal",
+   "Hiperplasia suprarrenal",
+   "Síndrome de Cushing",
+   "Tumor ovárico"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hirsutismo: causa más frecuente **SOP**."
+  ],
+  "exp": [
+   "Ciclos irregulares, obesidad e hirsutismo orientan a SOP."
+  ],
+  "why": [
+   "",
+   "Es poco frecuente y de inicio rápido.",
+   "Menos frecuente.",
+   "Menos frecuente.",
+   "Es de inicio brusco."
+  ]
+ }
+]

@@ -5,7 +5,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Contracción muscular",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "En una fibra muscular esquelética, el potencial de acción libera Ca²⁺ desde el retículo sarcoplásmico. ¿Qué proteína une directamente este Ca²⁺ para iniciar la contracción?",
@@ -35,7 +35,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Contracción muscular",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Un paciente fallecido presenta rigidez cadavérica generalizada. ¿Qué evento molecular explica la rigidez?",
@@ -65,7 +65,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Citoesqueleto",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Un paciente con síndrome de cilios inmóviles tiene sinusitis crónica e infertilidad por espermatozoides inmóviles. ¿Qué proteína está defectuosa?",
@@ -73,7 +73,7 @@
    "Queratina",
    "Actina",
    "Dineína",
-   "Cinetocoro"
+   "Tubulina"
   ],
   "a": 2,
   "pepa": [
@@ -86,7 +86,7 @@
    "Es filamento intermedio estructural.",
    "Mueve pseudópodos, no cilios.",
    "",
-   "No es una proteína motora."
+   "Es la proteína estructural del microtúbulo, no el motor."
   ]
  },
  {
@@ -95,7 +95,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Citoesqueleto",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "En una biopsia de piel se observa que las células epiteliales pierden resistencia mecánica y se separan al mínimo roce. ¿Qué componente del citoesqueleto está alterado?",
@@ -125,7 +125,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Citoesqueleto",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 1,
   "q": "¿Qué subunidades forman los microtúbulos?",
@@ -155,7 +155,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Uniones intercelulares",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Un fármaco rompe las proteínas que sellan las células epiteliales del intestino y permite el paso libre de moléculas entre ellas. ¿Qué proteínas se afectaron?",
@@ -185,7 +185,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Uniones intercelulares",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Las células cardíacas se contraen de forma sincrónica porque pasan iones directamente de una célula a otra. ¿Qué estructura lo permite?",
@@ -215,7 +215,7 @@
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
   "sub": "Uniones intercelulares",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "En una enfermedad ampollar, hay autoanticuerpos contra proteínas que anclan la queratina de las células basales a la lámina basal. ¿Qué unión se afecta?",
@@ -242,10 +242,10 @@
  {
   "id": "pbg1-009",
   "sis": "pb1",
-  "sem": 12,
-  "tema": "Citoesqueleto, músculo y matriz",
+  "sem": 10,
+  "tema": "Membrana y transporte",
   "sub": "Pared celular",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Un antibiótico actúa sobre una bacteria que se tiñe de morado y posee una pared gruesa de peptidoglucano. ¿Cómo se clasifica?",
@@ -275,7 +275,7 @@
   "sem": 10,
   "tema": "Membrana y transporte",
   "sub": "Transporte",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una célula absorbe glucosa a favor de gradiente mediante una proteína transportadora saturable y sin gasto de ATP. ¿Qué transporte es?",
@@ -305,17 +305,17 @@
   "sem": 10,
   "tema": "Membrana y transporte",
   "sub": "Transporte",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un paciente con intoxicación digitálica inhibe la bomba Na⁺/K⁺-ATPasa. ¿Qué ocurre con el transporte de iones por esta bomba normalmente?",
+  "q": "La bomba Na⁺/K⁺-ATPasa, inhibida por la digoxina, es un transporte activo primario. ¿Cuál es su estequiometría por ciclo?",
   "o": [
-   "Sale 2 Na⁺ y entran 3 K⁺ por ciclo",
-   "Entran 3 Na⁺ y salen 2 K⁺ por ciclo",
-   "Sale 3 Na⁺ y entran 2 K⁺ por ciclo",
-   "Salen 3 K⁺ y entran 2 Na⁺ por ciclo"
+   "Salen 3 Na⁺ y entran 2 K⁺",
+   "Salen 2 Na⁺ y entran 3 K⁺",
+   "Entran 3 Na⁺ y salen 2 K⁺",
+   "Salen 3 K⁺ y entran 2 Na⁺"
   ],
-  "a": 2,
+  "a": 0,
   "pepa": [
    "Bomba Na/K: **3 Na⁺ fuera, 2 K⁺ dentro**, gasta ATP."
   ],
@@ -323,10 +323,10 @@
    "Es transporte activo primario."
   ],
   "why": [
-   "Invierte el sentido de los iones.",
-   "Invierte el sentido: salen 3 Na⁺ y entran 2 K⁺.",
    "",
-   "Los iones no son los que transporta la bomba."
+   "Invierte la estequiometría.",
+   "Invierte el sentido de ambos iones.",
+   "Intercambia los iones que mueve la bomba."
   ]
  },
  {
@@ -335,7 +335,7 @@
   "sem": 10,
   "tema": "Membrana y transporte",
   "sub": "Osmosis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Un glóbulo rojo se coloca en solución hipotónica. ¿Qué le ocurrirá?",
@@ -365,7 +365,7 @@
   "sem": 10,
   "tema": "Membrana y transporte",
   "sub": "Membrana",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una dieta rica en grasas saturadas aumenta la rigidez de las membranas. ¿Qué componente de la membrana disminuye su fluidez a alta temperatura y la aumenta a baja?",
@@ -395,7 +395,7 @@
   "sem": 10,
   "tema": "Membrana y transporte",
   "sub": "Transporte vesicular",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una célula incorpora LDL mediante receptores agrupados en fosas recubiertas de clatrina. ¿Qué proceso ocurre?",
@@ -425,7 +425,7 @@
   "sem": 10,
   "tema": "Membrana y transporte",
   "sub": "Transporte",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "Un transportista cotransporta glucosa con Na⁺ al interior del enterocito gracias al gradiente creado por la bomba Na⁺/K⁺. ¿Cómo se llama este transporte?",
@@ -455,7 +455,7 @@
   "sem": 10,
   "tema": "Membrana y transporte",
   "sub": "Transporte",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "¿Cuál de estas moléculas atraviesa la bicapa lipídica por difusión simple con mayor facilidad?",
@@ -463,7 +463,7 @@
    "Glucosa",
    "O₂",
    "Na⁺",
-   "Proteínas"
+   "Insulina"
   ],
   "a": 1,
   "pepa": [
@@ -485,7 +485,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Replicación",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "En la replicación del ADN, ¿qué enzima sintetiza los cebadores de ARN que permiten iniciar la síntesis?",
@@ -515,7 +515,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Replicación",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "En la cadena rezagada, la síntesis es discontinua. ¿Cómo se llaman los fragmentos y qué enzima los une?",
@@ -545,7 +545,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Transcripción",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una toxina de hongo inhibe la ARN polimerasa II. ¿Qué síntesis se bloquea?",
@@ -575,7 +575,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Procesamiento del ARNm",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Un ARNm eucariota recién transcrito sufre varios cambios antes de salir del núcleo. ¿Cuál NO forma parte del procesamiento?",
@@ -605,7 +605,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Traducción",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "En la traducción, ¿qué molécula lleva el aminoácido y reconoce el codón por el anticodón?",
@@ -635,7 +635,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Mutaciones",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "Un cambio de una base en el ADN reemplaza un codón por un codón de parada prematuro. ¿Qué tipo de mutación es?",
@@ -665,7 +665,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Mutaciones",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "La inserción de un solo nucleótido en la región codificante de un gen altera todos los codones siguientes. ¿Qué mutación es?",
@@ -695,7 +695,7 @@
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
   "sub": "Transporte de proteínas",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una proteína sintetizada en ribosomas libres tiene una señal de localización nuclear. ¿Dónde irá?",
@@ -725,7 +725,7 @@
   "sem": 11,
   "tema": "Señalización y excitabilidad",
   "sub": "Potencial de acción",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Durante la fase de despolarización de un potencial de acción neuronal, ¿qué canal se abre?",
@@ -755,7 +755,7 @@
   "sem": 11,
   "tema": "Señalización y excitabilidad",
   "sub": "Potencial de acción",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "Un anestésico local bloquea los canales de sodio dependientes de voltaje. ¿Qué efecto tiene?",
@@ -785,7 +785,7 @@
   "sem": 11,
   "tema": "Señalización y excitabilidad",
   "sub": "Receptores",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una hormona se une a un receptor acoplado a proteína G. ¿Qué ocurre en la proteína G al activarse?",
@@ -815,7 +815,7 @@
   "sem": 11,
   "tema": "Señalización y excitabilidad",
   "sub": "Segundos mensajeros",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "¿Cuál de estas moléculas es un segundo mensajero?",
@@ -845,7 +845,7 @@
   "sem": 11,
   "tema": "Señalización y excitabilidad",
   "sub": "Receptores",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Las hormonas esteroideas, a diferencia de las peptídicas, atraviesan la membrana. ¿Dónde están sus receptores?",
@@ -875,10 +875,10 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Ciclo celular",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Una célula cumple su división, pero antes se verifica que el ADN se replicó correctamente. ¿En qué fase termina esta replicación?",
+  "q": "Una célula en división duplica su material genético antes de la mitosis. ¿En qué fase del ciclo celular ocurre esa replicación del ADN?",
   "o": [
    "G1",
    "M",
@@ -905,7 +905,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Ciclo celular",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una neurona madura no se divide nunca. ¿En qué fase del ciclo permanece?",
@@ -935,7 +935,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Mitosis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "En un cultivo se observan células con los cromosomas alineados en el centro de la célula formando la placa. ¿En qué fase están?",
@@ -965,7 +965,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Regulación",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "Una ciclina se acumula en G2 y alcanza su máximo, activando su CdK. ¿Qué complejo promueve la entrada en mitosis?",
@@ -995,7 +995,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Cáncer",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una mutación en p53 impide detener el ciclo ante daño del ADN. ¿Qué tipo de gen es p53?",
@@ -1025,7 +1025,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Cáncer",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Un tumor tiene una proteína Ras hiperactiva que estimula continuamente la división. ¿Cómo se denomina el gen mutado?",
@@ -1055,7 +1055,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Apoptosis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "En la vía intrínseca de la apoptosis, el citocromo c se une a Apaf-1. ¿Qué estructura forma y qué activa?",
@@ -1085,7 +1085,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Apoptosis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "¿Qué proteína de la familia Bcl-2 es proapoptótica?",
@@ -1115,7 +1115,7 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Apoptosis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "¿Cuál es la diferencia principal entre apoptosis y necrosis?",
@@ -1145,7 +1145,7 @@
   "sem": 13,
   "tema": "Metabolismo energético",
   "sub": "Glucólisis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "¿Cuál es el balance neto de la glucólisis por una molécula de glucosa?",
@@ -1175,7 +1175,7 @@
   "sem": 13,
   "tema": "Metabolismo energético",
   "sub": "Respiración celular",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "El piruvato es convertido en acetil-CoA antes de ingresar al ciclo de Krebs. ¿Qué complejo cataliza esta reacción?",
@@ -1205,7 +1205,7 @@
   "sem": 13,
   "tema": "Metabolismo energético",
   "sub": "Ciclo de Krebs",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "¿Dónde ocurre el ciclo del ácido cítrico?",
@@ -1235,7 +1235,7 @@
   "sem": 13,
   "tema": "Metabolismo energético",
   "sub": "Fosforilación oxidativa",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "El cianuro bloquea la cadena transportadora de electrones. ¿Qué ocurre con la síntesis de ATP mitocondrial?",
@@ -1265,7 +1265,7 @@
   "sem": 13,
   "tema": "Metabolismo energético",
   "sub": "Fosforilación oxidativa",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "¿En qué complejo de la cadena transportadora entra el FADH₂?",
@@ -1295,14 +1295,14 @@
   "sem": 13,
   "tema": "Metabolismo energético",
   "sub": "Energía",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 1,
   "q": "Una reacción tiene ΔG negativo. ¿Cómo se clasifica?",
   "o": [
    "Endergónica y no espontánea",
    "Exergónica y espontánea",
-   "Anabólica y obligatoria",
+   "Anabólica y siempre espontánea",
    "Imposible sin aporte de energía"
   ],
   "a": 1,
@@ -1315,7 +1315,7 @@
   "why": [
    "Eso describe una reacción endergónica.",
    "",
-   "Anabólica no implica obligatoria.",
+   "Una reacción anabólica requiere energía, no es siempre espontánea.",
    "Una reacción exergónica libera energía."
   ]
  },
@@ -1325,7 +1325,7 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Meiosis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "¿En qué fase de la meiosis se separan los cromosomas homólogos?",
@@ -1355,7 +1355,7 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Meiosis",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "El entrecruzamiento (crossing over) ocurre durante:",
@@ -1385,28 +1385,28 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Aneuploidías",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un recién nacido presenta cariotipo 47,XX,+21, defectos cardíacos y facies aplanada. ¿Qué ocurrió?",
+  "q": "Un recién nacido con hipotonía, defectos cardíacos y facies aplanada tiene tres copias del cromosoma 21 en el cariotipo. ¿Qué mecanismo es el más frecuente?",
   "o": [
-   "Monosomía X por no disyunción",
-   "Trisomía sexual XXY",
-   "Trisomía 21 por no disyunción",
-   "Translocación balanceada"
+   "Monosomía X por pérdida de un cromosoma",
+   "Trisomía sexual XXY por no disyunción",
+   "No disyunción meiótica del cromosoma 21",
+   "Translocación balanceada del cromosoma 21"
   ],
   "a": 2,
   "pepa": [
-   "Down = **trisomía 21**."
+   "Down = **trisomía 21**, casi siempre por **no disyunción** meiótica."
   ],
   "exp": [
    "Se debe a no disyunción."
   ],
   "why": [
-   "La monosomía X es 45,X.",
-   "La trisomía sexual no es la 21.",
+   "La monosomía X es 45,X y no afecta al 21.",
+   "La trisomía XXY no es del cromosoma 21.",
    "",
-   "La translocación balanceada no cambia el número."
+   "Una translocación balanceada no cambia el número de cromosomas."
   ]
  },
  {
@@ -1415,7 +1415,7 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Aneuploidías",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una niña con cuello alado, baja estatura e infertilidad. ¿Cuál es su cariotipo?",
@@ -1445,7 +1445,7 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Genética",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Se cruzan dos plantas heterocigotas Aa × Aa. ¿Qué proporción fenotípica se espera con dominancia completa?",
@@ -1475,7 +1475,7 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Genética",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
   "q": "Una planta roja se cruza con una blanca y toda la descendencia es rosada. ¿Qué tipo de herencia es?",
@@ -1505,7 +1505,7 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Genética",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una persona AB expresa a la vez antígenos A y B en sus eritrocitos. ¿Qué tipo de herencia es?",
@@ -1535,7 +1535,7 @@
   "sem": 15,
   "tema": "Meiosis y herencia",
   "sub": "Genética",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
   "q": "Una pareja desconoce que ambos son portadores de un alelo recesivo. ¿Cuál es la probabilidad de que un hijo exprese el rasgo?",
@@ -1557,6 +1557,366 @@
    "",
    "Es la probabilidad de no afectado.",
    "Es posible."
+  ]
+ },
+ {
+  "id": "pbg2-001",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Enzimas",
+  "sub": "Inhibición competitiva",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Un paciente intoxicado con metanol recibe etanol como antídoto, porque ambos son sustratos de la alcohol deshidrogenasa. ¿Qué efecto cinético tiene el etanol sobre la oxidación del metanol?",
+  "o": [
+   "Aumenta la Km aparente sin cambiar la Vmax",
+   "Disminuye la Vmax sin modificar la Km",
+   "Disminuye la Km y la Vmax en proporción igual",
+   "Aumenta la Vmax sin modificar la Km aparente"
+  ],
+  "a": 0,
+  "pepa": [
+   "Competitivo: **↑Km, Vmax igual**; se revierte con más sustrato."
+  ],
+  "exp": [
+   "El etanol compite con el metanol por el mismo sitio activo, por lo que se necesita más sustrato para alcanzar la mitad de la Vmax: sube la **Km aparente**. Con sustrato en exceso la Vmax se alcanza igual."
+  ],
+  "why": [
+   "",
+   "Es el patrón de la inhibición no competitiva, que no compite por el sitio activo.",
+   "Es el patrón de la inhibición acompetitiva, que solo se une al complejo enzima-sustrato.",
+   "Ningún inhibidor aumenta la Vmax de la enzima."
+  ]
+ },
+ {
+  "id": "pbg2-002",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Enzimas",
+  "sub": "Inhibición no competitiva",
+  "tipo": "Mecanismo",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Un metal pesado se une a grupos sulfhidrilo de una enzima lejos del sitio activo, y aumentar la concentración de sustrato no revierte el efecto. ¿Qué parámetros cinéticos cambian?",
+  "o": [
+   "La Km aumenta y la Vmax no se modifica",
+   "La Km no cambia y la Vmax disminuye",
+   "La Km y la Vmax disminuyen a la vez",
+   "La Km disminuye y la Vmax no se modifica"
+  ],
+  "a": 1,
+  "pepa": [
+   "No competitivo: **Vmax ↓, Km igual**; no se revierte con sustrato."
+  ],
+  "exp": [
+   "El inhibidor se une a un sitio distinto del activo y reduce la cantidad de enzima funcional. El sustrato no lo desplaza, así que la **Vmax baja** y la afinidad por el sustrato (**Km**) no cambia."
+  ],
+  "why": [
+   "Es el patrón competitivo, que sí se revierte con más sustrato.",
+   "",
+   "Es el patrón acompetitivo, en el que el inhibidor solo se une al complejo enzima-sustrato.",
+   "No corresponde a ningún tipo de inhibición reversible clásica."
+  ]
+ },
+ {
+  "id": "pbg2-003",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Enzimas",
+  "sub": "Michaelis-Menten",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una enzima con Km de 5 mM alcanza una velocidad de 40 µmol/min cuando la concentración de sustrato es 5 mM. ¿Cuál es su Vmax?",
+  "o": [
+   "40 µmol/min",
+   "120 µmol/min",
+   "80 µmol/min",
+   "20 µmol/min"
+  ],
+  "a": 2,
+  "pepa": [
+   "A [S] = Km, **v = Vmax/2**."
+  ],
+  "exp": [
+   "Por definición, la Km es la concentración de sustrato a la que la velocidad es la mitad de la Vmax. Como v = 40 µmol/min a [S] = Km, la Vmax es **80 µmol/min**."
+  ],
+  "why": [
+   "Confunde la velocidad medida con la Vmax; a [S] = Km la velocidad es la mitad de la Vmax.",
+   "Multiplica por tres sin base; la velocidad a [S] = Km es Vmax/2.",
+   "",
+   "Divide en vez de duplicar; la Vmax es el doble de la velocidad a [S] = Km."
+  ]
+ },
+ {
+  "id": "pbg2-004",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Enzimas",
+  "sub": "Cooperatividad",
+  "tipo": "Concepto",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una enzima oligomérica muestra una curva sigmoidea de velocidad frente a concentración de sustrato. ¿Qué indica este comportamiento?",
+  "o": [
+   "Inhibición competitiva por un análogo",
+   "Cinética clásica de Michaelis-Menten",
+   "Desnaturalización por calor",
+   "Cooperatividad entre subunidades"
+  ],
+  "a": 3,
+  "pepa": [
+   "Curva sigmoidea = enzima **alostérica** con cooperatividad."
+  ],
+  "exp": [
+   "La unión del sustrato a una subunidad cambia la afinidad de las demás, lo que da la forma sigmoidea. Es típica de enzimas **alostéricas** como la fosfofructoquinasa-1."
+  ],
+  "why": [
+   "La inhibición competitiva mantiene la curva hiperbólica y solo desplaza la Km.",
+   "Esa cinética produce una curva hiperbólica, no sigmoidea.",
+   "La desnaturalización reduce la velocidad, pero no genera una curva sigmoidea.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg2-005",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Enzimas",
+  "sub": "Coenzimas",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Un varón de 50 años con alcoholismo crónico presenta confusión y oftalmoplejía, con lactato elevado. La piruvato deshidrogenasa funciona mal. ¿Qué coenzima falta?",
+  "o": [
+   "Fosfato de piridoxal",
+   "Biotina",
+   "Tetrahidrofolato",
+   "Pirofosfato de tiamina"
+  ],
+  "a": 3,
+  "pepa": [
+   "Tiamina (B1) → **TPP**: piruvato DH y α-cetoglutarato DH."
+  ],
+  "exp": [
+   "La deficiencia de **tiamina** frecuente en el alcoholismo reduce el pirofosfato de tiamina, coenzima de la piruvato deshidrogenasa. El piruvato se acumula y se convierte en lactato."
+  ],
+  "why": [
+   "Es coenzima de las transaminasas y no de la piruvato deshidrogenasa.",
+   "Es coenzima de carboxilasas como la piruvato carboxilasa.",
+   "Transfiere unidades de un carbono y no participa en esta reacción.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg2-006",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Buffer bicarbonato",
+  "tipo": "Caso clínico",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "En sangre arterial, el bicarbonato es 24 mEq/L y el CO₂ disuelto es 1,2 mEq/L. Si el pKa del sistema es 6,1, ¿cuál es el pH aproximado?",
+  "o": [
+   "6,1",
+   "7,1",
+   "7,4",
+   "7,7"
+  ],
+  "a": 2,
+  "pepa": [
+   "pH = pKa + log([HCO₃⁻]/[CO₂]); razón 20:1 → **7,4**."
+  ],
+  "exp": [
+   "Con Henderson-Hasselbalch, pH = 6,1 + log(24/1,2) = 6,1 + log 20 = 6,1 + 1,3 = **7,4**."
+  ],
+  "why": [
+   "Es el pKa; el pH solo sería igual si el bicarbonato y el CO₂ estuvieran en proporción 1:1.",
+   "Subestima el logaritmo de la razón 24/1,2, que es cercano a 1,3.",
+   "",
+   "Sobrestima el logaritmo; la razón 20:1 da log = 1,3, no 1,6."
+  ]
+ },
+ {
+  "id": "pbg2-007",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Desnaturalización",
+  "tipo": "Mecanismo",
+  "ex": "parcial",
+  "dif": 3,
+  "q": "Una proteína globular se trata con urea 8 M y pierde su actividad, pero su secuencia de aminoácidos permanece igual. ¿Qué se conserva?",
+  "o": [
+   "La estructura terciaria completa",
+   "Los enlaces peptídicos y la estructura primaria",
+   "La estructura secundaria en hélice α",
+   "Las interacciones hidrofóbicas del núcleo"
+  ],
+  "a": 1,
+  "pepa": [
+   "Desnaturalizar rompe enlaces débiles; el **enlace peptídico** se mantiene."
+  ],
+  "exp": [
+   "La urea altera las interacciones no covalentes y se pierde la forma tridimensional. Los **enlaces peptídicos** son covalentes y resisten, por lo que la estructura primaria queda intacta."
+  ],
+  "why": [
+   "La urea rompe puentes de hidrógeno e interacciones hidrofóbicas, que mantienen el plegamiento.",
+   "",
+   "Las hélices α y láminas β dependen de puentes de hidrógeno que la urea rompe.",
+   "La urea las debilita al exponer el núcleo apolar al agua."
+  ]
+ },
+ {
+  "id": "pbg2-008",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Ácidos grasos",
+  "tipo": "Concepto",
+  "ex": "parcial",
+  "dif": 2,
+  "q": "Una dieta rica en ácidos grasos insaturados cis aumenta la fluidez de las membranas celulares. ¿Cuál es la razón principal?",
+  "o": [
+   "El doblez de la cadena impide un empaquetamiento compacto",
+   "Aumentan los puentes de hidrógeno entre las cadenas",
+   "Alargan la cadena hidrocarbonada del fosfolípido",
+   "Se unen de forma covalente al colesterol"
+  ],
+  "a": 0,
+  "pepa": [
+   "Doble enlace **cis** = codo → menos empaquetamiento → **más fluidez**."
+  ],
+  "exp": [
+   "El doble enlace cis dobla la cadena y separa los fosfolípidos entre sí. Se reducen las fuerzas de van der Waals y la membrana se vuelve más fluida."
+  ],
+  "why": [
+   "",
+   "Las cadenas hidrocarbonadas son apolares y no forman puentes de hidrógeno.",
+   "La longitud de la cadena no cambia por la insaturación y, si aumentara, reduciría la fluidez.",
+   "No forman enlaces covalentes con el colesterol."
+  ]
+ },
+ {
+  "id": "pbg2-009",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Organelas",
+  "sub": "Lisosomas",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un niño de 2 años con rasgos faciales toscos y retraso psicomotor tiene enzimas lisosomales elevadas en plasma y cuerpos de inclusión en fibroblastos. ¿Qué etapa del tráfico de proteínas falla?",
+  "o": [
+   "La síntesis en ribosomas libres del citosol",
+   "El marcaje con manosa-6-fosfato en el Golgi",
+   "La importación al núcleo mediada por importinas",
+   "El plegamiento por chaperonas mitocondriales"
+  ],
+  "a": 1,
+  "pepa": [
+   "Enfermedad de células I: falta **manosa-6-fosfato** → las hidrolasas salen al plasma."
+  ],
+  "exp": [
+   "Sin el marcaje con manosa-6-fosfato en el Golgi, las hidrolasas ácidas no llegan al lisosoma y se secretan al plasma. Los lisosomas quedan sin enzimas y acumulan material, lo que forma los **cuerpos de inclusión**."
+  ],
+  "why": [
+   "Las enzimas lisosomales se sintetizan en el RE rugoso, no en ribosomas libres.",
+   "",
+   "No participa en el destino lisosomal de las hidrolasas.",
+   "Es un proceso de la matriz mitocondrial, ajeno a las hidrolasas ácidas."
+  ]
+ },
+ {
+  "id": "pbg2-010",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Organelas",
+  "sub": "Peroxisomas",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un recién nacido hipotónico con hepatomegalia y facies dismórfica acumula ácidos grasos de cadena muy larga por un defecto de importación de proteínas a una organela. ¿Qué organela está afectada?",
+  "o": [
+   "Peroxisoma",
+   "Lisosoma",
+   "Aparato de Golgi",
+   "Retículo endoplásmico liso"
+  ],
+  "a": 0,
+  "pepa": [
+   "Peroxisoma: **β-oxidación de AG de cadena muy larga**; Zellweger."
+  ],
+  "exp": [
+   "Los peroxisomas inician la oxidación de los ácidos grasos de cadena muy larga. En el síndrome de **Zellweger** falla la importación de sus proteínas y esos ácidos se acumulan."
+  ],
+  "why": [
+   "",
+   "Degrada material con hidrolasas ácidas y no oxida ácidos grasos de cadena muy larga.",
+   "Modifica y clasifica proteínas, pero no oxida ácidos grasos.",
+   "Sintetiza lípidos y detoxifica, pero no inicia la β-oxidación de cadena muy larga."
+  ]
+ },
+ {
+  "id": "pbg2-011",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Organelas",
+  "sub": "Retículo endoplásmico liso",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una mujer con epilepsia toma fenobarbital hace años. ¿Qué estructura proliferaría en una biopsia hepática?",
+  "o": [
+   "Retículo endoplásmico rugoso",
+   "Aparato de Golgi",
+   "Retículo endoplásmico liso",
+   "Lisosomas"
+  ],
+  "a": 2,
+  "pepa": [
+   "Fármacos inducen **RE liso** (citocromo P450)."
+  ],
+  "exp": [
+   "El RE liso del hepatocito contiene el citocromo P450. La exposición crónica a fenobarbital induce su hipertrofia para acelerar la detoxificación."
+  ],
+  "why": [
+   "Se asocia a la síntesis de proteínas de secreción, no a la detoxificación de fármacos.",
+   "Modifica y empaqueta proteínas, sin papel en el metabolismo de fármacos.",
+   "",
+   "Degradan material intracelular y no metabolizan fármacos."
+  ]
+ },
+ {
+  "id": "pbg2-012",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Organelas",
+  "sub": "Péptido señal",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un ribosoma libre comienza a traducir una proteína de secreción y emerge un péptido señal hidrofóbico. ¿Qué lo reconoce a continuación?",
+  "o": [
+   "Importina α del complejo del poro nuclear",
+   "La clatrina de las vesículas de endocitosis",
+   "Hsp70 de la matriz mitocondrial",
+   "La partícula de reconocimiento de señal (SRP)"
+  ],
+  "a": 3,
+  "pepa": [
+   "**SRP** → péptido señal → traducción continúa en el **RE rugoso**."
+  ],
+  "exp": [
+   "La SRP se une al péptido señal y detiene la traducción. Luego lleva el complejo al translocón del RE, donde la proteína entra a la luz mientras se sigue sintetizando."
+  ],
+  "why": [
+   "Reconoce señales de localización nuclear, no péptidos señal del RE.",
+   "Forma vesículas de endocitosis y no reconoce péptidos señal.",
+   "Interviene en la importación a la mitocondria, no en la translocación al RE.",
+   ""
   ]
  }
 ]
