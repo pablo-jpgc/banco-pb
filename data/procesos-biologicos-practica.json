@@ -163,25 +163,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un fármaco rompe las proteínas que sellan las células epiteliales del intestino y permite el paso libre de moléculas entre ellas. ¿Qué proteínas se afectaron?",
+  "q": "¿Qué proteínas forman las uniones estrechas (oclusivas)?",
   "o": [
-   "Conexinas de las uniones comunicantes",
-   "Cadherinas de las uniones adherentes",
-   "Integrinas de los hemidesmosomas",
+   "Conexinas",
+   "Cadherinas",
+   "Integrinas",
    "Claudinas y ocludinas"
   ],
   "a": 3,
   "pepa": [
-   "Uniones estrechas = **claudinas y ocludinas**."
+   "Unión estrecha = **claudinas y ocludinas** (sellan)."
   ],
   "exp": [
-   "Sellan el espacio paracelular y mantienen la polaridad apical-basal.",
-   "**Para profundizar:** Las claudinas y ocludinas forman las uniones estrechas (zonula occludens), que sellan el espacio paracelular y mantienen la polaridad de la membrana. Su ruptura aumenta la permeabilidad."
+   "Las uniones estrechas **sellan** el espacio entre células mediante **claudinas y ocludinas**.",
+   "**Para profundizar:** Impiden que las sustancias pasen entre una célula y otra, por ejemplo en el intestino."
   ],
   "why": [
-   "Las conexinas forman uniones comunicantes, no sellan.",
-   "Las cadherinas forman uniones adherentes y desmosomas.",
-   "Las integrinas anclan a la matriz en hemidesmosomas.",
+   "Forman las uniones comunicantes.",
+   "Forman desmosomas y uniones adherentes.",
+   "Unen la célula a la matriz o lámina basal.",
    ""
   ]
  },
@@ -224,27 +224,27 @@
   "sub": "Uniones intercelulares",
   "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "En una enfermedad ampollar, hay autoanticuerpos contra proteínas que anclan la queratina de las células basales a la lámina basal. ¿Qué unión se afecta?",
+  "dif": 2,
+  "q": "¿Qué unión fija las células basales del epitelio a la lámina basal?",
   "o": [
-   "Desmosoma (cadherinas–filamentos intermedios)",
-   "Hemidesmosoma (integrinas–laminina)",
-   "Unión adherente (cadherinas–actina)",
-   "Unión estrecha (claudinas–ocludinas)"
+   "Desmosoma",
+   "Unión estrecha",
+   "Hemidesmosoma",
+   "Unión comunicante"
   ],
-  "a": 1,
+  "a": 2,
   "pepa": [
-   "Hemidesmosoma: **integrinas** ↔ laminina, filamentos intermedios."
+   "Célula–lámina basal = **hemidesmosoma**."
   ],
   "exp": [
-   "Une célula con matriz mediante integrinas.",
-   "**Para profundizar:** Los hemidesmosomas anclan las células basales a la lámina basal con integrinas α6β4 y laminina, y se conectan con queratina. Los autoanticuerpos contra el colágeno XVII producen el penfigoide ampollar."
+   "El **hemidesmosoma** une la célula a la lámina basal usando **integrinas**.",
+   "**Para profundizar:** El desmosoma, en cambio, une una célula con otra célula."
   ],
   "why": [
-   "El desmosoma une células entre sí, no a la matriz.",
+   "Une célula con célula.",
+   "Sella el espacio entre células.",
    "",
-   "La unión adherente conecta células por actina.",
-   "La unión estrecha sella entre células."
+   "Permite el paso de iones entre células."
   ]
  },
  {
@@ -597,26 +597,26 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un ARNm eucariota recién transcrito sufre varios cambios antes de salir del núcleo. ¿Cuál NO forma parte del procesamiento?",
+  "q": "Durante el procesamiento del ARNm eucariota, ¿qué ocurre con los intrones?",
   "o": [
-   "Caperuza de 7-metilguanosina en 5'",
-   "Adición de la secuencia Shine-Dalgarno",
-   "Cola poli-A en el extremo 3'",
-   "Empalme de intrones por el espliceosoma"
+   "Se traducen junto con los exones",
+   "Se eliminan y los exones se unen",
+   "Se convierten en la cola poli-A",
+   "Se unen entre sí y salen del núcleo como ARNm"
   ],
   "a": 1,
   "pepa": [
-   "Procesamiento: **caperuza, poli-A, splicing**."
+   "**Intrones fuera, exones unidos**."
   ],
   "exp": [
-   "Shine-Dalgarno es procariota.",
-   "**Para profundizar:** El procesamiento del ARNm eucariota incluye caperuza 5', poliadenilación 3' y corte y empalme (splicing). La secuencia Shine-Dalgarno es propia de ARNm procariotas, para unir el ribosoma."
+   "En el **empalme (splicing)** se cortan los **intrones** y se unen los **exones**.",
+   "**Para profundizar:** El procesamiento incluye además la caperuza en el extremo 5′ y la cola poli-A en el 3′."
   ],
   "why": [
-   "La caperuza es del ARNm eucariota, no de procariota.",
+   "Los intrones no llegan a traducirse.",
    "",
-   "La cola poli-A es eucariota.",
-   "El empalme es eucariota."
+   "La cola poli-A se añade aparte.",
+   "El ARNm maduro está formado por exones."
   ]
  },
  {
@@ -651,7 +651,8 @@
   ]
  },
  {
-  "id": "pbg1-022", "eimg": "img/pb1-tipos-mutaciones.jpg",
+  "id": "pbg1-022",
+  "eimg": "img/pb1-tipos-mutaciones.jpg",
   "sis": "pb1",
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
@@ -682,7 +683,8 @@
   ]
  },
  {
-  "id": "pbg1-023", "eimg": "img/pb1-tipos-mutaciones.jpg",
+  "id": "pbg1-023",
+  "eimg": "img/pb1-tipos-mutaciones.jpg",
   "sis": "pb1",
   "sem": 9,
   "tema": "ADN, ARN y proteínas",
@@ -1434,26 +1436,26 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un recién nacido con hipotonía, defectos cardíacos y facies aplanada tiene tres copias del cromosoma 21 en el cariotipo. ¿Qué mecanismo es el más frecuente?",
+  "q": "¿Cuál es el mecanismo más frecuente del síndrome de Down (trisomía 21)?",
   "o": [
-   "Monosomía X por pérdida de un cromosoma",
-   "Trisomía sexual XXY por no disyunción",
    "No disyunción meiótica del cromosoma 21",
-   "Translocación balanceada del cromosoma 21"
+   "Monosomía del cromosoma X",
+   "Cromosoma X extra en un varón",
+   "Mutación puntual en un gen del cromosoma 21"
   ],
-  "a": 2,
+  "a": 0,
   "pepa": [
-   "Down = **trisomía 21**, casi siempre por **no disyunción** meiótica."
+   "Down = **no disyunción** del 21."
   ],
   "exp": [
-   "Se debe a no disyunción.",
-   "**Para profundizar:** La trisomía 21 (síndrome de Down) suele deberse a no disyunción meiótica del cromosoma 21, más frecuente en la ovogénesis y con la edad materna avanzada."
+   "Si los cromosomas 21 **no se separan en la meiosis**, un gameto lleva dos copias y el hijo tiene tres.",
+   "**Para profundizar:** Otras causas menos frecuentes son la translocación y el mosaicismo."
   ],
   "why": [
-   "La monosomía X es 45,X y no afecta al 21.",
-   "La trisomía XXY no es del cromosoma 21.",
    "",
-   "Una translocación balanceada no cambia el número de cromosomas."
+   "Corresponde al síndrome de Turner.",
+   "Corresponde al síndrome de Klinefelter.",
+   "En el Down hay una copia extra, no una mutación puntual."
   ]
  },
  {
@@ -1617,29 +1619,29 @@
   "sem": 7,
   "tema": "Enzimas",
   "sub": "Inhibición competitiva",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "parcial",
-  "dif": 3,
-  "q": "Un paciente intoxicado con metanol recibe etanol como antídoto, porque ambos son sustratos de la alcohol deshidrogenasa. ¿Qué efecto cinético tiene el etanol sobre la oxidación del metanol?",
+  "dif": 2,
+  "q": "¿Cómo actúa un inhibidor competitivo de una enzima?",
   "o": [
-   "Aumenta la Km aparente sin cambiar la Vmax",
-   "Disminuye la Vmax sin modificar la Km",
-   "Disminuye la Km y la Vmax en proporción igual",
-   "Aumenta la Vmax sin modificar la Km aparente"
+   "Se une a un sitio distinto del sitio activo",
+   "Se une al sitio activo y compite con el sustrato",
+   "Destruye los enlaces peptídicos de la enzima",
+   "Se une solo al producto de la reacción"
   ],
-  "a": 0,
+  "a": 1,
   "pepa": [
-   "Competitivo: **↑Km, Vmax igual**; se revierte con más sustrato."
+   "Competitivo: **va al sitio activo** y se vence con **más sustrato**."
   ],
   "exp": [
-   "El etanol compite con el metanol por el mismo sitio activo, por lo que se necesita más sustrato para alcanzar la mitad de la Vmax: sube la **Km aparente**. Con sustrato en exceso la Vmax se alcanza igual.",
-   "**Para profundizar:** El etanol es un inhibidor competitivo de la alcohol deshidrogenasa, ya que comparte el sustrato con el metanol. Los inhibidores competitivos aumentan la Km aparente y no cambian la Vmax, porque un exceso de sustrato los vence."
+   "El inhibidor competitivo se parece al sustrato y **ocupa el sitio activo**. Mientras está allí, el sustrato no puede unirse.",
+   "**Para profundizar:** Como compiten por el mismo lugar, al **aumentar el sustrato** la actividad de la enzima se recupera."
   ],
   "why": [
+   "Eso es la inhibición no competitiva.",
    "",
-   "Es el patrón de la inhibición no competitiva, que no compite por el sitio activo.",
-   "Es el patrón de la inhibición acompetitiva, que solo se une al complejo enzima-sustrato.",
-   "Ningún inhibidor aumenta la Vmax de la enzima."
+   "Un inhibidor no rompe la proteína.",
+   "Actúa sobre la enzima, no sobre el producto."
   ]
  },
  {
@@ -1648,29 +1650,29 @@
   "sem": 7,
   "tema": "Enzimas",
   "sub": "Inhibición no competitiva",
-  "tipo": "Mecanismo",
+  "tipo": "Concepto",
   "ex": "parcial",
-  "dif": 3,
-  "q": "Un metal pesado se une a grupos sulfhidrilo de una enzima lejos del sitio activo, y aumentar la concentración de sustrato no revierte el efecto. ¿Qué parámetros cinéticos cambian?",
+  "dif": 2,
+  "q": "¿Qué caracteriza a un inhibidor no competitivo?",
   "o": [
-   "La Km aumenta y la Vmax no se modifica",
-   "La Km no cambia y la Vmax disminuye",
-   "La Km y la Vmax disminuyen a la vez",
-   "La Km disminuye y la Vmax no se modifica"
+   "Se une a un sitio distinto del sitio activo",
+   "Compite con el sustrato por el sitio activo",
+   "Se vence aumentando el sustrato",
+   "Aumenta la velocidad de la reacción"
   ],
-  "a": 1,
+  "a": 0,
   "pepa": [
-   "No competitivo: **Vmax ↓, Km igual**; no se revierte con sustrato."
+   "No competitivo: **otro sitio**; más sustrato **no** lo revierte."
   ],
   "exp": [
-   "El inhibidor se une a un sitio distinto del activo y reduce la cantidad de enzima funcional. El sustrato no lo desplaza, así que la **Vmax baja** y la afinidad por el sustrato (**Km**) no cambia.",
-   "**Para profundizar:** Un inhibidor que se une lejos del sitio activo es no competitivo: reduce la Vmax y deja la Km igual. Aumentar el sustrato no lo supera, porque la enzima funcional disponible disminuye."
+   "El inhibidor no competitivo actúa en **un lugar diferente del sitio activo** y cambia la forma o el funcionamiento de la enzima.",
+   "**Para profundizar:** Añadir más sustrato **no** lo vence: la actividad vuelve cuando se retira el inhibidor."
   ],
   "why": [
-   "Es el patrón competitivo, que sí se revierte con más sustrato.",
    "",
-   "Es el patrón acompetitivo, en el que el inhibidor solo se une al complejo enzima-sustrato.",
-   "No corresponde a ningún tipo de inhibición reversible clásica."
+   "Eso es la inhibición competitiva.",
+   "Esa es la marca del competitivo.",
+   "Un inhibidor la disminuye."
   ]
  },
  {
@@ -1679,29 +1681,29 @@
   "sem": 7,
   "tema": "Enzimas",
   "sub": "Michaelis-Menten",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "parcial",
-  "dif": 3,
-  "q": "Una enzima con Km de 5 mM alcanza una velocidad de 40 µmol/min cuando la concentración de sustrato es 5 mM. ¿Cuál es su Vmax?",
+  "dif": 2,
+  "q": "Al aumentar la concentración de sustrato, con la enzima constante, ¿qué ocurre con la velocidad de la reacción?",
   "o": [
-   "40 µmol/min",
-   "120 µmol/min",
-   "80 µmol/min",
-   "20 µmol/min"
+   "Aumenta sin ningún límite",
+   "Disminuye desde el inicio",
+   "No cambia en ningún momento",
+   "Aumenta hasta que la enzima se satura"
   ],
-  "a": 2,
+  "a": 3,
   "pepa": [
-   "A [S] = Km, **v = Vmax/2**."
+   "Más sustrato → más velocidad **hasta saturar** la enzima."
   ],
   "exp": [
-   "Por definición, la Km es la concentración de sustrato a la que la velocidad es la mitad de la Vmax. Como v = 40 µmol/min a [S] = Km, la Vmax es **80 µmol/min**.",
-   "**Para profundizar:** Cuando [S] = Km, la velocidad es la mitad de la Vmax. Si v = 40 con [S] = 5 mM = Km, entonces Vmax = 80 µmol/min."
+   "Con más sustrato hay más sitios activos ocupados y la velocidad sube, hasta que **todos están ocupados**.",
+   "**Para profundizar:** En la saturación se alcanza la velocidad máxima: añadir más sustrato ya no la aumenta."
   ],
   "why": [
-   "Confunde la velocidad medida con la Vmax; a [S] = Km la velocidad es la mitad de la Vmax.",
-   "Multiplica por tres sin base; la velocidad a [S] = Km es Vmax/2.",
-   "",
-   "Divide en vez de duplicar; la Vmax es el doble de la velocidad a [S] = Km."
+   "La cantidad de enzima pone un límite.",
+   "Al inicio la velocidad sube.",
+   "Con poco sustrato la velocidad depende de su concentración.",
+   ""
   ]
  },
  {
@@ -1741,29 +1743,29 @@
   "sem": 7,
   "tema": "Enzimas",
   "sub": "Coenzimas",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "parcial",
   "dif": 2,
-  "q": "Un varón de 50 años con alcoholismo crónico presenta confusión y oftalmoplejía, con lactato elevado. La piruvato deshidrogenasa funciona mal. ¿Qué coenzima falta?",
+  "q": "¿De dónde derivan principalmente las coenzimas?",
   "o": [
-   "Fosfato de piridoxal",
-   "Biotina",
-   "Tetrahidrofolato",
-   "Pirofosfato de tiamina"
+   "De los iones metálicos",
+   "De los ácidos nucleicos del núcleo",
+   "De las vitaminas",
+   "De los triglicéridos de la dieta"
   ],
-  "a": 3,
+  "a": 2,
   "pepa": [
-   "Tiamina (B1) → **TPP**: piruvato DH y α-cetoglutarato DH."
+   "Coenzima = cofactor **orgánico**, derivado de **vitaminas**."
   ],
   "exp": [
-   "La deficiencia de **tiamina** frecuente en el alcoholismo reduce el pirofosfato de tiamina, coenzima de la piruvato deshidrogenasa. El piruvato se acumula y se convierte en lactato.",
-   "**Para profundizar:** El déficit de tiamina (alcoholismo crónico) produce Wernicke con confusión y oftalmoplejía, y acidosis láctica por baja actividad de la piruvato deshidrogenasa. Su cofactor es el pirofosfato de tiamina."
+   "Las coenzimas son **moléculas orgánicas** que ayudan a la enzima, y muchas derivan de **vitaminas**, sobre todo hidrosolubles.",
+   "**Para profundizar:** Ejemplo: la coenzima A deriva de la vitamina B₅. Los cofactores inorgánicos son iones como Mg²⁺ o Zn²⁺."
   ],
   "why": [
-   "Es coenzima de las transaminasas y no de la piruvato deshidrogenasa.",
-   "Es coenzima de carboxilasas como la piruvato carboxilasa.",
-   "Transfiere unidades de un carbono y no participa en esta reacción.",
-   ""
+   "Los iones son cofactores inorgánicos, no coenzimas.",
+   "No es la fuente principal de las coenzimas.",
+   "",
+   "Los triglicéridos son reserva de energía."
   ]
  },
  {
@@ -1772,29 +1774,29 @@
   "sem": 7,
   "tema": "Química y biomoléculas",
   "sub": "Buffer bicarbonato",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "parcial",
-  "dif": 3,
-  "q": "En sangre arterial, el bicarbonato es 24 mEq/L y el CO₂ disuelto es 1,2 mEq/L. Si el pKa del sistema es 6,1, ¿cuál es el pH aproximado?",
+  "dif": 2,
+  "q": "¿Cuál es el principal sistema amortiguador de la sangre?",
   "o": [
-   "6,1",
-   "7,1",
-   "7,4",
-   "7,7"
+   "Fosfato",
+   "Ácido carbónico / bicarbonato",
+   "Acetato / ácido acético",
+   "Cloruro de sodio"
   ],
-  "a": 2,
+  "a": 1,
   "pepa": [
-   "pH = pKa + log([HCO₃⁻]/[CO₂]); razón 20:1 → **7,4**."
+   "Buffer de la sangre = **bicarbonato**."
   ],
   "exp": [
-   "Con Henderson-Hasselbalch, pH = 6,1 + log(24/1,2) = 6,1 + log 20 = 6,1 + 1,3 = **7,4**.",
-   "**Para profundizar:** Por Henderson-Hasselbalch pH = 6,1 + log(24/1,2) = 6,1 + log 20 = 6,1 + 1,3 = 7,4. Es el pH arterial normal."
+   "En la sangre el principal buffer es el par **ácido carbónico / bicarbonato**, que capta o libera H⁺.",
+   "**Para profundizar:** Se regula con los pulmones (CO₂) y los riñones (HCO₃⁻), y mantiene el pH cerca de 7,4."
   ],
   "why": [
-   "Es el pKa; el pH solo sería igual si el bicarbonato y el CO₂ estuvieran en proporción 1:1.",
-   "Subestima el logaritmo de la razón 24/1,2, que es cercano a 1,3.",
+   "Es importante dentro de la célula y en la orina.",
    "",
-   "Sobrestima el logaritmo; la razón 20:1 da log = 1,3, no 1,6."
+   "No es un buffer fisiológico de la sangre.",
+   "Una sal de ácido fuerte no amortigua."
   ]
  },
  {
@@ -1803,29 +1805,29 @@
   "sem": 7,
   "tema": "Química y biomoléculas",
   "sub": "Desnaturalización",
-  "tipo": "Mecanismo",
+  "tipo": "Concepto",
   "ex": "parcial",
-  "dif": 3,
-  "q": "Una proteína globular se trata con urea 8 M y pierde su actividad, pero su secuencia de aminoácidos permanece igual. ¿Qué se conserva?",
+  "dif": 2,
+  "q": "Cuando una proteína se desnaturaliza, ¿qué nivel de estructura se conserva?",
   "o": [
-   "La estructura terciaria completa",
-   "Los enlaces peptídicos y la estructura primaria",
-   "La estructura secundaria en hélice α",
-   "Las interacciones hidrofóbicas del núcleo"
+   "La estructura primaria",
+   "La estructura secundaria",
+   "La estructura terciaria",
+   "La estructura cuaternaria"
   ],
-  "a": 1,
+  "a": 0,
   "pepa": [
-   "Desnaturalizar rompe enlaces débiles; el **enlace peptídico** se mantiene."
+   "Desnaturalizar: se pierde la forma, **queda la primaria**."
   ],
   "exp": [
-   "La urea altera las interacciones no covalentes y se pierde la forma tridimensional. Los **enlaces peptídicos** son covalentes y resisten, por lo que la estructura primaria queda intacta.",
-   "**Para profundizar:** La urea desnaturaliza la proteína al romper enlaces no covalentes (puentes de hidrógeno, hidrofóbicos) y destruye estructuras secundaria, terciaria y cuaternaria, pero deja intactos los enlaces peptídicos, es decir, la estructura primaria."
+   "La desnaturalización rompe las interacciones que mantienen la forma, pero **no los enlaces peptídicos**.",
+   "**Para profundizar:** Por eso la secuencia de aminoácidos se conserva, aunque la proteína pierda su función."
   ],
   "why": [
-   "La urea rompe puentes de hidrógeno e interacciones hidrofóbicas, que mantienen el plegamiento.",
    "",
-   "Las hélices α y láminas β dependen de puentes de hidrógeno que la urea rompe.",
-   "La urea las debilita al exponer el núcleo apolar al agua."
+   "Los puentes de hidrógeno que la forman se rompen.",
+   "Es la primera en perderse.",
+   "Las subunidades se separan."
   ]
  },
  {
@@ -1865,29 +1867,29 @@
   "sem": 10,
   "tema": "Organelas",
   "sub": "Lisosomas",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "Un niño de 2 años con rasgos faciales toscos y retraso psicomotor tiene enzimas lisosomales elevadas en plasma y cuerpos de inclusión en fibroblastos. ¿Qué etapa del tráfico de proteínas falla?",
+  "dif": 2,
+  "q": "Las enzimas de los lisosomas, ¿dónde se sintetizan y dónde se modifican antes de llegar a su destino?",
   "o": [
-   "La síntesis en ribosomas libres del citosol",
-   "El marcaje con manosa-6-fosfato en el Golgi",
-   "La importación al núcleo mediada por importinas",
-   "El plegamiento por chaperonas mitocondriales"
+   "Se sintetizan en el RE liso y se modifican en el núcleo",
+   "Se sintetizan en el Golgi y se modifican en la mitocondria",
+   "Se sintetizan y modifican dentro del mismo lisosoma",
+   "Se sintetizan en el RE rugoso y se modifican en el Golgi"
   ],
-  "a": 1,
+  "a": 3,
   "pepa": [
-   "Enfermedad de células I: falta **manosa-6-fosfato** → las hidrolasas salen al plasma."
+   "Ruta: **RE rugoso → Golgi → lisosoma**."
   ],
   "exp": [
-   "Sin el marcaje con manosa-6-fosfato en el Golgi, las hidrolasas ácidas no llegan al lisosoma y se secretan al plasma. Los lisosomas quedan sin enzimas y acumulan material, lo que forma los **cuerpos de inclusión**.",
-   "**Para profundizar:** En el Golgi cis las hidrolasas ácidas son marcadas con manosa-6-fosfato para ir a los lisosomas. Su ausencia (enfermedad de células I, déficit de GlcNAc-fosfotransferasa) las deja secretarse al plasma."
+   "Las enzimas lisosomales se fabrican en el **RE rugoso** y pasan al **Golgi**, donde se modifican y clasifican.",
+   "**Para profundizar:** Del Golgi salen en vesículas hacia el lisosoma, donde digieren material a pH ácido."
   ],
   "why": [
-   "Las enzimas lisosomales se sintetizan en el RE rugoso, no en ribosomas libres.",
-   "",
-   "No participa en el destino lisosomal de las hidrolasas.",
-   "Es un proceso de la matriz mitocondrial, ajeno a las hidrolasas ácidas."
+   "El RE liso hace lípidos y el núcleo no modifica proteínas.",
+   "El Golgi no sintetiza proteínas.",
+   "El lisosoma no tiene ribosomas.",
+   ""
   ]
  },
  {
@@ -1896,29 +1898,29 @@
   "sem": 10,
   "tema": "Organelas",
   "sub": "Peroxisomas",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "Un recién nacido hipotónico con hepatomegalia y facies dismórfica acumula ácidos grasos de cadena muy larga por un defecto de importación de proteínas a una organela. ¿Qué organela está afectada?",
+  "dif": 2,
+  "q": "¿Qué organela contiene catalasa y degrada el peróxido de hidrógeno?",
   "o": [
-   "Peroxisoma",
    "Lisosoma",
    "Aparato de Golgi",
-   "Retículo endoplásmico liso"
+   "Peroxisoma",
+   "Ribosoma"
   ],
-  "a": 0,
+  "a": 2,
   "pepa": [
-   "Peroxisoma: **β-oxidación de AG de cadena muy larga**; Zellweger."
+   "Peroxisoma = **catalasa** y H₂O₂."
   ],
   "exp": [
-   "Los peroxisomas inician la oxidación de los ácidos grasos de cadena muy larga. En el síndrome de **Zellweger** falla la importación de sus proteínas y esos ácidos se acumulan.",
-   "**Para profundizar:** El peroxisoma oxida ácidos grasos de cadena muy larga. Su falla (síndrome de Zellweger, adrenoleucodistrofia) los acumula y causa hipotonía, hepatomegalia y facies dismórfica."
+   "El **peroxisoma** tiene enzimas oxidativas y **catalasa**, que convierte el H₂O₂ en agua y oxígeno.",
+   "**Para profundizar:** También participa en la degradación de ácidos grasos y en la detoxificación."
   ],
   "why": [
+   "Contiene hidrolasas ácidas para la digestión.",
+   "Modifica, clasifica y empaqueta.",
    "",
-   "Degrada material con hidrolasas ácidas y no oxida ácidos grasos de cadena muy larga.",
-   "Modifica y clasifica proteínas, pero no oxida ácidos grasos.",
-   "Sintetiza lípidos y detoxifica, pero no inicia la β-oxidación de cadena muy larga."
+   "Sintetiza proteínas."
   ]
  },
  {
@@ -1927,29 +1929,29 @@
   "sem": 10,
   "tema": "Organelas",
   "sub": "Retículo endoplásmico liso",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Una mujer con epilepsia toma fenobarbital hace años. ¿Qué estructura proliferaría en una biopsia hepática?",
+  "q": "¿Qué organela sintetiza lípidos y participa en la detoxificación de fármacos?",
   "o": [
    "Retículo endoplásmico rugoso",
-   "Aparato de Golgi",
    "Retículo endoplásmico liso",
-   "Lisosomas"
+   "Ribosoma",
+   "Lisosoma"
   ],
-  "a": 2,
+  "a": 1,
   "pepa": [
-   "Fármacos inducen **RE liso** (citocromo P450)."
+   "RE liso = **lípidos + detoxificación + Ca²⁺**."
   ],
   "exp": [
-   "El RE liso del hepatocito contiene el citocromo P450. La exposición crónica a fenobarbital induce su hipertrofia para acelerar la detoxificación.",
-   "**Para profundizar:** El fenobarbital induce las enzimas del citocromo P450, localizadas en el retículo endoplásmico liso, que se hipertrofia en los hepatocitos para detoxificar fármacos."
+   "El **RE liso** sintetiza lípidos y esteroides, detoxifica fármacos y almacena Ca²⁺.",
+   "**Para profundizar:** Está muy desarrollado en el hepatocito y en las células que producen hormonas esteroideas."
   ],
   "why": [
-   "Se asocia a la síntesis de proteínas de secreción, no a la detoxificación de fármacos.",
-   "Modifica y empaqueta proteínas, sin papel en el metabolismo de fármacos.",
+   "Sintetiza proteínas de secreción y de membrana.",
    "",
-   "Degradan material intracelular y no metabolizan fármacos."
+   "Solo sintetiza proteínas.",
+   "Se encarga de la digestión intracelular."
   ]
  },
  {
@@ -1958,29 +1960,29 @@
   "sem": 10,
   "tema": "Organelas",
   "sub": "Péptido señal",
-  "tipo": "Mecanismo",
+  "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "Un ribosoma libre comienza a traducir una proteína de secreción y emerge un péptido señal hidrofóbico. ¿Qué lo reconoce a continuación?",
+  "dif": 2,
+  "q": "Una proteína que la célula va a secretar, ¿en qué estructura se sintetiza?",
   "o": [
-   "Importina α del complejo del poro nuclear",
-   "La clatrina de las vesículas de endocitosis",
-   "Hsp70 de la matriz mitocondrial",
-   "La partícula de reconocimiento de señal (SRP)"
+   "Ribosomas del retículo endoplásmico rugoso",
+   "Ribosomas libres del citosol",
+   "Retículo endoplásmico liso",
+   "Núcleo"
   ],
-  "a": 3,
+  "a": 0,
   "pepa": [
-   "**SRP** → péptido señal → traducción continúa en el **RE rugoso**."
+   "Secreción: **RER → Golgi → vesícula → exocitosis**."
   ],
   "exp": [
-   "La SRP se une al péptido señal y detiene la traducción. Luego lleva el complejo al translocón del RE, donde la proteína entra a la luz mientras se sigue sintetizando.",
-   "**Para profundizar:** El péptido señal hidrofóbico es reconocido por la SRP, que detiene la traducción y lleva el ribosoma al receptor del retículo endoplásmico rugoso, donde la proteína se transloca al lumen."
+   "Las proteínas de secreción se sintetizan en los ribosomas pegados al **RE rugoso** y entran a su interior.",
+   "**Para profundizar:** Luego pasan al Golgi y salen de la célula por exocitosis."
   ],
   "why": [
-   "Reconoce señales de localización nuclear, no péptidos señal del RE.",
-   "Forma vesículas de endocitosis y no reconoce péptidos señal.",
-   "Interviene en la importación a la mitocondria, no en la translocación al RE.",
-   ""
+   "",
+   "Hacen sobre todo proteínas que se quedan en la célula.",
+   "No tiene ribosomas; sintetiza lípidos.",
+   "Allí se transcribe el ARN, no se traducen proteínas."
   ]
  },
  {
@@ -1992,25 +1994,26 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 1,
-  "q": "De un hisopado se aísla un microorganismo sin membrana nuclear, con un cromosoma circular y ribosomas 70S. Se desea un antibiótico que frene su síntesis de proteínas sin afectar los ribosomas del citosol del paciente. ¿Contra qué estructura debe actuar?",
+  "q": "¿Qué ribosomas tienen las bacterias?",
   "o": [
-   "Envoltura nuclear",
-   "Ribosomas 70S",
-   "Ribosomas 80S",
-   "Retículo endoplásmico rugoso"
+   "80S",
+   "90S",
+   "No tienen ribosomas",
+   "70S"
   ],
-  "a": 1,
+  "a": 3,
   "pepa": [
-   "Procariota: sin núcleo ni organelas membranosas, **ribosomas 70S** (30S + 50S)."
+   "Bacteria **70S**, eucariota **80S**."
   ],
   "exp": [
-   "Los antibióticos como aminoglucósidos o macrólidos aprovechan que las bacterias usan ribosomas **70S**, distintos de los **80S** del citosol eucariota. Ojo: la mitocondria también tiene ribosomas parecidos a 70S, lo que explica algunos efectos adversos."
+   "Las células **procariotas** tienen ribosomas **70S** (subunidades 50S y 30S).",
+   "**Para profundizar:** El citosol eucariota tiene ribosomas 80S, por eso hay antibióticos que atacan solo a la bacteria."
   ],
   "why": [
-   "El microorganismo es procariota y no tiene envoltura nuclear.",
-   "",
-   "Son los ribosomas del citosol eucariota: se dañaría al paciente.",
-   "Los procariotas no tienen retículo endoplásmico."
+   "Son los del citosol eucariota.",
+   "No es el ribosoma funcional bacteriano.",
+   "Los necesitan para sintetizar proteínas.",
+   ""
   ]
  },
  {
@@ -2022,25 +2025,26 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un investigador quiere apoyar que las mitocondrias derivan de una bacteria capturada por una célula ancestral. ¿Qué hallazgo apoya mejor esa hipótesis?",
+  "q": "¿Qué característica de la mitocondria apoya la teoría endosimbiótica?",
   "o": [
-   "Producen ATP que luego exportan al citosol",
-   "Cambian de forma y se mueven sobre microtúbulos",
-   "Tienen ADN circular propio y se dividen por fisión",
-   "Importan la mayoría de sus proteínas desde el citosol"
+   "Produce ATP",
+   "Se encuentra en el citoplasma",
+   "Tiene ADN circular propio",
+   "Tiene proteínas en su interior"
   ],
   "a": 2,
   "pepa": [
-   "**Endosimbiosis**: ADN circular, ribosomas 70S, doble membrana y fisión binaria."
+   "Endosimbiosis: **ADN circular propio** y ribosomas 70S."
   ],
   "exp": [
-   "El ADN circular sin histonas, los ribosomas de tipo bacteriano y la división por **fisión** son rasgos heredados del ancestro procariota."
+   "La mitocondria tiene **ADN circular**, ribosomas 70S y doble membrana, como una bacteria.",
+   "**Para profundizar:** Además se divide por fisión, igual que los procariotas. Lo mismo vale para los cloroplastos."
   ],
   "why": [
-   "Describe su función actual, no su origen.",
-   "El transporte por microtúbulos es propio de la célula eucariota.",
+   "No indica por sí solo un origen bacteriano.",
+   "Muchas organelas están allí.",
    "",
-   "Muestra dependencia del núcleo, no un origen bacteriano."
+   "Todas las organelas las tienen."
   ]
  },
  {
@@ -2049,28 +2053,29 @@
   "sem": 1,
   "tema": "Organelas",
   "sub": "Lisosomas y enfermedades",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un lactante presenta retraso del desarrollo y acumulación de gangliósidos en las neuronas. Los estudios muestran ausencia de actividad de una hidrolasa ácida. ¿Qué organela es la afectada?",
+  "q": "Un bebé acumula sustancias sin digerir porque le falta una enzima hidrolítica ácida. ¿Qué organela está afectada?",
   "o": [
-   "Lisosoma",
    "Aparato de Golgi",
+   "Lisosoma",
    "Peroxisoma",
-   "Proteasoma"
+   "Retículo endoplásmico liso"
   ],
-  "a": 0,
+  "a": 1,
   "pepa": [
-   "Hidrolasas ácidas (pH ≈ 5) = **lisosoma**. Déficit → enfermedad por depósito."
+   "Hidrolasas ácidas = **lisosoma**."
   ],
   "exp": [
-   "La enfermedad de Tay-Sachs es un ejemplo: falta la **hexosaminidasa A** y el gangliósido GM2 se acumula en los lisosomas."
+   "El **lisosoma** contiene las hidrolasas ácidas que digieren el material de la célula.",
+   "**Para profundizar:** Si falta una, su sustrato se acumula dentro del lisosoma (enfermedades de depósito)."
   ],
   "why": [
+   "Modifica y empaqueta, no digiere.",
    "",
-   "Modifica y distribuye proteínas; no degrada gangliósidos.",
-   "Oxida ácidos grasos de cadena muy larga y degrada H₂O₂; no usa hidrolasas ácidas.",
-   "Degrada proteínas marcadas con ubiquitina y no es membranoso."
+   "Usa enzimas oxidativas.",
+   "Sintetiza lípidos y detoxifica."
   ]
  },
  {
@@ -2079,28 +2084,29 @@
   "sem": 2,
   "tema": "Química y biomoléculas",
   "sub": "Puentes de hidrógeno",
-  "tipo": "Mecanismo",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 1,
-  "q": "En un día caluroso, el cuerpo pierde calor al evaporar el sudor. ¿Qué propiedad del agua explica que la evaporación retire tanta energía térmica?",
+  "q": "¿Por qué la evaporación del sudor enfría tanto el cuerpo?",
   "o": [
-   "El agua es un solvente apolar de baja cohesión",
-   "Hay que romper los enlaces covalentes entre O e H",
-   "Las moléculas de agua forman enlaces iónicos entre sí",
-   "Hay que romper muchos puentes de hidrógeno para evaporarla"
+   "Porque hay que romper muchos puentes de hidrógeno para evaporar el agua",
+   "Porque se rompen los enlaces covalentes entre O e H",
+   "Porque el agua es una molécula apolar",
+   "Porque el agua forma enlaces iónicos entre sus moléculas"
   ],
-  "a": 3,
+  "a": 0,
   "pepa": [
-   "Alto **calor de vaporización** = muchos puentes de hidrógeno."
+   "Sudor enfría: **alto calor de vaporización** (puentes de H)."
   ],
   "exp": [
-   "Cada molécula puede formar hasta **4 puentes de hidrógeno**. Para pasar a vapor hay que romperlos, y esa energía se toma de la piel."
+   "El agua tiene un **alto calor de vaporización**: se necesita mucha energía para romper sus **puentes de hidrógeno**.",
+   "**Para profundizar:** Esa energía se toma de la piel, y por eso el cuerpo se enfría."
   ],
   "why": [
-   "El agua es polar y muy cohesiva.",
-   "Al evaporarse, la molécula de H₂O queda entera: no se rompen enlaces covalentes.",
-   "Entre moléculas de agua hay puentes de hidrógeno, no enlaces iónicos.",
-   ""
+   "",
+   "Al evaporarse, el agua sigue siendo H₂O.",
+   "El agua es polar.",
+   "Se unen por puentes de hidrógeno."
   ]
  },
  {
@@ -2229,28 +2235,29 @@
   "sem": 3,
   "tema": "Química y biomoléculas",
   "sub": "Molaridad",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Se necesita preparar 500 mL de una solución de glucosa 0,2 M (masa molar 180 g/mol). ¿Cuántos gramos de glucosa se deben pesar?",
+  "q": "¿Qué expresa la molaridad de una solución?",
   "o": [
-   "18 g",
-   "36 g",
-   "9 g",
-   "180 g"
+   "Moles de soluto por kilogramo de solvente",
+   "Gramos de soluto por 100 mL de solución",
+   "Litros de solvente por mol de soluto",
+   "Moles de soluto por litro de solución"
   ],
-  "a": 0,
+  "a": 3,
   "pepa": [
-   "g = **M × V(L) × masa molar**."
+   "M = **moles / litro de solución**."
   ],
   "exp": [
-   "0,2 mol/L × 0,5 L = 0,1 mol. 0,1 mol × 180 g/mol = **18 g**."
+   "**Molaridad (M) = moles de soluto / litros de solución**.",
+   "**Para profundizar:** Para pasar de gramos a moles se divide entre la masa molar."
   ],
   "why": [
-   "",
-   "Es la masa para 1 litro de solución 0,2 M.",
-   "Corresponde a 250 mL de la misma solución.",
-   "Es un mol completo: daría 1 M en 1 litro."
+   "Esa es la molalidad.",
+   "Ese es el porcentaje peso/volumen.",
+   "Está invertida y usa el solvente.",
+   ""
   ]
  },
  {
@@ -2259,28 +2266,29 @@
   "sem": 3,
   "tema": "Química y biomoléculas",
   "sub": "Osmolaridad",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "¿Cuál es la osmolaridad aproximada de una solución de NaCl 0,15 M, considerando disociación completa?",
+  "dif": 2,
+  "q": "¿Cuál de estas soluciones es isotónica respecto al plasma?",
   "o": [
-   "150 mOsm/L",
-   "75 mOsm/L",
-   "450 mOsm/L",
-   "300 mOsm/L"
+   "Agua destilada",
+   "NaCl 0,2 %",
+   "NaCl 0,9 %",
+   "NaCl 3 %"
   ],
-  "a": 3,
+  "a": 2,
   "pepa": [
-   "Osmolaridad = **M × número de partículas**."
+   "Isotónica = **NaCl 0,9 %**."
   ],
   "exp": [
-   "NaCl → Na⁺ + Cl⁻: 0,15 × 2 = 0,3 Osm/L = **300 mOsm/L**, cercana a la del plasma (≈ 290)."
+   "El **suero fisiológico (NaCl 0,9 %)** tiene una osmolaridad parecida a la del plasma, cerca de 300 mOsm/L.",
+   "**Para profundizar:** En una solución isotónica el glóbulo rojo mantiene su volumen."
   ],
   "why": [
-   "Cuenta el NaCl como una sola partícula; se disocia en dos.",
-   "Divide entre dos en lugar de multiplicar.",
-   "Supone tres partículas, como ocurriría con CaCl₂.",
-   ""
+   "Es hipotónica: el glóbulo rojo se lisa.",
+   "Es hipotónica.",
+   "",
+   "Es hipertónica: el glóbulo rojo se arruga."
   ]
  },
  {
@@ -2349,28 +2357,29 @@
   "sem": 4,
   "tema": "Química y biomoléculas",
   "sub": "pH y concentración de H+",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "El pH arterial de un paciente pasa de 7,4 a 7,1. ¿Cómo cambió aproximadamente la concentración de H⁺?",
+  "q": "Si el pH de la sangre baja de 7,4 a 7,1, ¿qué ocurrió con la concentración de H⁺?",
   "o": [
-   "Se duplicó",
-   "Aumentó 0,3 veces",
-   "Aumentó diez veces",
-   "Se redujo a la mitad"
+   "Disminuyó",
+   "Aumentó",
+   "No cambió",
+   "Llegó a cero"
   ],
-  "a": 0,
+  "a": 1,
   "pepa": [
-   "Cada **0,3** unidades de pH ≈ factor **2** en [H⁺]."
+   "**Baja el pH = suben los H⁺**."
   ],
   "exp": [
-   "pH = −log[H⁺]. Una caída de 0,3 equivale a multiplicar [H⁺] por 10^0,3 ≈ **2**."
+   "El pH es **inverso** a la concentración de H⁺: si el pH baja, hay **más H⁺**.",
+   "**Para profundizar:** La escala es logarítmica, así que un cambio pequeño de pH es un cambio grande de H⁺."
   ],
   "why": [
+   "Eso subiría el pH.",
    "",
-   "El pH es logarítmico: no se restan proporciones lineales.",
-   "Diez veces corresponde a una caída de 1 unidad de pH.",
-   "Un pH menor significa más H⁺, no menos."
+   "Si cambia el pH, cambia la concentración de H⁺.",
+   "En una solución acuosa siempre hay H⁺."
   ]
  },
  {
@@ -2379,28 +2388,29 @@
   "sem": 4,
   "tema": "Química y biomoléculas",
   "sub": "Ácidos débiles y pKa",
-  "tipo": "Mecanismo",
+  "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "Un fármaco es un ácido débil con pKa 4,4. En el jugo gástrico (pH 2,4), ¿cuál es la relación aproximada entre la forma ionizada (A⁻) y la no ionizada (HA)?",
+  "dif": 2,
+  "q": "Cuando el pH de la solución es igual al pKa de un ácido débil, ¿qué se cumple?",
   "o": [
-   "100 : 1",
-   "1 : 2",
-   "1 : 100",
-   "1 : 1"
+   "Hay igual cantidad de la forma ionizada y no ionizada",
+   "Todo el ácido está ionizado",
+   "Todo el ácido está sin ionizar",
+   "El sistema deja de amortiguar"
   ],
-  "a": 2,
+  "a": 0,
   "pepa": [
-   "pH − pKa = log([A⁻]/[HA]). Medio ácido → ácido débil **no ionizado**, se absorbe."
+   "**pH = pKa → HA = A⁻** (50 % y 50 %)."
   ],
   "exp": [
-   "Henderson-Hasselbalch: 2,4 − 4,4 = −2, por lo que [A⁻]/[HA] = 10⁻² = **1:100**."
+   "Con **pH = pKa**, la mitad del ácido está como HA y la otra mitad como A⁻.",
+   "**Para profundizar:** Si el pH es menor que el pKa predomina HA; si es mayor, predomina A⁻."
   ],
   "why": [
-   "Sería a pH 6,4, dos unidades por encima del pKa.",
-   "La relación es logarítmica, no la razón entre pH y pKa.",
    "",
-   "Solo ocurre cuando pH = pKa."
+   "Eso ocurre con un pH muy por encima del pKa.",
+   "Eso ocurre con un pH muy por debajo del pKa.",
+   "Es donde mejor amortigua."
   ]
  },
  {
@@ -2439,28 +2449,29 @@
   "sem": 4,
   "tema": "Química y biomoléculas",
   "sub": "Trastornos ácido-base",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un joven con una crisis de ansiedad hiperventila durante varios minutos y siente hormigueo en las manos. ¿Qué cambio se espera en sangre?",
+  "q": "Una persona hiperventila por ansiedad. ¿Qué cambio se espera en su sangre?",
   "o": [
-   "Sube el HCO₃⁻ y sube el pH",
    "Sube el CO₂ y baja el pH",
-   "Baja el CO₂ y sube el pH",
-   "Baja el HCO₃⁻ y baja el pH"
+   "Baja el HCO₃⁻ y baja el pH",
+   "Sube el HCO₃⁻ y sube el pH",
+   "Baja el CO₂ y sube el pH"
   ],
-  "a": 2,
+  "a": 3,
   "pepa": [
-   "Hiperventilar → ↓CO₂ → **alcalosis respiratoria**."
+   "Hiperventilar: **↓CO₂ → ↑pH**."
   ],
   "exp": [
-   "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Al eliminar CO₂ el equilibrio se desplaza a la izquierda y **bajan los H⁺**."
+   "Al respirar rápido se **elimina más CO₂**, hay menos ácido carbónico y el **pH sube**.",
+   "**Para profundizar:** Es una alcalosis respiratoria."
   ],
   "why": [
-   "Describe una alcalosis metabólica, como tras vómitos.",
-   "Es la acidosis respiratoria de la hipoventilación.",
-   "",
-   "Describe una acidosis metabólica."
+   "Eso pasa al hipoventilar.",
+   "Es un patrón de acidosis metabólica.",
+   "Es un patrón de alcalosis metabólica.",
+   ""
   ]
  },
  {
@@ -2501,26 +2512,27 @@
   "sub": "Energía libre y equilibrio",
   "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "Una reacción tiene ΔG°′ positivo, pero en la célula ocurre espontáneamente hacia los productos. ¿Cuál es la mejor explicación?",
+  "dif": 2,
+  "q": "Una reacción con ΔG positivo es:",
   "o": [
-   "La célula eleva la energía de activación",
-   "La enzima aumenta la constante de equilibrio",
-   "La enzima convierte el ΔG positivo en negativo",
-   "Los productos se consumen y su concentración se mantiene baja"
+   "Exergónica y espontánea",
+   "Exergónica y no espontánea",
+   "Endergónica y no espontánea",
+   "Endergónica y espontánea"
   ],
-  "a": 3,
+  "a": 2,
   "pepa": [
-   "**ΔG real** depende de las concentraciones: ΔG = ΔG°′ + RT ln Q."
+   "**ΔG+ = endergónica**, ΔG− = exergónica."
   ],
   "exp": [
-   "Si los productos se retiran continuamente, Q es muy pequeño y **ΔG** se vuelve negativo, aunque ΔG°′ sea positivo."
+   "Si **ΔG > 0** la reacción necesita energía: es **endergónica** y no ocurre sola.",
+   "**Para profundizar:** En la célula suele acoplarse a la hidrólisis de ATP."
   ],
   "why": [
-   "Una energía de activación mayor haría la reacción más lenta.",
-   "La enzima acelera, pero no cambia la Keq.",
-   "Las enzimas no modifican el ΔG.",
-   ""
+   "Corresponde a un ΔG negativo.",
+   "Exergónica implica ΔG negativo.",
+   "",
+   "Una reacción endergónica no es espontánea."
   ]
  },
  {
@@ -2739,28 +2751,29 @@
   "sem": 6,
   "tema": "Química y biomoléculas",
   "sub": "Disacáridos",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un adulto presenta distensión y diarrea después de tomar leche. ¿Qué enlace no está hidrolizando adecuadamente?",
+  "q": "Una persona con intolerancia a la lactosa, ¿qué enlace no puede hidrolizar bien?",
   "o": [
    "α(1→4) entre dos glucosas",
    "β(1→4) entre galactosa y glucosa",
-   "α(1→6) entre dos glucosas",
-   "α(1→2) entre glucosa y fructosa"
+   "α(1→2) entre glucosa y fructosa",
+   "α(1→6) entre dos glucosas"
   ],
   "a": 1,
   "pepa": [
-   "Lactosa = galactosa **β(1→4)** glucosa → lactasa."
+   "Lactosa: **gal + glu, β(1→4)**."
   ],
   "exp": [
-   "En la intolerancia a la lactosa falta **lactasa**; el disacárido llega al colon, atrae agua y es fermentado por las bacterias."
+   "La **lactosa** es galactosa + glucosa unidas por un enlace **β(1→4)**, que rompe la lactasa.",
+   "**Para profundizar:** Si falta lactasa, la lactosa queda en el intestino y produce distensión y diarrea."
   ],
   "why": [
-   "Es el enlace de la maltosa.",
+   "Es el enlace de la maltosa y el almidón.",
    "",
-   "Es el enlace de ramificación del almidón y glucógeno.",
-   "Es el enlace de la sacarosa."
+   "Es el de la sacarosa.",
+   "Es el de las ramificaciones."
   ]
  },
  {
@@ -3041,26 +3054,27 @@
   "sub": "Hexoquinasa y glucoquinasa",
   "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "La hexoquinasa muscular tiene una Km para glucosa mucho menor que la glucoquinasa hepática. ¿Qué significa esto?",
+  "dif": 2,
+  "q": "¿Qué enzima fosforila la glucosa en el primer paso de la glucólisis en el músculo?",
   "o": [
-   "La glucoquinasa trabaja saturada en ayunas",
-   "La hexoquinasa tiene menor afinidad por la glucosa",
-   "La hexoquinasa tiene mayor velocidad máxima",
-   "La hexoquinasa tiene mayor afinidad por la glucosa"
+   "Hexoquinasa",
+   "Piruvato quinasa",
+   "Lactato deshidrogenasa",
+   "Citrato sintasa"
   ],
-  "a": 3,
+  "a": 0,
   "pepa": [
-   "**Km baja = alta afinidad**."
+   "Primer paso: **glucosa → glucosa-6-P** (hexoquinasa, gasta ATP)."
   ],
   "exp": [
-   "El músculo capta glucosa aun con concentraciones bajas; el hígado la capta principalmente cuando abunda."
+   "La **hexoquinasa** usa un ATP para convertir la glucosa en glucosa-6-fosfato.",
+   "**Para profundizar:** En el hígado esta función la cumple sobre todo la glucoquinasa."
   ],
   "why": [
-   "Con Km alta, actúa sobre todo tras las comidas.",
-   "Una Km baja indica alta afinidad.",
-   "La Km no informa sobre la Vmax.",
-   ""
+   "",
+   "Actúa en el último paso de la glucólisis.",
+   "Convierte piruvato en lactato.",
+   "Es del ciclo de Krebs."
   ]
  },
  {
@@ -3069,28 +3083,29 @@
   "sem": 13,
   "tema": "Metabolismo energético",
   "sub": "Ciclo de Krebs",
-  "tipo": "Caso clínico",
+  "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "Un paciente tiene muy baja la actividad de la α-cetoglutarato deshidrogenasa. ¿Qué metabolito del ciclo de Krebs se acumulará y qué producto disminuirá en ese paso?",
+  "dif": 2,
+  "q": "En el ciclo de Krebs, ¿qué se forma al unirse el acetil-CoA con el oxalacetato?",
   "o": [
-   "Citrato; disminuye GTP",
-   "α-cetoglutarato; disminuye NADH",
-   "α-cetoglutarato; disminuye FADH₂",
-   "Succinil-CoA; disminuye NADH"
+   "Piruvato",
+   "Lactato",
+   "Glucosa-6-fosfato",
+   "Citrato"
   ],
-  "a": 1,
+  "a": 3,
   "pepa": [
-   "α-cetoglutarato → succinil-CoA + **NADH + CO₂**."
+   "Acetil-CoA + oxalacetato = **citrato**."
   ],
   "exp": [
-   "Al bloquearse el paso se acumula el sustrato y cae la producción de **NADH** y succinil-CoA."
+   "El primer paso une **acetil-CoA (2C) + oxalacetato (4C)** y forma **citrato (6C)**.",
+   "**Para profundizar:** Al final de la vuelta se regenera el oxalacetato."
   ],
   "why": [
-   "El GTP se produce después, por la succinil-CoA sintetasa.",
-   "",
-   "El FADH₂ lo genera la succinato deshidrogenasa.",
-   "El succinil-CoA es el producto de la enzima, por lo que disminuye."
+   "Es anterior al acetil-CoA.",
+   "Se forma en la fermentación.",
+   "Es de la glucólisis.",
+   ""
   ]
  },
  {
@@ -3102,25 +3117,26 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "La α-cetoglutarato deshidrogenasa y la piruvato deshidrogenasa comparten coenzimas derivadas de vitaminas. ¿El déficit de qué vitamina afecta a ambas?",
+  "q": "¿Qué coenzimas reducidas produce el ciclo de Krebs para la cadena transportadora de electrones?",
   "o": [
-   "Vitamina K",
-   "Tiamina (B1)",
-   "Cobalamina (B12)",
-   "Ácido ascórbico (C)"
+   "NADPH y coenzima Q",
+   "NAD⁺ y FAD",
+   "NADH y FADH₂",
+   "Solo ATP"
   ],
-  "a": 1,
+  "a": 2,
   "pepa": [
-   "Complejos deshidrogenasa: **TPP (B1)**, lipoato, CoA (B5), FAD (B2), NAD⁺ (B3)."
+   "Krebs por vuelta: **3 NADH, 1 FADH₂, 1 ATP, 2 CO₂**."
   ],
   "exp": [
-   "La **tiamina pirofosfato** es necesaria para la descarboxilación oxidativa en ambos complejos."
+   "En cada vuelta se forman **3 NADH y 1 FADH₂**, además de 1 ATP (o GTP) y 2 CO₂.",
+   "**Para profundizar:** El NADH y el FADH₂ entregan sus electrones a la cadena, donde se produce la mayor parte del ATP."
   ],
   "why": [
-   "Se requiere para carboxilar factores de coagulación.",
+   "El NADPH viene de otras vías y la Q es parte de la cadena.",
+   "Son las formas oxidadas.",
    "",
-   "Actúa en la metionina sintasa y la metilmalonil-CoA mutasa.",
-   "Participa en la hidroxilación del colágeno."
+   "El ciclo produce muy poco ATP directo."
   ]
  },
  {
@@ -3129,28 +3145,29 @@
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
   "sub": "Cohesinas y separasa",
-  "tipo": "Mecanismo",
+  "tipo": "Concepto",
   "ex": "final",
-  "dif": 3,
-  "q": "Una célula en mitosis tiene una mutación que impide activar la separasa. ¿En qué se observará el bloqueo?",
+  "dif": 2,
+  "q": "¿En qué fase de la mitosis se separan las cromátidas hermanas?",
   "o": [
-   "Las cromátidas hermanas no se separan en anafase",
-   "La envoltura nuclear no se desorganiza en profase",
-   "No se forma el anillo contráctil de actina",
-   "El ADN no se replica durante la fase S"
+   "Profase",
+   "Anafase",
+   "Metafase",
+   "Telofase"
   ],
-  "a": 0,
+  "a": 1,
   "pepa": [
-   "APC/C degrada **securina** → separasa activa → corta **cohesina** → anafase."
+   "**Anafase = separación** de cromátidas."
   ],
   "exp": [
-   "La cohesina mantiene unidas las cromátidas hermanas. Sin **separasa** activa no se corta y la célula no completa la anafase."
+   "En la **anafase** se separan las cromátidas hermanas y van hacia polos opuestos.",
+   "**Para profundizar:** Antes, en la metafase, están alineadas en el centro de la célula."
   ],
   "why": [
+   "Se condensan los cromosomas.",
    "",
-   "Depende de la fosforilación de las láminas por MPF.",
-   "Corresponde a la citocinesis y depende de otra señalización.",
-   "La replicación ocurre antes y no depende de la separasa."
+   "Se alinean, todavía unidas.",
+   "Se reorganizan las envolturas nucleares."
   ]
  }
 ]

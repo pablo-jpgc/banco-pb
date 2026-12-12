@@ -2388,5 +2388,407 @@
    "img/fic-pb-00-95-1285.jpg",
    "img/fic-pb-00-97-1301.jpg"
   ]
- }
+ },
+{
+ "ficha": true,
+ "id": "pb1-s1f01",
+ "sis": "pb1",
+ "sem": 1,
+ "tema": "Organelas",
+ "titulo": "Procariota y eucariota",
+ "alt": [],
+ "que": "La **célula** es la unidad estructural y funcional de los seres vivos. La **procariota** no tiene núcleo ni organelas con membrana; la **eucariota** sí.",
+ "func": "**Procariota:** ADN circular en el nucleoide, ribosomas **70S**, pared de peptidoglucano.\n**Eucariota:** ADN lineal con histonas dentro del núcleo, ribosomas **80S**, organelas membranosas.",
+ "clin": "**Gram positiva:** pared gruesa de peptidoglucano, se tiñe morado.\n**Gram negativa:** pared delgada y **membrana externa con LPS** (tóxico, frena la entrada de fármacos), se tiñe rosado.\nHay antibióticos que atacan el ribosoma 70S sin tocar el 80S.",
+ "rec": "Pro = 70S y circular. Eu = 80S y lineal.",
+ "hy": [
+  "Ribosomas: procariota **70S**, eucariota **80S**.",
+  "Gram− tiene **membrana externa con LPS**; Gram+ tiene **peptidoglucano grueso**.",
+  "Animal: lisosomas y centriolos. Vegetal: cloroplastos, pared de **celulosa**, vacuola central y plasmodesmos."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s1f02",
+ "sis": "pb1",
+ "sem": 1,
+ "tema": "Organelas",
+ "titulo": "Organelas y lisosomas",
+ "alt": [
+  "Lisosomas y enfermedades"
+ ],
+ "que": "Compartimentos de la célula eucariota, cada uno con una tarea.",
+ "func": "**Núcleo:** guarda el ADN. **Nucléolo:** fabrica ARNr.\n**RER:** proteínas de secreción y de membrana. **REL:** lípidos, detoxificación y calcio.\n**Golgi:** modifica, clasifica y envía.\n**Mitocondria:** ATP. **Peroxisoma:** ácidos grasos de cadena muy larga y H₂O₂.\n**Lisosoma:** digestión con enzimas que trabajan a **pH ácido**.",
+ "clin": "Si falta una enzima lisosomal, su sustrato se **acumula** (enfermedades por depósito). Ej.: Tay-Sachs acumula **gangliósidos** en las neuronas.",
+ "rec": "Lisosoma sin enzima = basura acumulada.",
+ "hy": [
+  "Acúmulo de gangliósidos → falla el **lisosoma**.",
+  "El interior del lisosoma es **ácido**.",
+  "**REL** detoxifica y guarda Ca²⁺; **RER** tiene ribosomas."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s1f03",
+ "sis": "pb1",
+ "sem": 1,
+ "tema": "Organelas",
+ "titulo": "Teoría endosimbiótica",
+ "alt": [],
+ "que": "Las **mitocondrias** y los **cloroplastos** descienden de bacterias que otra célula englobó y conservó.",
+ "func": "La célula anfitriona daba protección y alimento; la bacteria daba energía (respiración) o azúcares (fotosíntesis).",
+ "clin": "Por su origen bacteriano, algunos antibióticos pueden dañar los ribosomas mitocondriales. Las enfermedades del ADN mitocondrial se heredan por vía **materna**.",
+ "rec": "Mitocondria = ex bacteria: ADN, 70S, fisión y doble membrana.",
+ "hy": [
+  "Pruebas: **ADN circular propio**, ribosomas **70S**, división por **fisión binaria** y **doble membrana**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s2f01",
+ "sis": "pb1",
+ "sem": 2,
+ "tema": "Química y biomoléculas",
+ "titulo": "Átomo y enlaces",
+ "alt": [
+  "Tipos de enlace",
+  "Electronegatividad y polaridad"
+ ],
+ "que": "El átomo tiene protones y neutrones en el núcleo y electrones alrededor. **Z** = protones; **A** = protones + neutrones; los **isótopos** cambian en neutrones.",
+ "func": "Los átomos buscan completar 8 electrones de valencia (**octeto**).\n**Iónico:** se **transfieren** electrones (metal + no metal).\n**Covalente:** se **comparten** (no metales), apolar o polar.\nDiferencia de electronegatividad: <0,4 apolar · 0,4–1,8 polar · >1,8 iónico.",
+ "clin": "Los iones del plasma (Na⁺, K⁺, Cl⁻) viajan disueltos porque el agua los rodea (interacción **ion-dipolo**).",
+ "rec": "Transfiere = iónico; comparte = covalente.",
+ "hy": [
+  "El **O–H** es muy polar: el O es mucho más electronegativo que el H.",
+  "Sal en agua: el agua rodea Na⁺ y Cl⁻ por **ion-dipolo**.",
+  "Fuerza: covalente e iónico > ion-dipolo > puente de H > dipolo-dipolo > London."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s2f02",
+ "sis": "pb1",
+ "sem": 2,
+ "tema": "Química y biomoléculas",
+ "titulo": "El agua y sus interacciones",
+ "alt": [
+  "Puentes de hidrógeno",
+  "Propiedades del agua",
+  "Interacciones hidrofóbicas"
+ ],
+ "que": "El agua es una molécula **polar** y angular: cada una puede formar hasta **4 puentes de hidrógeno**.",
+ "func": "**Puente de H:** un H unido a O, N o F atraído por otro O, N o F.\nDa **cohesión**, **tensión superficial**, **calor específico** y **calor de vaporización** elevados.\nLo polar se disuelve; lo apolar se agrupa (**efecto hidrofóbico**).",
+ "clin": "El sudor enfría porque evaporarlo exige romper puentes de H. El calor específico alto amortigua los cambios de temperatura corporal.",
+ "rec": "Lo apolar no se atrae mucho: el agua lo empuja a juntarse.",
+ "hy": [
+  "Sudor que enfría → **romper puentes de hidrógeno**.",
+  "Temperatura estable → **calor específico elevado**.",
+  "La bicapa se forma por el **efecto hidrofóbico**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s3f01",
+ "sis": "pb1",
+ "sem": 3,
+ "tema": "Química y biomoléculas",
+ "titulo": "Mol, molaridad y disoluciones",
+ "alt": [
+  "Molaridad"
+ ],
+ "que": "Un **mol** son **6,02×10²³** partículas; la **masa molar** son los gramos que pesa un mol.",
+ "func": "**M = moles de soluto / litros de disolución.**\ngramos = M × litros × masa molar.\nEj.: 500 mL de glucosa 0,2 M → 0,1 mol × 180 = **18 g**.\nDiluir: **C₁V₁ = C₂V₂**. Lo semejante disuelve a lo semejante.",
+ "clin": "Así se calculan las soluciones que se ponen por vía endovenosa.",
+ "rec": "Primero pasa mL a litros.",
+ "hy": [
+  "gramos = **M × V(L) × PM**.",
+  "Al diluir no cambian los moles: **C₁V₁ = C₂V₂**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s3f02",
+ "sis": "pb1",
+ "sem": 3,
+ "tema": "Química y biomoléculas",
+ "titulo": "Osmolaridad y tonicidad",
+ "alt": [
+  "Osmolaridad",
+  "Ósmosis y tonicidad"
+ ],
+ "que": "**Ósmosis:** el agua cruza una membrana semipermeable hacia donde hay **más solutos**.",
+ "func": "**Osmolaridad = M × número de partículas** en que se separa. NaCl 0,15 M → 2 × 0,15 = **300 mOsm/L** (igual que el plasma). La glucosa no se disocia.",
+ "clin": "Glóbulo rojo en medio **hipotónico:** se hincha y estalla (**hemólisis**). En **hipertónico:** se arruga (**crenación**). Isotónico: no cambia (NaCl 0,9 %).",
+ "rec": "El agua sigue a los solutos.",
+ "hy": [
+  "Plasma ≈ **300 mOsm/L**.",
+  "Agua destilada por vena → **hemólisis**.",
+  "NaCl se parte en **2**, CaCl₂ en **3**, glucosa en **1**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s3f03",
+ "sis": "pb1",
+ "sem": 3,
+ "tema": "Química y biomoléculas",
+ "titulo": "Reacciones químicas y redox",
+ "alt": [
+  "Óxido-reducción"
+ ],
+ "que": "Una reacción rompe y forma enlaces; los átomos se conservan (por eso se balancea).",
+ "func": "Tipos: combinación, descomposición, desplazamiento simple o doble y **redox**.\n**Oxidación:** pierde e⁻ o H, o gana O. **Reducción:** lo contrario.\nEl **agente oxidante** se reduce; el **reductor** se oxida.\nExergónica libera energía; endergónica la necesita.",
+ "clin": "Sin oxígeno, el músculo pasa **piruvato + NADH → lactato + NAD⁺** y así la glucólisis puede seguir.",
+ "rec": "OPE: Oxidación Pierde Electrones.",
+ "hy": [
+  "En piruvato → lactato, el **piruvato se reduce**: es el agente **oxidante**; el NADH es el reductor."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s4f01",
+ "sis": "pb1",
+ "sem": 4,
+ "tema": "Química y biomoléculas",
+ "titulo": "Cinética y equilibrio",
+ "alt": [
+  "Energía de activación",
+  "Equilibrio químico",
+  "Energía libre y equilibrio"
+ ],
+ "que": "La **cinética** dice qué tan rápido va una reacción; el **equilibrio**, hasta dónde llega.",
+ "func": "Aceleran: más concentración, temperatura, superficie y **catalizadores** (bajan la **energía de activación** sin consumirse ni cambiar ΔG).\n**Keq = productos / reactantes** (elevados a sus coeficientes); >1 favorece productos.\n**Le Chatelier:** el sistema se opone al cambio.",
+ "clin": "En el tejido entra CO₂ y la reacción CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ va a la derecha; en el pulmón se elimina CO₂ y va a la izquierda.",
+ "rec": "Catalizador: cambia la velocidad, no el equilibrio.",
+ "hy": [
+  "La catalasa acelera porque **baja la energía de activación**.",
+  "Una reacción con **ΔG°′ positivo** puede avanzar en la célula si los **productos se consumen** (ΔG real negativo)."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s4f02",
+ "sis": "pb1",
+ "sem": 4,
+ "tema": "Química y biomoléculas",
+ "titulo": "pH, ácidos y pKa",
+ "alt": [
+  "pH y concentración de H+",
+  "Ácidos débiles y pKa"
+ ],
+ "que": "**Ácido** dona H⁺; **base** lo acepta. **pH = −log[H⁺]**. Ácido fuerte: se ioniza todo; débil: en parte.",
+ "func": "**Henderson-Hasselbalch:** pH = pKa + log([A⁻]/[HA]).\npH = pKa → mitad y mitad. pH < pKa → predomina **HA** (protonado). pH > pKa → predomina **A⁻**.\nCuanto menor el pKa, más fuerte el ácido.",
+ "clin": "Un fármaco sin carga cruza mejor las membranas: un ácido débil se absorbe mejor en el **estómago**.",
+ "rec": "Cada unidad de pH = 10 veces; 0,3 unidades ≈ el doble.",
+ "hy": [
+  "De pH 7,4 a 7,1 la [H⁺] se **duplica**.",
+  "pKa 4,4 a pH 2,4 → A⁻ : HA = **1 : 100**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s4f03",
+ "sis": "pb1",
+ "sem": 4,
+ "tema": "Química y biomoléculas",
+ "titulo": "Amortiguadores y trastornos ácido-base",
+ "alt": [
+  "Capacidad amortiguadora",
+  "Buffer bicarbonato",
+  "Trastornos ácido-base"
+ ],
+ "que": "Un **amortiguador** es un ácido débil con su base conjugada: resiste cambios de pH.",
+ "func": "Funciona en **pKa ± 1** y es máximo cuando **pH = pKa**.\nSangre: bicarbonato, pH = 6,1 + log([HCO₃⁻]/0,03×PCO₂). Con 24 y 1,2 mmol/L (20:1) → **7,4**.\nPulmón regula CO₂; riñón regula HCO₃⁻.",
+ "clin": "**Acidosis respiratoria:** sube CO₂ (hipoventila). **Alcalosis respiratoria:** baja CO₂ (hiperventila).\n**Acidosis metabólica:** baja HCO₃⁻. **Alcalosis metabólica:** sube HCO₃⁻ (vómitos).",
+ "rec": "CO₂ = ácido (pulmón); HCO₃⁻ = base (riñón).",
+ "hy": [
+  "Hiperventilar → baja CO₂ → **sube el pH**.",
+  "Máxima capacidad amortiguadora: **pH ≈ pKa**.",
+  "Relación normal HCO₃⁻ : CO₂ disuelto = **20 : 1**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s5f01",
+ "sis": "pb1",
+ "sem": 5,
+ "tema": "Química y biomoléculas",
+ "titulo": "Grupos funcionales",
+ "alt": [],
+ "que": "El grupo funcional es la parte de la molécula que decide cómo reacciona.",
+ "func": "**Alcohol** −OH · **Aldehído** −CHO · **Cetona** C=O interno · **Ácido** −COOH · **Éster** −COO−R · **Éter** −O− · **Amina** −NH₂ · **Amida** −CO−N− · **Tiol** −SH.\nAlcohol 1° → aldehído → ácido; 2° → cetona; 3° no se oxida.",
+ "clin": "A pH fisiológico el **carboxilo** está como **−COO⁻** (negativo) y la **amina** como **−NH₃⁺** (positivo).",
+ "rec": "Ácido suelta H⁺ (−), amina lo coge (+).",
+ "hy": [
+  "Carga negativa a pH 7,4: **carboxilo** (y fosfato).",
+  "Enlaces biológicos: **éster** (lípidos), **amida** (péptidos), **glucosídico** (azúcares)."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s5f02",
+ "sis": "pb1",
+ "sem": 5,
+ "tema": "Química y biomoléculas",
+ "titulo": "Isómeros",
+ "alt": [],
+ "que": "Misma fórmula molecular, distinta disposición de los átomos.",
+ "func": "**Estructurales:** cambian las uniones (cadena, posición o función).\n**Estereoisómeros:** mismas uniones, distinta forma en el espacio: **cis/trans** y **enantiómeros** (imágenes en espejo).\n**Epímeros:** difieren en un solo carbono quiral.",
+ "clin": "El cuerpo usa **D-azúcares** y **L-aminoácidos**; las enzimas distinguen un isómero del otro.",
+ "rec": "Epímero = cambia un solo −OH.",
+ "hy": [
+  "Glucosa y galactosa: **epímeros en C4**.",
+  "Glucosa y manosa: epímeros en C2. Glucosa y fructosa: isómeros de **función**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s5f03",
+ "sis": "pb1",
+ "sem": 5,
+ "tema": "Química y biomoléculas",
+ "titulo": "Condensación, hidrólisis y anfipatía",
+ "alt": [
+  "Condensación e hidrólisis",
+  "Anfipatía"
+ ],
+ "que": "Dos ideas que se repiten en todas las biomoléculas: cómo se unen y separan, y cómo se ordenan en agua.",
+ "func": "**Condensación:** une dos monómeros y **libera** agua. **Hidrólisis:** rompe el enlace **gastando** agua.\n**Anfipática:** tiene una parte polar y otra apolar; en agua forma **micelas** o **bicapas**.",
+ "clin": "Digerir es hidrolizar. Las **sales biliares** son anfipáticas y emulsionan las grasas.",
+ "rec": "Hidro-lisis = romper con agua.",
+ "hy": [
+  "Sacarosa → glucosa + fructosa es **hidrólisis**.",
+  "La **fosfatidilcolina** es anfipática y forma membranas."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s6f01",
+ "sis": "pb1",
+ "sem": 6,
+ "tema": "Química y biomoléculas",
+ "titulo": "Carbohidratos",
+ "alt": [
+  "Monosacáridos",
+  "Disacáridos",
+  "Polisacáridos estructurales",
+  "Glucógeno y almidón"
+ ],
+ "que": "Azúcares de C, H y O unidos por **enlaces glucosídicos**.",
+ "func": "**Monosacáridos:** aldosas (glucosa, galactosa) o cetosas (fructosa); no se hidrolizan.\n**Disacáridos:** maltosa (glu+glu, α1→4), lactosa (gal+glu, **β1→4**), sacarosa (glu+fru, α1→β2, **no reductor**).\n**Polisacáridos:** almidón (reserva vegetal: amilosa + amilopectina), glucógeno (reserva animal), celulosa (pared, **β1→4**).",
+ "clin": "Sin **lactasa** no se digiere la lactosa. No tenemos enzima para la celulosa: es la **fibra**.",
+ "rec": "α se digiere y guarda energía; β da estructura.",
+ "hy": [
+  "Glucosa = **aldohexosa**.",
+  "Celulosa: glucosas con enlace **β1→4**.",
+  "El glucógeno tiene **más ramificaciones α1→6** que el almidón."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s6f02",
+ "sis": "pb1",
+ "sem": 6,
+ "tema": "Química y biomoléculas",
+ "titulo": "Lípidos",
+ "alt": [
+  "Ácidos grasos",
+  "Triglicéridos y fosfolípidos",
+  "Colesterol"
+ ],
+ "que": "Moléculas poco solubles en agua. **Saponificables** (tienen ácidos grasos) e **insaponificables** (esteroides).",
+ "func": "**Ácido graso saturado:** sin dobles enlaces, sólido. **Insaturado cis:** la cadena se dobla, líquido.\n**Triglicérido:** glicerol + 3 ácidos grasos; reserva de energía.\n**Fosfolípido:** glicerol + 2 ácidos grasos + fosfato; membrana.\n**Colesterol:** 4 anillos; precursor de hormonas, vitamina D y sales biliares.",
+ "clin": "La **saponificación** (base fuerte) da glicerol y jabón. La hidrogenación vuelve sólidos los aceites.",
+ "rec": "Más dobles cis y cadena más corta = funde antes.",
+ "hy": [
+  "Menor punto de fusión: **más insaturaciones cis**.",
+  "A 37 °C el colesterol **restringe el movimiento** y **reduce la permeabilidad** de la membrana.",
+  "Triglicérido = **reserva**; fosfolípido = **membrana**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s7f01",
+ "sis": "pb1",
+ "sem": 7,
+ "tema": "Química y biomoléculas",
+ "titulo": "Aminoácidos y estructura de proteínas",
+ "alt": [
+  "Cadenas laterales de aminoácidos",
+  "Estructura secundaria",
+  "Interacciones de la estructura terciaria",
+  "Desnaturalización"
+ ],
+ "que": "Cada aminoácido tiene un carbono α con −NH₂, −COOH, H y una cadena lateral **R**. Se unen por **enlace peptídico** (tipo amida), del extremo N al C.",
+ "func": "R **apolar** (Leu, Val) va al interior; **polar** (Ser, Thr) afuera; **ácido** (Asp, Glu) y **básico** (Lys, Arg, His).\n**1ª:** secuencia. **2ª:** hélice α y lámina β (puentes de H del esqueleto). **3ª:** plegado por los R (hidrofóbicas, iónicas, H, disulfuro). **4ª:** varias cadenas (hemoglobina 2α 2β).",
+ "clin": "**Desnaturalizar** (calor, pH, urea) deshace 2ª–4ª pero **no** rompe los enlaces peptídicos. Cambiar un aminoácido puede enfermar (anemia falciforme).",
+ "rec": "2ª = esqueleto; 3ª = cadenas laterales.",
+ "hy": [
+  "**Leucina** se esconde en el interior.",
+  "**Lys–Glu** = puente salino (iónica).",
+  "La urea desnaturaliza pero **conserva la estructura primaria**.",
+  "Glicina es el único aminoácido no quiral."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s7f02",
+ "sis": "pb1",
+ "sem": 7,
+ "tema": "Química y biomoléculas",
+ "titulo": "Nucleótidos y ácidos nucleicos",
+ "alt": [],
+ "que": "**Nucleótido** = base + pentosa + fosfato (sin fosfato es **nucleósido**). Se unen por **enlaces fosfodiéster** 5′→3′.",
+ "func": "**Purinas:** A, G. **Pirimidinas:** C, T, U.\n**ADN:** desoxirribosa, T, doble hebra antiparalela. **ARN:** ribosa, U, una hebra.\nA–T (2 puentes de H) y G–C (3).",
+ "clin": "Más G–C = ADN más estable al calor.",
+ "rec": "Chargaff: A = T y G = C.",
+ "hy": [
+  "Con **30 % de A** hay 30 % de T y **20 % de G**."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s7f03",
+ "sis": "pb1",
+ "sem": 7,
+ "tema": "Enzimas",
+ "titulo": "Cinética y regulación enzimática",
+ "alt": [
+  "Michaelis-Menten",
+  "Cooperatividad",
+  "Hexoquinasa y ajuste inducido",
+  "Hexoquinasa y glucoquinasa",
+  "Coenzimas"
+ ],
+ "que": "Las **enzimas** son catalizadores (casi siempre proteínas): bajan la energía de activación sin cambiar el equilibrio.",
+ "func": "**v = Vmax[S] / (Km + [S])**. **Km** = [S] que da la mitad de Vmax; Km baja = mucha afinidad.\n**Ajuste inducido:** la enzima cambia de forma al unir el sustrato.\n**Alostéricas cooperativas:** curva **sigmoidea**.\nClases: oxidorreductasas, transferasas, hidrolasas, liasas, isomerasas, ligasas.",
+ "clin": "**Hexoquinasa:** Km baja, capta glucosa aun si hay poca. **Glucoquinasa** (hígado, páncreas): Km alta, actúa tras comer. Muchas coenzimas vienen de **vitaminas** (PDH usa **TPP**, de la B1).",
+ "rec": "Con [S] = Km, v = Vmax/2.",
+ "hy": [
+  "Si v = 40 con [S] = Km, **Vmax = 80**.",
+  "Curva sigmoidea = **cooperatividad**.",
+  "Piruvato deshidrogenasa → **pirofosfato de tiamina**.",
+  "**Hexoquinasa:** menor Km que la glucoquinasa."
+ ]
+},
+{
+ "ficha": true,
+ "id": "pb1-s7f04",
+ "sis": "pb1",
+ "sem": 7,
+ "tema": "Enzimas",
+ "titulo": "Inhibición enzimática",
+ "alt": [
+  "Inhibición competitiva",
+  "Inhibición no competitiva"
+ ],
+ "que": "Un inhibidor es una molécula que frena a la enzima.",
+ "func": "**Competitiva:** ocupa el **sitio activo**; **Km sube, Vmax igual**; se vence con más sustrato.\n**No competitiva:** se une a **otro sitio**; **Vmax baja, Km igual**; más sustrato no basta.",
+ "clin": "En la intoxicación por **metanol** se da **etanol**, que compite por la alcohol deshidrogenasa y evita formar formaldehído y ácido fórmico. Las estatinas son inhibidores competitivos.",
+ "rec": "Competitiva cambia Km; no competitiva cambia Vmax.",
+ "hy": [
+  "Etanol frente a metanol: **Km aumenta, Vmax no cambia**.",
+  "No competitiva: **Vmax disminuye, Km igual**."
+ ]
+}
 ]

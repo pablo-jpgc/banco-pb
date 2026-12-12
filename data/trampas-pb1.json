@@ -9,25 +9,26 @@
   "tipo": "Trampa",
   "ex": "final",
   "dif": 2,
-  "q": "¿Qué efecto tiene un inhibidor competitivo sobre los parámetros cinéticos de una enzima?",
+  "q": "Sobre un inhibidor competitivo, ¿qué es correcto?",
   "o": [
-   "Aumenta Km y disminuye Vmax",
-   "Aumenta Km y la Vmax no cambia",
-   "Km no cambia y disminuye Vmax",
-   "Disminuyen Km y Vmax"
+   "Se une a otro sitio y se vence con más sustrato",
+   "Se une al sitio activo y no se vence con más sustrato",
+   "Se une al sitio activo y se vence con más sustrato",
+   "Se une a otro sitio y baja la Vmax"
   ],
-  "a": 1,
+  "a": 2,
   "pepa": [
-   "Competitivo: **Km ↑, Vmax igual** (se vence con más sustrato). No competitivo: Km igual, Vmax ↓."
+   "Competitivo: **sitio activo**, se vence con **más sustrato** (Vmax igual, Km ↑)."
   ],
   "exp": [
-   "El inhibidor compite por el sitio activo: hace falta **más sustrato** para llegar a la mitad de la velocidad (Km aparente ↑), pero con sustrato suficiente se alcanza la misma **Vmax**."
+   "El inhibidor competitivo **compite con el sustrato por el sitio activo**. Si aumentas el sustrato, este gana y la actividad se recupera.",
+   "Por eso la **Vmax no cambia**, aunque se necesita más sustrato para llegar a ella (la Km aumenta)."
   ],
   "why": [
-   "La Vmax solo baja si el inhibidor no se puede desplazar con sustrato.",
+   "Si se une a otro sitio, no compite y el sustrato no lo vence.",
+   "Al competir por el mismo sitio, sí se vence.",
    "",
-   "Es el patrón del inhibidor no competitivo.",
-   "Es el patrón del inhibidor incompetitivo."
+   "Eso describe al no competitivo."
   ]
  },
  {
@@ -109,19 +110,19 @@
    "5′-ATGC-3′",
    "5′-UACG-3′"
   ],
-  "a": 1,
+  "a": 0,
   "pepa": [
-   "El ARNm es **complementario y antiparalelo** al molde: se lee de 5′ a 3′, invirtiendo el orden."
+   "El ARNm es **complementario y antiparalelo** al molde: 3′-TACG-5′ → **5′-AUGC-3′**."
   ],
   "exp": [
-   "Al pegar bases al molde 3′-TACG-5′ queda 3′-AUGC-5′. Pero se escribe de **5′ a 3′**, así que se invierte: **5′-CGUA-3′**. La trampa es escribir AUGC sin invertir.",
+   "El molde está escrito de **3′ a 5′**, así que el ARNm se arma directamente de **5′ a 3′**: T→A, A→U, C→G, G→C = **5′-AUGC-3′**.",
    "Además el ARN lleva **U**, no T."
   ],
   "why": [
-   "Complementa pero no invierte el sentido.",
    "",
+   "Lo invierte sin necesidad: el molde ya venía de 3′ a 5′.",
    "Lleva T: es ADN, no ARN.",
-   "Es una copia del molde, no su complemento."
+   "Copia el molde en vez de complementarlo."
   ]
  },
  {
