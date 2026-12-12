@@ -20,8 +20,7 @@
    "Ca²⁺ → **troponina** → desplaza tropomiosina → se expone el sitio activo de la actina."
   ],
   "exp": [
-   "La troponina se une al Ca²⁺ y cambia de forma, desplazando la tropomiosina.",
-   "**Para profundizar:** El Ca²⁺ liberado del retículo sarcoplásmico se une a la troponina C, lo que desplaza la tropomiosina y permite que la miosina se una a la actina. La calmodulina cumple ese papel en el músculo liso."
+   "La troponina se une al Ca²⁺ y cambia de forma, desplazando la tropomiosina."
   ],
   "why": [
    "",
@@ -70,7 +69,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un paciente con síndrome de cilios inmóviles tiene sinusitis crónica e infertilidad por espermatozoides inmóviles. ¿Qué proteína está defectuosa?",
+  "q": "¿Qué proteína motora permite el movimiento de cilios y flagelos?",
   "o": [
    "Queratina",
    "Actina",
@@ -82,8 +81,7 @@
    "La **dineína** mueve cilios y flagelos (microtúbulos)."
   ],
   "exp": [
-   "El defecto de dineína impide el movimiento ciliar y flagelar.",
-   "**Para profundizar:** En el síndrome de cilios inmóviles (discinesia ciliar primaria) falla la dineína del axonema, el motor que desliza los dobletes de microtúbulos. Produce infecciones respiratorias, infertilidad y a veces situs inversus (Kartagener)."
+   "La **dineína** es la proteína motora que desliza los microtúbulos de cilios y flagelos."
   ],
   "why": [
    "Es filamento intermedio estructural.",
@@ -113,8 +111,7 @@
    "Los **filamentos intermedios** dan resistencia a la tensión."
   ],
   "exp": [
-   "La queratina forma los filamentos más resistentes y se ancla en desmosomas.",
-   "**Para profundizar:** Los filamentos intermedios de queratina dan resistencia mecánica a las células epiteliales y se anclan en desmosomas y hemidesmosomas. Sus defectos causan ampollas (epidermólisis ampollosa simple)."
+   "La queratina forma los filamentos más resistentes y se ancla en desmosomas."
   ],
   "why": [
    "Los microtúbulos transportan y forman el huso; no dan resistencia mecánica.",
@@ -144,8 +141,7 @@
    "Microtúbulos = **dímeros α/β tubulina**."
   ],
   "exp": [
-   "Los microtúbulos son tubos huecos de α y β tubulina.",
-   "**Para profundizar:** Los microtúbulos son polímeros de heterodímeros de tubulina α y β, con polaridad (extremo + y −) e inestabilidad dinámica regulada por GTP. Los fármacos como colchicina y paclitaxel actúan sobre ellos."
+   "Los microtúbulos son tubos huecos de α y β tubulina."
   ],
   "why": [
    "",
@@ -268,8 +264,7 @@
    "Gram +: **mucho peptidoglucano**, color morado."
   ],
   "exp": [
-   "Pared gruesa sin membrana externa: Gram positiva.",
-   "**Para profundizar:** Las bacterias Gram positivas retienen el cristal violeta (se tiñen de morado) por su gruesa pared de peptidoglucano con ácidos teicoicos, sin membrana externa. Las Gram negativas se tiñen de rosado."
+   "Pared gruesa sin membrana externa: Gram positiva."
   ],
   "why": [
    "",
@@ -287,7 +282,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Una célula absorbe glucosa a favor de gradiente mediante una proteína transportadora saturable y sin gasto de ATP. ¿Qué transporte es?",
+  "q": "Una célula absorbe glucosa a favor de gradiente mediante una proteína transportadora, sin gasto de ATP. ¿Qué transporte es?",
   "o": [
    "Difusión simple",
    "Transporte activo primario",
@@ -296,15 +291,14 @@
   ],
   "a": 3,
   "pepa": [
-   "Difusión facilitada: **a favor del gradiente**, proteína, sin ATP, saturable."
+   "Difusión facilitada: **a favor del gradiente**, con proteína, sin ATP."
   ],
   "exp": [
-   "Usa carrier, sin energía.",
-   "**Para profundizar:** La difusión facilitada usa proteínas transportadoras o canales para mover solutos a favor de su gradiente, es saturable y no gasta ATP. La glucosa entra a la mayoría de las células por GLUT."
+   "La **difusión facilitada** usa proteínas transportadoras o canales para mover solutos a favor de su gradiente, sin gasto de ATP."
   ],
   "why": [
-   "No requiere proteínas ni se satura.",
-   "Requiere ATP contra gradiente.",
+   "No requiere proteínas transportadoras.",
+   "Requiere ATP y va contra gradiente.",
    "Usa vesículas.",
    ""
   ]
@@ -318,7 +312,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "La bomba Na⁺/K⁺-ATPasa, inhibida por la digoxina, es un transporte activo primario. ¿Cuál es su estequiometría por ciclo?",
+  "q": "La bomba Na⁺/K⁺-ATPasa es un transporte activo primario. ¿Cuál es su estequiometría por ciclo?",
   "o": [
    "Salen 3 Na⁺ y entran 2 K⁺",
    "Salen 2 Na⁺ y entran 3 K⁺",
@@ -330,8 +324,7 @@
    "Bomba Na/K: **3 Na⁺ fuera, 2 K⁺ dentro**, gasta ATP."
   ],
   "exp": [
-   "Es transporte activo primario.",
-   "**Para profundizar:** La Na⁺/K⁺-ATPasa saca 3 Na⁺ e introduce 2 K⁺ por cada ATP hidrolizado, por lo que es electrogénica y mantiene el potencial de reposo y el volumen celular. La digoxina la inhibe."
+   "Es transporte activo primario."
   ],
   "why": [
    "",
@@ -380,7 +373,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Una dieta rica en grasas saturadas aumenta la rigidez de las membranas. ¿Qué componente de la membrana disminuye su fluidez a alta temperatura y la aumenta a baja?",
+  "q": "¿Qué componente de la membrana disminuye su fluidez a temperatura alta y la aumenta a temperatura baja?",
   "o": [
    "Colesterol",
    "Proteínas integrales",
@@ -392,8 +385,7 @@
    "El colesterol actúa como **amortiguador de fluidez**."
   ],
   "exp": [
-   "Regula la fluidez según temperatura.",
-   "**Para profundizar:** El colesterol es el amortiguador de fluidez de la membrana: la reduce a temperaturas altas (rigidiza la bicapa) y evita que se solidifique a bajas. Los ácidos grasos saturados se empaquetan de forma compacta y aumentan la rigidez, mientras que los insaturados cis la disminuyen."
+   "El **colesterol** amortigua la fluidez: la reduce a temperaturas altas y evita que la membrana se solidifique a bajas."
   ],
   "why": [
    "",
@@ -423,8 +415,7 @@
    "Receptor + clatrina = **endocitosis mediada por receptor**."
   ],
   "exp": [
-   "Es específica y usa clatrina.",
-   "**Para profundizar:** La endocitosis mediada por receptor internaliza el complejo LDL-receptor en fosas recubiertas de clatrina, que forman vesículas y luego endosomas. Su falla produce hipercolesterolemia familiar."
+   "Es específica y usa clatrina."
   ],
   "why": [
    "La fagocitosis incorpora partículas grandes, sin receptor específico.",
@@ -566,26 +557,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Una toxina de hongo inhibe la ARN polimerasa II. ¿Qué síntesis se bloquea?",
+  "q": "¿Qué ARN sintetiza la ARN polimerasa II?",
   "o": [
-   "ARNr 28S",
+   "ARNr",
    "ARNt",
    "ARNm",
-   "Replicación del ADN"
+   "Cebador de ARN"
   ],
   "a": 2,
   "pepa": [
    "ARN pol II → **ARNm**."
   ],
   "exp": [
-   "Es la polimerasa de genes que codifican proteínas.",
-   "**Para profundizar:** La ARN polimerasa II transcribe los genes que codifican proteínas (ARNm) y algunos ARN pequeños. La toxina α-amanitina de Amanita phalloides la inhibe. La I hace ARNr y la III hace ARNt."
+   "La **ARN polimerasa II** transcribe los genes que codifican proteínas (ARNm). La I hace ARNr y la III hace ARNt."
   ],
   "why": [
-   "Es de ARN pol I.",
-   "Es de ARN pol III.",
+   "Lo sintetiza la ARN polimerasa I.",
+   "Lo sintetiza la ARN polimerasa III.",
    "",
-   "Es de ADN polimerasa."
+   "Lo sintetiza la primasa."
   ]
  },
  {
@@ -785,7 +775,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
-  "q": "Un anestésico local bloquea los canales de sodio dependientes de voltaje. ¿Qué efecto tiene?",
+  "q": "La fenitoína bloquea los canales de sodio dependientes de voltaje. ¿Qué efecto tiene en la neurona?",
   "o": [
    "Aumenta la velocidad de repolarización",
    "Abre los canales de K⁺ de la membrana",
@@ -797,8 +787,7 @@
    "Sin Na⁺ no hay **fase ascendente**."
   ],
   "exp": [
-   "El bloqueo evita generar el potencial.",
-   "**Para profundizar:** Los anestésicos locales (lidocaína) bloquean los canales de Na⁺ dependientes de voltaje y por eso impiden la despolarización y la conducción del impulso nervioso doloroso."
+   "Sin entrada de Na⁺ no hay despolarización, así que no se conduce el potencial de acción."
   ],
   "why": [
    "Lo bloquea, no acelera la repolarización.",
@@ -1037,7 +1026,7 @@
   "o": [
    "Protooncogén normal",
    "Oncogén activado",
-   "Gen constitutivo o housekeeping",
+   "Gen de reparación del ADN inactivo",
    "Gen supresor de tumores"
   ],
   "a": 3,
@@ -1051,7 +1040,7 @@
   "why": [
    "El protooncogén es el gen normal que promueve ciclo.",
    "El oncogén activado promueve el cáncer, no lo frena.",
-   "Los housekeeping son de expresión constante.",
+   "p53 frena el ciclo; no es un gen inactivo.",
    ""
   ]
  },
@@ -1066,10 +1055,10 @@
   "dif": 2,
   "q": "Un tumor tiene una proteína Ras hiperactiva que estimula continuamente la división. ¿Cómo se denomina el gen mutado?",
   "o": [
-   "Gen supresor",
-   "Pseudogén",
+   "Gen de apoptosis",
+   "Gen supresor de tumores normal",
    "Oncogén",
-   "Gen housekeeping"
+   "Protooncogén normal"
   ],
   "a": 2,
   "pepa": [
@@ -1080,10 +1069,10 @@
    "**Para profundizar:** Un gen mutado que estimula la proliferación de forma continua se llama oncogén, y su forma normal es un protooncogén. Ras es un protooncogén típico y las mutaciones lo dejan activo."
   ],
   "why": [
-   "Frena la división.",
-   "No es el caso.",
+   "Induce la muerte celular, no la división.",
+   "Ese frena la división.",
    "",
-   "No es el caso."
+   "Es la forma sin mutar, con actividad regulada."
   ]
  },
  {
@@ -1221,9 +1210,9 @@
   "dif": 2,
   "q": "El piruvato es convertido en acetil-CoA antes de ingresar al ciclo de Krebs. ¿Qué complejo cataliza esta reacción?",
   "o": [
-   "Lactato deshidrogenasa",
+   "ARN polimerasa",
    "Piruvato deshidrogenasa",
-   "Citrato sintasa",
+   "ADN ligasa",
    "ATP sintasa"
   ],
   "a": 1,
@@ -1231,13 +1220,12 @@
    "**Piruvato deshidrogenasa** une glucólisis y Krebs."
   ],
   "exp": [
-   "Libera CO₂ y NADH.",
-   "**Para profundizar:** La piruvato deshidrogenasa (complejo con tiamina, lipoato, CoA, FAD y NAD⁺) convierte el piruvato en acetil-CoA, con producción de NADH y CO₂. Es irreversible."
+   "La **piruvato deshidrogenasa** convierte el piruvato en acetil-CoA, con producción de NADH y CO₂."
   ],
   "why": [
-   "Forma lactato.",
+   "Participa en la transcripción.",
    "",
-   "Inicia el ciclo.",
+   "Une fragmentos de ADN.",
    "Sintetiza ATP."
   ]
  },
@@ -1281,26 +1269,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "El cianuro bloquea la cadena transportadora de electrones. ¿Qué ocurre con la síntesis de ATP mitocondrial?",
+  "q": "¿De qué depende directamente la ATP sintasa mitocondrial para producir ATP?",
   "o": [
-   "Aumenta por mayor flujo de electrones",
-   "No cambia porque usa fermentación",
-   "Se vuelve independiente del oxígeno",
-   "Se detiene al perder el gradiente de protones"
+   "Del gradiente de protones",
+   "Del gradiente de sodio",
+   "Del gradiente de calcio",
+   "De la luz"
   ],
-  "a": 3,
+  "a": 0,
   "pepa": [
-   "Sin transporte no hay **gradiente H⁺** → no hay ATP."
+   "Cadena transportadora → **gradiente H⁺** → ATP sintasa."
   ],
   "exp": [
-   "La ATP sintasa depende del gradiente.",
-   "**Para profundizar:** El cianuro bloquea el complejo IV (citocromo c oxidasa), lo que detiene el flujo de electrones y la bomba de protones. Sin gradiente la ATP sintasa no produce ATP."
+   "La cadena transportadora bombea protones al espacio intermembrana y la **ATP sintasa** usa ese gradiente para formar ATP."
   ],
   "why": [
-   "Sin gradiente baja, no aumenta.",
-   "No cambia a fermentación en la cadena.",
-   "La cadena depende del oxígeno.",
-   ""
+   "",
+   "No es el ion que bombea la cadena.",
+   "No mueve la ATP sintasa.",
+   "Es propio de la fotosíntesis."
   ]
  },
  {
@@ -1417,8 +1404,7 @@
    "Crossing over = **paquinema**."
   ],
   "exp": [
-   "Se intercambian segmentos.",
-   "**Para profundizar:** El entrecruzamiento ocurre en el paquiteno (paquinema) de la profase I, entre cromátidas no hermanas de cromosomas homólogos apareados, con formación de quiasmas visibles en el diploteno."
+   "Se intercambian segmentos."
   ],
   "why": [
    "El leptonema es condensación, antes del sinapsis.",
@@ -1448,8 +1434,7 @@
    "Down = **no disyunción** del 21."
   ],
   "exp": [
-   "Si los cromosomas 21 **no se separan en la meiosis**, un gameto lleva dos copias y el hijo tiene tres.",
-   "**Para profundizar:** Otras causas menos frecuentes son la translocación y el mosaicismo."
+   "Si los cromosomas 21 **no se separan en la meiosis**, un gameto lleva dos copias y el hijo tiene tres."
   ],
   "why": [
    "",
@@ -1479,8 +1464,7 @@
    "Turner = **45,X0**."
   ],
   "exp": [
-   "Monosomía X.",
-   "**Para profundizar:** El síndrome de Turner es 45,X0: baja estatura, cuello alado, disgenesia gonadal con infertilidad y cardiopatías (coartación aórtica)."
+   "Monosomía X."
   ],
   "why": [
    "Es Klinefelter.",
@@ -1572,8 +1556,7 @@
    "Grupo AB = **codominancia**."
   ],
   "exp": [
-   "Ambos alelos visibles.",
-   "**Para profundizar:** En el grupo AB ambos alelos (IA e IB) se expresan a la vez: codominancia. El alelo i del grupo O es recesivo."
+   "Ambos alelos visibles."
   ],
   "why": [
    "Sería intermedio.",
@@ -1703,37 +1686,6 @@
    "La cantidad de enzima pone un límite.",
    "Al inicio la velocidad sube.",
    "Con poco sustrato la velocidad depende de su concentración.",
-   ""
-  ]
- },
- {
-  "id": "pbg2-004",
-  "sis": "pb1",
-  "sem": 7,
-  "tema": "Enzimas",
-  "sub": "Cooperatividad",
-  "tipo": "Concepto",
-  "ex": "parcial",
-  "dif": 3,
-  "q": "Una enzima oligomérica muestra una curva sigmoidea de velocidad frente a concentración de sustrato. ¿Qué indica este comportamiento?",
-  "o": [
-   "Inhibición competitiva por un análogo",
-   "Cinética clásica de Michaelis-Menten",
-   "Desnaturalización por calor",
-   "Cooperatividad entre subunidades"
-  ],
-  "a": 3,
-  "pepa": [
-   "Curva sigmoidea = enzima **alostérica** con cooperatividad."
-  ],
-  "exp": [
-   "La unión del sustrato a una subunidad cambia la afinidad de las demás, lo que da la forma sigmoidea. Es típica de enzimas **alostéricas** como la fosfofructoquinasa-1.",
-   "**Para profundizar:** Una curva sigmoidea indica cooperatividad entre subunidades (enzima alostérica): la unión del sustrato en una subunidad facilita la unión en las demás. Las enzimas michaelianas tienen curva hiperbólica."
-  ],
-  "why": [
-   "La inhibición competitiva mantiene la curva hiperbólica y solo desplaza la Km.",
-   "Esa cinética produce una curva hiperbólica, no sigmoidea.",
-   "La desnaturalización reduce la velocidad, pero no genera una curva sigmoidea.",
    ""
   ]
  },
@@ -1901,7 +1853,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "¿Qué organela contiene catalasa y degrada el peróxido de hidrógeno?",
+  "q": "¿Qué organela contiene enzimas oxidativas que degradan moléculas tóxicas?",
   "o": [
    "Lisosoma",
    "Aparato de Golgi",
@@ -1910,11 +1862,10 @@
   ],
   "a": 2,
   "pepa": [
-   "Peroxisoma = **catalasa** y H₂O₂."
+   "Peroxisoma = **oxidación de moléculas tóxicas**."
   ],
   "exp": [
-   "El **peroxisoma** tiene enzimas oxidativas y **catalasa**, que convierte el H₂O₂ en agua y oxígeno.",
-   "**Para profundizar:** También participa en la degradación de ácidos grasos y en la detoxificación."
+   "El **peroxisoma** tiene enzimas oxidativas que degradan moléculas tóxicas."
   ],
   "why": [
    "Contiene hidrolasas ácidas para la digestión.",
@@ -1932,7 +1883,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "¿Qué organela sintetiza lípidos y participa en la detoxificación de fármacos?",
+  "q": "¿Qué organela sintetiza la mayoría de los lípidos de la célula?",
   "o": [
    "Retículo endoplásmico rugoso",
    "Retículo endoplásmico liso",
@@ -1941,11 +1892,10 @@
   ],
   "a": 1,
   "pepa": [
-   "RE liso = **lípidos + detoxificación + Ca²⁺**."
+   "RE liso = **lípidos**."
   ],
   "exp": [
-   "El **RE liso** sintetiza lípidos y esteroides, detoxifica fármacos y almacena Ca²⁺.",
-   "**Para profundizar:** Está muy desarrollado en el hepatocito y en las células que producen hormonas esteroideas."
+   "El **RE liso** sintetiza lípidos; el RE rugoso, proteínas."
   ],
   "why": [
    "Sintetiza proteínas de secreción y de membrana.",
@@ -2025,26 +1975,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "¿Qué característica de la mitocondria apoya la teoría endosimbiótica?",
+  "q": "¿Qué teoría explica el paso de células procariotas a eucariotas mediante incorporaciones simbióticas de bacterias?",
   "o": [
-   "Produce ATP",
-   "Se encuentra en el citoplasma",
-   "Tiene ADN circular propio",
-   "Tiene proteínas en su interior"
+   "Teoría celular",
+   "Dogma central de la biología",
+   "Teoría endosimbiótica",
+   "Selección natural"
   ],
   "a": 2,
   "pepa": [
-   "Endosimbiosis: **ADN circular propio** y ribosomas 70S."
+   "**Endosimbiosis**: de procariota a eucariota."
   ],
   "exp": [
-   "La mitocondria tiene **ADN circular**, ribosomas 70S y doble membrana, como una bacteria.",
-   "**Para profundizar:** Además se divide por fisión, igual que los procariotas. Lo mismo vale para los cloroplastos."
+   "La **teoría endosimbiótica** propone que la célula eucariota surgió al incorporar en simbiosis células procariotas."
   ],
   "why": [
-   "No indica por sí solo un origen bacteriano.",
-   "Muchas organelas están allí.",
+   "Trata de que los seres vivos están formados por células.",
+   "Describe el flujo ADN → ARN → proteína.",
    "",
-   "Todas las organelas las tienen."
+   "Explica cómo cambian las poblaciones, no el origen de la eucariota."
   ]
  },
  {
@@ -2056,7 +2005,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un bebé acumula sustancias sin digerir porque le falta una enzima hidrolítica ácida. ¿Qué organela está afectada?",
+  "q": "¿Qué organela contiene las enzimas que digieren material dentro de la célula?",
   "o": [
    "Aparato de Golgi",
    "Lisosoma",
@@ -2065,48 +2014,16 @@
   ],
   "a": 1,
   "pepa": [
-   "Hidrolasas ácidas = **lisosoma**."
+   "**Lisosoma** = digestión intracelular."
   ],
   "exp": [
-   "El **lisosoma** contiene las hidrolasas ácidas que digieren el material de la célula.",
-   "**Para profundizar:** Si falta una, su sustrato se acumula dentro del lisosoma (enfermedades de depósito)."
+   "El **lisosoma** contiene enzimas digestivas."
   ],
   "why": [
    "Modifica y empaqueta, no digiere.",
    "",
    "Usa enzimas oxidativas.",
-   "Sintetiza lípidos y detoxifica."
-  ]
- },
- {
-  "id": "pbg3-004",
-  "sis": "pb1",
-  "sem": 2,
-  "tema": "Química y biomoléculas",
-  "sub": "Puentes de hidrógeno",
-  "tipo": "Concepto",
-  "ex": "final",
-  "dif": 1,
-  "q": "¿Por qué la evaporación del sudor enfría tanto el cuerpo?",
-  "o": [
-   "Porque hay que romper muchos puentes de hidrógeno para evaporar el agua",
-   "Porque se rompen los enlaces covalentes entre O e H",
-   "Porque el agua es una molécula apolar",
-   "Porque el agua forma enlaces iónicos entre sus moléculas"
-  ],
-  "a": 0,
-  "pepa": [
-   "Sudor enfría: **alto calor de vaporización** (puentes de H)."
-  ],
-  "exp": [
-   "El agua tiene un **alto calor de vaporización**: se necesita mucha energía para romper sus **puentes de hidrógeno**.",
-   "**Para profundizar:** Esa energía se toma de la piel, y por eso el cuerpo se enfría."
-  ],
-  "why": [
-   "",
-   "Al evaporarse, el agua sigue siendo H₂O.",
-   "El agua es polar.",
-   "Se unen por puentes de hidrógeno."
+   "Sintetiza lípidos."
   ]
  },
  {
@@ -2144,29 +2061,29 @@
   "sis": "pb1",
   "sem": 2,
   "tema": "Química y biomoléculas",
-  "sub": "Interacciones hidrofóbicas",
+  "sub": "Lípidos",
   "tipo": "Mecanismo",
   "ex": "final",
   "dif": 2,
-  "q": "Al añadir fosfolípidos a una solución acuosa se forman bicapas espontáneamente. ¿Cuál es la principal fuerza que impulsa este ordenamiento?",
+  "q": "Los fosfolípidos forman bicapas en agua porque son moléculas:",
   "o": [
-   "La atracción iónica entre las colas hidrocarbonadas",
-   "Los enlaces covalentes entre colas de ácidos grasos",
-   "El efecto hidrofóbico sobre las colas apolares",
-   "Los enlaces peptídicos entre las cabezas polares"
+   "Anfipáticas",
+   "Totalmente polares",
+   "Totalmente apolares",
+   "Con carga neta positiva"
   ],
-  "a": 2,
+  "a": 0,
   "pepa": [
-   "Bicapa = **efecto hidrofóbico**: aumenta la entropía del agua."
+   "Fosfolípido = **anfipático**: cabeza polar y colas apolares."
   ],
   "exp": [
-   "Al juntarse las colas apolares, se libera el agua que estaba ordenada a su alrededor y aumenta la **entropía**. Las cabezas polares quedan en contacto con el agua."
+   "Las cabezas polares miran al agua y las colas apolares se esconden en el centro de la bicapa."
   ],
   "why": [
-   "Las colas no tienen carga.",
-   "La bicapa se mantiene por interacciones no covalentes.",
    "",
-   "Los enlaces peptídicos unen aminoácidos, no fosfolípidos."
+   "Se disolverían sin formar bicapa.",
+   "No tendrían una cara que mire al agua.",
+   "La carga neta no explica la bicapa."
   ]
  },
  {
@@ -2269,26 +2186,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "¿Cuál de estas soluciones es isotónica respecto al plasma?",
+  "q": "Una célula vegetal se coloca en un medio hipertónico. ¿Qué le ocurre?",
   "o": [
-   "Agua destilada",
-   "NaCl 0,2 %",
-   "NaCl 0,9 %",
-   "NaCl 3 %"
+   "Entra agua y aumenta la turgencia",
+   "Sale agua y la membrana se separa de la pared",
+   "No hay movimiento de agua",
+   "Estalla porque no tiene pared"
   ],
-  "a": 2,
+  "a": 1,
   "pepa": [
-   "Isotónica = **NaCl 0,9 %**."
+   "Hipertónico: **sale agua**; en la célula vegetal la membrana se separa de la pared."
   ],
   "exp": [
-   "El **suero fisiológico (NaCl 0,9 %)** tiene una osmolaridad parecida a la del plasma, cerca de 300 mOsm/L.",
-   "**Para profundizar:** En una solución isotónica el glóbulo rojo mantiene su volumen."
+   "El agua sale hacia el medio con más solutos y la célula vegetal se contrae dentro de su pared."
   ],
   "why": [
-   "Es hipotónica: el glóbulo rojo se lisa.",
-   "Es hipotónica.",
+   "Eso ocurre en un medio hipotónico.",
    "",
-   "Es hipertónica: el glóbulo rojo se arruga."
+   "Sí hay ósmosis porque las concentraciones difieren.",
+   "La célula vegetal sí tiene pared."
   ]
  },
  {
@@ -2330,25 +2246,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "En la reacción: piruvato + NADH + H⁺ → lactato + NAD⁺, ¿qué molécula actúa como agente oxidante?",
+  "q": "En la reacción en la que el succinato pasa a fumarato y el FAD se convierte en FADH₂, ¿cuál es el agente oxidante?",
   "o": [
-   "Piruvato",
-   "Lactato",
-   "NADH",
-   "NAD⁺"
+   "Succinato",
+   "Fumarato",
+   "FAD",
+   "FADH₂"
   ],
-  "a": 0,
+  "a": 2,
   "pepa": [
-   "Agente **oxidante** = el que **se reduce** (gana electrones)."
+   "El **agente oxidante** se reduce: FAD → FADH₂."
   ],
   "exp": [
-   "El piruvato gana electrones y se reduce a lactato; por eso es el **agente oxidante**. El NADH se oxida a NAD⁺."
+   "El succinato pierde electrones (se oxida) y el FAD los gana (se reduce), por eso el FAD es el agente oxidante."
   ],
   "why": [
+   "Se oxida: es el agente reductor.",
+   "Es el producto oxidado.",
    "",
-   "Es el producto ya reducido.",
-   "Cede electrones: es el agente reductor.",
-   "Es el producto oxidado del NADH."
+   "Es la forma ya reducida."
   ]
  },
  {
@@ -2544,7 +2460,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 1,
-  "q": "La catalasa descompone el peróxido de hidrógeno millones de veces más rápido que la reacción sin enzima. ¿Qué cambia la catalasa?",
+  "q": "Una enzima hace que una reacción ocurra millones de veces más rápido. ¿Qué cambia la enzima?",
   "o": [
    "Aumenta la energía de los productos",
    "Aumenta la constante de equilibrio",
@@ -2604,25 +2520,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "La glucosa y la galactosa difieren únicamente en la orientación del –OH del carbono 4. ¿Qué tipo de isómeros son?",
+  "q": "La α-glucosa y la β-glucosa difieren solo en la orientación del –OH del carbono anomérico. ¿Qué tipo de isómeros son?",
   "o": [
    "Anómeros",
    "Epímeros",
    "Enantiómeros",
    "Isómeros aldosa-cetosa"
   ],
-  "a": 1,
+  "a": 0,
   "pepa": [
-   "Un solo carbono distinto = **epímeros** (C2 manosa, C4 galactosa)."
+   "Difieren en el **carbono anomérico** = anómeros."
   ],
   "exp": [
-   "Los **epímeros** son diastereómeros que difieren en la configuración de un único carbono quiral."
+   "Los **anómeros** (α y β) se forman al ciclarse el azúcar y difieren solo en el carbono anomérico."
   ],
   "why": [
-   "Difieren en el carbono anomérico (C1) al formar el anillo.",
    "",
-   "Son imágenes especulares en todos los centros quirales, como D y L-glucosa.",
-   "Ambas son aldosas; ese sería el caso de glucosa y fructosa."
+   "Difieren en otro carbono, como glucosa y galactosa (C4).",
+   "Son imágenes especulares, como D y L-glucosa.",
+   "Las dos son aldosas."
   ]
  },
  {
@@ -3021,11 +2937,11 @@
   "sis": "pb1",
   "sem": 7,
   "tema": "Enzimas",
-  "sub": "Hexoquinasa y ajuste inducido",
+  "sub": "Ajuste inducido",
   "tipo": "Mecanismo",
   "ex": "final",
   "dif": 2,
-  "q": "Al unirse la glucosa, la hexoquinasa cierra sus dos lóbulos alrededor del sustrato. ¿Qué modelo describe este fenómeno?",
+  "q": "Al unirse el sustrato, la enzima cambia de forma para ajustarse a él. ¿Qué modelo describe este fenómeno?",
   "o": [
    "Ajuste inducido",
    "Inhibición alostérica",
@@ -3034,78 +2950,16 @@
   ],
   "a": 0,
   "pepa": [
-   "**Hexoquinasa** = ejemplo clásico de ajuste inducido; glucosa → glucosa-6-fosfato."
+   "La enzima **cambia de forma** al unir el sustrato = ajuste inducido."
   ],
   "exp": [
-   "El sustrato provoca un cambio de conformación que acerca el ATP y excluye el agua."
+   "En el **ajuste inducido** la unión del sustrato modifica la forma del sitio activo."
   ],
   "why": [
    "",
    "Implica un efector en un sitio distinto que reduce la actividad.",
    "Supone un sitio activo rígido que no cambia de forma.",
    "No se forma un enlace con un grupo regulador."
-  ]
- },
- {
-  "id": "pbg3-036",
-  "sis": "pb1",
-  "sem": 7,
-  "tema": "Enzimas",
-  "sub": "Hexoquinasa y glucoquinasa",
-  "tipo": "Concepto",
-  "ex": "final",
-  "dif": 2,
-  "q": "¿Qué enzima fosforila la glucosa en el primer paso de la glucólisis en el músculo?",
-  "o": [
-   "Hexoquinasa",
-   "Piruvato quinasa",
-   "Lactato deshidrogenasa",
-   "Citrato sintasa"
-  ],
-  "a": 0,
-  "pepa": [
-   "Primer paso: **glucosa → glucosa-6-P** (hexoquinasa, gasta ATP)."
-  ],
-  "exp": [
-   "La **hexoquinasa** usa un ATP para convertir la glucosa en glucosa-6-fosfato.",
-   "**Para profundizar:** En el hígado esta función la cumple sobre todo la glucoquinasa."
-  ],
-  "why": [
-   "",
-   "Actúa en el último paso de la glucólisis.",
-   "Convierte piruvato en lactato.",
-   "Es del ciclo de Krebs."
-  ]
- },
- {
-  "id": "pbg3-037",
-  "sis": "pb1",
-  "sem": 13,
-  "tema": "Metabolismo energético",
-  "sub": "Ciclo de Krebs",
-  "tipo": "Concepto",
-  "ex": "final",
-  "dif": 2,
-  "q": "En el ciclo de Krebs, ¿qué se forma al unirse el acetil-CoA con el oxalacetato?",
-  "o": [
-   "Piruvato",
-   "Lactato",
-   "Glucosa-6-fosfato",
-   "Citrato"
-  ],
-  "a": 3,
-  "pepa": [
-   "Acetil-CoA + oxalacetato = **citrato**."
-  ],
-  "exp": [
-   "El primer paso une **acetil-CoA (2C) + oxalacetato (4C)** y forma **citrato (6C)**.",
-   "**Para profundizar:** Al final de la vuelta se regenera el oxalacetato."
-  ],
-  "why": [
-   "Es anterior al acetil-CoA.",
-   "Se forma en la fermentación.",
-   "Es de la glucólisis.",
-   ""
   ]
  },
  {

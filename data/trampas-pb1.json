@@ -46,7 +46,7 @@
    "Glucólisis",
    "Ciclo de Krebs",
    "Fosforilación oxidativa",
-   "Fermentación láctica"
+   "Oxidación del piruvato"
   ],
   "a": 2,
   "pepa": [
@@ -59,7 +59,7 @@
    "Solo 2 ATP netos.",
    "Solo 2 ATP directos; su producto principal es NADH/FADH₂.",
    "",
-   "Da 2 ATP, igual que la glucólisis."
+   "Ocurre después de la glucólisis, en la mitocondria."
   ]
  },
  {
