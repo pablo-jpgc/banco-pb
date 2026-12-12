@@ -198,7 +198,7 @@
   "sem": 13
  },
  {
-  "id": "pb1-c1015",
+  "id": "pb1-c1015", "img": "img/pb1-codigo-genetico.png",
   "sis": "pb1",
   "tema": "ADN, ARN y proteínas",
   "sub": "Sem 9 · Traducción",
@@ -1922,7 +1922,7 @@
   "func": "Etapas:\n**Iniciación**: el ribosoma se ensambla sobre el AUG\n**Elongación**: el aminoacil-ARNt entra por el sitio **A**, se forma el enlace peptídico en el **P** y el ARNt sale por el **E**\n**Terminación**: el factor de liberación actúa ante un codón de parada\nEl ARNt une un aminoácido y reconoce el codón con su anticodón.",
   "clin": "La tetraciclina y los aminoglucósidos inhiben la traducción bacteriana (ribosoma 70S).",
   "rec": "Sitios del ribosoma: A (entra), P (peptidil), E (sale). El ARNm siempre se lee en 5'→3'.",
-  "img": [
+  "img": ["img/pb1-codigo-genetico.png", 
    "img/fic-pb-00-47-593.jpg",
    "img/fic-pb-00-47-591.jpg"
   ]
