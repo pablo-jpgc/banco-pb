@@ -1982,5 +1982,1175 @@
    "Interviene en la importación a la mitocondria, no en la translocación al RE.",
    ""
   ]
+ },
+ {
+  "id": "pbg3-001",
+  "sis": "pb1",
+  "sem": 1,
+  "tema": "Organelas",
+  "sub": "Procariota y eucariota",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "De un hisopado se aísla un microorganismo sin membrana nuclear, con un cromosoma circular y ribosomas 70S. Se desea un antibiótico que frene su síntesis de proteínas sin afectar los ribosomas del citosol del paciente. ¿Contra qué estructura debe actuar?",
+  "o": [
+   "Envoltura nuclear",
+   "Ribosomas 70S",
+   "Ribosomas 80S",
+   "Retículo endoplásmico rugoso"
+  ],
+  "a": 1,
+  "pepa": [
+   "Procariota: sin núcleo ni organelas membranosas, **ribosomas 70S** (30S + 50S)."
+  ],
+  "exp": [
+   "Los antibióticos como aminoglucósidos o macrólidos aprovechan que las bacterias usan ribosomas **70S**, distintos de los **80S** del citosol eucariota. Ojo: la mitocondria también tiene ribosomas parecidos a 70S, lo que explica algunos efectos adversos."
+  ],
+  "why": [
+   "El microorganismo es procariota y no tiene envoltura nuclear.",
+   "",
+   "Son los ribosomas del citosol eucariota: se dañaría al paciente.",
+   "Los procariotas no tienen retículo endoplásmico."
+  ]
+ },
+ {
+  "id": "pbg3-002",
+  "sis": "pb1",
+  "sem": 1,
+  "tema": "Organelas",
+  "sub": "Teoría endosimbiótica",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un investigador quiere apoyar que las mitocondrias derivan de una bacteria capturada por una célula ancestral. ¿Qué hallazgo apoya mejor esa hipótesis?",
+  "o": [
+   "Producen ATP que luego exportan al citosol",
+   "Cambian de forma y se mueven sobre microtúbulos",
+   "Tienen ADN circular propio y se dividen por fisión",
+   "Importan la mayoría de sus proteínas desde el citosol"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Endosimbiosis**: ADN circular, ribosomas 70S, doble membrana y fisión binaria."
+  ],
+  "exp": [
+   "El ADN circular sin histonas, los ribosomas de tipo bacteriano y la división por **fisión** son rasgos heredados del ancestro procariota."
+  ],
+  "why": [
+   "Describe su función actual, no su origen.",
+   "El transporte por microtúbulos es propio de la célula eucariota.",
+   "",
+   "Muestra dependencia del núcleo, no un origen bacteriano."
+  ]
+ },
+ {
+  "id": "pbg3-003",
+  "sis": "pb1",
+  "sem": 1,
+  "tema": "Organelas",
+  "sub": "Lisosomas y enfermedades",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un lactante presenta retraso del desarrollo y acumulación de gangliósidos en las neuronas. Los estudios muestran ausencia de actividad de una hidrolasa ácida. ¿Qué organela es la afectada?",
+  "o": [
+   "Lisosoma",
+   "Aparato de Golgi",
+   "Peroxisoma",
+   "Proteasoma"
+  ],
+  "a": 0,
+  "pepa": [
+   "Hidrolasas ácidas (pH ≈ 5) = **lisosoma**. Déficit → enfermedad por depósito."
+  ],
+  "exp": [
+   "La enfermedad de Tay-Sachs es un ejemplo: falta la **hexosaminidasa A** y el gangliósido GM2 se acumula en los lisosomas."
+  ],
+  "why": [
+   "",
+   "Modifica y distribuye proteínas; no degrada gangliósidos.",
+   "Oxida ácidos grasos de cadena muy larga y degrada H₂O₂; no usa hidrolasas ácidas.",
+   "Degrada proteínas marcadas con ubiquitina y no es membranoso."
+  ]
+ },
+ {
+  "id": "pbg3-004",
+  "sis": "pb1",
+  "sem": 2,
+  "tema": "Química y biomoléculas",
+  "sub": "Puentes de hidrógeno",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "En un día caluroso, el cuerpo pierde calor al evaporar el sudor. ¿Qué propiedad del agua explica que la evaporación retire tanta energía térmica?",
+  "o": [
+   "El agua es un solvente apolar de baja cohesión",
+   "Hay que romper los enlaces covalentes entre O e H",
+   "Las moléculas de agua forman enlaces iónicos entre sí",
+   "Hay que romper muchos puentes de hidrógeno para evaporarla"
+  ],
+  "a": 3,
+  "pepa": [
+   "Alto **calor de vaporización** = muchos puentes de hidrógeno."
+  ],
+  "exp": [
+   "Cada molécula puede formar hasta **4 puentes de hidrógeno**. Para pasar a vapor hay que romperlos, y esa energía se toma de la piel."
+  ],
+  "why": [
+   "El agua es polar y muy cohesiva.",
+   "Al evaporarse, la molécula de H₂O queda entera: no se rompen enlaces covalentes.",
+   "Entre moléculas de agua hay puentes de hidrógeno, no enlaces iónicos.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-005",
+  "sis": "pb1",
+  "sem": 2,
+  "tema": "Química y biomoléculas",
+  "sub": "Tipos de enlace",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "En el laboratorio se disuelve cloruro de sodio en agua y los cristales desaparecen. ¿Qué ocurre a nivel molecular?",
+  "o": [
+   "El Na y el Cl comparten electrones con el oxígeno",
+   "El agua rompe enlaces covalentes entre Na y Cl",
+   "Los iones se agrupan para evitar el contacto con el agua",
+   "El agua rodea cada ion y separa Na⁺ de Cl⁻"
+  ],
+  "a": 3,
+  "pepa": [
+   "Sales → **capas de hidratación**: O (δ−) mira al cation, H (δ+) al anion."
+  ],
+  "exp": [
+   "El agua es un **dipolo**. Su oxígeno parcialmente negativo rodea al Na⁺ y sus hidrógenos parcialmente positivos rodean al Cl⁻."
+  ],
+  "why": [
+   "Se forman interacciones ion-dipolo, sin compartir electrones.",
+   "El NaCl está unido por enlace iónico, no covalente.",
+   "Ese es el comportamiento de las moléculas apolares (efecto hidrofóbico).",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-006",
+  "sis": "pb1",
+  "sem": 2,
+  "tema": "Química y biomoléculas",
+  "sub": "Interacciones hidrofóbicas",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "Al añadir fosfolípidos a una solución acuosa se forman bicapas espontáneamente. ¿Cuál es la principal fuerza que impulsa este ordenamiento?",
+  "o": [
+   "La atracción iónica entre las colas hidrocarbonadas",
+   "Los enlaces covalentes entre colas de ácidos grasos",
+   "El efecto hidrofóbico sobre las colas apolares",
+   "Los enlaces peptídicos entre las cabezas polares"
+  ],
+  "a": 2,
+  "pepa": [
+   "Bicapa = **efecto hidrofóbico**: aumenta la entropía del agua."
+  ],
+  "exp": [
+   "Al juntarse las colas apolares, se libera el agua que estaba ordenada a su alrededor y aumenta la **entropía**. Las cabezas polares quedan en contacto con el agua."
+  ],
+  "why": [
+   "Las colas no tienen carga.",
+   "La bicapa se mantiene por interacciones no covalentes.",
+   "",
+   "Los enlaces peptídicos unen aminoácidos, no fosfolípidos."
+  ]
+ },
+ {
+  "id": "pbg3-007",
+  "sis": "pb1",
+  "sem": 2,
+  "tema": "Química y biomoléculas",
+  "sub": "Electronegatividad y polaridad",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 3,
+  "q": "Se comparan cuatro enlaces covalentes presentes en biomoléculas. ¿Cuál tiene la mayor polaridad?",
+  "o": [
+   "C–H",
+   "S–H",
+   "O–H",
+   "C–C"
+  ],
+  "a": 2,
+  "pepa": [
+   "Electronegatividad: **O > N > C ≈ S > H**."
+  ],
+  "exp": [
+   "La polaridad depende de la diferencia de electronegatividad. El enlace **O–H** tiene la mayor entre las opciones."
+  ],
+  "why": [
+   "La diferencia de electronegatividad es pequeña: es prácticamente apolar.",
+   "El azufre es bastante menos electronegativo que el oxígeno.",
+   "",
+   "Átomos iguales: enlace apolar."
+  ]
+ },
+ {
+  "id": "pbg3-008",
+  "sis": "pb1",
+  "sem": 2,
+  "tema": "Química y biomoléculas",
+  "sub": "Propiedades del agua",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una persona hace ejercicio intenso y produce mucho calor, pero su temperatura corporal sube poco en los primeros minutos. ¿Qué propiedad del agua explica mejor este amortiguamiento?",
+  "o": [
+   "Tensión superficial elevada",
+   "Calor específico elevado",
+   "Alta constante dieléctrica",
+   "Densidad menor del hielo"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Calor específico** alto = absorbe calor cambiando poco la temperatura."
+  ],
+  "exp": [
+   "Parte de la energía se gasta en romper puentes de hidrógeno antes de aumentar la temperatura."
+  ],
+  "why": [
+   "Explica la formación de gotas y la función del surfactante, no la estabilidad térmica.",
+   "",
+   "Explica que disuelva sales, no que absorba calor.",
+   "Se refiere al estado sólido, sin relación con este caso."
+  ]
+ },
+ {
+  "id": "pbg3-009",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Molaridad",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Se necesita preparar 500 mL de una solución de glucosa 0,2 M (masa molar 180 g/mol). ¿Cuántos gramos de glucosa se deben pesar?",
+  "o": [
+   "18 g",
+   "36 g",
+   "9 g",
+   "180 g"
+  ],
+  "a": 0,
+  "pepa": [
+   "g = **M × V(L) × masa molar**."
+  ],
+  "exp": [
+   "0,2 mol/L × 0,5 L = 0,1 mol. 0,1 mol × 180 g/mol = **18 g**."
+  ],
+  "why": [
+   "",
+   "Es la masa para 1 litro de solución 0,2 M.",
+   "Corresponde a 250 mL de la misma solución.",
+   "Es un mol completo: daría 1 M en 1 litro."
+  ]
+ },
+ {
+  "id": "pbg3-010",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Osmolaridad",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "¿Cuál es la osmolaridad aproximada de una solución de NaCl 0,15 M, considerando disociación completa?",
+  "o": [
+   "150 mOsm/L",
+   "75 mOsm/L",
+   "450 mOsm/L",
+   "300 mOsm/L"
+  ],
+  "a": 3,
+  "pepa": [
+   "Osmolaridad = **M × número de partículas**."
+  ],
+  "exp": [
+   "NaCl → Na⁺ + Cl⁻: 0,15 × 2 = 0,3 Osm/L = **300 mOsm/L**, cercana a la del plasma (≈ 290)."
+  ],
+  "why": [
+   "Cuenta el NaCl como una sola partícula; se disocia en dos.",
+   "Divide entre dos en lugar de multiplicar.",
+   "Supone tres partículas, como ocurriría con CaCl₂.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-011",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Ósmosis y tonicidad",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Por error se administra agua destilada por vía intravenosa a un paciente. ¿Qué ocurrirá con sus eritrocitos?",
+  "o": [
+   "Mantienen su volumen",
+   "Expulsan agua con una bomba activa",
+   "Ganan agua y pueden lisarse",
+   "Pierden agua y se arrugan"
+  ],
+  "a": 2,
+  "pepa": [
+   "El agua va hacia donde hay **más solutos**. Hipotónico → la célula se hincha."
+  ],
+  "exp": [
+   "El agua destilada es **hipotónica** respecto al citosol, así que el agua entra al eritrocito hasta provocar **hemólisis**."
+  ],
+  "why": [
+   "Ocurriría en una solución isotónica.",
+   "El agua se mueve pasivamente, por ósmosis y acuaporinas.",
+   "",
+   "Ocurre en un medio hipertónico."
+  ]
+ },
+ {
+  "id": "pbg3-012",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Óxido-reducción",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "En la reacción: piruvato + NADH + H⁺ → lactato + NAD⁺, ¿qué molécula actúa como agente oxidante?",
+  "o": [
+   "Piruvato",
+   "Lactato",
+   "NADH",
+   "NAD⁺"
+  ],
+  "a": 0,
+  "pepa": [
+   "Agente **oxidante** = el que **se reduce** (gana electrones)."
+  ],
+  "exp": [
+   "El piruvato gana electrones y se reduce a lactato; por eso es el **agente oxidante**. El NADH se oxida a NAD⁺."
+  ],
+  "why": [
+   "",
+   "Es el producto ya reducido.",
+   "Cede electrones: es el agente reductor.",
+   "Es el producto oxidado del NADH."
+  ]
+ },
+ {
+  "id": "pbg3-013",
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Química y biomoléculas",
+  "sub": "pH y concentración de H+",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "El pH arterial de un paciente pasa de 7,4 a 7,1. ¿Cómo cambió aproximadamente la concentración de H⁺?",
+  "o": [
+   "Se duplicó",
+   "Aumentó 0,3 veces",
+   "Aumentó diez veces",
+   "Se redujo a la mitad"
+  ],
+  "a": 0,
+  "pepa": [
+   "Cada **0,3** unidades de pH ≈ factor **2** en [H⁺]."
+  ],
+  "exp": [
+   "pH = −log[H⁺]. Una caída de 0,3 equivale a multiplicar [H⁺] por 10^0,3 ≈ **2**."
+  ],
+  "why": [
+   "",
+   "El pH es logarítmico: no se restan proporciones lineales.",
+   "Diez veces corresponde a una caída de 1 unidad de pH.",
+   "Un pH menor significa más H⁺, no menos."
+  ]
+ },
+ {
+  "id": "pbg3-014",
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Química y biomoléculas",
+  "sub": "Ácidos débiles y pKa",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un fármaco es un ácido débil con pKa 4,4. En el jugo gástrico (pH 2,4), ¿cuál es la relación aproximada entre la forma ionizada (A⁻) y la no ionizada (HA)?",
+  "o": [
+   "100 : 1",
+   "1 : 2",
+   "1 : 100",
+   "1 : 1"
+  ],
+  "a": 2,
+  "pepa": [
+   "pH − pKa = log([A⁻]/[HA]). Medio ácido → ácido débil **no ionizado**, se absorbe."
+  ],
+  "exp": [
+   "Henderson-Hasselbalch: 2,4 − 4,4 = −2, por lo que [A⁻]/[HA] = 10⁻² = **1:100**."
+  ],
+  "why": [
+   "Sería a pH 6,4, dos unidades por encima del pKa.",
+   "La relación es logarítmica, no la razón entre pH y pKa.",
+   "",
+   "Solo ocurre cuando pH = pKa."
+  ]
+ },
+ {
+  "id": "pbg3-015",
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Química y biomoléculas",
+  "sub": "Capacidad amortiguadora",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿En qué condición un sistema ácido débil / base conjugada amortigua mejor los cambios de pH?",
+  "o": [
+   "Cuando el pH está 3 unidades sobre su pKa",
+   "Cuando el pH es cercano a su pKa",
+   "Cuando su concentración es casi nula",
+   "Cuando solo hay ácido sin base conjugada"
+  ],
+  "a": 1,
+  "pepa": [
+   "Buffer óptimo: **pKa ± 1**."
+  ],
+  "exp": [
+   "En **pH = pKa** hay partes iguales de HA y A⁻, así que puede neutralizar tanto ácidos como bases."
+  ],
+  "why": [
+   "Casi todo está como base conjugada y no capta más base.",
+   "",
+   "La capacidad depende de la concentración del amortiguador.",
+   "No puede neutralizar ácidos añadidos."
+  ]
+ },
+ {
+  "id": "pbg3-016",
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Química y biomoléculas",
+  "sub": "Trastornos ácido-base",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un joven con una crisis de ansiedad hiperventila durante varios minutos y siente hormigueo en las manos. ¿Qué cambio se espera en sangre?",
+  "o": [
+   "Sube el HCO₃⁻ y sube el pH",
+   "Sube el CO₂ y baja el pH",
+   "Baja el CO₂ y sube el pH",
+   "Baja el HCO₃⁻ y baja el pH"
+  ],
+  "a": 2,
+  "pepa": [
+   "Hiperventilar → ↓CO₂ → **alcalosis respiratoria**."
+  ],
+  "exp": [
+   "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Al eliminar CO₂ el equilibrio se desplaza a la izquierda y **bajan los H⁺**."
+  ],
+  "why": [
+   "Describe una alcalosis metabólica, como tras vómitos.",
+   "Es la acidosis respiratoria de la hipoventilación.",
+   "",
+   "Describe una acidosis metabólica."
+  ]
+ },
+ {
+  "id": "pbg3-017",
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Química y biomoléculas",
+  "sub": "Equilibrio químico",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "En los tejidos se cumple: CO₂ + H₂O ⇌ H⁺ + HCO₃⁻. Si el metabolismo muscular produce mucho más CO₂, ¿qué ocurre según el principio de Le Chatelier?",
+  "o": [
+   "La reacción se detiene al alcanzar el exceso de CO₂",
+   "Aumenta la constante de equilibrio de la reacción",
+   "El equilibrio se desplaza hacia la formación de H⁺ y HCO₃⁻",
+   "El equilibrio se desplaza hacia la formación de CO₂"
+  ],
+  "a": 2,
+  "pepa": [
+   "Agregar reactivo → se forman más **productos**. Keq solo cambia con la temperatura."
+  ],
+  "exp": [
+   "El sistema contrarresta el aumento de CO₂ consumiéndolo, lo que genera **H⁺ y HCO₃⁻**."
+  ],
+  "why": [
+   "El equilibrio es dinámico y responde al cambio.",
+   "La constante no cambia al variar concentraciones.",
+   "",
+   "Eso ocurre cuando el CO₂ se elimina, como en el pulmón."
+  ]
+ },
+ {
+  "id": "pbg3-018",
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Química y biomoléculas",
+  "sub": "Energía libre y equilibrio",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 3,
+  "q": "Una reacción tiene ΔG°′ positivo, pero en la célula ocurre espontáneamente hacia los productos. ¿Cuál es la mejor explicación?",
+  "o": [
+   "La célula eleva la energía de activación",
+   "La enzima aumenta la constante de equilibrio",
+   "La enzima convierte el ΔG positivo en negativo",
+   "Los productos se consumen y su concentración se mantiene baja"
+  ],
+  "a": 3,
+  "pepa": [
+   "**ΔG real** depende de las concentraciones: ΔG = ΔG°′ + RT ln Q."
+  ],
+  "exp": [
+   "Si los productos se retiran continuamente, Q es muy pequeño y **ΔG** se vuelve negativo, aunque ΔG°′ sea positivo."
+  ],
+  "why": [
+   "Una energía de activación mayor haría la reacción más lenta.",
+   "La enzima acelera, pero no cambia la Keq.",
+   "Las enzimas no modifican el ΔG.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-019",
+  "sis": "pb1",
+  "sem": 4,
+  "tema": "Enzimas",
+  "sub": "Energía de activación",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "La catalasa descompone el peróxido de hidrógeno millones de veces más rápido que la reacción sin enzima. ¿Qué cambia la catalasa?",
+  "o": [
+   "Aumenta la energía de los productos",
+   "Aumenta la constante de equilibrio",
+   "Disminuye el ΔG de la reacción",
+   "Disminuye la energía de activación"
+  ],
+  "a": 3,
+  "pepa": [
+   "Enzima: **↓ Ea**; no cambia ΔG ni Keq."
+  ],
+  "exp": [
+   "La enzima estabiliza el **estado de transición**, así más moléculas superan la barrera por unidad de tiempo."
+  ],
+  "why": [
+   "No modifica la energía de reactivos ni productos.",
+   "La enzima no desplaza el equilibrio.",
+   "El ΔG depende solo de reactivos y productos.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-020",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Grupos funcionales",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "A pH fisiológico, ¿qué grupo funcional de una molécula suele estar con carga negativa?",
+  "o": [
+   "Carboxilo",
+   "Metilo",
+   "Amino",
+   "Hidroxilo"
+  ],
+  "a": 0,
+  "pepa": [
+   "**–COO⁻** negativo, **–NH₃⁺** positivo, a pH 7,4."
+  ],
+  "exp": [
+   "El carboxilo tiene pKa baja, así que a pH 7,4 ya cedió su protón. El grupo **fosfato** también es negativo."
+  ],
+  "why": [
+   "",
+   "Es apolar y no se ioniza.",
+   "Se protona y queda positivo (–NH₃⁺).",
+   "Es polar, pero sin carga a este pH."
+  ]
+ },
+ {
+  "id": "pbg3-021",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Isómeros",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "La glucosa y la galactosa difieren únicamente en la orientación del –OH del carbono 4. ¿Qué tipo de isómeros son?",
+  "o": [
+   "Anómeros",
+   "Epímeros",
+   "Enantiómeros",
+   "Isómeros aldosa-cetosa"
+  ],
+  "a": 1,
+  "pepa": [
+   "Un solo carbono distinto = **epímeros** (C2 manosa, C4 galactosa)."
+  ],
+  "exp": [
+   "Los **epímeros** son diastereómeros que difieren en la configuración de un único carbono quiral."
+  ],
+  "why": [
+   "Difieren en el carbono anomérico (C1) al formar el anillo.",
+   "",
+   "Son imágenes especulares en todos los centros quirales, como D y L-glucosa.",
+   "Ambas son aldosas; ese sería el caso de glucosa y fructosa."
+  ]
+ },
+ {
+  "id": "pbg3-022",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Condensación e hidrólisis",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "Durante la digestión, la sacarosa se separa en glucosa y fructosa. ¿Qué tipo de reacción es?",
+  "o": [
+   "Hidrólisis",
+   "Condensación",
+   "Oxidación",
+   "Fosforilación"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Hidrólisis** rompe con agua; **condensación** une y libera agua."
+  ],
+  "exp": [
+   "La sacarasa rompe el enlace **glucosídico** añadiendo una molécula de agua."
+  ],
+  "why": [
+   "",
+   "Une monómeros y libera agua: es el proceso inverso.",
+   "No hay transferencia de electrones.",
+   "No se añade ningún grupo fosfato."
+  ]
+ },
+ {
+  "id": "pbg3-023",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Anfipatía",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál de las siguientes moléculas es anfipática?",
+  "o": [
+   "Triacilglicerol",
+   "Octano",
+   "Glucosa",
+   "Fosfatidilcolina"
+  ],
+  "a": 3,
+  "pepa": [
+   "Anfipática = una parte **polar** y otra **apolar**."
+  ],
+  "exp": [
+   "La fosfatidilcolina tiene una cabeza **polar** (fosfato y colina) y dos colas **apolares**, por eso forma bicapas."
+  ],
+  "why": [
+   "Sus tres ácidos grasos lo hacen esencialmente hidrofóbico.",
+   "Es un hidrocarburo totalmente apolar.",
+   "Es hidrofílica por sus múltiples hidroxilos.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-024",
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Química y biomoléculas",
+  "sub": "Monosacáridos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "La glucosa tiene seis carbonos y un grupo aldehído. ¿Cómo se clasifica?",
+  "o": [
+   "Cetohexosa",
+   "Aldopentosa",
+   "Aldohexosa",
+   "Cetopentosa"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Aldo/ceto** = grupo carbonilo; **hexosa/pentosa** = número de carbonos."
+  ],
+  "exp": [
+   "Glucosa, galactosa y manosa son **aldohexosas**; la fructosa es una cetohexosa."
+  ],
+  "why": [
+   "Tendría un grupo cetona, como la fructosa.",
+   "Tendría cinco carbonos, como la ribosa.",
+   "",
+   "Tendría cinco carbonos y cetona, como la ribulosa."
+  ]
+ },
+ {
+  "id": "pbg3-025",
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Química y biomoléculas",
+  "sub": "Polisacáridos estructurales",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "Las personas no digieren la celulosa aunque está formada por glucosa. ¿Cuál es la razón?",
+  "o": [
+   "Sus enlaces son β(1→4) y falta la enzima que los rompe",
+   "Sus enlaces son α(1→4) y falta la enzima que los rompe",
+   "Está formada por L-glucosa, que no se absorbe",
+   "Sus ramificaciones α(1→6) impiden el acceso de la amilasa"
+  ],
+  "a": 0,
+  "pepa": [
+   "Almidón y glucógeno: **α**. Celulosa: **β(1→4)**."
+  ],
+  "exp": [
+   "La amilasa humana es específica de enlaces **α**. Las cadenas β de celulosa forman fibras rectas unidas por puentes de hidrógeno."
+  ],
+  "why": [
+   "",
+   "Los α(1→4) son los del almidón, que la amilasa sí hidroliza.",
+   "La celulosa está formada por D-glucosa.",
+   "La celulosa es lineal, sin ramificaciones."
+  ]
+ },
+ {
+  "id": "pbg3-026",
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Química y biomoléculas",
+  "sub": "Disacáridos",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un adulto presenta distensión y diarrea después de tomar leche. ¿Qué enlace no está hidrolizando adecuadamente?",
+  "o": [
+   "α(1→4) entre dos glucosas",
+   "β(1→4) entre galactosa y glucosa",
+   "α(1→6) entre dos glucosas",
+   "α(1→2) entre glucosa y fructosa"
+  ],
+  "a": 1,
+  "pepa": [
+   "Lactosa = galactosa **β(1→4)** glucosa → lactasa."
+  ],
+  "exp": [
+   "En la intolerancia a la lactosa falta **lactasa**; el disacárido llega al colon, atrae agua y es fermentado por las bacterias."
+  ],
+  "why": [
+   "Es el enlace de la maltosa.",
+   "",
+   "Es el enlace de ramificación del almidón y glucógeno.",
+   "Es el enlace de la sacarosa."
+  ]
+ },
+ {
+  "id": "pbg3-027",
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Química y biomoléculas",
+  "sub": "Glucógeno y almidón",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "Comparado con la amilopectina de las plantas, ¿qué caracteriza al glucógeno?",
+  "o": [
+   "Tiene enlaces β(1→4) en la cadena principal",
+   "Está formado por glucosa y fructosa",
+   "Tiene ramificaciones α(1→6) más frecuentes",
+   "Es una cadena lineal sin ramificaciones"
+  ],
+  "a": 2,
+  "pepa": [
+   "Glucógeno: **más ramificado** → más extremos → liberación rápida de glucosa."
+  ],
+  "exp": [
+   "Las ramas frecuentes crean muchos extremos no reductores donde las enzimas actúan a la vez."
+  ],
+  "why": [
+   "Ambos usan enlaces α(1→4).",
+   "Es un homopolisacárido de glucosa.",
+   "",
+   "Esa es la amilosa."
+  ]
+ },
+ {
+  "id": "pbg3-028",
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Química y biomoléculas",
+  "sub": "Ácidos grasos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál de los siguientes ácidos grasos tendrá el punto de fusión más bajo?",
+  "o": [
+   "18 carbonos con un doble enlace trans",
+   "18 carbonos con dos dobles enlaces cis",
+   "18 carbonos saturado",
+   "20 carbonos saturado"
+  ],
+  "a": 1,
+  "pepa": [
+   "↓ punto de fusión: **cadenas cortas** y **dobles enlaces cis**."
+  ],
+  "exp": [
+   "Cada doble enlace **cis** introduce un quiebre que dificulta el empaquetamiento."
+  ],
+  "why": [
+   "El enlace trans deja la cadena casi recta.",
+   "",
+   "Las cadenas rectas se empaquetan bien: funde a temperatura alta.",
+   "Más larga y saturada: funde aún más alto."
+  ]
+ },
+ {
+  "id": "pbg3-029",
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Química y biomoléculas",
+  "sub": "Triglicéridos y fosfolípidos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Cuál es la principal función de los triacilgliceroles almacenados en el adipocito?",
+  "o": [
+   "Actuar como segundo mensajero",
+   "Reserva concentrada de energía",
+   "Almacenar información genética",
+   "Formar la bicapa de las membranas"
+  ],
+  "a": 1,
+  "pepa": [
+   "Triacilglicerol = glicerol + **3 ácidos grasos**: ≈ 9 kcal/g."
+  ],
+  "exp": [
+   "Son muy reducidos e hidrofóbicos: se guardan sin agua y rinden más del doble que los carbohidratos por gramo."
+  ],
+  "why": [
+   "Lo hacen moléculas como AMPc, IP₃ o DAG.",
+   "",
+   "Lo hacen los ácidos nucleicos.",
+   "Esa función corresponde a fosfolípidos, que son anfipáticos."
+  ]
+ },
+ {
+  "id": "pbg3-030",
+  "sis": "pb1",
+  "sem": 6,
+  "tema": "Química y biomoléculas",
+  "sub": "Colesterol",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 3,
+  "q": "¿Cuál es el efecto del colesterol sobre una membrana plasmática a la temperatura corporal?",
+  "o": [
+   "Restringe el movimiento de las colas y reduce la permeabilidad",
+   "Aumenta la fluidez al separar los fosfolípidos",
+   "Forma canales que permiten el paso de iones",
+   "Se une a la cara externa sin insertarse en la bicapa"
+  ],
+  "a": 0,
+  "pepa": [
+   "Colesterol = **amortiguador de fluidez**."
+  ],
+  "exp": [
+   "A 37 °C su anillo rígido limita el movimiento de las colas; a baja temperatura impide que se compacten demasiado."
+  ],
+  "why": [
+   "",
+   "Ese efecto predomina a bajas temperaturas, al evitar el empaquetamiento.",
+   "El colesterol no forma canales.",
+   "Se intercala entre los fosfolípidos, con el –OH hacia las cabezas."
+  ]
+ },
+ {
+  "id": "pbg3-031",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Cadenas laterales de aminoácidos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "Una proteína soluble se pliega en un medio acuoso. ¿Qué aminoácido es más probable encontrar en su interior?",
+  "o": [
+   "Aspartato",
+   "Leucina",
+   "Serina",
+   "Lisina"
+  ],
+  "a": 1,
+  "pepa": [
+   "Interior: **apolares** (Leu, Ile, Val, Phe). Superficie: polares y cargados."
+  ],
+  "exp": [
+   "El plegamiento entierra las cadenas laterales **hidrofóbicas**; es una fuerza central de la estructura terciaria."
+  ],
+  "why": [
+   "Su cadena lateral tiene carga negativa y prefiere la superficie.",
+   "",
+   "Es polar y suele quedar en contacto con el agua.",
+   "Su cadena lateral tiene carga positiva."
+  ]
+ },
+ {
+  "id": "pbg3-032",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Interacciones de la estructura terciaria",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 3,
+  "q": "En una proteína, un residuo de lisina y uno de glutamato quedan muy próximos a pH 7,4. ¿Qué interacción se forma entre sus cadenas laterales?",
+  "o": [
+   "Puente disulfuro",
+   "Enlace peptídico",
+   "Interacción hidrofóbica",
+   "Puente salino (interacción iónica)"
+  ],
+  "a": 3,
+  "pepa": [
+   "Lys (+) con Glu/Asp (−) → **puente salino**."
+  ],
+  "exp": [
+   "La lisina tiene –NH₃⁺ y el glutamato –COO⁻. Su atracción **iónica** ayuda a estabilizar la estructura terciaria."
+  ],
+  "why": [
+   "Solo se forma entre dos cisteínas.",
+   "Une el carboxilo y el amino de la cadena principal.",
+   "Ambas cadenas están cargadas, no son apolares.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-033",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Estructura secundaria",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Qué interacciones mantienen directamente la hélice alfa?",
+  "o": [
+   "Interacciones hidrofóbicas entre subunidades",
+   "Enlaces iónicos entre cadenas laterales",
+   "Puentes disulfuro entre cisteínas",
+   "Puentes de hidrógeno entre grupos de la cadena principal"
+  ],
+  "a": 3,
+  "pepa": [
+   "Secundaria = **H-bonds C=O ··· H–N** del esqueleto."
+  ],
+  "exp": [
+   "En la hélice α, el C=O de un residuo se une al N–H del residuo situado cuatro posiciones adelante."
+  ],
+  "why": [
+   "Corresponden a la estructura cuaternaria.",
+   "Participan en la estructura terciaria.",
+   "Estabilizan estructura terciaria o cuaternaria.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-034",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Nucleótidos y ácidos nucleicos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un ADN bicatenario contiene 30 % de adenina. ¿Qué porcentaje de guanina tiene?",
+  "o": [
+   "70 %",
+   "30 %",
+   "20 %",
+   "40 %"
+  ],
+  "a": 2,
+  "pepa": [
+   "Chargaff: **A = T**, **G = C**."
+  ],
+  "exp": [
+   "A + T = 60 %, quedan 40 % para G + C; por tanto **G = 20 %**."
+  ],
+  "why": [
+   "Es la suma de todo lo que no es adenina.",
+   "Es el porcentaje de timina, igual al de adenina.",
+   "",
+   "Es la suma de G + C."
+  ]
+ },
+ {
+  "id": "pbg3-035",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Enzimas",
+  "sub": "Hexoquinasa y ajuste inducido",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "Al unirse la glucosa, la hexoquinasa cierra sus dos lóbulos alrededor del sustrato. ¿Qué modelo describe este fenómeno?",
+  "o": [
+   "Ajuste inducido",
+   "Inhibición alostérica",
+   "Llave y cerradura",
+   "Modificación covalente"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Hexoquinasa** = ejemplo clásico de ajuste inducido; glucosa → glucosa-6-fosfato."
+  ],
+  "exp": [
+   "El sustrato provoca un cambio de conformación que acerca el ATP y excluye el agua."
+  ],
+  "why": [
+   "",
+   "Implica un efector en un sitio distinto que reduce la actividad.",
+   "Supone un sitio activo rígido que no cambia de forma.",
+   "No se forma un enlace con un grupo regulador."
+  ]
+ },
+ {
+  "id": "pbg3-036",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Enzimas",
+  "sub": "Hexoquinasa y glucoquinasa",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 3,
+  "q": "La hexoquinasa muscular tiene una Km para glucosa mucho menor que la glucoquinasa hepática. ¿Qué significa esto?",
+  "o": [
+   "La glucoquinasa trabaja saturada en ayunas",
+   "La hexoquinasa tiene menor afinidad por la glucosa",
+   "La hexoquinasa tiene mayor velocidad máxima",
+   "La hexoquinasa tiene mayor afinidad por la glucosa"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Km baja = alta afinidad**."
+  ],
+  "exp": [
+   "El músculo capta glucosa aun con concentraciones bajas; el hígado la capta principalmente cuando abunda."
+  ],
+  "why": [
+   "Con Km alta, actúa sobre todo tras las comidas.",
+   "Una Km baja indica alta afinidad.",
+   "La Km no informa sobre la Vmax.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg3-037",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Ciclo de Krebs",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un paciente tiene muy baja la actividad de la α-cetoglutarato deshidrogenasa. ¿Qué metabolito del ciclo de Krebs se acumulará y qué producto disminuirá en ese paso?",
+  "o": [
+   "Citrato; disminuye GTP",
+   "α-cetoglutarato; disminuye NADH",
+   "α-cetoglutarato; disminuye FADH₂",
+   "Succinil-CoA; disminuye NADH"
+  ],
+  "a": 1,
+  "pepa": [
+   "α-cetoglutarato → succinil-CoA + **NADH + CO₂**."
+  ],
+  "exp": [
+   "Al bloquearse el paso se acumula el sustrato y cae la producción de **NADH** y succinil-CoA."
+  ],
+  "why": [
+   "El GTP se produce después, por la succinil-CoA sintetasa.",
+   "",
+   "El FADH₂ lo genera la succinato deshidrogenasa.",
+   "El succinil-CoA es el producto de la enzima, por lo que disminuye."
+  ]
+ },
+ {
+  "id": "pbg3-038",
+  "sis": "pb1",
+  "sem": 13,
+  "tema": "Metabolismo energético",
+  "sub": "Cofactores de deshidrogenasas",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "La α-cetoglutarato deshidrogenasa y la piruvato deshidrogenasa comparten coenzimas derivadas de vitaminas. ¿El déficit de qué vitamina afecta a ambas?",
+  "o": [
+   "Vitamina K",
+   "Tiamina (B1)",
+   "Cobalamina (B12)",
+   "Ácido ascórbico (C)"
+  ],
+  "a": 1,
+  "pepa": [
+   "Complejos deshidrogenasa: **TPP (B1)**, lipoato, CoA (B5), FAD (B2), NAD⁺ (B3)."
+  ],
+  "exp": [
+   "La **tiamina pirofosfato** es necesaria para la descarboxilación oxidativa en ambos complejos."
+  ],
+  "why": [
+   "Se requiere para carboxilar factores de coagulación.",
+   "",
+   "Actúa en la metionina sintasa y la metilmalonil-CoA mutasa.",
+   "Participa en la hidroxilación del colágeno."
+  ]
+ },
+ {
+  "id": "pbg3-039",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Cohesinas y separasa",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 3,
+  "q": "Una célula en mitosis tiene una mutación que impide activar la separasa. ¿En qué se observará el bloqueo?",
+  "o": [
+   "Las cromátidas hermanas no se separan en anafase",
+   "La envoltura nuclear no se desorganiza en profase",
+   "No se forma el anillo contráctil de actina",
+   "El ADN no se replica durante la fase S"
+  ],
+  "a": 0,
+  "pepa": [
+   "APC/C degrada **securina** → separasa activa → corta **cohesina** → anafase."
+  ],
+  "exp": [
+   "La cohesina mantiene unidas las cromátidas hermanas. Sin **separasa** activa no se corta y la célula no completa la anafase."
+  ],
+  "why": [
+   "",
+   "Depende de la fosforilación de las láminas por MPF.",
+   "Corresponde a la citocinesis y depende de otra señalización.",
+   "La replicación ocurre antes y no depende de la separasa."
+  ]
  }
 ]
