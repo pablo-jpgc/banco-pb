@@ -715,6 +715,9 @@ html.nite .stage{background:radial-gradient(120% 90% at 50% 0%,#14172a,#07080d)}
 html.nite .mqpanel .fb{border:1px solid currentColor}
 /* Stellar noche · pulido final */
 html{overscroll-behavior-y:none;-webkit-text-size-adjust:100%}
+/* iPad/iPhone: si el scroll rebota, las barras estiran su fondo en vez de dejar un borde negro */
+.qtop::before,.qbot::after{content:"";position:absolute;left:0;right:0;height:50vh;background:inherit;pointer-events:none}
+.qtop::before{bottom:100%}.qbot::after{top:100%}
 .main{min-height:100dvh}.quiz{min-height:100dvh}.sheet{max-height:calc(100dvh - 32px)}
 h1,h2,h3,.hero h1{text-wrap:balance}p,.sub,li{text-wrap:pretty}
 button,.btn,.th,[role=button],summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-touch-callout:none}
