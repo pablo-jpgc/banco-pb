@@ -2,7 +2,7 @@
    Sin configuración (auth-config.js vacío) no hace nada. Claves de localStorage nuevas: 'stellar-access' y 'stellar-cursos' (marcadores para uso sin conexión). Columna accesos.cursos: vacío o 'todos' = todos los cursos; si no, lista separada por comas (tegumentario,pm,nervioso,pb1). */
 (()=>{const C=window.STELLAR_AUTH;if(!C||!C.url||!C.key)return;
   let _sr;window.stellarReady=new Promise(r=>{_sr=r});
-  const root=document.documentElement,show=()=>{root.style.visibility='';_sr()},go=()=>{_sr();location.replace('login.html')};
+  const root=document.documentElement,show=()=>{root.style.visibility='';_sr()},go=to=>{_sr();location.replace(to||'login.html')};
   const parse=t=>{t=(t||'').toLowerCase().replace(/\s/g,'');return(!t||t==='todos')?null:t.split(',').filter(Boolean)};
   const saved=()=>{try{const v=localStorage.getItem('stellar-cursos');return v==null?null:parse(v)}catch(e){return null}};
   root.style.visibility='hidden';
@@ -12,7 +12,7 @@
     try{
       const sb=supabase.createClient(C.url,C.key);window.stellarSB=sb;
       const {data:{session}}=await sb.auth.getSession();
-      if(!session)return go();
+      if(!session){let ya=false;try{ya=localStorage.getItem('stellar-access')==='ok'}catch(e){}return go(ya?'login.html':'inicio.html')}
       const {data,error}=await sb.from('accesos').select('email,cursos').eq('email',(session.user.email||'').toLowerCase()).maybeSingle();
       if(error)throw error;
       if(!data){try{localStorage.removeItem('stellar-access');localStorage.removeItem('stellar-cursos')}catch(e){}return go()}
