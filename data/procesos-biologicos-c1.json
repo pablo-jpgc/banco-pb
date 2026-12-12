@@ -231,7 +231,7 @@
   "sem": 13
  },
  {
-  "id": "pb1-c1019",
+  "id": "pb1-c1019", "eimg": "img/pb1-tipos-mutaciones.jpg",
   "sis": "pb1",
   "tema": "ADN, ARN y proteínas",
   "sub": "Sem 9 · Mutaciones",
@@ -1942,6 +1942,7 @@
   "clin": "Anemia falciforme: Glu→Val en la β-globina (cambio de sentido no conservativa). Ejemplo de examen: Arg→His en el factor VIII de la hemofilia A (conservativa).",
   "rec": "Sinónima = silenciosa; sin sentido = Stop; cambio de sentido = otro aminoácido; marco = indel que no es múltiplo de 3.",
   "img": [
+   "img/pb1-tipos-mutaciones.jpg",
    "img/fic-pb-00-93-1270.jpg",
    "img/fic-pb-00-93-1271.jpg",
    "img/fic-pb-00-93-1269.jpg"

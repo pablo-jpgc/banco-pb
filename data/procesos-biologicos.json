@@ -369,7 +369,7 @@
   ]
  },
  {
-  "id": "pb-f13", "img": "img/pb1-codigo-genetico.png",
+  "id": "pb-f13", "eimg": "img/pb1-tipos-mutaciones.jpg", "img": "img/pb1-codigo-genetico.png",
   "sis": "pb1",
   "tema": "ADN, ARN y proteínas",
   "sub": "Mutaciones",
