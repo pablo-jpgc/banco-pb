@@ -304,7 +304,7 @@
   ]
  },
  {
-  "id": "pbg1-011v2",
+  "id": "pbg1-011v3",
   "sis": "pb1",
   "sem": 10,
   "tema": "Membrana y transporte",
@@ -312,25 +312,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "La bomba Na⁺/K⁺-ATPasa es un transporte activo primario. ¿Cuál es su estequiometría por ciclo?",
+  "q": "Las células mantienen mucho más Na⁺ fuera y mucho más K⁺ dentro gracias a la bomba Na⁺/K⁺-ATPasa. ¿De dónde obtiene la energía para mover estos iones contra su gradiente?",
   "o": [
-   "Salen 3 Na⁺ y entran 2 K⁺",
-   "Salen 2 Na⁺ y entran 3 K⁺",
-   "Entran 3 Na⁺ y salen 2 K⁺",
-   "Salen 3 K⁺ y entran 2 Na⁺"
+   "De la hidrólisis de ATP",
+   "Del gradiente de glucosa",
+   "De la energía de la luz",
+   "De la difusión facilitada de los iones"
   ],
   "a": 0,
   "pepa": [
-   "Bomba Na/K: **3 Na⁺ fuera, 2 K⁺ dentro**, gasta ATP."
+   "Bomba Na⁺/K⁺ = **transporte activo primario**: usa **ATP**."
   ],
   "exp": [
-   "Es transporte activo primario."
+   "La bomba hidroliza ATP para sacar Na⁺ e introducir K⁺ en contra de sus gradientes."
   ],
   "why": [
    "",
-   "Invierte la estequiometría.",
-   "Invierte el sentido de ambos iones.",
-   "Intercambia los iones que mueve la bomba."
+   "La glucosa se cotransporta aprovechando el gradiente de Na⁺; no impulsa la bomba.",
+   "La luz la aprovechan bombas de algunas arqueas, no la bomba Na⁺/K⁺.",
+   "La difusión facilitada va a favor del gradiente y no aporta energía a la bomba."
   ]
  },
  {
@@ -1384,7 +1384,7 @@
   ]
  },
  {
-  "id": "pbg1-046",
+  "id": "pbg1-046v2",
   "sis": "pb1",
   "sem": 15,
   "tema": "Meiosis y herencia",
@@ -1392,24 +1392,24 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "El entrecruzamiento (crossing over) ocurre durante:",
+  "q": "Durante la profase I, los cromosomas homólogos intercambian segmentos, lo que aumenta la variabilidad genética. ¿Cómo se denomina este proceso?",
   "o": [
-   "Leptonema de la profase I",
-   "Metafase II",
-   "Anafase I",
-   "Paquinema de la profase I"
+   "No disyunción",
+   "Citocinesis",
+   "Translocación",
+   "Entrecruzamiento"
   ],
   "a": 3,
   "pepa": [
-   "Crossing over = **paquinema**."
+   "**Entrecruzamiento** (crossing over) = profase I, entre homólogos."
   ],
   "exp": [
-   "Se intercambian segmentos."
+   "Las cromátidas de cromosomas homólogos intercambian segmentos y se generan combinaciones nuevas."
   ],
   "why": [
-   "El leptonema es condensación, antes del sinapsis.",
-   "La metafase II no tiene entrecruzamiento.",
-   "La anafase I separa homólogos.",
+   "La no disyunción es una falla en la separación de los cromosomas.",
+   "La citocinesis es la división del citoplasma.",
+   "La translocación es el paso de un segmento a un cromosoma no homólogo.",
    ""
   ]
  },
@@ -2904,7 +2904,7 @@
   ]
  },
  {
-  "id": "pbg3-034",
+  "id": "pbg3-034v2",
   "sis": "pb1",
   "sem": 7,
   "tema": "Química y biomoléculas",
@@ -2912,25 +2912,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Un ADN bicatenario contiene 30 % de adenina. ¿Qué porcentaje de guanina tiene?",
+  "q": "La doble hélice se mantiene porque las bases de una cadena se aparean con las de la otra. ¿Qué enlace une esas bases?",
   "o": [
-   "70 %",
-   "30 %",
-   "20 %",
-   "40 %"
+   "Enlace fosfodiéster",
+   "Enlace peptídico",
+   "Puente de hidrógeno",
+   "Enlace glucosídico"
   ],
   "a": 2,
   "pepa": [
-   "Apareamiento: **A = T**, **G = C**."
+   "Bases de cadenas opuestas: **puentes de hidrógeno**."
   ],
   "exp": [
-   "A + T = 60 %, quedan 40 % para G + C; por tanto **G = 20 %**."
+   "Los puentes de hidrógeno unen A con T y G con C."
   ],
   "why": [
-   "Es la suma de todo lo que no es adenina.",
-   "Es el porcentaje de timina, igual al de adenina.",
+   "El fosfodiéster une nucleótidos consecutivos de una misma cadena.",
+   "El enlace peptídico une aminoácidos.",
    "",
-   "Es la suma de G + C."
+   "El enlace glucosídico une la base con el azúcar."
   ]
  },
  {
@@ -3423,37 +3423,37 @@
   ]
  },
  {
-  "id": "pbg4-014",
+  "id": "pbg4-014v2",
   "sis": "pb1",
   "sem": 7,
   "tema": "Química y biomoléculas",
-  "sub": "Dimensiones de la doble hélice",
+  "sub": "Doble hélice",
   "tipo": "Concepto",
   "ex": "final",
   "dif": 3,
-  "q": "En la doble hélice, cada par de bases ocupa 0,34 nm y cada vuelta mide 3,4 nm. ¿Cuánto mide y cuántas vueltas tiene un fragmento de 100 pares de bases?",
+  "q": "En el ADN, una cadena va en sentido 5'→3' y la otra en sentido 3'→5'. ¿Cómo se denomina esta característica?",
   "o": [
-   "34 nm y 100 vueltas",
-   "340 nm y 10 vueltas",
-   "3,4 nm y 1 vuelta",
-   "34 nm y 10 vueltas"
+   "Cadenas complementarias",
+   "Cadenas paralelas",
+   "Cadenas semiconservativas",
+   "Cadenas antiparalelas"
   ],
   "a": 3,
   "pepa": [
-   "**10 pares de bases por vuelta** (3,4 nm)."
+   "Las dos cadenas del ADN son **antiparalelas** y complementarias."
   ],
   "exp": [
-   "Longitud: 100 × 0,34 = **34 nm**. Vueltas: 34 ÷ 3,4 = **10**."
+   "Antiparalelas: corren en sentidos opuestos."
   ],
   "why": [
-   "La longitud es correcta, pero cada vuelta contiene 10 pares de bases.",
-   "100 × 0,34 nm son 34 nm, no 340.",
-   "Eso corresponde a solo 10 pares de bases.",
+   "Complementarias se refiere al apareamiento de las bases (A con T, G con C).",
+   "Paralelas irían las dos en el mismo sentido.",
+   "Semiconservativa describe la replicación, no la orientación.",
    ""
   ]
  },
  {
-  "id": "pbg4-015",
+  "id": "pbg4-015v2",
   "sis": "pb1",
   "sem": 7,
   "tema": "Química y biomoléculas",
@@ -3461,25 +3461,25 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "¿Qué compone la partícula central de un nucleosoma?",
+  "q": "Para caber dentro del núcleo, el ADN se enrolla alrededor de un grupo de proteínas y forma los nucleosomas. ¿Cuáles son esas proteínas?",
   "o": [
-   "Un octámero de histonas H2A, H2B, H3 y H4 rodeado por 147 pares de bases",
-   "Un octámero de histonas H1 rodeado por 147 pares de bases",
-   "Un tetrámero de histonas H3 y H4 rodeado por 300 pares de bases",
-   "Proteínas no histónicas rodeadas por ARN ribosómico"
+   "Histonas",
+   "Tubulinas",
+   "Actinas",
+   "Ciclinas"
   ],
   "a": 0,
   "pepa": [
-   "**2 × (H2A, H2B, H3, H4) + 147 pb** = núcleo del nucleosoma."
+   "**Nucleosoma** = ADN + **histonas**."
   ],
   "exp": [
-   "El ADN da 1,7 vueltas alrededor del octámero. Es el **primer nivel** de condensación (“cuentas de un collar”)."
+   "El nucleosoma es la unidad básica de la cromatina: ADN enrollado en histonas."
   ],
   "why": [
    "",
-   "La H1 es la histona de unión; no forma el octámero.",
-   "Son 8 histonas (dos de cada una) y 147 pares de bases.",
-   "El nucleosoma está hecho de ADN e histonas."
+   "Las tubulinas forman los microtúbulos.",
+   "La actina forma los microfilamentos.",
+   "Las ciclinas regulan el ciclo celular."
   ]
  },
  {
@@ -3543,33 +3543,33 @@
   ]
  },
  {
-  "id": "pbg4-018",
+  "id": "pbg4-018v2",
   "sis": "pb1",
   "sem": 7,
   "tema": "Química y biomoléculas",
-  "sub": "Orden de condensación",
+  "sub": "Cromatina",
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "¿Cuál es el orden correcto de compactación del ADN, de menor a mayor?",
+  "q": "En el núcleo en interfase hay zonas de cromatina muy compacta, cuyos genes no se están expresando. ¿Cómo se denomina esta cromatina?",
   "o": [
-   "Doble hélice → nucleosomas → fibra de 30 nm → fibra de 300 nm → cromosoma",
-   "Doble hélice → fibra de 30 nm → nucleosomas → fibra de 300 nm → cromosoma",
-   "Doble hélice → fibra de 300 nm → nucleosomas → fibra de 30 nm → cromosoma",
-   "Nucleosomas → doble hélice → fibra de 30 nm → fibra de 300 nm → cromosoma"
+   "Heterocromatina",
+   "Eucromatina",
+   "Nucléolo",
+   "Cromátida"
   ],
   "a": 0,
   "pepa": [
-   "2 nm → 11 nm → 30 nm → fibra de 300 nm → **cromosoma (1400 nm)**."
+   "**Heterocromatina** = compacta, genes latentes; **eucromatina** = desplegada, genes que se expresan."
   ],
   "exp": [
-   "La doble hélice se enrolla en histonas (nucleosomas), estos forman la fibra de 30 nm, que sigue condensándose (300 y 700 nm) hasta el cromosoma mitótico."
+   "La heterocromatina es la porción de ADN más compacta."
   ],
   "why": [
    "",
-   "La fibra de 30 nm se forma a partir de nucleosomas, así que va después.",
-   "La fibra de 300 nm se forma plegando la fibra de 30 nm.",
-   "El nucleosoma se arma con la doble hélice ya formada."
+   "La eucromatina está más desplegada y sus genes se expresan.",
+   "El nucléolo es donde se forman los ribosomas.",
+   "La cromátida es cada una de las dos copias de un cromosoma duplicado."
   ]
  },
  {
@@ -3841,5 +3841,920 @@
    "Son canales de la membrana externa de las bacterias gramnegativas.",
    "Es la membrana de la vacuola central."
   ]
+ },
+ {
+  "id": "pbg7-001",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Replicación",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Qué enzima alivia la tensión que se genera por delante de la horquilla de replicación?",
+  "o": [
+   "Helicasa",
+   "Ligasa",
+   "Topoisomerasa",
+   "ADN polimerasa"
+  ],
+  "a": 2,
+  "pepa": [
+   "Helicasa abre; topoisomerasa relaja la tensión."
+  ],
+  "exp": [
+   "La helicasa separa las hebras y por delante el ADN se superenrolla.",
+   "La topoisomerasa corta y vuelve a unir el ADN para relajarlo."
+  ],
+  "why": [
+   "Separa las dos hebras; es la que genera la tensión.",
+   "Une fragmentos de ADN.",
+   "",
+   "Agrega nucleótidos; no relaja la tensión."
+  ],
+  "fuente": "S9 PPT TE01 p8"
+ },
+ {
+  "id": "pbg7-002",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Replicación",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "Durante la replicación, ¿qué proteínas mantienen separadas las hebras para que no vuelvan a unirse?",
+  "o": [
+   "Proteínas de unión a cadena simple",
+   "Proteínas histonas de los nucleosomas",
+   "ADN ligasas",
+   "Topoisomerasas"
+  ],
+  "a": 0,
+  "pepa": [
+   "SSB: sujetan la hebra simple."
+  ],
+  "exp": [
+   "La helicasa separa las hebras.",
+   "Las proteínas SSB se unen a la hebra simple e impiden que se aparee otra vez."
+  ],
+  "why": [
+   "",
+   "Empaquetan el ADN.",
+   "Sellan fragmentos, no estabilizan hebras.",
+   "Relajan la tensión delante de la horquilla."
+  ],
+  "fuente": "S9 PPT TE01 p8"
+ },
+ {
+  "id": "pbg7-003",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Replicación",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una ADN polimerasa agrega un nuevo nucleótido a la hebra en crecimiento. ¿A qué se une ese nucleótido?",
+  "o": [
+   "Al grupo fosfato 5' del primer nucleótido",
+   "A la base nitrogenada del último nucleótido",
+   "Al grupo 2'-OH libre de la hebra molde",
+   "Al grupo 3'-OH libre del último nucleótido"
+  ],
+  "a": 3,
+  "pepa": [
+   "La hebra crece 5'→3': se suma al 3'-OH."
+  ],
+  "exp": [
+   "El nucleótido entrante se une al 3'-OH libre.",
+   "Se libera pirofosfato."
+  ],
+  "why": [
+   "Invierte la dirección de síntesis.",
+   "Las bases forman puentes de H con la otra hebra, no el esqueleto.",
+   "El ADN no tiene 2'-OH y la molde no crece.",
+   ""
+  ],
+  "fuente": "S9 PPT TE01 p17"
+ },
+ {
+  "id": "pbg7-004",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Mutaciones",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "La anemia falciforme se produce porque en la β-globina un glutamato es reemplazado por valina. ¿Qué tipo de mutación es?",
+  "o": [
+   "Silenciosa",
+   "Con cambio de sentido",
+   "Sin sentido",
+   "Con cambio del marco de lectura"
+  ],
+  "a": 1,
+  "pepa": [
+   "Falciforme: Glu→Val, cambio de sentido."
+  ],
+  "exp": [
+   "Se sustituye una base y el codón pasa a codificar otro aminoácido."
+  ],
+  "why": [
+   "No cambia el aminoácido.",
+   "",
+   "Genera un codón de parada.",
+   "Es por inserción o deleción, no por sustitución de un aminoácido."
+  ],
+  "fuente": "S9 PPT TE03 p13-14"
+ },
+ {
+  "id": "pbg7-005",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Mutaciones",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "La figura compara un fragmento de ARNm normal y uno mutado. ¿Qué tipo de mutación se observa?",
+  "o": [
+   "Cambio de sentido conservativa",
+   "Silenciosa",
+   "Cambio de sentido no conservativa",
+   "Sin sentido"
+  ],
+  "a": 2,
+  "pepa": [
+   "Phe→Ser: cambia el aminoácido y sus propiedades."
+  ],
+  "exp": [
+   "UUU pasa a UCU: Phe por Ser.",
+   "Un aminoácido apolar se cambia por uno polar."
+  ],
+  "why": [
+   "Phe es apolar y Ser es polar: cambian las propiedades.",
+   "El aminoácido sí cambia.",
+   "",
+   "No aparece un codón de parada."
+  ],
+  "fuente": "S9 PPT TE03 p11",
+  "img": "img/pb1-p-001.png"
+ },
+ {
+  "id": "pbg7-006",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Mutaciones",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Qué mutación puede heredarse a los hijos?",
+  "o": [
+   "La que ocurre en un gameto",
+   "La que ocurre en una neurona",
+   "La que ocurre en un queratinocito",
+   "La que ocurre en un hepatocito"
+  ],
+  "a": 0,
+  "pepa": [
+   "Solo la línea germinal se hereda."
+  ],
+  "exp": [
+   "Las mutaciones somáticas quedan en las células que derivan de la mutada.",
+   "Las germinales pasan a la descendencia."
+  ],
+  "why": [
+   "",
+   "Es somática.",
+   "Es somática.",
+   "Es somática."
+  ],
+  "fuente": "S9 PPT TE03 p7"
+ },
+ {
+  "id": "pbg7-007",
+  "sis": "pb1",
+  "sem": 9,
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Replicación",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Por qué la replicación del ADN se describe como bidireccional?",
+  "o": [
+   "Cada hebra nueva se sintetiza de 5'→3' y de 3'→5'",
+   "Desde cada origen avanzan dos horquillas opuestas",
+   "Cada doble hélice hija conserva una hebra original",
+   "Una hebra es continua y la otra discontinua"
+  ],
+  "a": 1,
+  "pepa": [
+   "Bidireccional = dos horquillas por origen."
+  ],
+  "exp": [
+   "En cada origen se abre una burbuja.",
+   "Las dos horquillas avanzan en sentidos opuestos."
+  ],
+  "why": [
+   "La polimerasa solo sintetiza 5'→3'.",
+   "",
+   "Eso es semiconservativa.",
+   "Eso es asimétrica (semidiscontinua)."
+  ],
+  "fuente": "S9 PPT TE01 p18"
+ },
+ {
+  "id": "pbg7-008",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "Después de comer, la insulina aumenta la entrada de glucosa al adipocito. ¿Cómo lo logra?",
+  "o": [
+   "Activa bombas de glucosa que gastan ATP",
+   "Abre canales de glucosa regulados por ligando",
+   "Aumenta la difusión simple por la bicapa",
+   "Fusiona vesículas con GLUT4 en la membrana"
+  ],
+  "a": 3,
+  "pepa": [
+   "Insulina → GLUT4 a la membrana."
+  ],
+  "exp": [
+   "GLUT4 se guarda en vesículas.",
+   "La insulina hace que se fusionen con la membrana plasmática."
+  ],
+  "why": [
+   "GLUT4 es difusión facilitada.",
+   "La glucosa entra por transportador, no por canal.",
+   "La glucosa es polar y grande para eso.",
+   ""
+  ],
+  "fuente": "S10 Lectura de revisión"
+ },
+ {
+  "id": "pbg7-009",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una mutación en la acuaporina-2 del túbulo renal impide reabsorber agua. ¿Qué enfermedad se produce?",
+  "o": [
+   "Diabetes insípida nefrogénica",
+   "Fibrosis quística",
+   "Diabetes mellitus",
+   "Hipercolesterolemia familiar"
+  ],
+  "a": 0,
+  "pepa": [
+   "AQP2 mutada → diabetes insípida nefrogénica."
+  ],
+  "exp": [
+   "La vasopresina actúa a través de AQP2.",
+   "Si el canal falla, se pierde agua en la orina."
+  ],
+  "why": [
+   "",
+   "Falla de un canal de cloro, no de agua.",
+   "Es de la glucosa/insulina.",
+   "Falla el receptor de LDL."
+  ],
+  "fuente": "S10 Lectura de revisión"
+ },
+ {
+  "id": "pbg7-010",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "En las células ciliadas del oído interno, los canales iónicos se abren al moverse los estereocilios. ¿Cómo están regulados?",
+  "o": [
+   "Por voltaje",
+   "Por un ligando extracelular",
+   "Por estímulo mecánico",
+   "Por un ligando intracelular"
+  ],
+  "a": 2,
+  "pepa": [
+   "Estereocilios → canales mecanosensibles."
+  ],
+  "exp": [
+   "La fuerza mecánica deforma y abre el canal."
+  ],
+  "why": [
+   "Responden al potencial de membrana.",
+   "Requiere una molécula que se una.",
+   "",
+   "Como el AMPc."
+  ],
+  "fuente": "S10 Lectura de revisión; S11 PPT p14"
+ },
+ {
+  "id": "pbg7-011",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Transporte",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Qué diferencia a una proteína transportadora de un canal iónico?",
+  "o": [
+   "Mueve el soluto contra su gradiente",
+   "Cambia de forma al llevar el soluto",
+   "Forma un poro abierto a ambos lados",
+   "Transporta más moléculas por segundo"
+  ],
+  "a": 1,
+  "pepa": [
+   "Carrier: cambio conformacional. Canal: poro."
+  ],
+  "exp": [
+   "El transportador une el soluto y cambia de conformación.",
+   "Por eso es más lento que un canal."
+  ],
+  "why": [
+   "La difusión facilitada va a favor.",
+   "",
+   "Eso es el canal.",
+   "Es más lenta que el canal."
+  ],
+  "fuente": "S10 Lectura de revisión"
+ },
+ {
+  "id": "pbg7-012",
+  "sis": "pb1",
+  "sem": 10,
+  "tema": "Membrana y transporte",
+  "sub": "Osmosis",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una planta sin riego se marchita. ¿Qué ocurrió en sus células?",
+  "o": [
+   "Ganaron agua y aumentó la turgencia",
+   "Ganaron agua y estalló su pared",
+   "Perdieron solutos y aumentó la turgencia",
+   "Perdieron agua y disminuyó la turgencia"
+  ],
+  "a": 3,
+  "pepa": [
+   "Sin turgencia, la planta se marchita."
+  ],
+  "exp": [
+   "El agua sale de la célula y la membrana deja de empujar la pared."
+  ],
+  "why": [
+   "Eso las mantiene firmes.",
+   "La pared evita que estallen.",
+   "Al marchitarse la turgencia baja.",
+   ""
+  ],
+  "fuente": "S10 Lectura de revisión"
+ },
+ {
+  "id": "pbg7-013",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Receptores",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "Al unirse su ligando, ¿qué hacen primero los receptores tirosina cinasa?",
+  "o": [
+   "Se unen en dímeros y se autofosforilan",
+   "Intercambian GDP por GTP",
+   "Abren un poro y dejan pasar iones",
+   "Entran al núcleo y regulan la transcripción"
+  ],
+  "a": 0,
+  "pepa": [
+   "RTK: dimerización → autofosforilación."
+  ],
+  "exp": [
+   "Las tirosinas fosforiladas reclutan proteínas de relevo."
+  ],
+  "why": [
+   "",
+   "Es el receptor acoplado a proteína G.",
+   "Es el receptor canal.",
+   "Es el receptor intracelular."
+  ],
+  "fuente": "S11 PPT receptores p9"
+ },
+ {
+  "id": "pbg7-014",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Receptores",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una célula libera una molécula señal que actúa solo sobre las células vecinas. ¿Qué tipo de señalización es?",
+  "o": [
+   "Endocrina",
+   "Paracrina",
+   "Sináptica",
+   "Autocrina"
+  ],
+  "a": 1,
+  "pepa": [
+   "Vecinas = paracrina."
+  ],
+  "exp": [
+   "La señal difunde localmente y no llega a la sangre."
+  ],
+  "why": [
+   "Viaja por la sangre.",
+   "",
+   "Neurona a célula diana por hendidura.",
+   "Actúa sobre la misma célula."
+  ],
+  "fuente": "S11 PPT TE01 p19"
+ },
+ {
+  "id": "pbg7-015",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Potencial de acción",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "Observe el registro. En la fase señalada con la flecha, ¿cómo se encuentran los canales de Na⁺ regulados por voltaje?",
+  "o": [
+   "Abiertos",
+   "Cerrados y listos para abrirse",
+   "Inactivados",
+   "Abiertos dejando salir Na⁺"
+  ],
+  "a": 2,
+  "pepa": [
+   "Fase descendente: Na⁺ inactivado, K⁺ saliendo."
+  ],
+  "exp": [
+   "Los canales de Na⁺ se inactivan poco después de abrirse.",
+   "Se abren los de K⁺ y la membrana se repolariza."
+  ],
+  "why": [
+   "Es la fase ascendente.",
+   "Eso es en reposo.",
+   "",
+   "El Na⁺ no sale por estos canales; sale K⁺ por los suyos."
+  ],
+  "fuente": "S11 Lectura potencial de acción p3",
+  "img": "img/pb1-p-002.png"
+ },
+ {
+  "id": "pbg7-016",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Señalización y excitabilidad",
+  "sub": "Potencial de acción",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "El potencial de acción llega a la terminal del axón. ¿Qué evento provoca directamente la liberación del neurotransmisor?",
+  "o": [
+   "La entrada de Cl⁻ por canales de ligando",
+   "La salida de K⁺ por canales regulados por voltaje",
+   "La salida de Na⁺ por la bomba Na⁺/K⁺",
+   "La entrada de Ca²⁺ por canales de voltaje"
+  ],
+  "a": 3,
+  "pepa": [
+   "Terminal: entra Ca²⁺ → exocitosis."
+  ],
+  "exp": [
+   "La despolarización abre canales de Ca²⁺.",
+   "El Ca²⁺ hace que las vesículas liberen su contenido."
+  ],
+  "why": [
+   "No dispara la exocitosis.",
+   "Repolariza.",
+   "Mantiene gradientes.",
+   ""
+  ],
+  "fuente": "S11 PPT receptores p17"
+ },
+ {
+  "id": "pbg7-017",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Organelas",
+  "sub": "Péptido señal",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Dónde permanece una proteína que se sintetiza sin ninguna señal de destino?",
+  "o": [
+   "En el citosol",
+   "En el núcleo",
+   "En la mitocondria",
+   "En el retículo endoplasmático"
+  ],
+  "a": 0,
+  "pepa": [
+   "Sin señal, se queda en el citosol."
+  ],
+  "exp": [
+   "Las señales de clasificación dirigen a cada organela."
+  ],
+  "why": [
+   "",
+   "Requiere señal de localización nuclear.",
+   "Requiere péptido señal mitocondrial.",
+   "Requiere péptido señal de RE."
+  ],
+  "fuente": "S11 PPT TE01 p9"
+ },
+ {
+  "id": "pbg7-018",
+  "sis": "pb1",
+  "sem": 11,
+  "tema": "Organelas",
+  "sub": "Péptido señal",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Cómo ingresa a la mitocondria una proteína codificada en el núcleo?",
+  "o": [
+   "Plegada, a través de los poros nucleares",
+   "Dentro de vesículas que vienen del Golgi",
+   "Desplegada, a través de translocadores",
+   "Plegada, por endocitosis desde el citosol"
+  ],
+  "a": 2,
+  "pepa": [
+   "Mitocondria: entra desplegada."
+  ],
+  "exp": [
+   "La secuencia señal se une al translocador.",
+   "Luego se corta."
+  ],
+  "why": [
+   "Así entran al núcleo.",
+   "La mitocondria no recibe proteínas así.",
+   "",
+   "No es un mecanismo de importación."
+  ],
+  "fuente": "S11 PPT TE01 p11"
+ },
+ {
+  "id": "pbg7-019",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Citoesqueleto",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "En una neurona, ¿qué proteína motora lleva vesículas desde el soma hacia la terminal del axón?",
+  "o": [
+   "Dineína",
+   "Cinesina",
+   "Miosina II",
+   "Tubulina"
+  ],
+  "a": 1,
+  "pepa": [
+   "Cinesina: soma → axón."
+  ],
+  "exp": [
+   "Ambas caminan sobre microtúbulos, en sentidos opuestos."
+  ],
+  "why": [
+   "Va en sentido contrario, hacia el soma.",
+   "",
+   "Trabaja sobre actina, en la contracción.",
+   "Es el riel, no el motor."
+  ],
+  "fuente": "S12 TE01 p7-11"
+ },
+ {
+  "id": "pbg7-020",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Citoesqueleto",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "La micrografía electrónica muestra el corte transversal de una estructura celular. ¿Cuál es?",
+  "o": [
+   "Centríolo",
+   "Cuerpo basal",
+   "Flagelo bacteriano",
+   "Cilio o flagelo eucariota"
+  ],
+  "a": 3,
+  "pepa": [
+   "9+2 = cilio/flagelo; 9 tripletes = centríolo y cuerpo basal."
+  ],
+  "exp": [
+   "Se ven nueve dobletes periféricos y un par central."
+  ],
+  "why": [
+   "Tiene 9 tripletes sin par central.",
+   "Igual que el centríolo: 9 tripletes.",
+   "No tiene microtúbulos.",
+   ""
+  ],
+  "fuente": "S12 Lectura citoesqueleto",
+  "img": "img/pb1-p-003.jpg"
+ },
+ {
+  "id": "pbg7-021",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Citoesqueleto",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Qué componente del citoesqueleto forma el eje de las microvellosidades intestinales?",
+  "o": [
+   "Microfilamentos de actina",
+   "Microtúbulos",
+   "Filamentos intermedios de queratina",
+   "Filamentos de miosina"
+  ],
+  "a": 0,
+  "pepa": [
+   "Microvellosidad = actina."
+  ],
+  "exp": [
+   "Haces de actina unidos por villina y fimbrina."
+  ],
+  "why": [
+   "",
+   "Forman cilios, no microvellosidades.",
+   "Dan resistencia a la tensión.",
+   "No forman el eje."
+  ],
+  "fuente": "S12 TE01 p7-11"
+ },
+ {
+  "id": "pbg7-022",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Contracción muscular",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "El esquema muestra un sarcómero. ¿Qué proteína forma principalmente el filamento señalado con X?",
+  "o": [
+   "Actina",
+   "Miosina",
+   "Tubulina",
+   "Troponina"
+  ],
+  "a": 1,
+  "pepa": [
+   "Grueso = miosina II; delgado = actina."
+  ],
+  "exp": [
+   "Los filamentos gruesos están al centro y no llegan a las líneas Z."
+  ],
+  "why": [
+   "Forma los filamentos delgados, anclados en Z.",
+   "",
+   "Es de microtúbulos.",
+   "Regula en el filamento delgado."
+  ],
+  "fuente": "S12 Lectura contracción p1-3",
+  "img": "img/pb1-p-004.png"
+ },
+ {
+  "id": "pbg7-023",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Citoesqueleto",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un fármaco impide la polimerización de actina en una célula animal en división. ¿Qué proceso falla principalmente?",
+  "o": [
+   "La replicación del ADN",
+   "La formación del huso",
+   "La citocinesis",
+   "La separación de cromátidas"
+  ],
+  "a": 2,
+  "pepa": [
+   "Anillo contráctil = actina + miosina II."
+  ],
+  "exp": [
+   "Sin actina no se forma el anillo que estrangula la célula."
+  ],
+  "why": [
+   "No depende de actina.",
+   "Es de microtúbulos.",
+   "",
+   "La hacen los microtúbulos."
+  ],
+  "fuente": "S12 Lectura contracción p1"
+ },
+ {
+  "id": "pbg7-024",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Proteoglicanos y GAG",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "En las mucopolisacaridosis faltan enzimas que degradan un componente de la matriz. ¿Qué se acumula?",
+  "o": [
+   "Glucosaminoglucanos",
+   "Colágeno",
+   "Elastina",
+   "Fibronectina"
+  ],
+  "a": 0,
+  "pepa": [
+   "Mucopolisacáridos = GAG."
+  ],
+  "exp": [
+   "Sin degradación, los GAG se acumulan."
+  ],
+  "why": [
+   "",
+   "Sus fallas dan osteogénesis imperfecta o Ehlers-Danlos.",
+   "No es un polisacárido.",
+   "Es una proteína de adhesión."
+  ],
+  "fuente": "S12 TE02 p11"
+ },
+ {
+  "id": "pbg7-025",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Apoptosis",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "En el embrión, ¿qué proceso elimina el tejido entre los dedos para que se separen?",
+  "o": [
+   "Necrosis",
+   "Autofagia",
+   "Meiosis",
+   "Apoptosis"
+  ],
+  "a": 3,
+  "pepa": [
+   "Apoptosis esculpe los dedos."
+  ],
+  "exp": [
+   "Es muerte celular programada."
+  ],
+  "why": [
+   "Muerte por daño, con inflamación.",
+   "Digestión de partes propias, no esculpe así.",
+   "Forma gametos.",
+   ""
+  ],
+  "fuente": "S14 Lectura apoptosis p638"
+ },
+ {
+  "id": "pbg7-026",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Apoptosis",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Por qué la apoptosis no produce inflamación?",
+  "o": [
+   "La célula se hincha y libera su contenido de forma lenta y gradual",
+   "Los macrófagos fagocitan la célula antes de que se rompa",
+   "La célula digiere por completo sus restos sin ayuda",
+   "Las caspasas salen y destruyen a las células vecinas"
+  ],
+  "a": 1,
+  "pepa": [
+   "Apoptosis: se encoge y la fagocitan."
+  ],
+  "exp": [
+   "La superficie cambia y atrae macrófagos."
+  ],
+  "why": [
+   "Eso es necrosis.",
+   "",
+   "La eliminan los fagocitos.",
+   "Las caspasas actúan dentro de la célula."
+  ],
+  "fuente": "S14 Lectura apoptosis p639"
+ },
+ {
+  "id": "pbg7-027",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Apoptosis",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Cómo se activan las procaspasas?",
+  "o": [
+   "Por unión de ciclinas",
+   "Por unión de GTP",
+   "Por corte proteolítico",
+   "Por dimerización con p21"
+  ],
+  "a": 2,
+  "pepa": [
+   "Procaspasa → se corta → caspasa."
+  ],
+  "exp": [
+   "Son proteasas que se guardan inactivas."
+  ],
+  "why": [
+   "Así se activan las Cdk.",
+   "Así se activan las proteínas G.",
+   "",
+   "p21 inhibe Cdk."
+  ],
+  "fuente": "S14 Lectura apoptosis p640"
+ },
+ {
+  "id": "pbg7-028",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Regulación",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "Ante un daño en el ADN, p53 induce la proteína p21. ¿Cómo detiene p21 el ciclo celular?",
+  "o": [
+   "Se une a los complejos ciclina-Cdk y los inhibe",
+   "Degrada el ADN dañado y luego vuelve a sintetizarlo",
+   "Libera citocromo c desde la mitocondria",
+   "Activa al MPF para acelerar la mitosis"
+  ],
+  "a": 0,
+  "pepa": [
+   "p53 → p21 → frena Cdk."
+  ],
+  "exp": [
+   "El ciclo se detiene para reparar."
+  ],
+  "why": [
+   "",
+   "p21 no repara.",
+   "Es de la apoptosis.",
+   "Haría lo contrario."
+  ],
+  "fuente": "S14 Lectura cáncer p371-372"
+ },
+ {
+  "id": "pbg7-029",
+  "sis": "pb1",
+  "sem": 14,
+  "tema": "Ciclo celular y cáncer",
+  "sub": "Cáncer",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "En un tumor, un protooncogén está presente en muchas copias. ¿Qué mecanismo lo convirtió en oncogén?",
+  "o": [
+   "Translocación",
+   "Amplificación génica",
+   "Mutación puntual",
+   "Deleción"
+  ],
+  "a": 1,
+  "pepa": [
+   "Muchas copias = amplificación."
+  ],
+  "exp": [
+   "Más copias, más proteína estimuladora."
+  ],
+  "why": [
+   "Cambia el gen de lugar.",
+   "",
+   "Cambia una base.",
+   "Quita material."
+  ],
+  "fuente": "S14 Lectura cáncer p371"
  }
 ]
