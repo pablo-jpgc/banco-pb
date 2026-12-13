@@ -3023,5 +3023,822 @@
    "Se alinean, todavía unidas.",
    "Se reorganizan las envolturas nucleares."
   ]
+ },
+ {
+  "id": "pbg4-001",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Cambio de estado de oxidación",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "En la reacción Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g), ¿cómo cambia el estado de oxidación del zinc?",
+  "o": [
+   "De 0 a −2: se reduce",
+   "De 0 a +2: se oxida",
+   "De +2 a 0: se reduce",
+   "De +1 a 0: se oxida"
+  ],
+  "a": 1,
+  "pepa": [
+   "Sube el número de oxidación = **oxidación**; baja = **reducción**."
+  ],
+  "exp": [
+   "El zinc está libre (estado 0) y pasa a Zn²⁺ en el ZnCl₂ (estado +2): **perdió 2 electrones**, se oxidó.",
+   "El hidrógeno hace lo contrario: pasa de +1 en el HCl a 0 en el H₂, es decir, se reduce."
+  ],
+  "why": [
+   "El zinc no gana electrones: termina como ion positivo Zn²⁺.",
+   "",
+   "El zinc empieza como metal libre (0) y termina combinado como Zn²⁺, no al revés.",
+   "Ese es el cambio del hidrógeno (de +1 a 0), y bajar el número es reducirse."
+  ]
+ },
+ {
+  "id": "pbg4-002",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Agente oxidante",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "En la reacción 2Al + 3CuSO₄ → 3Cu + Al₂(SO₄)₃, ¿cuál es el agente oxidante?",
+  "o": [
+   "Al",
+   "Cu",
+   "Al₂(SO₄)₃",
+   "CuSO₄"
+  ],
+  "a": 3,
+  "pepa": [
+   "El **agente oxidante** es el reactivo que **se reduce**."
+  ],
+  "exp": [
+   "El cobre del CuSO₄ pasa de +2 a 0: **gana electrones**, se reduce y por eso oxida al aluminio.",
+   "Los agentes se buscan siempre entre los **reactivos**, no entre los productos."
+  ],
+  "why": [
+   "El Al pasa de 0 a +3: se oxida, así que es el agente reductor.",
+   "Es un producto: el cobre ya reducido (estado 0).",
+   "Es un producto: contiene el aluminio ya oxidado.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg4-003",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Estado de oxidación y agentes",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "En la reacción H₂ + Cl₂ → 2HCl, ¿qué ocurre con el cloro?",
+  "o": [
+   "Pasa de 0 a −1 y actúa como agente oxidante",
+   "Pasa de 0 a +1 y actúa como agente reductor",
+   "Pasa de −1 a 0 y actúa como agente reductor",
+   "Pasa de 0 a −1 y actúa como agente reductor"
+  ],
+  "a": 0,
+  "pepa": [
+   "Cl: 0 → −1 (**se reduce**, oxidante). H: 0 → +1 (**se oxida**, reductor)."
+  ],
+  "exp": [
+   "En los elementos libres el estado de oxidación es 0. En el HCl el cloro queda en −1 y el hidrógeno en +1.",
+   "El cloro **gana electrones**: se reduce y es el agente oxidante."
+  ],
+  "why": [
+   "",
+   "Ese es el cambio del hidrógeno, no del cloro.",
+   "El cloro empieza libre (Cl₂, estado 0) y termina en −1 dentro del HCl.",
+   "El cambio es correcto, pero quien baja su estado se reduce y es el agente oxidante."
+  ]
+ },
+ {
+  "id": "pbg4-004",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "Redox en moléculas orgánicas",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "El ácido linoleico (C₁₈H₃₂O₂) reacciona con 2H₂ y forma un ácido graso saturado (C₁₈H₃₆O₂). ¿Qué le ocurre al ácido linoleico?",
+  "o": [
+   "Se oxida, porque gana hidrógeno",
+   "Se oxida, porque pierde electrones",
+   "Se reduce, porque gana hidrógeno",
+   "Se reduce, porque pierde oxígeno"
+  ],
+  "a": 2,
+  "pepa": [
+   "En moléculas orgánicas: **ganar H = reducción**; ganar enlaces con O = oxidación."
+  ],
+  "exp": [
+   "La hidrogenación agrega 4 átomos de H a la molécula: el ácido linoleico **se reduce**.",
+   "En sistemas biológicos los electrones viajan junto con los H."
+  ],
+  "why": [
+   "Ganar hidrógeno es reducción; oxidarse es perderlo.",
+   "Con los H el ácido graso recibe electrones, no los pierde.",
+   "",
+   "Los dos oxígenos se mantienen: C₁₈H₃₂O₂ y C₁₈H₃₆O₂."
+  ]
+ },
+ {
+  "id": "pbg4-005",
+  "sis": "pb1",
+  "sem": 3,
+  "tema": "Química y biomoléculas",
+  "sub": "NAD+ como coenzima",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "En una deshidrogenación ocurre la semirreacción NAD⁺ + H⁺ + 2e⁻ → NADH. ¿Qué papel cumple el NAD⁺?",
+  "o": [
+   "Se oxida y actúa como agente reductor",
+   "Se reduce y actúa como agente reductor",
+   "Se oxida y actúa como agente oxidante",
+   "Se reduce y actúa como agente oxidante"
+  ],
+  "a": 3,
+  "pepa": [
+   "**NAD⁺** acepta electrones → se reduce a **NADH** (es oxidante)."
+  ],
+  "exp": [
+   "El NAD⁺ **gana 2 electrones** y se convierte en NADH: se reduce.",
+   "Al aceptar esos electrones permite que la otra molécula se oxide, por eso es el **agente oxidante**."
+  ],
+  "why": [
+   "El NAD⁺ recibe electrones; oxidarse sería perderlos.",
+   "Quien se reduce es el agente oxidante, no el reductor.",
+   "El agente oxidante es el que se reduce, no el que se oxida.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg4-006",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Isómeros de posición",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Cuál de los siguientes pares corresponde a isómeros estructurales de posición?",
+  "o": [
+   "Butano y 2-metilpropano",
+   "1-propanol y 2-propanol",
+   "Propanal y propanona",
+   "(R)-limoneno y (S)-limoneno"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Posición** = mismo grupo funcional, en otro carbono."
+  ],
+  "exp": [
+   "El 1-propanol y el 2-propanol tienen la misma fórmula, la misma cadena y el mismo grupo –OH, ubicado en **carbonos distintos**."
+  ],
+  "why": [
+   "Difieren en la forma de la cadena: son isómeros de cadena.",
+   "",
+   "Tienen distinto grupo funcional (aldehído y cetona): son isómeros de función.",
+   "Tienen la misma conectividad y solo difieren en el espacio: son enantiómeros."
+  ]
+ },
+ {
+  "id": "pbg4-007",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Isómeros de función",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "El propanal es un aldehído y la propanona es una cetona; ambos tienen fórmula C₃H₆O. ¿Qué tipo de isómeros son?",
+  "o": [
+   "Estructurales de cadena",
+   "Estructurales de posición",
+   "Estructurales de función",
+   "Estereoisómeros geométricos"
+  ],
+  "a": 2,
+  "pepa": [
+   "Misma fórmula, **distinto grupo funcional** = isómeros de función."
+  ],
+  "exp": [
+   "Los isómeros son compuestos diferentes con la misma fórmula molecular. Aquí cambia el **grupo funcional** (aldehído frente a cetona)."
+  ],
+  "why": [
+   "La cadena de 3 carbonos es la misma en los dos.",
+   "No es el mismo grupo movido de lugar: es otro grupo funcional.",
+   "",
+   "Los geométricos (cis/trans) tienen la misma conectividad; aquí cambia."
+  ]
+ },
+ {
+  "id": "pbg4-008",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Isómeros de cadena",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "El butano y el 2-metilpropano comparten la fórmula C₄H₁₀, pero uno tiene la cadena lineal y el otro ramificada. ¿Qué tipo de isómeros son?",
+  "o": [
+   "Estructurales de cadena",
+   "Estructurales de posición",
+   "Estructurales de función",
+   "Enantiómeros"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Cadena** = cambia el esqueleto de carbonos (lineal o ramificado)."
+  ],
+  "exp": [
+   "Misma fórmula y **distinto esqueleto de carbonos**: isómeros estructurales de cadena."
+  ],
+  "why": [
+   "",
+   "No hay un grupo funcional que cambie de carbono: cambia el esqueleto.",
+   "Los dos son alcanos: no cambia el grupo funcional.",
+   "Los enantiómeros son imágenes en espejo con la misma conectividad."
+  ]
+ },
+ {
+  "id": "pbg4-009",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Enantiómeros",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "El R-limoneno huele a naranja y el S-limoneno a limón. Ambos son C₁₀H₁₆ y son imágenes en espejo que no se superponen. ¿Cómo se clasifican?",
+  "o": [
+   "Isómeros geométricos",
+   "Isómeros de posición",
+   "Isómeros de función",
+   "Enantiómeros"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Enantiómeros** = imágenes especulares (R/S), con carbono quiral."
+  ],
+  "exp": [
+   "Son **estereoisómeros**: misma conectividad, distinta orientación en el espacio. Al ser imágenes en espejo son enantiómeros.",
+   "Esa diferencia espacial basta para que el olfato los distinga."
+  ],
+  "why": [
+   "Los geométricos son las formas cis/trans, no imágenes en espejo R/S.",
+   "Son estructurales: cambia la conectividad, y aquí es la misma.",
+   "Los dos tienen los mismos grupos; no cambia la función.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg4-010",
+  "sis": "pb1",
+  "sem": 5,
+  "tema": "Química y biomoléculas",
+  "sub": "Isómeros geométricos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "Dos alquenos tienen la misma fórmula y los mismos átomos unidos en el mismo orden. En uno los grupos principales están al mismo lado del doble enlace y en el otro, en lados opuestos. ¿Qué son?",
+  "o": [
+   "Enantiómeros (R y S)",
+   "Isómeros geométricos (cis y trans)",
+   "Isómeros estructurales de posición",
+   "Isómeros estructurales de cadena"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Cis** = mismo lado; **trans** = lados opuestos."
+  ],
+  "exp": [
+   "Son estereoisómeros **geométricos**: el doble enlace fija los grupos al mismo lado (cis, Z) o en lados opuestos (trans, E)."
+  ],
+  "why": [
+   "Los enantiómeros son imágenes en espejo por un carbono quiral.",
+   "",
+   "En los estructurales cambia el orden de unión de los átomos.",
+   "El esqueleto de carbonos es el mismo en ambos."
+  ]
+ },
+ {
+  "id": "pbg4-011",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Composición de los ácidos nucleicos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "Al hidrolizar un ácido nucleico se obtienen adenina, guanina, citosina, uracilo y fosfato. ¿Qué pentosa debe aparecer también?",
+  "o": [
+   "Ribosa",
+   "Desoxirribosa",
+   "Glucosa",
+   "Fructosa"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Uracilo → ARN → ribosa**. Timina → ADN → desoxirribosa."
+  ],
+  "exp": [
+   "Cada nucleótido tiene una pentosa, una base nitrogenada y fosfato.",
+   "El **uracilo** solo está en el ARN, cuya pentosa es la **ribosa**."
+  ],
+  "why": [
+   "",
+   "Es la pentosa del ADN, que tiene timina en lugar de uracilo.",
+   "Es una hexosa y no forma parte de los nucleótidos.",
+   "No es la pentosa de ningún ácido nucleico."
+  ]
+ },
+ {
+  "id": "pbg4-012",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Bases púricas",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Cuál de las siguientes bases nitrogenadas es una purina?",
+  "o": [
+   "Citosina",
+   "Timina",
+   "Adenina",
+   "Uracilo"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Purinas: A y G**. Pirimidinas: C, T y U."
+  ],
+  "exp": [
+   "Las purinas son **adenina y guanina**, y están en el ADN y en el ARN."
+  ],
+  "why": [
+   "Es pirimidina, presente en ADN y ARN.",
+   "Es pirimidina, propia del ADN.",
+   "",
+   "Es pirimidina, propia del ARN."
+  ]
+ },
+ {
+  "id": "pbg4-013",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Enlace fosfodiéster",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 1,
+  "q": "Durante la formación de una cadena de ADN, dos nucleótidos consecutivos se unen y liberan agua. ¿Qué enlace se forma?",
+  "o": [
+   "Puente de hidrógeno",
+   "Fosfodiéster 3'-5'",
+   "Glucosídico",
+   "Peptídico"
+  ],
+  "a": 1,
+  "pepa": [
+   "Cadena: **fosfodiéster 3'-5'**. Entre cadenas: puentes de hidrógeno."
+  ],
+  "exp": [
+   "El fosfato une el carbono 3' de una pentosa con el carbono 5' de la siguiente, liberando una molécula de agua."
+  ],
+  "why": [
+   "Une las bases de las dos cadenas complementarias, no nucleótidos de una misma cadena.",
+   "",
+   "Es el tipo de enlace que une azúcares en los carbohidratos.",
+   "Une aminoácidos en las proteínas."
+  ]
+ },
+ {
+  "id": "pbg4-014",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Dimensiones de la doble hélice",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 3,
+  "q": "En la doble hélice, cada par de bases ocupa 0,34 nm y cada vuelta mide 3,4 nm. ¿Cuánto mide y cuántas vueltas tiene un fragmento de 100 pares de bases?",
+  "o": [
+   "34 nm y 100 vueltas",
+   "340 nm y 10 vueltas",
+   "3,4 nm y 1 vuelta",
+   "34 nm y 10 vueltas"
+  ],
+  "a": 3,
+  "pepa": [
+   "**10 pares de bases por vuelta** (3,4 nm)."
+  ],
+  "exp": [
+   "Longitud: 100 × 0,34 = **34 nm**. Vueltas: 34 ÷ 3,4 = **10**."
+  ],
+  "why": [
+   "La longitud es correcta, pero cada vuelta contiene 10 pares de bases.",
+   "100 × 0,34 nm son 34 nm, no 340.",
+   "Eso corresponde a solo 10 pares de bases.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg4-015",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Nucleosoma",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Qué compone la partícula central de un nucleosoma?",
+  "o": [
+   "Un octámero de histonas H2A, H2B, H3 y H4 rodeado por 147 pares de bases",
+   "Un octámero de histonas H1 rodeado por 147 pares de bases",
+   "Un tetrámero de histonas H3 y H4 rodeado por 300 pares de bases",
+   "Proteínas no histónicas rodeadas por ARN ribosómico"
+  ],
+  "a": 0,
+  "pepa": [
+   "**2 × (H2A, H2B, H3, H4) + 147 pb** = núcleo del nucleosoma."
+  ],
+  "exp": [
+   "El ADN da 1,7 vueltas alrededor del octámero. Es el **primer nivel** de condensación (“cuentas de un collar”)."
+  ],
+  "why": [
+   "",
+   "La H1 es la histona de unión; no forma el octámero.",
+   "Son 8 histonas (dos de cada una) y 147 pares de bases.",
+   "El nucleosoma está hecho de ADN e histonas."
+  ]
+ },
+ {
+  "id": "pbg4-016",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Fibra de 30 nm",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "En un experimento se elimina la histona H1 de la cromatina. ¿Qué nivel de condensación se afecta directamente?",
+  "o": [
+   "La doble hélice de 2 nm",
+   "El octámero del nucleosoma",
+   "La fibra de 30 nm",
+   "El apareamiento de bases complementarias"
+  ],
+  "a": 2,
+  "pepa": [
+   "**H1** = histona de unión, necesaria para la fibra de 30 nm."
+  ],
+  "exp": [
+   "La H1 ayuda a compactar la fila de nucleosomas (11 nm) en la **fibra de 30 nm**."
+  ],
+  "why": [
+   "La doble hélice depende del apareamiento de bases, no de histonas.",
+   "El octámero está formado por H2A, H2B, H3 y H4.",
+   "",
+   "Depende de puentes de hidrógeno entre las dos cadenas."
+  ]
+ },
+ {
+  "id": "pbg4-017",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Unión de histonas al ADN",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 3,
+  "q": "¿Por qué las histonas se unen con afinidad al esqueleto azúcar-fosfato del ADN?",
+  "o": [
+   "Son ricas en aminoácidos ácidos, con carga negativa",
+   "Forman enlaces fosfodiéster con los fosfatos",
+   "Aparean sus aminoácidos con las bases nitrogenadas",
+   "Son ricas en lisina y arginina, con carga positiva"
+  ],
+  "a": 3,
+  "pepa": [
+   "Histonas **positivas** ↔ fosfatos del ADN **negativos**."
+  ],
+  "exp": [
+   "La lisina y la arginina aportan **carga positiva**, que se atrae con la carga negativa de los fosfatos."
+  ],
+  "why": [
+   "Una carga negativa repelería a los fosfatos del ADN.",
+   "El fosfodiéster une nucleótidos entre sí, no proteínas con ADN.",
+   "El apareamiento complementario es entre bases de ácidos nucleicos.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg4-018",
+  "sis": "pb1",
+  "sem": 7,
+  "tema": "Química y biomoléculas",
+  "sub": "Orden de condensación",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál es el orden correcto de compactación del ADN, de menor a mayor?",
+  "o": [
+   "Doble hélice → nucleosomas → fibra de 30 nm → fibra de 300 nm → cromosoma",
+   "Doble hélice → fibra de 30 nm → nucleosomas → fibra de 300 nm → cromosoma",
+   "Doble hélice → fibra de 300 nm → nucleosomas → fibra de 30 nm → cromosoma",
+   "Nucleosomas → doble hélice → fibra de 30 nm → fibra de 300 nm → cromosoma"
+  ],
+  "a": 0,
+  "pepa": [
+   "2 nm → 11 nm → 30 nm → fibra de 300 nm → **cromosoma (1400 nm)**."
+  ],
+  "exp": [
+   "La doble hélice se enrolla en histonas (nucleosomas), estos forman la fibra de 30 nm, que sigue condensándose (300 y 700 nm) hasta el cromosoma mitótico."
+  ],
+  "why": [
+   "",
+   "La fibra de 30 nm se forma a partir de nucleosomas, así que va después.",
+   "La fibra de 300 nm se forma plegando la fibra de 30 nm.",
+   "El nucleosoma se arma con la doble hélice ya formada."
+  ]
+ },
+ {
+  "id": "pbg4-019",
+  "sis": "pb1",
+  "sem": 1,
+  "tema": "Organelas",
+  "sub": "Nucléolo",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "Una célula que fabrica muchas proteínas necesita producir muchos ribosomas. ¿Dónde se sintetiza el ARN ribosómico y se ensambla con proteínas?",
+  "o": [
+   "Aparato de Golgi",
+   "Retículo endoplasmático rugoso",
+   "Nucléolo",
+   "Lisosoma"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Nucléolo** = fábrica de ribosomas, sin membrana."
+  ],
+  "exp": [
+   "El **nucléolo** reúne regiones de distintos cromosomas con genes de ARNr; allí el ARNr se combina con proteínas para formar los ribosomas."
+  ],
+  "why": [
+   "Modifica, clasifica y envía productos celulares; no fabrica ribosomas.",
+   "Lleva ribosomas ya armados en su superficie.",
+   "",
+   "Digiere macromoléculas por hidrólisis."
+  ]
+ },
+ {
+  "id": "pbg4-020",
+  "sis": "pb1",
+  "sem": 1,
+  "tema": "Organelas",
+  "sub": "Lámina nuclear",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 3,
+  "q": "Un paciente tiene una mutación que altera la red de filamentos proteicos situada bajo la membrana nuclear interna, y sus núcleos se deforman. ¿Qué estructura está afectada?",
+  "o": [
+   "Poros nucleares",
+   "Lámina nuclear",
+   "Nucléolo",
+   "Membrana nuclear externa"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Lámina nuclear** = soporte bajo la membrana interna."
+  ],
+  "exp": [
+   "La envoltura nuclear tiene dos membranas y poros. Debajo de la interna está la **lámina nuclear**, una red de filamentos proteicos que le da soporte."
+  ],
+  "why": [
+   "Atraviesan la envoltura y controlan el transporte; no son la red bajo la membrana interna.",
+   "",
+   "Es la zona donde se producen los ribosomas.",
+   "Es una membrana, continua con el retículo endoplasmático, no una red de filamentos."
+  ]
+ },
+ {
+  "id": "pbg4-021",
+  "sis": "pb1",
+  "sem": 1,
+  "tema": "Organelas",
+  "sub": "Aparato de Golgi",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "En una célula secretora, las proteínas se sintetizan bien, pero no se modifican, clasifican ni envían a su destino. ¿Qué organela está fallando?",
+  "o": [
+   "Peroxisoma",
+   "Mitocondria",
+   "Nucléolo",
+   "Aparato de Golgi"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Golgi**: modifica, clasifica y secreta."
+  ],
+  "exp": [
+   "El **aparato de Golgi** participa en la síntesis, modificación, clasificación y secreción de los productos celulares."
+  ],
+  "why": [
+   "Tiene enzimas oxidativas y produce peróxido de hidrógeno.",
+   "Hace respiración celular y produce la mayor parte del ATP.",
+   "Produce ribosomas, no clasifica proteínas.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg4-022",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Proteoglicanos y GAG",
+  "tipo": "Mecanismo",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Qué componente de la matriz extracelular forma un gel hidratado que resiste la compresión?",
+  "o": [
+   "Elastina",
+   "Proteoglicanos con glucosaminoglicanos",
+   "Laminina",
+   "Integrina"
+  ],
+  "a": 1,
+  "pepa": [
+   "**GAG + proteoglicanos** retienen agua → resisten compresión."
+  ],
+  "exp": [
+   "Los glucosaminoglicanos retienen agua y forman un **gel** que amortigua la compresión; el colágeno, en cambio, aporta resistencia mecánica."
+  ],
+  "why": [
+   "Da elasticidad: permite estirarse y recuperar la forma.",
+   "",
+   "Es una proteína de adhesión de la lámina basal.",
+   "Es un receptor de la membrana que une la célula con la matriz."
+  ]
+ },
+ {
+  "id": "pbg4-023",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Elastina",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 1,
+  "q": "Los pulmones y los vasos sanguíneos se estiran y luego recuperan su forma. ¿Qué proteína de la matriz extracelular les da esa propiedad?",
+  "o": [
+   "Elastina",
+   "Colágeno",
+   "Fibronectina",
+   "Laminina"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Elastina = elasticidad**; colágeno = resistencia."
+  ],
+  "exp": [
+   "La **elastina** es la proteína fibrosa que permite a pulmones y vasos estirarse y volver a su forma."
+  ],
+  "why": [
+   "",
+   "Aporta resistencia mecánica y soporte, no elasticidad.",
+   "Es de adhesión: une las células con la matriz.",
+   "Es el componente principal de adhesión de la lámina basal."
+  ]
+ },
+ {
+  "id": "pbg4-024",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Osteogénesis imperfecta",
+  "tipo": "Caso clínico",
+  "ex": "final",
+  "dif": 2,
+  "q": "Un niño presenta fracturas repetidas y se le diagnostica osteogénesis imperfecta. ¿Qué molécula está alterada?",
+  "o": [
+   "Colágeno tipo III",
+   "Elastina",
+   "Colágeno tipo I",
+   "Glucosaminoglicanos"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Osteogénesis imperfecta = colágeno I**; Ehlers-Danlos = III y V."
+  ],
+  "exp": [
+   "En la **osteogénesis imperfecta** está alterado el colágeno tipo I, que da resistencia mecánica."
+  ],
+  "why": [
+   "Las alteraciones de los colágenos III y V se asocian a Ehlers-Danlos.",
+   "Da elasticidad a pulmones y vasos; no es la causa de este cuadro.",
+   "",
+   "Su acumulación produce las mucopolisacaridosis."
+  ]
+ },
+ {
+  "id": "pbg4-025",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Lámina basal",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál es el principal componente proteico de adhesión de la lámina basal?",
+  "o": [
+   "Laminina",
+   "Fibronectina",
+   "Elastina",
+   "Actina"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Laminina → lámina basal**."
+  ],
+  "exp": [
+   "La **laminina** es la proteína de adhesión principal de la lámina basal."
+  ],
+  "why": [
+   "",
+   "Une células con la matriz, pero no es el componente principal de la lámina basal.",
+   "Es una proteína fibrosa que da elasticidad.",
+   "Es del citoesqueleto, dentro de la célula."
+  ]
+ },
+ {
+  "id": "pbg4-026",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Pared de gramnegativas",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 2,
+  "q": "¿Cuál de estas características corresponde a la pared de una bacteria gramnegativa?",
+  "o": [
+   "Peptidoglucano grueso con ácidos teicoicos",
+   "Celulosa con pared primaria y secundaria",
+   "Quitina con β-glucanos y manoproteínas",
+   "Peptidoglucano delgado y membrana externa con lipopolisacáridos"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Gram (−)**: pared delgada, periplasma, membrana externa con LPS y porinas."
+  ],
+  "exp": [
+   "Las gramnegativas tienen **poco peptidoglucano** en el periplasma y, por fuera, una **membrana externa** con lipopolisacáridos y porinas."
+  ],
+  "why": [
+   "Esa es la pared de las grampositivas.",
+   "Es la pared de las plantas.",
+   "Es la pared de los hongos.",
+   ""
+  ]
+ },
+ {
+  "id": "pbg4-027",
+  "sis": "pb1",
+  "sem": 12,
+  "tema": "Citoesqueleto, músculo y matriz",
+  "sub": "Plasmodesmos",
+  "tipo": "Concepto",
+  "ex": "final",
+  "dif": 1,
+  "q": "¿Qué estructura comunica el citoplasma de dos células vegetales vecinas a través de la pared celular?",
+  "o": [
+   "Lámina media",
+   "Plasmodesmos",
+   "Porinas",
+   "Tonoplasto"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Plasmodesmos** = canales entre células vegetales."
+  ],
+  "exp": [
+   "Los **plasmodesmos** son canales que atraviesan la pared y conectan los citoplasmas de células vegetales."
+  ],
+  "why": [
+   "Es la capa que mantiene pegadas las paredes de células vecinas.",
+   "",
+   "Son canales de la membrana externa de las bacterias gramnegativas.",
+   "Es la membrana de la vacuola central."
+  ]
  }
 ]
