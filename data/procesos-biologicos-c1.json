@@ -2573,18 +2573,17 @@
   "sis": "pb1",
   "sem": 4,
   "tema": "Química y biomoléculas",
-  "titulo": "pH, ácidos y pKa",
+  "titulo": "pH, ácidos y bases",
   "alt": [
-   "pH y concentración de H+",
-   "Ácidos débiles y pKa"
+   "pH y concentración de H+"
   ],
-  "que": "**Ácido** dona H⁺; **base** lo acepta. **pH = −log[H⁺]**. Ácido fuerte: se ioniza todo; débil: en parte.",
-  "func": "**Henderson-Hasselbalch:** pH = pKa + log([A⁻]/[HA]).\npH = pKa → mitad y mitad. pH < pKa → predomina **HA** (protonado). pH > pKa → predomina **A⁻**.\nCuanto menor el pKa, más fuerte el ácido.",
-  "clin": "Un fármaco sin carga cruza mejor las membranas: un ácido débil se absorbe mejor en el **estómago**.",
-  "rec": "Cada unidad de pH = 10 veces; 0,3 unidades ≈ el doble.",
+  "que": "**Ácido fuerte** y **base fuerte**: se disocian por completo en agua. **Débiles**: solo en parte.",
+  "func": "**pH = −log[H⁺]** (escala logarítmica de 0 a 14).\nÁcida: pH < 7. Neutra: pH = 7. Básica: pH > 7.\n**pH + pOH = 14**.",
+  "clin": "Ácidos fuertes: HCl, HNO₃, H₂SO₄. Bases fuertes: NaOH, KOH.\nDébiles: CH₃COOH (ácido), CH₃NH₂ (base).",
+  "rec": "Fuerte = se disocia todo.",
   "hy": [
-   "De pH 7,4 a 7,1 la [H⁺] se **duplica**.",
-   "pKa 4,4 a pH 2,4 → A⁻ : HA = **1 : 100**."
+   "HNO₃ 0,004 M → pH = **2,40** (ácido fuerte: [H⁺] = molaridad).",
+   "Más [H⁺] → **menor** pH."
   ]
  },
  {
@@ -2596,17 +2595,17 @@
   "titulo": "Amortiguadores y trastornos ácido-base",
   "alt": [
    "Capacidad amortiguadora",
+   "Soluciones amortiguadoras",
    "Buffer bicarbonato",
    "Trastornos ácido-base"
   ],
-  "que": "Un **amortiguador** es un ácido débil con su base conjugada: resiste cambios de pH.",
-  "func": "Funciona en **pKa ± 1** y es máximo cuando **pH = pKa**.\nSangre: bicarbonato, pH = 6,1 + log([HCO₃⁻]/0,03×PCO₂). Con 24 y 1,2 mmol/L (20:1) → **7,4**.\nPulmón regula CO₂; riñón regula HCO₃⁻.",
-  "clin": "**Acidosis respiratoria:** sube CO₂ (hipoventila). **Alcalosis respiratoria:** baja CO₂ (hiperventila).\n**Acidosis metabólica:** baja HCO₃⁻. **Alcalosis metabólica:** sube HCO₃⁻ (vómitos).",
-  "rec": "CO₂ = ácido (pulmón); HCO₃⁻ = base (riñón).",
+  "que": "Un **amortiguador** mantiene el pH casi constante: es un **ácido débil + su base conjugada** (o base débil + su ácido conjugado).",
+  "func": "**Capacidad amortiguadora:** cuánto ácido o base neutraliza antes de que el pH cambie de forma apreciable.\nActúa mejor con ácido débil y base conjugada en **igual concentración**.\nEn el cuerpo: **bicarbonato, fosfato, proteínas y hemoglobina**.",
+  "clin": "Sube el CO₂ → más H₂CO₃ y H⁺ → baja el pH: **acidosis** (respiratoria si falla la ventilación).\nHiperventilar → baja el CO₂ → sube el pH: **alcalosis**.\nSangre arterial: PCO₂ 40 mmHg, HCO₃⁻ 24 mmol/L, pH 7,35–7,45.",
+  "rec": "Más CO₂ = más ácido.",
   "hy": [
    "Hiperventilar → baja CO₂ → **sube el pH**.",
-   "Máxima capacidad amortiguadora: **pH ≈ pKa**.",
-   "Relación normal HCO₃⁻ : CO₂ disuelto = **20 : 1**."
+   "Buffer de la sangre: **H₂CO₃ / HCO₃⁻**."
   ]
  },
  {

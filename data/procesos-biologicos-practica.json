@@ -151,7 +151,7 @@
   ]
  },
  {
-  "id": "pbg1-006v2",
+  "id": "pbg1-006v3",
   "sis": "pb1",
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
@@ -161,7 +161,7 @@
   "dif": 2,
   "q": "¿Qué proteínas forman las uniones estrechas (oclusivas)?",
   "o": [
-   "Conexinas",
+   "Conexones",
    "Cadherinas",
    "Integrinas",
    "Claudinas y ocludinas"
@@ -203,7 +203,7 @@
   ],
   "exp": [
    "Los conexones forman canales entre dos citoplasmas.",
-   "**Para profundizar:** Las uniones comunicantes (gap) con conexones (6 conexinas) dejan pasar iones y moléculas pequeñas de una célula a otra. En el corazón permiten que el impulso se propague de forma sincrónica."
+   "**Para profundizar:** Las uniones comunicantes (gap) con conexones dejan pasar iones y moléculas pequeñas de una célula a otra. En el corazón permiten que el impulso se propague de forma sincrónica."
   ],
   "why": [
    "Los desmosomas dan adhesión mecánica, no comunican.",
@@ -446,7 +446,7 @@
   ],
   "exp": [
    "El ATP lo gasta la bomba, no el cotransportador.",
-   "**Para profundizar:** El cotransporte de glucosa con Na⁺ (SGLT) usa la energía del gradiente de Na⁺ creado por la Na⁺/K⁺-ATPasa: transporte activo secundario (simporte). No gasta ATP directamente."
+   "**Para profundizar:** El cotransporte de glucosa con Na⁺ usa la energía del gradiente de Na⁺ creado por la Na⁺/K⁺-ATPasa: transporte activo secundario (simporte). No gasta ATP directamente."
   ],
   "why": [
    "Usa ATP directamente, no un gradiente ajeno.",
@@ -1076,7 +1076,7 @@
   ]
  },
  {
-  "id": "pbg1-036",
+  "id": "pbg1-036v2",
   "sis": "pb1",
   "sem": 14,
   "tema": "Ciclo celular y cáncer",
@@ -1086,7 +1086,7 @@
   "dif": 3,
   "q": "En la vía intrínseca de la apoptosis, el citocromo c se une a Apaf-1. ¿Qué estructura forma y qué activa?",
   "o": [
-   "Inflamasoma; caspasa 1",
+   "Proteasoma; procaspasa 9",
    "Apoptosoma; procaspasa 9",
    "Apoptosoma; proteína Bcl-2",
    "Cinetocoro; procaspasa 3"
@@ -1100,7 +1100,7 @@
    "**Para profundizar:** El citocromo c se une a Apaf-1 y forma el apoptosoma, que activa la procaspasa 9. La caspasa 9 activa luego las caspasas ejecutoras (3, 6, 7)."
   ],
   "why": [
-   "El inflamasoma activa caspasa 1 en inflamación.",
+   "El proteasoma degrada proteínas; no se forma con el citocromo c.",
    "",
    "Bcl-2 es antiapoptótico.",
    "El cinetocoro no participa."
@@ -1414,7 +1414,7 @@
   ]
  },
  {
-  "id": "pbg1-047v2",
+  "id": "pbg1-047v3",
   "sis": "pb1",
   "sem": 15,
   "tema": "Meiosis y herencia",
@@ -1422,7 +1422,7 @@
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "¿Cuál es el mecanismo más frecuente del síndrome de Down (trisomía 21)?",
+  "q": "¿Qué fenómeno de la meiosis puede originar el síndrome de Down (trisomía 21)?",
   "o": [
    "No disyunción meiótica del cromosoma 21",
    "Monosomía del cromosoma X",
@@ -1536,7 +1536,7 @@
   ]
  },
  {
-  "id": "pbg1-051",
+  "id": "pbg1-051v2",
   "sis": "pb1",
   "sem": 15,
   "tema": "Meiosis y herencia",
@@ -1549,7 +1549,7 @@
    "Dominancia incompleta",
    "Recesiva",
    "Codominancia",
-   "Epistasis"
+   "Aneuploidía"
   ],
   "a": 2,
   "pepa": [
@@ -1562,7 +1562,7 @@
    "Sería intermedio.",
    "No aplica.",
    "",
-   "No aplica."
+   "Es un número anormal de cromosomas, no un tipo de herencia."
   ]
  },
  {
@@ -2117,7 +2117,7 @@
   ]
  },
  {
-  "id": "pbg3-008",
+  "id": "pbg3-008v2",
   "sis": "pb1",
   "sem": 2,
   "tema": "Química y biomoléculas",
@@ -2129,7 +2129,7 @@
   "o": [
    "Tensión superficial elevada",
    "Calor específico elevado",
-   "Alta constante dieléctrica",
+   "Capacidad de disolver sales",
    "Densidad menor del hielo"
   ],
   "a": 1,
@@ -2142,7 +2142,7 @@
   "why": [
    "Explica la formación de gotas y la función del surfactante, no la estabilidad térmica.",
    "",
-   "Explica que disuelva sales, no que absorba calor.",
+   "Explica que disuelva sustancias, no que absorba calor.",
    "Se refiere al estado sólido, sin relación con este caso."
   ]
  },
@@ -2171,7 +2171,7 @@
    "**Para profundizar:** Para pasar de gramos a moles se divide entre la masa molar."
   ],
   "why": [
-   "Esa es la molalidad.",
+   "Divide entre kilos de solvente, no entre litros de solución.",
    "Ese es el porcentaje peso/volumen.",
    "Está invertida y usa el solvente.",
    ""
@@ -2299,38 +2299,38 @@
   ]
  },
  {
-  "id": "pbg3-014v2",
+  "id": "pbg3-014v3",
   "sis": "pb1",
   "sem": 4,
   "tema": "Química y biomoléculas",
-  "sub": "Ácidos débiles y pKa",
+  "sub": "Soluciones amortiguadoras",
   "tipo": "Concepto",
   "ex": "final",
   "dif": 2,
-  "q": "Cuando el pH de la solución es igual al pKa de un ácido débil, ¿qué se cumple?",
+  "q": "¿Cómo está formada una solución amortiguadora?",
   "o": [
-   "Hay igual cantidad de la forma ionizada y no ionizada",
-   "Todo el ácido está ionizado",
-   "Todo el ácido está sin ionizar",
-   "El sistema deja de amortiguar"
+   "Un ácido débil y su base conjugada (sal)",
+   "Un ácido fuerte y una base fuerte",
+   "Un ácido fuerte y agua",
+   "Una base fuerte y agua"
   ],
   "a": 0,
   "pepa": [
-   "**pH = pKa → HA = A⁻** (50 % y 50 %)."
+   "Buffer = **ácido débil + su base conjugada** (o base débil + su ácido conjugado)."
   ],
   "exp": [
-   "Con **pH = pKa**, la mitad del ácido está como HA y la otra mitad como A⁻.",
-   "**Para profundizar:** Si el pH es menor que el pKa predomina HA; si es mayor, predomina A⁻."
+   "Un amortiguador mantiene el pH casi constante frente a pequeñas cantidades de ácido o base. Ejemplo: **HF / NaF**.",
+   "**Para profundizar:** También puede ser una base débil con su ácido conjugado, como **NH₃ / NH₄Cl**."
   ],
   "why": [
    "",
-   "Eso ocurre con un pH muy por encima del pKa.",
-   "Eso ocurre con un pH muy por debajo del pKa.",
-   "Es donde mejor amortigua."
+   "Los fuertes se disocian por completo y no amortiguan.",
+   "Un ácido fuerte se disocia por completo; no amortigua.",
+   "Una base fuerte se disocia por completo; no amortigua."
   ]
  },
  {
-  "id": "pbg3-015",
+  "id": "pbg3-015v2",
   "sis": "pb1",
   "sem": 4,
   "tema": "Química y biomoléculas",
@@ -2340,23 +2340,24 @@
   "dif": 1,
   "q": "¿En qué condición un sistema ácido débil / base conjugada amortigua mejor los cambios de pH?",
   "o": [
-   "Cuando el pH está 3 unidades sobre su pKa",
-   "Cuando el pH es cercano a su pKa",
+   "Cuando solo hay ácido débil, sin base conjugada",
+   "Cuando las concentraciones del ácido débil y su base conjugada son iguales",
    "Cuando su concentración es casi nula",
-   "Cuando solo hay ácido sin base conjugada"
+   "Cuando solo hay base conjugada, sin ácido débil"
   ],
   "a": 1,
   "pepa": [
-   "Buffer óptimo: **pKa ± 1**."
+   "Amortigua mejor con **ácido débil = base conjugada**."
   ],
   "exp": [
-   "En **pH = pKa** hay partes iguales de HA y A⁻, así que puede neutralizar tanto ácidos como bases."
+   "Con cantidades iguales de ácido débil y base conjugada, la solución puede neutralizar tanto bases como ácidos (en ese punto pH = pKa, semana 4).",
+   "**Para profundizar:** La **capacidad amortiguadora** es la cantidad de ácido o base que la solución neutraliza antes de que el pH cambie de manera apreciable."
   ],
   "why": [
-   "Casi todo está como base conjugada y no capta más base.",
+   "No puede neutralizar ácidos añadidos.",
    "",
    "La capacidad depende de la concentración del amortiguador.",
-   "No puede neutralizar ácidos añadidos."
+   "No puede neutralizar bases añadidas."
   ]
  },
  {
@@ -2502,7 +2503,7 @@
    "**–COO⁻** negativo, **–NH₃⁺** positivo, a pH 7,4."
   ],
   "exp": [
-   "El carboxilo tiene pKa baja, así que a pH 7,4 ya cedió su protón. El grupo **fosfato** también es negativo."
+   "A pH 7,4 el carboxilo ya cedió su protón (–COO⁻). El grupo **fosfato** también es negativo."
   ],
   "why": [
    "",
@@ -2920,7 +2921,7 @@
   ],
   "a": 2,
   "pepa": [
-   "Chargaff: **A = T**, **G = C**."
+   "Apareamiento: **A = T**, **G = C**."
   ],
   "exp": [
    "A + T = 60 %, quedan 40 % para G + C; por tanto **G = 20 %**."
@@ -2933,7 +2934,7 @@
   ]
  },
  {
-  "id": "pbg3-035v2",
+  "id": "pbg3-035v3",
   "sis": "pb1",
   "sem": 7,
   "tema": "Enzimas",
@@ -2944,7 +2945,7 @@
   "q": "Al unirse el sustrato, la enzima cambia de forma para ajustarse a él. ¿Qué modelo describe este fenómeno?",
   "o": [
    "Ajuste inducido",
-   "Inhibición alostérica",
+   "Inhibición competitiva",
    "Llave y cerradura",
    "Modificación covalente"
   ],
@@ -2957,13 +2958,13 @@
   ],
   "why": [
    "",
-   "Implica un efector en un sitio distinto que reduce la actividad.",
+   "El inhibidor compite por el sitio activo; no describe este cambio de forma.",
    "Supone un sitio activo rígido que no cambia de forma.",
    "No se forma un enlace con un grupo regulador."
   ]
  },
  {
-  "id": "pbg3-038v2",
+  "id": "pbg3-038v3",
   "sis": "pb1",
   "sem": 13,
   "tema": "Metabolismo energético",
@@ -2973,21 +2974,21 @@
   "dif": 2,
   "q": "¿Qué coenzimas reducidas produce el ciclo de Krebs para la cadena transportadora de electrones?",
   "o": [
-   "NADPH y coenzima Q",
+   "Piruvato y acetil-CoA",
    "NAD⁺ y FAD",
    "NADH y FADH₂",
    "Solo ATP"
   ],
   "a": 2,
   "pepa": [
-   "Krebs por vuelta: **3 NADH, 1 FADH₂, 1 ATP, 2 CO₂**."
+   "Krebs entrega **NADH y FADH₂** a la cadena transportadora."
   ],
   "exp": [
-   "En cada vuelta se forman **3 NADH y 1 FADH₂**, además de 1 ATP (o GTP) y 2 CO₂.",
+   "En el ciclo de Krebs se forman **NADH y FADH₂**, además de 2 ATP por cada glucosa.",
    "**Para profundizar:** El NADH y el FADH₂ entregan sus electrones a la cadena, donde se produce la mayor parte del ATP."
   ],
   "why": [
-   "El NADPH viene de otras vías y la Q es parte de la cadena.",
+   "Entran antes del ciclo; no son coenzimas reducidas.",
    "Son las formas oxidadas.",
    "",
    "El ciclo produce muy poco ATP directo."
@@ -3157,7 +3158,7 @@
   "tipo": "Mecanismo",
   "ex": "final",
   "dif": 2,
-  "q": "En una deshidrogenación ocurre la semirreacción NAD⁺ + H⁺ + 2e⁻ → NADH. ¿Qué papel cumple el NAD⁺?",
+  "q": "En una deshidrogenación ocurre la reacción NAD⁺ + H⁺ + 2e⁻ → NADH. ¿Qué papel cumple el NAD⁺?",
   "o": [
    "Se oxida y actúa como agente reductor",
    "Se reduce y actúa como agente reductor",
@@ -3673,7 +3674,7 @@
   "q": "¿Qué componente de la matriz extracelular forma un gel hidratado que resiste la compresión?",
   "o": [
    "Elastina",
-   "Proteoglicanos con glucosaminoglicanos",
+   "Proteoglicanos con glucosaminoglucanos",
    "Laminina",
    "Integrina"
   ],
@@ -3682,7 +3683,7 @@
    "**GAG + proteoglicanos** retienen agua → resisten compresión."
   ],
   "exp": [
-   "Los glucosaminoglicanos retienen agua y forman un **gel** que amortigua la compresión; el colágeno, en cambio, aporta resistencia mecánica."
+   "Los glucosaminoglucanos retienen agua y forman un **gel** que amortigua la compresión; el colágeno, en cambio, aporta resistencia mecánica."
   ],
   "why": [
    "Da elasticidad: permite estirarse y recuperar la forma.",
@@ -3735,7 +3736,7 @@
    "Colágeno tipo III",
    "Elastina",
    "Colágeno tipo I",
-   "Glucosaminoglicanos"
+   "Glucosaminoglucanos"
   ],
   "a": 2,
   "pepa": [
@@ -3782,7 +3783,7 @@
   ]
  },
  {
-  "id": "pbg4-026",
+  "id": "pbg4-026v2",
   "sis": "pb1",
   "sem": 12,
   "tema": "Citoesqueleto, músculo y matriz",
@@ -3794,7 +3795,7 @@
   "o": [
    "Peptidoglucano grueso con ácidos teicoicos",
    "Celulosa con pared primaria y secundaria",
-   "Quitina con β-glucanos y manoproteínas",
+   "Quitina",
    "Peptidoglucano delgado y membrana externa con lipopolisacáridos"
   ],
   "a": 3,
