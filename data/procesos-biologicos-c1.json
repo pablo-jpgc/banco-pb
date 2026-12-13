@@ -2791,5 +2791,584 @@
    "Etanol frente a metanol: **Km aumenta, Vmax no cambia**.",
    "No competitiva: **Vmax disminuye, Km igual**."
   ]
+ },
+ {
+  "id": "pb1-c1201",
+  "sis": "pb1",
+  "tema": "Organelas",
+  "sub": "Sem 10 · Peroxisomas",
+  "ex": "final",
+  "real": true,
+  "q": "La acatalasemia es un trastorno genético del metabolismo poco frecuente, caracterizado por una deficiencia en la catalasa eritrocitaria. ¿Cuál de los siguientes organelos es afectado en esta patología?",
+  "o": [
+   "Mitocondria",
+   "Aparato de Golgi",
+   "Lisosoma",
+   "Peroxisoma"
+  ],
+  "a": 3,
+  "pepa": [
+   "**Catalasa** = enzima del **peroxisoma**."
+  ],
+  "exp": [
+   "El **peroxisoma** tiene enzimas oxidativas que degradan moléculas tóxicas; la **catalasa** es una de sus enzimas.",
+   "La catalasa usa **hierro** como cofactor.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P1"
+  ],
+  "why": [
+   "La mitocondria se encarga de producir ATP (ciclo de Krebs y fosforilación oxidativa).",
+   "El aparato de Golgi modifica, clasifica y distribuye proteínas y lípidos.",
+   "El lisosoma digiere moléculas con enzimas hidrolíticas.",
+   ""
+  ],
+  "ficha": "Organelas y lisosomas",
+  "sem": 10
+ },
+ {
+  "id": "pb1-c1202",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 2 · Tipos de enlace",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué tipo de enlace químico encontramos en el cloruro de bario (BaCl₂)?",
+  "o": [
+   "Metálico",
+   "Iónico",
+   "Covalente",
+   "De hidrógeno"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Metal + no metal** = enlace **iónico**."
+  ],
+  "exp": [
+   "El **bario** es un metal y el **cloro** un no metal: hay **transferencia de electrones** y se forman un catión y un anión.",
+   "El enlace covalente, en cambio, es entre no metales que comparten electrones.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P2"
+  ],
+  "why": [
+   "El enlace metálico es entre átomos de un metal; aquí hay un no metal (Cl).",
+   "",
+   "El covalente es entre no metales que comparten electrones.",
+   "El puente de hidrógeno es una fuerza entre moléculas con H unido a F, O o N."
+  ],
+  "ficha": "Átomo y enlaces",
+  "sem": 2
+ },
+ {
+  "id": "pb1-c1203",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 2 · Fuerzas intermoleculares",
+  "ex": "final",
+  "real": true,
+  "q": "Respecto a la molécula mostrada a continuación, ¿cuál de las siguientes alternativas es una característica o propiedad?",
+  "o": [
+   "Se disuelve fácilmente en éter de petróleo",
+   "Es una molécula apolar",
+   "Puede formar puentes de hidrógeno con el H₂O",
+   "El C e H se unen mediante enlaces iónicos"
+  ],
+  "a": 2,
+  "pepa": [
+   "Tiene **–OH** → forma **puentes de hidrógeno** con el agua."
+  ],
+  "exp": [
+   "La molécula es un alcohol (isopropanol). El grupo **–OH** tiene H unido a O, un átomo muy electronegativo.",
+   "Por eso es **polar** y forma **puentes de hidrógeno** con el agua.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P3"
+  ],
+  "why": [
+   "El éter de petróleo es un solvente apolar; lo polar se disuelve mejor en solventes polares.",
+   "El grupo –OH la hace polar.",
+   "",
+   "C y H son no metales: se unen por enlace covalente."
+  ],
+  "img": "img/pb1-fin24-3.jpg",
+  "ficha": "El agua y sus interacciones",
+  "sem": 2
+ },
+ {
+  "id": "pb1-c1204",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 2 · Fuerzas intermoleculares",
+  "ex": "final",
+  "real": true,
+  "q": "El cloroformo (CHCl₃, ver imagen) es un líquido incoloro empleado como disolvente y en la elaboración de refrigerantes, resinas y plásticos. ¿Qué tipo de fuerzas intermoleculares establecen las moléculas de cloroformo entre sí?",
+  "o": [
+   "Puente de hidrógeno",
+   "Fuerzas de London",
+   "Ion-dipolo",
+   "Dipolo-dipolo"
+  ],
+  "a": 3,
+  "pepa": [
+   "Molécula **polar** sin H unido a F, O o N → **dipolo-dipolo**."
+  ],
+  "exp": [
+   "El cloroformo es **polar**: los Cl atraen los electrones y un extremo queda más negativo.",
+   "Entre moléculas polares actúa la fuerza **dipolo-dipolo**. Su H está unido a **C**, así que no forma puente de hidrógeno.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P4"
+  ],
+  "why": [
+   "El H está unido a C, no a F, O ni N.",
+   "Las de London existen en todas, pero son las principales en moléculas apolares.",
+   "Ion-dipolo necesita un ion, y aquí no hay ninguno.",
+   ""
+  ],
+  "img": "img/pb1-fin24-4.jpg",
+  "ficha": "El agua y sus interacciones",
+  "sem": 2
+ },
+ {
+  "id": "pb1-c1205",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Ciclo de Krebs y redox",
+  "ex": "final",
+  "real": true,
+  "q": "La imagen muestra la tercera reacción del ciclo de Krebs durante la respiración celular. ¿Cuál de las especies mostradas es el agente reductor?",
+  "o": [
+   "Isocitrato",
+   "NAD⁺",
+   "Oxalosuccinato",
+   "NADH"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Agente reductor** = el que **se oxida** (aquí, el isocitrato)."
+  ],
+  "exp": [
+   "El **isocitrato pierde hidrógenos** y pasa a oxalosuccinato: **se oxida**, por eso es el **agente reductor**.",
+   "El **NAD⁺** gana electrones y pasa a NADH: se reduce, es el agente oxidante.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P5"
+  ],
+  "why": [
+   "",
+   "El NAD⁺ se reduce a NADH: es el agente oxidante.",
+   "Es un producto: resulta de la oxidación del isocitrato.",
+   "Es un producto: es la forma reducida del NAD⁺."
+  ],
+  "img": "img/pb1-fin24-5.jpg",
+  "ficha": "Oxidación del piruvato y ciclo de Krebs",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1206",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 4 · Principio de Le Chatelier",
+  "ex": "final",
+  "real": true,
+  "q": "Dada la siguiente reacción en equilibrio: I₂(g) + H₂(g) ⇌ 2 HI(g). ¿Qué ocurre si aumenta la concentración de HI?",
+  "o": [
+   "Se forma más producto",
+   "El equilibrio se desplaza hacia la derecha",
+   "El equilibrio se desplaza hacia la izquierda",
+   "El equilibrio no se altera"
+  ],
+  "a": 2,
+  "pepa": [
+   "Lo que **agregas se consume**: más HI → hacia los **reactivos**."
+  ],
+  "exp": [
+   "Por el **principio de Le Chatelier**, el sistema consume lo que se añadió.",
+   "El HI es el producto, así que el equilibrio va a la **izquierda** y se forman I₂ y H₂.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P6"
+  ],
+  "why": [
+   "Se forman más reactivos, no más producto.",
+   "A la derecha iría si agregaras I₂ o H₂, o si retiraras HI.",
+   "",
+   "Cambiar la concentración sí perturba el equilibrio."
+  ],
+  "ficha": "Cinética y equilibrio",
+  "sem": 4
+ },
+ {
+  "id": "pb1-c1207",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 5 · Isomería",
+  "ex": "final",
+  "real": true,
+  "q": "La L-alanina es uno de los 20 aminoácidos presentes en las proteínas que interviene en el metabolismo del azúcar y aporta energía al tejido muscular; en cambio, la D-alanina está presente en las paredes celulares bacterianas. ¿Qué tipo de isómeros son estas moléculas?",
+  "o": [
+   "Estructurales",
+   "Enantiómeros",
+   "Geométricos",
+   "De cadena"
+  ],
+  "a": 1,
+  "pepa": [
+   "**L y D** = imágenes en **espejo** = **enantiómeros**."
+  ],
+  "exp": [
+   "Los **enantiómeros** son estereoisómeros con un **carbono quiral**: una molécula es el reflejo de la otra.",
+   "En la L-alanina y la D-alanina el NH₂ y el H están intercambiados.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P7"
+  ],
+  "why": [
+   "En los estructurales cambia la forma de unión de los átomos; aquí es la misma.",
+   "",
+   "Los geométricos (cis/trans) necesitan un doble enlace.",
+   "Los de cadena tienen distinto esqueleto de carbonos; aquí es igual."
+  ],
+  "img": "img/pb1-fin24-7.jpg",
+  "ficha": "Isómeros",
+  "sem": 5
+ },
+ {
+  "id": "pb1-c1208",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 6 · Polisacáridos",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes polisacáridos presenta enlace glucosídico β-1,4?",
+  "o": [
+   "Amilosa",
+   "Celulosa",
+   "Amilopectina",
+   "Glucógeno"
+  ],
+  "a": 1,
+  "pepa": [
+   "**Celulosa** = enlace **β-1,4**."
+  ],
+  "exp": [
+   "La **celulosa** es el material estructural de las plantas y une glucosas con enlace **β-1,4-O-glucosídico**.",
+   "El almidón (amilosa y amilopectina) y el glucógeno almacenan glucosa y usan enlaces α.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P8"
+  ],
+  "why": [
+   "La amilosa es parte del almidón y tiene enlaces α.",
+   "",
+   "La amilopectina es parte del almidón y tiene enlaces α.",
+   "El glucógeno es la reserva animal; sus enlaces son α."
+  ],
+  "ficha": "Carbohidratos",
+  "sem": 6
+ },
+ {
+  "id": "pb1-c1209",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 6 · Funciones de los lípidos",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál es la función que cumplen los triglicéridos en las reacciones metabólicas?",
+  "o": [
+   "Estructural",
+   "Reguladora",
+   "Reserva energética",
+   "Protectora"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Triglicéridos** = **reserva de energía**."
+  ],
+  "exp": [
+   "Los **triglicéridos** (glicerol + 3 ácidos grasos) se almacenan como grasas y aceites y sirven de **reserva de energía**.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P9"
+  ],
+  "why": [
+   "La función estructural en membranas es de los fosfolípidos y el colesterol.",
+   "La función reguladora es de hormonas y vitaminas.",
+   "",
+   "Las grasas también protegen, pero la pregunta es por su función en el metabolismo: guardar energía."
+  ],
+  "ficha": "Lípidos",
+  "sem": 6
+ },
+ {
+  "id": "pb1-c1210",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 7 · Estructura de las proteínas",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál es la fuerza responsable de mantener la estructura secundaria de una proteína?",
+  "o": [
+   "Puente salino",
+   "Enlace peptídico",
+   "Puente de hidrógeno",
+   "Interacciones hidrofóbicas"
+  ],
+  "a": 2,
+  "pepa": [
+   "Estructura **secundaria** = **puentes de hidrógeno**."
+  ],
+  "exp": [
+   "La **hélice α** y la **hoja β** se mantienen por **puentes de hidrógeno**.",
+   "El enlace peptídico define la estructura primaria.",
+   "⭐ (vinieron en exámenes reales) Final 2024-01 P10"
+  ],
+  "why": [
+   "El puente salino es una interacción de la estructura terciaria.",
+   "El enlace peptídico une los aminoácidos (estructura primaria).",
+   "",
+   "Las interacciones hidrófobas estabilizan la estructura terciaria."
+  ],
+  "ficha": "Aminoácidos y estructura de proteínas",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1211",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Mitocondria y ATP",
+  "ex": "final",
+  "real": true,
+  "q": "La atrofia óptica de Leber es una enfermedad mitocondrial hereditaria que afecta principalmente el nervio óptico. ¿Cuál de los siguientes eventos está relacionado con la enfermedad?",
+  "o": [
+   "Alteración en la producción de ATP",
+   "Falla en la síntesis de proteínas",
+   "Incompleta replicación del ADN",
+   "Cambio en la modificación de lípidos"
+  ],
+  "a": 0,
+  "pepa": [
+   "Enfermedad **mitocondrial** → falla la producción de **ATP**."
+  ],
+  "exp": [
+   "En la membrana interna de la mitocondria, la **cadena transportadora** y la **quimiosmosis** forman ATP (fosforilación oxidativa).",
+   "Si la mitocondria falla, lo que se afecta es la **producción de ATP**.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P1"
+  ],
+  "why": [
+   "",
+   "La síntesis de proteínas ocurre sobre todo en los ribosomas; no es la función principal de la mitocondria.",
+   "La replicación del ADN nuclear ocurre en el núcleo.",
+   "La modificación de lípidos es propia del retículo y el Golgi."
+  ],
+  "ficha": "Cadena transportadora y fosforilación oxidativa",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1212",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 2 · Fuerzas intermoleculares",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál es la principal fuerza intermolecular que interviene en la disolución del cloruro de potasio (KCl) en agua?",
+  "o": [
+   "Puente de hidrógeno",
+   "Interacciones dipolo-dipolo",
+   "Interacciones ion-dipolo",
+   "Fuerzas de dispersión de London"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Ion + molécula polar** = **ion-dipolo**."
+  ],
+  "exp": [
+   "El KCl se separa en **K⁺ y Cl⁻** y las moléculas polares del agua los rodean (solvatación).",
+   "Esa atracción entre un ion y una molécula polar es **ion-dipolo**.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P2"
+  ],
+  "why": [
+   "El puente de hidrógeno se da entre las moléculas de agua o con H, O o N de otra molécula, no con estos iones.",
+   "Dipolo-dipolo es entre dos moléculas polares; aquí hay iones.",
+   "",
+   "London es la más débil y predomina en moléculas apolares."
+  ],
+  "ficha": "El agua y sus interacciones",
+  "sem": 2
+ },
+ {
+  "id": "pb1-c1213",
+  "sis": "pb1",
+  "tema": "Metabolismo energético",
+  "sub": "Sem 13 · Fermentación láctica y redox",
+  "ex": "final",
+  "real": true,
+  "q": "Durante el ejercicio intenso y en condiciones de baja disponibilidad de oxígeno, las células musculares recurren a la fermentación láctica para continuar produciendo energía en forma de ATP. La reacción muestra el proceso. ¿Cuál de las siguientes moléculas funciona como agente reductor en esta reacción química?",
+  "o": [
+   "El piruvato, porque actúa como aceptor de electrones.",
+   "El lactato, porque presenta más enlaces con átomos de hidrógeno.",
+   "El NADH, porque se oxida al donar electrones e iones hidrógeno.",
+   "El NAD⁺, porque es la forma oxidada tras perder electrones e hidrógenos."
+  ],
+  "a": 2,
+  "pepa": [
+   "**Agente reductor** = el que **se oxida**: el **NADH**."
+  ],
+  "exp": [
+   "El **NADH** cede electrones e hidrógeno y pasa a **NAD⁺**: se oxida, por eso es el **agente reductor**.",
+   "El **piruvato** los recibe y pasa a lactato: se reduce, es el agente oxidante.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P3"
+  ],
+  "why": [
+   "Aceptar electrones lo hace agente oxidante, no reductor.",
+   "El lactato es el producto ya reducido.",
+   "",
+   "El NAD⁺ es un producto: la forma ya oxidada."
+  ],
+  "img": "img/pb1-fin25-3.jpg",
+  "ficha": "Glucólisis y fermentación",
+  "sem": 13
+ },
+ {
+  "id": "pb1-c1214",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 5 · Isomería",
+  "ex": "final",
+  "real": true,
+  "q": "¿Qué tipo de isomería presentan las siguientes moléculas?",
+  "o": [
+   "Estructurales de cadena",
+   "Enantiómeros",
+   "Geométricos",
+   "Estructurales de posición"
+  ],
+  "a": 2,
+  "pepa": [
+   "**Cis / trans** en un doble enlace = isómeros **geométricos**."
+  ],
+  "exp": [
+   "Las dos moléculas tienen la misma fórmula y uniones; cambia el lado de los H y Cl respecto al **doble enlace**.",
+   "**Cis**: los H al mismo lado. **Trans**: en lados opuestos.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P4"
+  ],
+  "why": [
+   "Los de cadena tienen distinto esqueleto de carbonos.",
+   "Los enantiómeros necesitan un carbono quiral; aquí no hay.",
+   "",
+   "En los de posición un grupo cambia de carbono; aquí cada carbono mantiene un Cl y un H."
+  ],
+  "img": "img/pb1-fin25-4.jpg",
+  "ficha": "Isómeros",
+  "sem": 5
+ },
+ {
+  "id": "pb1-c1215",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 6 · Funciones de los carbohidratos",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál es una de las principales funciones de los carbohidratos en las células animales?",
+  "o": [
+   "Almacenamiento de información genética",
+   "Transporte de oxígeno en la sangre",
+   "Aportan y almacenan energía",
+   "Aislante térmico y protección"
+  ],
+  "a": 2,
+  "pepa": [
+   "Carbohidratos = **energía** (reserva animal: **glucógeno**)."
+  ],
+  "exp": [
+   "Los carbohidratos aportan energía y en los animales la glucosa se almacena como **glucógeno** en hígado y músculos.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P5"
+  ],
+  "why": [
+   "La información genética la guardan los ácidos nucleicos.",
+   "El oxígeno lo transporta la hemoglobina, que es una proteína.",
+   "",
+   "El aislamiento y la protección se asocian a las grasas."
+  ],
+  "ficha": "Carbohidratos",
+  "sem": 6
+ },
+ {
+  "id": "pb1-c1216",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 6 · Saponificación",
+  "ex": "final",
+  "real": true,
+  "q": "En la reacción de saponificación, ¿cuál de las siguientes moléculas genera sales de ácidos grasos (jabones) al reaccionar en medio básico?",
+  "o": [
+   "Triglicéridos",
+   "Ácidos grasos",
+   "Colesterol",
+   "Fosfoglicéridos"
+  ],
+  "a": 0,
+  "pepa": [
+   "**Grasa (triglicérido) + base fuerte** → glicerol + **jabón**."
+  ],
+  "exp": [
+   "La saponificación es la **hidrólisis básica** de una grasa: rompe los enlaces éster y deja **glicerol y sales de ácidos grasos**.",
+   "Con **NaOH** sale jabón sólido y con **KOH** jabón líquido.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P6"
+  ],
+  "why": [
+   "",
+   "La saponificación consiste en romper enlaces éster de una grasa; un ácido graso libre no los tiene.",
+   "El colesterol es un esteroide: no tiene ácidos grasos (insaponificable).",
+   "También son saponificables, pero el ejemplo clásico de jabón es la grasa: el triglicérido, con 3 ácidos grasos."
+  ],
+  "ficha": "Lípidos",
+  "sem": 6
+ },
+ {
+  "id": "pb1-c1217",
+  "sis": "pb1",
+  "tema": "Química y biomoléculas",
+  "sub": "Sem 7 · Aminoácidos",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes aminoácidos es básico?",
+  "o": [
+   "Glicina",
+   "Valina",
+   "Histidina",
+   "Ácido aspártico"
+  ],
+  "a": 2,
+  "pepa": [
+   "Básicos: **histidina**, lisina y arginina."
+  ],
+  "exp": [
+   "Los aminoácidos **básicos** tienen en su cadena lateral un **grupo amino**; la **histidina** es uno de ellos.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P7"
+  ],
+  "why": [
+   "La glicina tiene solo un H como cadena lateral: no es básica.",
+   "La valina tiene una cadena alquílica: es apolar.",
+   "",
+   "El ácido aspártico tiene un carboxilo extra: es ácido."
+  ],
+  "img": "img/pb1-fin25-7.jpg",
+  "ficha": "Aminoácidos y estructura de proteínas",
+  "sem": 7
+ },
+ {
+  "id": "pb1-c1218",
+  "sis": "pb1",
+  "tema": "ADN, ARN y proteínas",
+  "sub": "Sem 9 · Estructura del ADN",
+  "ex": "final",
+  "real": true,
+  "q": "¿Cuál de los siguientes procesos ocurre durante la formación de la estructura secundaria del ADN?",
+  "o": [
+   "Las bases nitrogenadas y pentosas se unen por enlaces glucosídicos",
+   "Los nucleósidos se unen a los grupos fosfatos",
+   "Los nucleótidos se unen por enlace fosfodiéster",
+   "Las cadenas se unen por puentes de hidrógeno"
+  ],
+  "a": 3,
+  "pepa": [
+   "ADN **secundario** = **doble hélice** = puentes de **hidrógeno** entre cadenas."
+  ],
+  "exp": [
+   "La estructura secundaria es la **doble hélice**: dos cadenas **antiparalelas** y complementarias unidas por **puentes de hidrógeno** entre sus bases.",
+   "⭐ (vinieron en exámenes reales) Final 2025-01 P8"
+  ],
+  "why": [
+   "Eso forma un nucleósido, antes de armar la cadena.",
+   "Eso forma un nucleótido.",
+   "Eso arma cada cadena: es la estructura primaria.",
+   ""
+  ],
+  "ficha": "Nucleótidos y ácidos nucleicos",
+  "sem": 9
  }
 ]
