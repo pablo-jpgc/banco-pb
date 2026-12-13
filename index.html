@@ -1092,7 +1092,15 @@ const savePf=()=>{try{localStorage.setItem(PREF,JSON.stringify(pf));syncHook()}c
 
 /* ---------- datos ---------- */
 let EST={},EMB={},REP={},REPT={},EXQ=[],EXF=[],EXM=[],SEMS={},loaded=false;
-const dataReady=(window.stellarReady||Promise.resolve()).then(()=>fetch("data/index.json",{cache:"no-cache"})).then(r=>r.ok?r.json():[]).then(files=>Promise.all((Array.isArray(files)?files:[]).map(f=>{const get=()=>fetch("data/"+encodeURIComponent(f),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});return get().catch(()=>new Promise(res=>setTimeout(res,600)).then(get)).catch(()=>[])}))).then(arrs=>{for(const arr of arrs)if(Array.isArray(arr))for(const x of arr){if(!x||typeof x!=="object")continue;if(x.semanas===true&&x.sis){SEMS[x.sis]=x;continue}if(x.estructuras===true&&x.map){Object.assign(EST,x.map);continue}if(x.embrio===true&&x.map){Object.assign(EMB,x.map);continue}if(x.repes===true&&x.map){Object.assign(x.tipo==="tema"?REPT:REP,x.map);continue}if(x.maqueta===true&&Array.isArray(x.marks))EXM.push(x);else if(x.ficha===true||(x.titulo&&!x.q))EXF.push(x);else if(typeof x.q==="string"&&Array.isArray(x.o)&&Number.isInteger(x.a))EXQ.push(x)}}).catch(()=>{}).then(()=>{loaded=true;invalidate()});
+/* lee todos los archivos de data/; strict: si alguno falla, no devuelve nada a medias */
+let dataSig="";
+const fetchData=strict=>fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(r.ok)return r.json();if(strict)throw 0;return []}).then(files=>Promise.all((Array.isArray(files)?files:[]).map(f=>{const get=()=>fetch("data/"+encodeURIComponent(f),{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{JSON.parse(t);return t});const p=get().catch(()=>new Promise(res=>setTimeout(res,600)).then(get));return strict?p:p.catch(()=>"[]")})));
+function applyData(texts){
+  EST={};EMB={};REP={};REPT={};EXQ=[];EXF=[];EXM=[];SEMS={};
+  for(const t of texts){const arr=JSON.parse(t);if(Array.isArray(arr))for(const x of arr){if(!x||typeof x!=="object")continue;if(x.semanas===true&&x.sis){SEMS[x.sis]=x;continue}if(x.estructuras===true&&x.map){Object.assign(EST,x.map);continue}if(x.embrio===true&&x.map){Object.assign(EMB,x.map);continue}if(x.repes===true&&x.map){Object.assign(x.tipo==="tema"?REPT:REP,x.map);continue}if(x.maqueta===true&&Array.isArray(x.marks))EXM.push(x);else if(x.ficha===true||(x.titulo&&!x.q))EXF.push(x);else if(typeof x.q==="string"&&Array.isArray(x.o)&&Number.isInteger(x.a))EXQ.push(x)}}
+  dataSig=texts.join("\n");
+}
+const dataReady=(window.stellarReady||Promise.resolve()).then(()=>fetchData(false)).then(applyData).catch(()=>{}).then(()=>{loaded=true;invalidate()});
 let ALL=null,IDX=null;
 const invalidate=()=>{ALL=null;IDX=null};
 const okSis=s=>!window.stellarCursos||window.stellarCursos.includes(s);
@@ -2398,6 +2406,30 @@ applyTheme();
     lastV=Date.now()});
   window.addEventListener("online",()=>sync());
 })();
+/* preguntas nuevas sin recargar: el progreso va por id, así que no se toca; solo cambian totales, barras y % */
+let refreshing=false,refreshAt=Date.now();
+function refreshData(){
+  const busy=()=>!$("vQuiz").classList.contains("hide")||!$("vRes").classList.contains("hide");
+  if(refreshing||!loaded||document.visibilityState==="hidden"||busy()||Date.now()-refreshAt<20000)return;
+  refreshing=true;refreshAt=Date.now();
+  fetchData(true).then(texts=>{
+    if(busy()||texts.join("\n")===dataSig)return;
+    const antes=new Set(all().map(q=>q.id));
+    applyData(texts);invalidate();
+    const n=all().filter(q=>!antes.has(q.id)).length;
+    const escribiendo=/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement||{}).tagName||"");
+    const y=scrollY;
+    if(!$("vHome").classList.contains("hide")&&!escribiendo)home();
+    else if(!$("vCurso").classList.contains("hide")&&!escribiendo&&view.ctab!=="maq")curso();
+    else navs();
+    scrollTo(0,y);
+    if(n)toast(n===1?"Se agregó 1 pregunta nueva":`Se agregaron ${n} preguntas nuevas`);
+  }).catch(()=>{}).finally(()=>{refreshing=false});
+}
+document.addEventListener("visibilitychange",refreshData);
+window.addEventListener("focus",refreshData);
+window.addEventListener("online",refreshData);
+setInterval(refreshData,90000);
 const deep=/^#c\/(.+)$/.exec(location.hash||"");
 history.replaceState({v:"home"},"",location.pathname+location.search);
 home();
