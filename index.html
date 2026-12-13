@@ -1846,7 +1846,9 @@ function bindCurso(s){
     const wc=v.querySelector("#wsClr");if(wc)wc.onclick=()=>{WS().clear();curso()};
     v.querySelectorAll(".tmain[data-g]").forEach(b=>b.onclick=()=>{
       const [t,qs]=gs[+b.dataset.g];
-      const ids=smart(qs.filter(tfOk));
+      /* semana: solo las sin contestar; si ya contestaste todas, salen todas */
+      const fil=qs.filter(tfOk),pend=fil.filter(q=>!st.stats[q.id]),ids=smart(pend.length?pend:fil);
+      if(pend.length&&st.cur&&st.cur.label===t&&st.cur.sis===s)st.cur=null;
       if(!ids.length){$("cmsg").textContent=view.tfilt==="nuevas"?`Ya respondiste todas las de ${t}.`:view.tfilt==="falladas"?`No tienes falladas en ${t}.`:`No hay preguntas de examen en ${t}.`;$("cmsg").scrollIntoView({block:"center",behavior:"smooth"});return}
       start(ids,"practica",t,s)});
     v.querySelectorAll("[data-cg]").forEach(g=>{const go=()=>{const m=v.querySelector(`.tmain[data-g="${g.dataset.cg}"]`);if(m)m.click()};g.onclick=go;g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}}});
